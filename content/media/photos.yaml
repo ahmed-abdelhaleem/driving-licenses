@@ -153,3 +153,103 @@
   page: "https://commons.wikimedia.org/wiki/File:Motorkleding_reflectie.JPG"
   w: 1000
   h: 750
+
+- id: moose-calf-road
+  title: "Moose mother and calf on road.jpg"
+  alt: "An elk (moose) cow and her calf walking across a road in front of a forest."
+  caption: "An **elk** (moose) cow with her calf crossing a road. Animals often move in groups – when one has crossed, slow down and look for more."
+  author: "Veronika Ronkos"
+  license: "CC BY-SA 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:Moose_mother_and_calf_on_road.jpg"
+  w: 1000
+  h: 785
+
+- id: roundabout-umea
+  title: "Rondell vid Rödäng, Umeå.jpg"
+  alt: "A small roundabout with a grassy central island and a light-coloured paved strip around it, in a residential area."
+  caption: "A roundabout in Umeå. Traffic drives **anticlockwise** around the central island, and drivers coming in give way to vehicles already in the roundabout."
+  author: "Fredriklarssonphotography"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Rondell_vid_R%C3%B6d%C3%A4ng,_Ume%C3%A5.jpg"
+  w: 1000
+  h: 666
+
+- id: zebra-crossing
+  title: "Crossing across Stadsgården.jpg"
+  alt: "A pedestrian crossing with white stripes and a traffic island, with pedestrian lights, in a city street."
+  caption: "A pedestrian crossing (*övergångsställe*) in Stockholm, with a traffic island in the middle. This one has traffic lights – at a crossing **without** lights, give way to pedestrians who are on it or about to step onto it."
+  author: "JIP"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Crossing_across_Stadsg%C3%A5rden.jpg"
+  w: 1000
+  h: 750
+
+- id: motorway-e22
+  title: "E22 Nättraby motorväg västerut mot Karlskrona.jpg"
+  alt: "A motorway seen from a bridge: two carriageways with two lanes each, separated by a central barrier, with a slip road on the left."
+  caption: "The E22 motorway near Karlskrona. Each direction has its **own carriageway**, separated by a barrier, and traffic joins and leaves on **slip roads** – there are no level junctions."
+  author: "Sendelbach (talk)"
+  license: "CC BY-SA 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:E22_N%C3%A4ttraby_motorv%C3%A4g_v%C3%A4sterut_mot_Karlskrona.jpg"
+  w: 1000
+  h: 750
+
+- id: ambulance-blue-lights
+  title: "Ambulans0001.jpg"
+  alt: "A yellow and green Swedish ambulance with blue lights flashing, driving on a winter street."
+  caption: "An ambulance on an emergency call (*utryckning*) in Eskilstuna. When an emergency vehicle signals with its alarm device – blue lights and siren – make way for it, and stop if necessary."
+  author: "Hangsna"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Ambulans0001.jpg"
+  w: 1000
+  h: 684
+
+- id: baby-car-seat
+  title: "Babyskydd.JPG"
+  alt: "A baby car seat (infant carrier) with a teddy bear sitting in it."
+  caption: "A baby car seat (*babyskydd*) for the youngest children. Children are safest travelling **rear-facing** until about four years old – and never in front of an active passenger airbag."
+  author: "Snibban"
+  license: "CC BY-SA 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:Babyskydd.JPG"
+  w: 800
+  h: 856
+  modified: true
+
+- id: phone-handheld
+  title: "Cell phone use while driving.jpg"
+  alt: "A driver's hand holding a mobile phone while driving on a country road."
+  caption: "Holding a phone while you drive is **banned** in Sweden – also for a quick look. Even hands-free, you may only use it if it does not affect your driving."
+  author: "Ed Brown as Edbrown05"
+  license: "CC BY-SA 2.5"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5"
+  page: "https://commons.wikimedia.org/wiki/File:Cell_phone_use_while_driving.jpg"
+  w: 1000
+  h: 750
+
+- id: eye-chart
+  title: "Sample Snellen chart.jpg"
+  alt: "An eye chart with rows of letters getting smaller, with the visual acuity in decimal numbers from 0.1 to 2.0 beside each row."
+  caption: "An eye chart with **decimal** visual acuity. For a car or motorcycle licence you need at least **0.5** with both eyes together – glasses or contact lenses are allowed."
+  author: "Khex14"
+  license: "CC BY-SA 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:Sample_Snellen_chart.jpg"
+  w: 655
+  h: 822
+
+- id: learner-sign
+  title: "Övningskörb.jpg"
+  alt: "A green sign with white text ÖVNINGSKÖR on the back of a car."
+  caption: "The green and white **ÖVNINGSKÖR** sign (\"practice driving\"). During practice it must be clearly visible from behind."
+  author: "Entheta"
+  license: "CC BY-SA 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:%C3%96vningsk%C3%B6rb.jpg"
+  w: 800
+  h: 521

@@ -46,6 +46,7 @@
   en: eyesight certificate
   also: [vision certificate]
   def: "A certificate from an optician or doctor about your eyesight. For a car or motorcycle you need a visual acuity of at least 0.5 with both eyes together (glasses or lenses allowed). It may not be more than two months old when you apply for a learner's permit."
+  image: "photo:eye-chart"
   related: [korkortstillstand, halsodeklaration]
   lessons: [learner-permit]
 
@@ -70,6 +71,7 @@
   en: practice driving
   also: [learner driving]
   def: "Driving while you learn, before you have the licence. It needs a learner's permit and, if private, an approved supervisor. The vehicle must show the green and white ÖVNINGSKÖR sign at the back."
+  image: "photo:learner-sign"
   law: ["kkl|4:1", "kkl|4:5"]
   related: [handledare, korkortstillstand, trafikskola]
   lessons: [practice-driving]
@@ -355,7 +357,7 @@
   sv: cirkulationsplats
   en: roundabout
   def: "A junction where traffic drives anticlockwise around a central island, marked with sign D3. You give way to vehicles already in the roundabout when you enter."
-  image: ["fig:roundabout", "sign:D3-1"]
+  image: ["photo:roundabout-umea", "fig:roundabout", "sign:D3-1"]
   law: ["tf|3:13", "tf|3:22"]
   related: [vajningsplikt]
   lessons: [turning-and-lanes, right-of-way]
@@ -373,7 +375,7 @@
   sv: motorväg
   en: motorway
   def: "A road for fast motor traffic with separate carriageways for each direction and no level junctions, marked with sign E1. The speed limit is 110 km/h unless signs say 120 or lower."
-  image: "sign:E1"
+  image: ["photo:motorway-e22", "sign:E1"]
   law: ["tf|9:1"]
   related: [motortrafikled, pafart]
   lessons: [motorways]
@@ -427,7 +429,7 @@
   en: pedestrian crossing
   also: [zebra crossing]
   def: "A part of the road for pedestrians to cross, shown with markings or sign B3. It is guarded if traffic lights or a police officer control it, otherwise unguarded."
-  image: "sign:B3-1"
+  image: ["photo:zebra-crossing", "sign:B3-1"]
   law: ["tf|3:61", "vtdf|2"]
   related: [cykeloverfart, cykelpassage]
   lessons: [pedestrians-and-cyclists]
@@ -706,6 +708,7 @@
   sv: utryckningsfordon
   en: emergency vehicle
   def: "A police car, ambulance, fire engine or similar registered as an emergency vehicle. When it uses blue lights and siren you must make way, and stop if needed."
+  image: "photo:ambulance-blue-lights"
   law: ["tf|2:5"]
   related: []
   lessons: [basic-duties]
@@ -899,6 +902,7 @@
   en: child car seat / booster cushion
   also: [child restraint]
   def: "Special protection for children in a car. Children shorter than 135 cm must use a child seat, booster seat, booster cushion or other child restraint. Children are safest **rear-facing** until about four years old. Never put a child seat in front of an active passenger airbag."
+  image: "photo:baby-car-seat"
   law: ["tf|4:10"]
   related: [bilbalte, krockkudde]
   lessons: [passengers-and-loads]
@@ -1368,7 +1372,7 @@
   sv: viltolycka
   en: wildlife collision
   def: "A collision between a vehicle and a wild animal. After a collision with a bear, wolf, wolverine, lynx, elk (moose), deer, roe deer, otter, wild boar, mouflon or eagle, the driver must mark the place and notify the Police (call 112) – even if the animal does not look injured. A collision with a reindeer must also be reported."
-  image: "sign:A19"
+  image: ["photo:moose-calf-road", "sign:A19"]
   related: [viltolycksremsa, varningsmarke]
   lessons: [wildlife]
 
@@ -1584,6 +1588,7 @@
   sv: synskärpa
   en: visual acuity
   def: "How sharply you see. For a car or motorcycle licence you need at least 0.5 when you look with both eyes together. Glasses or contact lenses are allowed."
+  image: "photo:eye-chart"
   related: [synintyg, korkortstillstand]
   lessons: [learner-permit]
 
