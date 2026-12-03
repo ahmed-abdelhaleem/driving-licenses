@@ -278,7 +278,7 @@ function viewSign(id) {
   if (!s) return viewNotFound();
   const cat = C().cats.find((c) => c.id === s.cat);
   const inLessons = C().lessons.filter((l) => l.signs.includes(s.id));
-  const qs = (window.DL_QUESTIONS || []).filter((q) => q.signs.includes(s.id) && !q.gen);
+  const qs = questionsFor(State.path).filter((q) => q.signs.includes(s.id) && !q.gen);
   const related = (s.related || []).map((r) => signMap.get(r)).filter(Boolean);
   const siblings = SIGNS().filter((x) => x.cat === s.cat);
   const idx = siblings.indexOf(s);
@@ -328,7 +328,7 @@ function viewDictionary(arg) {
       <span class="btn-row"><a class="btn small ${sortSv ? 'ghost' : ''}" href="#dictionary">Sort A–Z by English</a><a class="btn small ${sortSv ? '' : 'ghost'}" href="#dictionary.sv">Sort A–Ö by Swedish</a></span></div>
     <nav class="letters" aria-label="Jump to letter"><a href="#${base}" ${!letter ? 'aria-current="page"' : ''}>All</a>${letters.map((L) => `<a href="#${sortSv ? 'dictionary.sv-' : 'dictionary.'}${encodeURIComponent(L)}" ${letter === L ? 'aria-current="page"' : ''}>${esc(L.toUpperCase())}</a>`).join('')}</nav>
     <div class="terms" id="terms">${list.map((t) => termCard(t, sortSv)).join('')}</div>
-    <p class="empty" id="terms-empty" hidden>No word matches. Try the search box at the top, which also searches lessons and signs.</p>`;
+    <p class="empty" id="terms-empty" ${list.length ? 'hidden' : ''}>No word matches. Try the search box at the top, which also searches lessons and signs.</p>`;
   const input = $('#dict-filter');
   input.addEventListener('input', () => {
     const q = processTerm(input.value) || '';
@@ -419,11 +419,6 @@ function viewPractice() {
 
 function viewQuiz(mode, arg) {
   hideRail();
-  const cur = Practice.session;
-  if (mode === 'sign' && (!cur || cur.mode !== 'sign' || cur.arg !== arg || cur.path !== State.path)) {
-    const qs = questionsFor(State.path).filter((q) => q.signs.includes(arg) && !q.gen);
-    Practice.session = { title: `Questions about ${arg}`, ids: shuffle(qs.map((q) => q.id)), i: 0, right: 0, answered: 0, wrong: [], mode, arg, path: State.path };
-  }
   return viewPracticeRun(mode, arg);
 }
 
@@ -534,7 +529,7 @@ function viewProgress() {
     <section class="section"><h2>Start over</h2><p class="muted">Removes finished lessons, answer history and exam results from this browser.</p><p class="btn-row" style="margin-top:.6rem"><button class="btn ghost" id="reset">Clear my progress</button></p><p id="reset-confirm" hidden class="btn-row" style="margin-top:.6rem"><span>Clear everything?</span><button class="btn small" id="reset-yes">Yes, clear</button><button class="btn small ghost" id="reset-no">Cancel</button></p></section>`;
   $('#reset').addEventListener('click', () => { $('#reset-confirm').hidden = false; });
   $('#reset-no').addEventListener('click', () => { $('#reset-confirm').hidden = true; });
-  $('#reset-yes').addEventListener('click', () => { State.resetAll(); Exam.clear(); App.render(); });
+  $('#reset-yes').addEventListener('click', () => { State.resetAll(); Practice.session = null; Exam.clear(); App.render(); });
   return 'Your progress';
 }
 

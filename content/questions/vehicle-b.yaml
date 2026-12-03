@@ -1,0 +1,634 @@
+# Additional vehicle knowledge and handling questions so every vehicle lesson
+# has at least 8 written questions per licence path.
+
+# ---------------------------------------------------------------- automatic gearbox
+- id: ag-no-clutch
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: How are the pedals arranged and operated in an automatic car?
+  options:
+    - There is no clutch pedal – only accelerator and brake, both operated with the right foot
+    - There are three pedals, and the left foot operates the brake
+    - Accelerator with the right foot and brake with the left foot
+    - There is a clutch pedal used only when starting the engine
+  answer: 0
+  explain: An automatic car has **no clutch pedal**. Both the **accelerator** and the **brake** are worked with the **right foot**, while the left foot rests on the floor so you cannot press both pedals at once.
+  src: [ts-faq, tv-theory-b]
+
+- id: ag-code78-card
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: You pass the category B driving test in an automatic car. How is this shown on your driving licence?
+  options:
+    - Code 78 in field 12 on the back of the card, limiting you to automatic transmission
+    - A separate category called B-Auto on the front of the card
+    - Nothing is printed on the card – you may drive manual cars after two years
+    - Code 96 in field 12 on the back of the card
+  answer: 0
+  explain: Passing the test in an automatic car gives **code 78** in **field 12** on the back of the licence card, meaning you may only drive cars with automatic transmission.
+  src: [ts-card, tv-theory-b]
+
+- id: ag-code78-ev
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: You hold a category B licence with code 78. May you drive a battery-electric car?
+  options:
+    - Yes – electric cars without a clutch pedal count as automatic
+    - No – electric cars require a manual B licence without code 78
+    - Only if the electric car weighs less than 1,500 kg
+    - Only after passing an extra test for electric vehicles
+  answer: 0
+  explain: Electric cars have no clutch pedal and are driven like automatics. With **code 78** you may drive automatic and electric cars of any make within category B's weight limits.
+  src: [ts-faq, ts-card]
+
+- id: ag-selector-prnd
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: What do the positions **P, R, N and D** on an automatic gear selector stand for?
+  options:
+    - Park, Reverse, Neutral and Drive
+    - Power, Reverse, Normal and Downhill
+    - Park, Race, Neutral and Direct
+    - Push, Reverse, Neutral and Dual
+  answer: 0
+  explain: "**P** locks the gearbox when parked, **R** is reverse, **N** is neutral (no drive to the wheels) and **D** is normal forward driving."
+  src: ["tsfs-2011-20|2:2"]
+
+- id: ag-park-slope
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: When parking an automatic car on a steep slope, why should you apply the parking brake before releasing the foot brake rather than relying on **P** alone?
+  options:
+    - P only locks the gearbox with a small pin; the parking brake holds the car's weight and keeps it from rolling
+    - P disconnects the wheels completely like neutral
+    - The parking brake charges the 12-volt battery while parked
+    - P only works while the engine is running
+  answer: 0
+  explain: Position **P** is not a service brake – it locks the gearbox with a small pin. Applying the **parking brake** first lets the brakes carry the car's weight and ensures the parked vehicle cannot start rolling.
+  src: ["tf|3:50", "tsfs-2011-20|2:2"]
+
+- id: ag-steep-descent
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  image: sign:A3
+  q: You come to a long, steep descent marked with this sign in an automatic car. How can you stop the brakes from overheating?
+  options:
+    - Select a lower range (such as L, B, 2 or manual –) so engine braking helps hold the speed
+    - Shift the selector into N so the gearbox stays cool
+    - Keep gentle, continuous pressure on the brake pedal all the way down in D
+    - Switch off the ignition and coast down
+  answer: 0
+  explain: In normal **D** an automatic gives modest engine braking. Selecting a **lower range** (L, B, 2 or manual mode) lets the engine hold the speed back so the wheel brakes do not overheat.
+  src: ["vmf|2:5", "tf|3:14", "tsfs-2011-20|2:2"]
+
+- id: ag-no-neutral-downhill
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: Why should you never shift an automatic car into **N** (neutral) to coast downhill?
+  options:
+    - You lose engine braking, your speed builds up faster and you have to use the foot brake much more
+    - It immediately locks the front wheels
+    - It switches off the headlights and indicators
+    - It activates kick-down acceleration
+  answer: 0
+  explain: Coasting in **neutral** removes engine braking, lets downhill speed increase quickly, puts extra load on the foot brake and reduces control.
+  src: ["uk-hc-general|rule 122"]
+
+- id: ag-creep-traffic
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: Most automatic cars **creep** slowly when **D** or **R** is engaged. What does this mean when stopping at traffic lights or in a queue?
+  options:
+    - Keep your foot on the brake whenever you stand still in D or R, because the car moves as soon as you release it
+    - You must switch off the engine at every red light so the car stays still
+    - The car only moves if you press kick-down
+    - You must hold the car still with the accelerator
+  answer: 0
+  explain: Because most automatics **creep** forwards in D and backwards in R without gas, you must keep your **foot on the brake** (or use hold/parking brake) whenever stationary.
+  src: ["tsfs-2011-20|2:2", "tf|3:14"]
+
+# ---------------------------------------------------------------- manual gearbox
+- id: mg-clutch-pedal
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  q: What happens when you press the clutch pedal fully down in a manual car?
+  options:
+    - The engine is disconnected from the gearbox and wheels, so you can change gear or stop without stalling
+    - Engine braking becomes twice as strong
+    - All four wheels are braked hydraulically
+    - Reverse gear is selected automatically
+  answer: 0
+  explain: Pressing the **clutch pedal** fully down disconnects the engine from the gearbox and wheels so you can change gear smoothly or come to a stop with the engine running.
+  src: ["tsfs-2011-20|2:2"]
+
+- id: mg-eco-upshift
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  q: How should you use a manual gearbox to keep fuel consumption and exhaust emissions low?
+  options:
+    - Change up early at fairly low engine speed and drive in the highest gear in which the engine pulls smoothly
+    - Stay in 2nd or 3rd gear at high rpm so the engine stays warm
+    - Coast in neutral before every bend and hill
+    - Accelerate in 1st gear all the way to 50 km/h before changing up
+  answer: 0
+  explain: Changing up **early** and using the **highest gear** the engine pulls without struggling keeps engine speed low and reduces fuel consumption – a technique required by the B curriculum.
+  src: ["tsfs-2011-20|3:2"]
+
+- id: mg-steep-descent
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  image: sign:A3
+  q: You come to a long, steep descent warned of by this sign in a manual car. How should you use the gears?
+  options:
+    - Select a lower gear so engine braking helps control the speed and the foot brakes do not overheat
+    - Put the gearbox in neutral to save fuel on the descent
+    - Hold the clutch pedal down all the way down the hill
+    - Change up to 6th gear so the engine offers as little resistance as possible
+  answer: 0
+  explain: In a **lower gear**, lifting off the accelerator gives strong **engine braking**, helping control your speed on a steep descent without overheating the wheel brakes.
+  src: ["vmf|2:5", "tf|3:14", "tsfs-2011-20|2:2"]
+
+- id: mg-park-in-gear
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  q: How should you secure a manual car when you park, especially on a slope?
+  options:
+    - Leave the gearbox in gear (1st or reverse) and apply the parking brake
+    - Leave the gearbox in neutral without the parking brake so the brakes cannot freeze
+    - Hold the clutch pedal down with a mat
+    - Leave it in 5th gear only, without the parking brake
+  answer: 0
+  explain: When parking, leave a manual car **in gear** (1st or reverse) and apply the **parking brake** so that the vehicle cannot start rolling by itself.
+  src: ["tf|3:50"]
+
+- id: mg-no-riding-clutch
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  q: Why should you not rest your foot on the clutch pedal while driving or hold the car still on an uphill slope by slipping the clutch?
+  options:
+    - It wears out the clutch quickly – use the foot brake or parking brake to hold the car still
+    - It locks the steering wheel
+    - It switches off ABS and ESC
+    - It makes the brake lights stay on
+  answer: 0
+  explain: Resting your foot on the pedal or holding the car on a slope at the biting point causes unnecessary friction and **wears out the clutch quickly**. Hold the car with the brake or parking brake instead.
+  src: ["tsfs-2011-20|2:2"]
+
+- id: mg-hill-start-test
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  exam: false
+  q: Which hill manoeuvre can the examiner ask you to show during the category B driving test?
+  options:
+    - Starting smoothly uphill or downhill without rolling out of control
+    - Reversing up a hill in 3rd gear
+    - Holding the car on a steep hill for two minutes using only the clutch
+    - Coasting downhill in neutral to test the speedometer
+  answer: 0
+  explain: At the category B driving test you must be able to **start on a hill** (uphill or downhill) safely and under control, finding the biting point before releasing the brake uphill.
+  src: [tv-driving-b]
+
+# ---------------------------------------------------------------- car controls
+- id: cc-horn-rule
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  q: When may you use the car's horn?
+  options:
+    - Only when it is needed to prevent danger
+    - Whenever the car in front takes more than two seconds to move at green
+    - To thank another driver who lets you out
+    - Whenever you overtake inside a built-up area
+  answer: 0
+  explain: Sound signals may **only** be given when needed to **prevent danger** – never out of irritation or as a greeting.
+  src: ["tf|3:64"]
+
+- id: cc-indicators-rule
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  q: In which situations must you use the car's direction indicators?
+  options:
+    - Before turning, changing lanes, pulling out from the kerb or making any notable sideways move
+    - Only when turning left at traffic lights
+    - Only if you can see another car directly behind you
+    - Only on roads with a speed limit above 50 km/h
+  answer: 0
+  explain: You must give a clear signal in good time before **pulling out from the edge, turning, changing lanes** or otherwise moving sideways on the road.
+  src: ["tf|3:65"]
+
+- id: cc-blind-spots-apillar
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  q: Even with properly adjusted mirrors, where are a car's main blind spots (*döda vinklar*)?
+  options:
+    - Beside the rear corners of the car and behind the windscreen pillars (A-pillars)
+    - Directly in front of the number plate at 50 metres
+    - Only directly behind the rear bumper when driving at motorway speed
+    - Cars with wide-angle door mirrors have no blind spots at all
+  answer: 0
+  explain: "Mirrors never show everything: the main blind spots are **beside the rear corners** (turn your head before changing position) and **behind the windscreen pillars**, which can hide a pedestrian or cyclist at a junction."
+  src: ["tf|3:43", "tsfs-2011-20|3:2"]
+
+- id: cc-red-warning-light
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  q: While you are driving, a **red** warning light for oil pressure or the brake system stays on. What should you do?
+  options:
+    - Stop as soon as it is safe and investigate – do not drive on with a red brake or oil warning
+    - Continue to your destination and check the manual at the weekend
+    - Accelerate to raise the oil pressure
+    - Switch the headlights off and on to reset the dashboard
+  answer: 0
+  explain: A **red** dashboard light warns of a serious fault or danger (such as brake failure, low oil pressure or overheating). **Stop as soon as it is safe** and do not drive on.
+  src: [tv-driving-b, "tf|3:14", "tsfs-2011-20|2:2"]
+
+- id: cc-head-restraint
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  q: How should your head restraint be adjusted before you drive?
+  options:
+    - With its top roughly level with the top of your head, and close to the back of your head
+    - As low as possible, resting against your shoulders
+    - Tilted far back so your head cannot touch it
+    - Removed unless you are driving on a motorway
+  answer: 0
+  explain: Setting the head restraint **roughly level with the top of your head** and **close behind your head** protects your neck against whiplash injury in a rear-end collision.
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: cc-curriculum-systems
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  q: What does the category B course plan require you to be able to explain about the car?
+  options:
+    - Its construction, functions, protection systems and how different drive systems affect handling, safety and the environment
+    - How to rebuild the gearbox and replace a timing belt yourself
+    - The exact retail price and tax band of every car class
+    - Only where the fuel cap and windscreen washer reservoir are located
+  answer: 0
+  explain: Transportstyrelsen's B curriculum (*TSFS 2011:20*) requires you to explain the car's **construction and functions**, its **protection systems**, and how different **drive systems** affect handling, safety and the environment.
+  src: ["tsfs-2011-20|2:2"]
+
+# ---------------------------------------------------------------- safety check (car)
+- id: sc-suggest-fault
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: During the safety check at the start of the category B driving test, what must you be able to do if a fault is found?
+  options:
+    - Suggest appropriate measures to put the fault right
+    - Repair the car yourself using tools in the boot
+    - Cancel the test automatically without speaking to the examiner
+    - Ignore it, because the test car is always Trafikverket's responsibility
+  answer: 0
+  explain: Both Trafikverket's test rules and the B curriculum require you to carry out simple checks and **suggest what to do** if you find a fault (and you may ask the examiner to help with checks you cannot do alone, such as looking at brake lights).
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: sc-oil-dipstick
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  q: How do you check the engine oil level accurately on a car that has a dipstick?
+  options:
+    - Park on level ground with the engine off, pull out the dipstick, wipe it, push it fully back in, pull it out again and check that the oil is between MIN and MAX
+    - Keep the engine revving at 3,000 rpm and read the oil splash on the dipstick immediately
+    - Open the radiator cap and look inside the expansion tank
+    - Park on a steep uphill slope so the oil collects at the back of the sump
+  answer: 0
+  explain: "With the car on **level ground** and the engine switched off, pull the dipstick, **wipe it clean**, push it all the way back in and pull it out again: the level should lie between the **MIN and MAX** marks."
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: sc-hot-coolant
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  q: Why must you never unscrew the coolant expansion tank cap while the engine is hot?
+  options:
+    - The cooling system is under pressure and scalding hot liquid or steam can spray out
+    - Air entering the tank immediately drains the engine oil
+    - Opening the cap erases the car's fault memory
+    - Coolant freezes as soon as it meets outside air
+  answer: 0
+  explain: When the engine is hot, the coolant is **hot and pressurised**. Check the level against the **MIN and MAX** marks on the outside of the tank when cold, and never open the cap on a hot engine.
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: sc-foot-brake-check
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  q: When checking the foot brake with the engine running, how should a healthy brake pedal feel?
+  options:
+    - Firm, stopping well above the floor and not sinking slowly when you hold steady pressure on it
+    - Soft and spongy, going all the way down to the carpet
+    - Slowly sinking to the floor over five seconds so excess pressure can escape
+    - Completely rigid so it does not move at all even before pressing
+  answer: 0
+  explain: With the engine running, the brake pedal should stop **well above the floor**, feel **firm** rather than spongy, and **not sink** under steady foot pressure (sinking can indicate a leak in the hydraulic system).
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: sc-steering-play
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  q: With the engine running and the car stationary, you turn the steering wheel slightly left and right to check the steering. What indicates that it is in order?
+  options:
+    - The front wheels start turning almost at once, without excessive free play (*glapp*)
+    - You can turn the steering wheel a quarter of a turn before the wheels move
+    - The steering wheel pulls strongly to the right by itself
+    - The power steering works intermittently in steps
+  answer: 0
+  explain: The front wheels should respond **almost immediately** when you move the steering wheel. Noticeable **free play** (*glapp*) or uneven steering is a dangerous fault that must be repaired before driving.
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: sc-brake-fluid-low
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  q: During a check under the bonnet you see that the brake fluid level has fallen near or below the MIN mark. What should you keep in mind?
+  options:
+    - A falling brake fluid level can mean worn brake pads or a leak – have a workshop check the brakes rather than just driving on
+    - Brake fluid is used up like washer fluid and only needs topping up with water
+    - Low brake fluid only affects the parking brake, not the foot brake
+    - It is normal in summer and rises again when you drive fast
+  answer: 0
+  explain: Brake fluid sits in a closed hydraulic circuit. A falling level can indicate **worn brake pads** or a **fluid leak** – do not drive with faulty brakes; have a workshop inspect the system.
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: sc-unsafe-faults
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  q: Before driving in darkness you find that the car's dipped-beam headlights do not work and cannot be fixed on the spot. May you drive anyway?
+  options:
+    - No – a car with faults in lights needed for darkness, or in brakes, steering or tyres, must not be driven until repaired
+    - Yes, if you drive with hazard warning lights on the whole way
+    - Yes, as long as you stay below 50 km/h
+    - Yes, if it is the owner's car rather than yours
+  answer: 0
+  explain: Both the owner and the driver are responsible for not using an unsafe vehicle in breach of the rules. Faults in **brakes, steering, tyres, or lights in darkness** make the car dangerous to drive.
+  src: ["tf|1:5", "tf|3:14"]
+
+# ---------------------------------------------------------------- electric and hybrid cars
+- id: ev-charging-stop-passengers
+  area: vehicle
+  lesson: electric-and-hybrid
+  paths: [car-manual, car-automatic]
+  image: sign:T24
+  q: A place is marked with a parking sign and this additional panel (charging place). When may a petrol car stop there?
+  options:
+    - Only briefly to let passengers get in or out
+    - For up to 15 minutes to load or unload goods
+    - Whenever no electric car is waiting to charge
+    - Never – not even to let a passenger out
+  answer: 0
+  explain: At a **charging place** (*laddplats*), vehicles that cannot be charged externally may **not** be parked or stopped **except to let passengers get in or out** (*på- eller avstigning*).
+  src: ["tf|3:54", "vmf|2:30"]
+
+- id: ev-phev-vs-hev
+  area: vehicle
+  lesson: electric-and-hybrid
+  paths: [car-manual, car-automatic]
+  q: What is the key difference between a **plug-in hybrid** (*laddhybrid*) and an ordinary **hybrid** (*elhybrid*)?
+  options:
+    - A plug-in hybrid can be charged externally from the grid (and may use a charging place), whereas an ordinary hybrid cannot
+    - An ordinary hybrid has no combustion engine, whereas a plug-in hybrid has two
+    - Only an ordinary hybrid uses regenerative braking
+    - A plug-in hybrid runs on hydrogen gas
+  answer: 0
+  explain: A **plug-in hybrid** (PHEV) has a larger battery that can be **charged externally** from the grid, so it may park at a charging place. An ordinary **hybrid** (HEV) charges its small battery only while driving and braking, and cannot be plugged in.
+  src: ["tf|3:54"]
+
+- id: ev-regen-braking
+  area: vehicle
+  lesson: electric-and-hybrid
+  paths: [car-manual, car-automatic]
+  q: What happens during **regenerative braking** when you lift off the accelerator in an electric or hybrid car?
+  options:
+    - The electric motor works as a generator, slowing the car down and feeding energy back into the battery
+    - The parking brake engages gently on the rear wheels
+    - The ABS pump pulses the brake fluid to warm the tyres
+    - The gearbox shifts into neutral so the car rolls further
+  answer: 0
+  explain: In **regenerative braking**, the electric motor acts as a generator when you ease off the accelerator, slowing the car and recovering energy into the battery – though you still use the **foot brake** whenever you need to stop firmly.
+  src: ["tsfs-2011-20|2:2"]
+
+- id: ev-winter-torque
+  area: vehicle
+  lesson: electric-and-hybrid
+  paths: [car-manual, car-automatic]
+  q: Why must you be extra gentle with the accelerator when pulling away in an electric car on a snowy or icy road?
+  options:
+    - An electric motor delivers full pulling force immediately from standstill, which can easily make the wheels spin
+    - Electric cars do not have winter tyres or traction control
+    - Regenerative braking turns off the steering assistance on ice
+    - Electric motors stall if you accelerate slowly
+  answer: 0
+  explain: Electric motors give **instant torque** from standstill. On slippery winter roads, pressing the accelerator too hard can immediately break traction, so accelerate very smoothly.
+  src: ["tf|3:14", "tsfs-2011-20|2:2"]
+
+- id: ev-winter-range
+  area: vehicle
+  lesson: electric-and-hybrid
+  paths: [car-manual, car-automatic]
+  q: Why is the driving range of a battery-electric car often noticeably shorter in cold winter weather?
+  options:
+    - A cold battery delivers less energy and heating the cabin uses extra electricity
+    - Electric motors use twice as much electricity because dipped beam is on
+    - Winter tyres are forbidden on electric cars
+    - Regenerative braking drains the battery instead of charging it
+  answer: 0
+  explain: In cold temperatures the battery delivers less energy and **heating the car** draws power from the battery. Pre-heating the car while it is still plugged into the charger helps preserve range.
+  src: ["tsfs-2011-20|2:2"]
+
+# ---------------------------------------------------------------- brakes and ABS
+- id: br-abs-pulsing
+  area: vehicle
+  lesson: brakes-and-abs
+  paths: [car-manual, car-automatic]
+  q: You make an emergency stop in a car with ABS and feel the brake pedal pulsing rapidly with a rattling noise. What should you do?
+  options:
+    - Keep pressing the brake pedal firmly all the way to a stop – the pulsing is normal when ABS works
+    - Release the brake pedal at once because the brakes are about to fail
+    - Pump the brake pedal up and down yourself
+    - Pull the parking brake instead of using the foot brake
+  answer: 0
+  explain: A pulsing pedal and rattling sound are **normal** signs that **ABS** is preventing the wheels from locking. Keep **firm, continuous pressure** on the brake pedal (and clutch down in a manual car) while steering if needed.
+  src: ["uk-hc-general|rule 120"]
+
+- id: br-fade-downhill
+  area: vehicle
+  lesson: brakes-and-abs
+  paths: [car-manual, car-automatic]
+  image: sign:A3
+  q: On a long, steep descent marked with this sign, what can happen if you hold the foot brake on continuously, and how do you avoid it?
+  options:
+    - The brakes can overheat and lose effect (*brake fade*) – select a lower gear for engine braking and brake firmly in short periods
+    - The brake fluid freezes – keep the gearbox in neutral to warm the discs
+    - ABS permanently switches off – pump the parking brake instead
+    - Nothing happens, because hydraulic brakes cannot overheat
+  answer: 0
+  explain: Riding the brakes down a long hill makes them very hot and can cause **brake fade** (loss of braking power). Use a **lower gear** so the engine holds the car back, and apply the foot brake in short, firm periods when needed.
+  src: ["tsfs-2011-20|2:2", "vmf|2:5"]
+
+- id: br-servo-engine-off
+  area: vehicle
+  lesson: brakes-and-abs
+  paths: [car-manual, car-automatic]
+  q: If the engine is switched off – for example in a car being towed – how does the foot brake behave?
+  options:
+    - The brake pedal feels much heavier to press because the brake servo is not assisting you
+    - The foot brake does not work at all without the engine running
+    - The wheels lock automatically as soon as you touch the pedal
+    - Only the rear wheels are braked
+  answer: 0
+  explain: The hydraulic foot brake still works, but the **brake servo** normally relies on the running engine, so you have to press the pedal **much harder** to get the same braking force.
+  src: ["tsfs-2011-20|2:2"]
+
+# ---------------------------------------------------------------- motorcycle controls
+- id: mcv-neutral-pos
+  area: vehicle
+  lesson: mc-controls
+  paths: [motorcycle]
+  q: On most manual motorcycles with the gear pattern **1 – N – 2 – 3 – 4 – 5 – 6**, where is neutral (**N**) and how is first gear selected?
+  options:
+    - Neutral is a half-step between 1st and 2nd; press the left-foot lever down for 1st and lift up for higher gears
+    - Neutral is below 1st; lift the lever up for 1st and press down for higher gears
+    - Neutral is above 6th; press a button on the right handlebar for 1st
+    - First gear and neutral are selected with the right-foot pedal
+  answer: 0
+  explain: On most motorcycles **1st gear is down** with the left foot, **2nd and higher gears are up**, and **neutral (N)** sits as a half-step between 1st and 2nd, shown by a green N light.
+  src: ["tsfs-2011-19|2:2", tv-mc]
+
+- id: mcv-right-hand-controls
+  area: vehicle
+  lesson: mc-controls
+  paths: [motorcycle]
+  q: On an ordinary manual motorcycle, which two main riding controls are worked by your **right hand**?
+  options:
+    - The throttle twist grip and the front brake lever
+    - The clutch lever and the front brake lever
+    - The throttle twist grip and the clutch lever
+    - The rear brake lever and the gear selector
+  answer: 0
+  explain: Your **right hand** operates the **throttle** (twist grip) and the **front brake lever**, while your left hand operates the clutch lever, your left foot shifts gear and your right foot presses the rear brake pedal.
+  src: ["tsfs-2011-19|2:2", tv-mc]
+
+# ---------------------------------------------------------------- motorcycle safety check
+- id: mcv-brake-light-both
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  q: When checking the brake light on a motorcycle before riding, what must you check?
+  options:
+    - That the brake light comes on both when you pull the front brake lever and when you press the rear brake pedal, tested separately
+    - Only that it comes on when both brakes are applied hard together
+    - Only that the rear brake pedal lights it – the front brake has no switch
+    - That it flashes continuously while riding in daylight
+  answer: 0
+  explain: Front and rear brakes have separate switches, so check that the **brake light illuminates with the front brake lever alone and with the rear brake pedal alone**.
+  src: [tv-mc, "tsfs-2011-19|2:2"]
+
+- id: mcv-chain-slack
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  q: Why must a motorcycle's drive chain have neither too much nor too little slack?
+  options:
+    - Too loose and the chain can jump off the sprockets; too tight and it wears the gearbox and wheel bearings
+    - A loose chain locks the front brake, while a tight chain drains engine oil
+    - Chain slack only affects exhaust noise and has no effect on safety
+    - The chain must be completely taut with zero up-and-down movement
+  answer: 0
+  explain: Check chain slack midway between the sprockets against the owner's manual (along with lubrication, stiff links and hooked sprocket teeth). **Too loose** risks the chain jumping off; **too tight** damages bearings and suspension movement.
+  src: [tv-mc, "tsfs-2011-19|2:2"]
+
+- id: mcv-bearings-list
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  exam: false
+  q: Which bearings can you be asked to check in the safety check at the category A riding test?
+  options:
+    - Steering head bearing, swingarm bearing and wheel bearings
+    - Crankshaft main bearings inside the engine block
+    - Gearbox internal shaft bearings
+    - Alternator and starter-motor bearings
+  answer: 0
+  explain: At the riding test, Trafikverket's safety check covers **steering head, swingarm and wheel bearings** – checking for smooth movement without play, knocking or notches.
+  src: [tv-mc]
+
+- id: mcv-side-stand
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  q: What do you check on the motorcycle's stand during a safety check?
+  options:
+    - That the side stand (and any centre stand) folds up fully and stays up securely
+    - That the side stand stays halfway down when cornering left
+    - That the motorcycle can be ridden in traffic with the side stand down
+    - Only that the stand has fresh paint
+  answer: 0
+  explain: A stand that drops or does not fold up **fully** can catch the ground in a left-hand bend and cause a crash. Many motorcycles also have a cut-out switch that stops the engine if a gear is engaged with the side stand down.
+  src: [tv-mc, "tsfs-2011-19|2:2"]
+
+- id: mcv-suspension-check
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  q: How do you check the suspension and shock absorbers on a motorcycle?
+  options:
+    - Push down front and rear so the bike compresses and returns smoothly once without bouncing, and check the fork tubes and shock for oil leaks
+    - Let all the air out of the tyres to see if the wheel rims touch the ground
+    - Bounce the motorcycle so it keeps oscillating up and down three or four times
+    - Ride with the front wheel off the ground
+  answer: 0
+  explain: Healthy damping lets the suspension compress and rebound **smoothly once** without continuing to bounce, and there should be **no oil leaks** on the front fork tubes or rear shock absorber.
+  src: [tv-mc, "tsfs-2011-19|2:2"]
+
+- id: mcv-tyre-pressure-pillion
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  q: When should you measure a motorcycle's tyre pressure, and when might it need adjusting?
+  options:
+    - Measure when the tyres are cold against the owner's manual, and adjust the pressure as specified when carrying a passenger or heavy luggage
+    - Measure immediately after a long motorway ride while the tyres are hot
+    - Halve the tyre pressure in rain to get a wider contact patch
+    - Never change the pressure for a passenger
+  answer: 0
+  explain: Check tyre pressure **when the tyres are cold**, using the values in the owner's manual – which often specifies a higher pressure when riding with a **passenger**.
+  src: ["tsfs-2011-19|2:2", "tf|3:14"]
+
+- id: mcv-fault-measures
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  exam: false
+  q: If you find a fault during the safety check at the motorcycle riding test, what is expected of you?
+  options:
+    - Explain what should be done about the fault – and know that a motorcycle with dangerous brake, tyre, steering or lighting faults must not be ridden
+    - Dismantle the wheel or fork on the test ground yourself
+    - Ride faster during the traffic part to make up the lost time
+    - Nothing – identifying faults is only part of the car test
+  answer: 0
+  explain: Both Trafikverket's riding test rules and the category A curriculum require you to carry out simple checks and **suggest measures** to make sure the motorcycle is safe and roadworthy.
+  src: [tv-mc, "tsfs-2011-19|2:2", "tf|3:14"]

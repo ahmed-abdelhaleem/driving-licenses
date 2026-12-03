@@ -76,8 +76,8 @@ for (const q of Q) {
 const appCtx = { window: ctx.window, console, document: undefined, Math, Date, Map, Set, JSON };
 vm.createContext(appCtx);
 const strip = (f) => fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8').replace(/^export\s+/gm, '');
-vm.runInContext(`${strip('util.js')}\n${strip('store.js')}\n${strip('quiz.js')}\nthis.__exam = { assembleExam, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM };`, appCtx);
-const { assembleExam, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM } = appCtx.__exam;
+vm.runInContext(`${strip('util.js')}\n${strip('store.js')}\n${strip('quiz.js')}\nthis.__exam = { assembleExam, Practice, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM };`, appCtx);
+const { assembleExam, Practice, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM } = appCtx.__exam;
 const SCORED = Object.values(EXAM_MIX).reduce((a, b) => a + b, 0);
 const QI = new Map(Q.map((q) => [q.id, q]));
 for (const p of PATHS) {
@@ -125,6 +125,26 @@ for (const l of C.lessons) {
   check(!/\[\[[a-z]+:/.test(l.html), `lesson ${l.id}: an unrendered [[shortcode]] is left in the page`);
   check(l.paths.every((p) => PATHS.includes(p)), `lesson ${l.id}: bad paths`);
 }
+
+// Every lesson needs enough written questions for its "practise this lesson" round,
+// counted per licence so that, for example, a car-only question does not count for riders.
+const MIN_QUESTIONS_PER_LESSON = 8;
+for (const l of C.lessons) {
+  for (const p of l.paths) {
+    const n = Q.filter((q) => !q.gen && q.lesson === l.id && q.paths.includes(p)).length;
+    check(n >= MIN_QUESTIONS_PER_LESSON, `lesson ${l.id} (${p}): only ${n} written questions, expected at least ${MIN_QUESTIONS_PER_LESSON}`);
+    check(Practice.pick('lesson', l.id, p).ids.length >= MIN_QUESTIONS_PER_LESSON, `Practice.pick lesson ${l.id} (${p}) returned too few questions`);
+  }
+}
+check(Practice.pick('sign', 'T24', 'car-manual').ids.length > Practice.pick('sign', 'T24', 'motorcycle').ids.length, 'Practice.pick sign T24 did not filter by licence path');
+check(Practice.pick('sign', 't24', 'car-manual').title === 'Questions about T24', 'Practice.pick sign t24 did not resolve canonical sign id');
+
+// README counts stay in sync with the built site.
+const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
+check(readme.includes(`**Structured lessons** (${stats.lessons})`), `README lesson count does not match ${stats.lessons}`);
+check(readme.includes(`(${stats.signs}, with ${stats.signImages} images)`), `README sign count does not match ${stats.signs}/${stats.signImages}`);
+check(readme.includes(`of ${C.glossary.length} Swedish licence and traffic words`) && readme.includes(`for ${withPictures} of them`), `README dictionary counts do not match ${C.glossary.length}/${withPictures}`);
+check(readme.includes(`${stats.questions} written questions plus ${stats.signQuestions} sign-recognition questions`), `README question counts do not match ${stats.questions}/${stats.signQuestions}`);
 
 // ---------------------------------------------------------------- sources
 for (const s of C.sources) {

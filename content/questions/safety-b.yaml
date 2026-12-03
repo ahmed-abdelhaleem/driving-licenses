@@ -1,0 +1,494 @@
+# Additional traffic safety and traffic rules questions so every lesson
+# has at least 8 written questions per licence path.
+
+# ---------------------------------------------------------------- roads and environments
+- id: re-2plus1-merge
+  area: safety
+  lesson: roads-and-environments
+  q: On a 2+1 road where two lanes in your direction merge into one, what does the law require of the drivers?
+  options:
+    - Both drivers must show mutual consideration and adapt to each other, and the driver in the continuing lane must adjust speed to make merging easier
+    - Traffic in the left lane always has absolute priority
+    - Traffic in the right lane must stop at the end of the two-lane stretch
+    - Whoever is driving faster always goes first
+  answer: 0
+  explain: When two lanes merge into one, drivers must **adapt to each other** with mutual consideration, and anyone who sees another driver wanting to move into their lane must **adjust speed** to help.
+  src: ["tf|3:44", "tf|3:43"]
+
+- id: re-bus-leaving-stop
+  area: safety
+  lesson: roads-and-environments
+  q: On a street with a 50 km/h speed limit, a bus at a stop ahead switches on its left indicator to pull out. What must you do?
+  options:
+    - Slow down and, if necessary, stop so that the bus can leave the stop
+    - Overtake quickly before the bus moves
+    - Sound your horn to warn the bus driver that you have priority
+    - Nothing – buses only have priority where the limit is 70 km/h or higher
+  answer: 0
+  explain: On roads where the speed limit is **50 km/h or lower**, drivers approaching a bus stop must **slow down and, if needed, stop** to let a signalling bus pull out.
+  src: ["tf|3:45"]
+
+- id: re-hill-crest-overtake
+  area: safety
+  lesson: roads-and-environments
+  q: What applies when you approach a hill crest or a blind bend on a country road?
+  options:
+    - Keep a low enough speed, stay well to the right, and do not overtake if you would need the oncoming lane
+    - Move towards the centre line to get a wider view and maintain your speed
+    - Overtake slow vehicles quickly before reaching the crest
+    - Flash main beam in daylight and stay at the speed limit
+  answer: 0
+  explain: Where the view is blocked by a **hill crest** or **sharp bend**, the law requires a **low enough speed** and forbids overtaking if you have to use the oncoming lane.
+  src: ["tf|3:15", "tf|3:39"]
+
+- id: re-yellow-markings
+  area: safety
+  lesson: roads-and-environments
+  q: At road works, temporary **yellow** lines are painted on the carriageway while the ordinary white lines are still visible. Which lines apply?
+  options:
+    - The yellow markings apply instead of the white ones
+    - The white markings always override temporary yellow ones
+    - You may choose whichever lane markings suit your lane best
+    - Yellow markings apply only to road-maintenance trucks
+  answer: 0
+  explain: Temporary **yellow** road markings at road works apply **instead of** the ordinary white road markings.
+  src: ["vmf|4:3"]
+
+- id: re-gravel-grip
+  area: safety
+  lesson: roads-and-environments
+  q: What must you expect when driving or riding on a gravel road?
+  options:
+    - Lower and changing grip – especially loose gravel at the edges and in bends – longer braking distances even with ABS, and flying stones or dust
+    - Shorter braking distances than on asphalt when your vehicle has ABS
+    - Better grip right at the outer edge of the road than in the wheel tracks
+    - No risk of oncoming traffic because gravel roads are one-way
+  answer: 0
+  explain: On gravel roads **grip is lower**, loose gravel collects at the **edges and in bends**, **braking distances are longer** (do not assume ABS shortens them), and passing vehicles can throw up stones and thick dust.
+  src: ["tf|3:14", "uk-hc-general|rule 120"]
+
+- id: re-2plus1-breakdown
+  area: safety
+  lesson: roads-and-environments
+  q: Your vehicle develops a fault on a narrow 2+1 road where the speed limit is 100 km/h. What should you do?
+  options:
+    - Try to reach a lay-by if possible so you do not block the single lane, switch on hazard lights and set up a warning triangle
+    - Stop next to the central cable barrier in the overtaking lane
+    - Reverse back along the single lane to the previous exit
+    - Leave the vehicle unlit without a warning triangle because there is a barrier
+  answer: 0
+  explain: Single-lane sections on 2+1 roads leave very little room to pass a stopped vehicle. Try to reach a **lay-by**, use **hazard lights**, and place a **warning triangle** where the speed limit is above 50 km/h.
+  src: ["tf|3:57"]
+
+# ---------------------------------------------------------------- seeing and planning
+- id: spn-tailgater
+  area: safety
+  lesson: seeing-and-planning
+  q: Another driver is following much too close behind you and you cannot safely let them pass right away. How should you adapt your driving?
+  options:
+    - Increase your own distance to the vehicle in front so you can slow down earlier and more gently
+    - Tap the brake pedal sharply to warn the driver behind
+    - Move closer to the car in front so traffic becomes more compact
+    - Speed up above the limit to pull away
+  answer: 0
+  explain: Increasing **your own gap in front** gives you more time to brake **smoothly and gradually**, reducing the risk that the tailgating vehicle runs into the back of you.
+  src: ["tf|3:2", "tsfs-2011-20|3:2", "tsfs-2011-19|3:2"]
+
+- id: spn-truck-blindspot
+  area: safety
+  lesson: seeing-and-planning
+  q: A long truck ahead approaches a junction and signals right. Why must you never move up alongside its right-hand side?
+  options:
+    - Trucks and buses have large blind spots – especially on the right and close in front – and the trailer sweeps across the corner
+    - Trucks always swing right before turning left, leaving extra room on the right
+    - Large mirrors on trucks eliminate all blind spots on the right
+    - It is only risky on country roads, not at town junctions
+  answer: 0
+  explain: Heavy vehicles have large **blind spots**, particularly along the **right side** and right in front of the cab. If you cannot see the driver's face in their mirror, they cannot see you – stay behind and give the turning truck room.
+  src: ["tsfs-2011-20|3:2", "tsfs-2011-19|3:2"]
+
+- id: spn-critical-goal
+  area: safety
+  lesson: seeing-and-planning
+  q: According to the car and motorcycle curricula, what is the overall goal of good scanning routines and safety margins?
+  options:
+    - Driving with such foresight and margins that you avoid ending up in critical situations at all
+    - Practising emergency skids in traffic so you can react at the last split second
+    - Keeping your eyes fixed solely on the bumper of the vehicle immediately ahead
+    - Driving as close to the speed limit as possible in every environment
+  answer: 0
+  explain: Both course plans state that you must foresee risks and drive with **sufficient safety margins** so that you **do not end up in critical situations** in the first place.
+  src: ["tsfs-2011-20|3:1", "tsfs-2011-19|3:1"]
+
+- id: spn-eye-contact
+  area: safety
+  lesson: seeing-and-planning
+  q: A driver at a side road or a pedestrian at the kerb looks straight towards you. Can you rely on eye contact alone to know they will wait?
+  options:
+    - No – looking in your direction does not guarantee they have seen you or judged your speed, so keep your margins and be ready to slow down
+    - Yes – eye contact is a legally binding signal that they give way
+    - Yes, as long as your daytime running lights are on
+    - Only at night, not in daylight
+  answer: 0
+  explain: Seeking eye contact helps communication, **but you can never rely on a look alone** – a person looking your way may look right past a narrow vehicle or misjudge your speed. Keep readiness to brake.
+  src: ["tf|2:1", "tsfs-2011-20|3:2", "tsfs-2011-19|3:2"]
+
+- id: spn-parked-exhaust
+  area: safety
+  lesson: seeing-and-planning
+  q: Driving along a town street, you notice exhaust smoke coming from a parked car and someone sitting in the driver's seat. What is the safest response?
+  options:
+    - Expect the car to pull out or a door to open – ease off the accelerator, cover the brake and leave space to the side
+    - Accelerate past quickly before the driver checks their mirror
+    - Sound your horn continuously as you pass every occupied parked car
+    - Ignore it until the car's indicator comes on, because parked cars must give way
+  answer: 0
+  explain: Reading **early clues** – exhaust vapour, front wheels turning, someone in the seat – lets you adjust speed, position and brake readiness **before** a critical situation develops.
+  src: ["tf|3:14", "tsfs-2011-20|3:2", "tsfs-2011-19|3:2"]
+
+# ---------------------------------------------------------------- vulnerable road users
+- id: vr-special-consideration
+  area: safety
+  lesson: vulnerable-road-users
+  q: Towards which people does the Road Traffic Ordinance require every road user to show **special consideration**?
+  options:
+    - Children, older people, school crossing patrols and people who clearly have a disability or illness that hinders them in traffic
+    - Only pedestrians wearing high-visibility vests on controlled crossings
+    - Drivers of heavy trucks and scheduled buses
+    - Only cyclists riding on separated cycle tracks
+  answer: 0
+  explain: Chapter 2, section 1 of the Road Traffic Ordinance explicitly requires **special consideration** towards **children, older people, school crossing patrols** and anyone with a **visible disability or illness** that makes traffic harder for them.
+  src: ["tf|2:1"]
+
+- id: vr-stopped-at-crossing
+  area: safety
+  lesson: vulnerable-road-users
+  q: On a road with two lanes in your direction, a vehicle in the adjacent lane has stopped right before an unsupervised pedestrian crossing. What must you do?
+  options:
+    - Stop as well – overtaking just before or on a pedestrian crossing is forbidden, and a pedestrian may be crossing hidden by the stopped vehicle
+    - Continue past at 30 km/h if you cannot yet see anyone in your own lane
+    - Sound your horn and pass carefully on the outer edge
+    - Overtake only if you are riding a narrow two-wheeler
+  answer: 0
+  explain: Overtaking **just before or on** an unsupervised pedestrian crossing (or cycle crossing/passage) is **strictly forbidden** – a stopped vehicle often hides someone stepping across into your lane.
+  src: ["tf|3:40", "tf|3:61"]
+
+- id: vr-tram-bus-no-island
+  area: safety
+  lesson: vulnerable-road-users
+  q: A tram or bus has stopped at a stop **without** a traffic island, and vehicles pass on its right-hand side where passengers step out. What must you do?
+  options:
+    - Stop and let passengers get on and off
+    - Pass at walking pace while sounding your horn
+    - Drive past at up to 30 km/h if the doors have not opened yet
+    - Overtake the tram on its left against oncoming traffic
+  answer: 0
+  explain: When passing on the **right side** of a bus or tram stopped at a stop **without a traffic island**, you must **stop** and let passengers get on and off safely.
+  src: ["tf|3:58"]
+
+- id: vr-speed-30-vs-50
+  area: safety
+  lesson: vulnerable-road-users
+  q: According to Trafikverket's road-safety facts, how does an impact at **50 km/h** compare with **30 km/h** for an unprotected road user over 65?
+  options:
+    - The risk of injury is three times higher at 50 km/h than at 30 km/h
+    - The risk is roughly the same below 60 km/h because modern car bonnets absorb the impact
+    - The risk is only 20 % higher at 50 km/h
+    - Speed only makes a difference above 70 km/h
+  answer: 0
+  explain: Trafikverket reports that for an unprotected road user over **65**, the risk of injury is **three times higher** at **50 km/h** than at **30 km/h** – one major reason towns set 30 km/h where people walk and cycle.
+  src: [tv-safety-facts]
+
+- id: vr-turn-right-cyclist
+  area: safety
+  lesson: vulnerable-road-users
+  q: You are about to turn right at a junction where a cycle track or cycle passage runs alongside the road. What must you do?
+  options:
+    - Check your right mirror and blind spot, drive slowly in the turn and let cyclists and class II moped riders going straight across pass
+    - Turn briskly ahead of any cyclists because traffic behind you should not be delayed
+    - Rely on your right door mirror alone – cyclists are forbidden to pass on the right
+    - Expect cyclists to stop whenever a car switches on its right indicator
+  answer: 0
+  explain: A cyclist or e-scooter rider continuing straight on your **right** is one of the most common junction crash risks. Check **mirror and blind spot**, keep speed low when turning and give priority across the cycle track, cycle crossing or cycle passage.
+  src: ["tf|3:59", "tf|3:61", "tf|3:61a"]
+
+# ---------------------------------------------------------------- winter driving
+- id: wd-bridges-zero
+  area: safety
+  lesson: winter-driving
+  paths: [car-manual, car-automatic]
+  q: At what temperature and in which places is hidden ice (*svartis*) most likely even when the rest of the road feels ice-free?
+  options:
+    - Around 0 °C, and on bridges, viaducts and shaded stretches that cool from below or thaw later
+    - Only below –15 °C on dry, sunlit motorways
+    - Inside warm, dry tunnels in the middle of the day
+    - Only on steep uphill climbs in bright sunshine
+  answer: 0
+  explain: Ice covered by a thin film of water **around 0 °C** is extremely slippery, and **bridges, viaducts and shaded forest or north-facing stretches** freeze earlier and stay icy after surrounding roads have thawed.
+  src: ["tsfs-2011-20|2:2", "tf|3:14"]
+
+- id: wd-bend-braking
+  area: safety
+  lesson: winter-driving
+  paths: [car-manual, car-automatic]
+  q: How should you adjust your speed and steering for a bend on a snowy or icy road?
+  options:
+    - Slow down and finish braking on the straight before the bend, then steer smoothly round without sudden acceleration or braking
+    - Enter at normal speed and brake firmly halfway round the bend so weight presses on the front tyres
+    - Press the clutch down through the whole bend so the wheels spin freely
+    - Accelerate sharply at the apex so the front wheels pull the car straight
+  answer: 0
+  explain: Tyres have very limited grip on snow and ice. **Brake on the straight before the bend** so that all available grip in the bend can go to smooth steering.
+  src: ["uk-hc-weather|rule 231"]
+
+- id: wd-test-grip
+  area: safety
+  lesson: winter-driving
+  paths: [car-manual, car-automatic]
+  q: Which signs can warn you of black ice while driving, and how may you check the grip?
+  options:
+    - Light, unresponsive steering and tyre road noise suddenly going quiet; only test the brakes gently at a safe place with no traffic behind you
+    - Louder tyre roar and stiffer steering; test by slamming the brakes on in a bend
+    - A blue main-beam light on the dashboard; test by swerving left and right at 70 km/h
+    - Black ice always looks bright white in headlights, so no check is needed
+  answer: 0
+  explain: Black ice looks like wet asphalt, but **tyres going unusually quiet** and **light, unresponsive steering** are warning signs. If you test the grip by braking gently, make sure the place is safe and **nobody is behind you**.
+  src: ["uk-hc-weather|rule 231"]
+
+# ---------------------------------------------------------------- motorcycle visibility and position
+- id: mcs-curriculum-unseen
+  area: safety
+  lesson: mc-visibility-and-position
+  paths: [motorcycle]
+  q: Which specific risk in traffic interaction does the motorcycle curriculum (*TSFS 2011:19*) require riders to identify?
+  options:
+    - Risks caused by other road users having difficulty seeing motorcyclists
+    - Risks of being wider than a passenger car in narrow lanes
+    - Risks of dazzling aircraft with a motorcycle headlight
+    - Risks of automatic toll cameras failing to read front number plates
+  answer: 0
+  explain: Because a motorcycle has a **narrow silhouette** – easily hidden by an A-pillar, hedge or van – and its speed and distance are hard to judge, the curriculum specifically requires you to identify the risks of **not being seen by others**.
+  src: ["tsfs-2011-19|3:2"]
+
+- id: mcs-classic-junction
+  area: safety
+  lesson: mc-visibility-and-position
+  paths: [motorcycle]
+  q: What is the classic hazard when you approach a junction on a motorcycle, even when you are on a main road?
+  options:
+    - A car turning left across your path or pulling out from a side road because the driver missed you or misjudged your speed
+    - Your rear tyre overheating from riding in a straight line
+    - Traffic lights turning green faster for cars than for motorcycles
+    - Other drivers always stopping too early and waving you past
+  answer: 0
+  explain: "Junction crashes are the second most common fatal motorcycle crash type. Treat every waiting car as one that **might pull out**: slow down, cover the brakes, watch the car's front wheels and keep an escape route."
+  src: ["uk-hc-mc|rule 86", tv-mc-safety]
+
+- id: mcs-daylight-lights
+  area: safety
+  lesson: mc-visibility-and-position
+  paths: [motorcycle]
+  q: Which front lights may a **motorcycle** use at the same time in **daylight** – an exception not allowed for cars?
+  options:
+    - Dipped beam, daytime running lights and front fog lights together
+    - Main beam and hazard warning lights together in built-up areas
+    - Red front marker lights together with dipped beam
+    - No lights at all if the rider wears a fluorescent vest
+  answer: 0
+  explain: Under chapter 3, section 71 of the Road Traffic Ordinance, a **motorcycle in daylight** may combine **dipped beam, daytime running lights and front fog lights** to make itself easier to spot.
+  src: ["tf|3:71"]
+
+- id: mcs-clothing-visibility
+  area: safety
+  lesson: mc-visibility-and-position
+  paths: [motorcycle]
+  q: How do bright colours and reflective strips on a rider's helmet and clothing help, and what must you still remember?
+  options:
+    - Bright colours help in daylight and reflective material shines in headlights in the dark – but neither guarantees that other drivers see you
+    - Reflective strips work best in bright midday sunshine, while dark matt black stands out best at night
+    - Wearing a high-visibility vest replaces the requirement to use a headlight in daylight
+    - Bright gear guarantees that cars at side roads will wait
+  answer: 0
+  explain: Bright clothing helps you stand out by day and **reflective strips** catch headlights at dusk and night – yet drivers can still look past a motorcycle, so always ride defensively.
+  src: ["uk-hc-mc|rule 86", "uk-hc-mc|rule 87"]
+
+- id: mcs-lane-position-three
+  area: safety
+  lesson: mc-visibility-and-position
+  paths: [motorcycle]
+  q: Which three things should decide where you place your motorcycle in the lane?
+  options:
+    - Best view ahead, being seen in other drivers' mirrors (not blind spots), and keeping space margins around you
+    - Riding as close to the right kerb as a bicycle at all times, regardless of parked cars or junctions
+    - Staying directly behind the right rear wheel of trucks to save fuel in the slipstream
+    - Riding right on the white centre line through blind left-hand bends
+  answer: 0
+  explain: Choose and adjust lane position continuously for **seeing**, **being seen** (out of blind spots) and **space** – for instance moving right before hill crests, narrow meetings and blind left-hand bends.
+  src: ["uk-hc-mc|rule 88", "tf|3:14"]
+
+# ---------------------------------------------------------------- darkness and weather
+- id: dw-meeting-night
+  area: safety
+  lesson: darkness-and-weather
+  q: You meet an oncoming car at night on an unlit country road. How should you handle your lights and your gaze?
+  options:
+    - Switch to dipped beam in good time before dazzling the oncoming driver, look towards the right edge of the road, and slow down if you cannot see far enough
+    - Keep main beam on until the cars are two car lengths apart and stare at the oncoming headlights to judge their lane position
+    - Switch from dipped beam to parking lights while passing
+    - Close one eye and speed up so the meeting lasts a shorter time
+  answer: 0
+  explain: Dip **before** the oncoming driver can be dazzled, direct your eyes along the **right-hand road edge** rather than into the bright lights, and adapt your speed so you can stop within the distance lit by dipped beam.
+  src: ["tf|3:70", "tf|3:14"]
+
+- id: dw-fog-lights-combo
+  area: safety
+  lesson: darkness-and-weather
+  q: You drive a car in thick fog. Which combination of lights follows the rules and gives the best visibility?
+  options:
+    - Dipped beam or front fog lights – never both together – and the rear fog light only while visibility is genuinely poor without dazzling traffic behind
+    - Main beam together with front fog lights and hazard warning lights
+    - Daytime running lights only, so no light reflects off the fog
+    - Rear fog light left on even after the fog clears and another car is right behind you
+  answer: 0
+  explain: In fog or heavy precipitation you may use **front fog lights instead of dipped beam**, not both together (main beam reflects off fog and worsens glare). Switch the **rear fog light** off as soon as visibility improves or a vehicle catches up close behind, so you do not dazzle.
+  src: ["tf|3:71", "tf|3:72", ts-lighting]
+
+# ---------------------------------------------------------------- motorcycle road surface
+- id: mcs-spring-gravel
+  area: safety
+  lesson: mc-road-surface
+  paths: [motorcycle]
+  q: Why are the first warm days of spring risky for motorcyclists, and how should you cross a patch of loose gravel?
+  options:
+    - Winter anti-skid gravel often remains at junctions, road edges and the outside of bends – slow down before it and ride across upright without harsh braking or steering
+    - Cold asphalt has too much grip – lean harder and brake firmly on the gravel to clear a track
+    - Loose gravel gathers only in the middle of motorways – accelerate hard to float the front wheel
+    - ABS gives the same lean-angle grip on gravel as on clean dry tarmac
+  answer: 0
+  explain: Leftover **winter gravel** collects where tyres do not sweep it away (junctions, edges, outside of bends). Slow down **before** reaching it while you still have grip, and cross **upright and smoothly**.
+  src: ["sgi-mc|Slippery surfaces", tv-mc-safety]
+
+- id: mcs-oil-and-puddles
+  area: safety
+  lesson: mc-road-surface
+  paths: [motorcycle]
+  q: On a wet road, why should a motorcyclist be cautious of puddles and of the centre strip of the lane right before junctions?
+  options:
+    - Oil and grease from vehicles build up in the centre of the lane near junctions, and puddles reduce grip and can hide deep potholes
+    - The centre of the lane is always drier than the wheel tracks at junctions
+    - Riding fast through deep puddles cools the brake discs safely
+    - Painted arrows in the middle of the lane give extra grip when wet
+  answer: 0
+  explain: Dripped **oil and diesel** collect in the middle of the lane where vehicles slow and wait, and **standing water** can conceal potholes as well as cause loss of grip – ride around shiny patches and puddles where safe.
+  src: ["sgi-mc|Slippery surfaces", "sgi-mc|Rain"]
+
+# ---------------------------------------------------------------- mobile phones and distraction
+- id: ph-mounted-adverse
+  area: rules
+  lesson: phones-and-distraction
+  q: Your mobile phone sits in a holder on the dashboard, so you do not hold it in your hand. May you type messages or browse on it while driving?
+  options:
+    - No – even without holding the device, you may only use communication equipment if it does not adversely affect your driving
+    - Yes – once the phone is in a holder, any activity on the screen is legal
+    - Yes, wherever the speed limit is 50 km/h or lower
+    - Yes, as long as lane-keeping assist is switched on
+  answer: 0
+  explain: "The rule has two parts: you may **never hold** the phone in your hand while using it, **and** even hands-free or in a holder you may only use it if it **does not adversely affect your driving**."
+  src: ["tf|4:10e"]
+
+- id: ph-vehicle-scope
+  area: rules
+  lesson: phones-and-distraction
+  q: Which drivers and riders are covered by the ban on holding a mobile phone while driving on a road?
+  options:
+    - Drivers and riders of all motor vehicles – including cars, motorcycles, mopeds, trucks and buses
+    - Only car drivers on motorways and main roads
+    - Only professional bus and truck drivers
+    - Car drivers only – motorcyclists and moped riders are exempt
+  answer: 0
+  explain: Section 4:10e of the Road Traffic Ordinance applies to **every motor vehicle** (*motordrivet fordon*) driven on a road – cars, motorcycles, mopeds, trucks and buses alike – as well as a private **supervisor** accompanying a learner.
+  src: ["tf|4:10e", ts-mobile]
+
+- id: ph-ringing-dense-traffic
+  area: rules
+  lesson: phones-and-distraction
+  q: Your hands-free phone rings while you are overtaking or driving in dense, complicated traffic. What does Transportstyrelsen advise?
+  options:
+    - Wait until the traffic situation is calmer or you take a break – or let a passenger handle the call
+    - Answer immediately so the ringing sound stops distracting you
+    - Slow down sharply in the overtaking lane while talking
+    - Pull onto the hard shoulder of the motorway to return the call
+  answer: 0
+  explain: Even hands-free conversations take mental focus away from the road. Transportstyrelsen advises **not answering in demanding situations** such as overtaking or heavy traffic, or letting a **passenger** take care of calls and messages.
+  src: [ts-mobile]
+
+# ---------------------------------------------------------------- special streets and areas
+- id: sa-cycle-street-parking
+  area: rules
+  lesson: special-areas
+  image: sign:E33
+  q: Which rules apply to parking and speed on a **cycle street** (*cykelgata*) marked with this sign?
+  options:
+    - You may only park in marked parking places, drive at most 30 km/h and adapt your speed to the cyclists
+    - Parking is allowed anywhere along the kerb for up to 24 hours, and the speed limit is 50 km/h
+    - Motor vehicles may never drive onto a cycle street at all
+    - You must drive at walking pace (about 5–7 km/h) and parking is completely forbidden even in marked bays
+  answer: 0
+  explain: On a **cycle street**, the highest permitted speed is **30 km/h**, motor-vehicle drivers must **adapt their speed to cyclists**, and parking is permitted **only in specially arranged parking places**.
+  src: ["tf|8:1a"]
+
+- id: sa-exit-give-way
+  area: rules
+  lesson: special-areas
+  q: You drive out from a pedestrian street, a walking-speed area or a cycle street onto an ordinary street. Who must give way?
+  options:
+    - You must give way to every vehicle on the road you enter
+    - Vehicles coming from your left on the ordinary street must give way under the right-hand rule
+    - Cyclists on the ordinary street must give way to cars leaving a cycle street
+    - Whoever enters the junction first has priority
+  answer: 0
+  explain: Under the **exit rule** (*utfartsregeln*), a driver leaving a pedestrian street, a walking-speed area or a cycle street has **give-way duty** towards traffic on the road being entered.
+  src: ["tf|3:21"]
+
+- id: sa-bus-lane-stop
+  area: rules
+  lesson: special-areas
+  image: sign:D10
+  q: A right-hand lane is marked as a bus lane (*kollektivkörfält*) with this sign and no additional panel. May you stop an ordinary car or motorcycle there briefly to drop someone off?
+  options:
+    - No – other motor vehicles may only cross the bus lane when turning, and stopping or parking in a bus lane is forbidden
+    - Yes, stopping for up to three minutes is allowed as long as no bus is in sight
+    - Yes, motorcycles may ride and stop freely in every bus lane without a panel
+    - Yes, outside rush hours between 09:00 and 15:00
+  answer: 0
+  explain: Without an additional panel allowing other traffic, a right-hand bus lane is only for **vehicles in scheduled service, bicycles and class II mopeds**; other drivers may only **cross** it and may **not stop or park** in it.
+  src: ["tf|8:2", "tf|3:10", "tf|3:53"]
+
+# ---------------------------------------------------------------- trailers and towing
+- id: tt-tow-car-motorway
+  area: rules
+  lesson: towing-trailers
+  paths: [car-manual, car-automatic]
+  q: Your friend's car breaks down and you tow it with a tow rope. What is the highest permitted speed, and may you tow it along a motorway?
+  options:
+    - At most 30 km/h – and you may not use a motorway or expressway, where only vehicles allowed to go at least 40 km/h may be driven
+    - At most 50 km/h – and motorways are allowed if hazard lights are on
+    - At most 80 km/h – the same as a braked trailer
+    - At most 40 km/h – so expressways are allowed, though motorways are not
+  answer: 0
+  explain: Towing a car on a rope or bar is limited to **30 km/h**. Because motorways and expressways (*motortrafikleder*) are restricted to vehicles/combinations permitted to travel **at least 40 km/h**, you may not tow on them.
+  src: ["tf|4:20", "tf|9:1", "tf|9:2"]
+
+- id: tt-b96-vs-be
+  area: rules
+  lesson: towing-trailers
+  paths: [car-manual, car-automatic]
+  q: How does category **BE** differ from the extended B entitlement (**B96**)?
+  options:
+    - B96 covers car + trailer combinations with a combined total weight up to 4,250 kg; BE covers a B car with trailer(s) whose trailer total weight is up to 3,500 kg
+    - B96 lets you drive a solo truck up to 4,250 kg without a trailer, whereas BE does not
+    - BE is limited to unbraked trailers up to 750 kg
+    - There is no difference in weights – BE is simply the older name for B96
+  answer: 0
+  explain: "**B96** raises the combined car + trailer total-weight ceiling from 3,500 kg to **4,250 kg** (via a driving test). **BE** requires both theory and driving tests and allows one or more trailers with a combined trailer total weight of up to **3,500 kg**."
+  src: ["kkl|2:5", "kkl|2:7a", ts-vehicles]

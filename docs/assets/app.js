@@ -463,6 +463,11 @@ const Practice = {
       const signIds = arg ? new Set(window.DL_SIGNS.filter((s) => s.cat === arg).map((s) => s.id)) : null;
       list = sample(pool.filter((q) => q.gen === 'sign' && (!signIds || signIds.has(q.signs[0]))), 20);
       title = arg ? `Sign drill: ${(window.DL_CONTENT.cats.find((c) => c.id === arg) || {}).en || arg}` : 'Sign drill';
+    } else if (mode === 'sign') {
+      const s = (window.DL_SIGNS || []).find((x) => x.id.toLowerCase() === String(arg || '').toLowerCase());
+      const signId = s ? s.id : arg;
+      list = shuffle(pool.filter((q) => q.signs.includes(signId) && !q.gen));
+      title = `Questions about ${signId}`;
     } else if (mode === 'mistakes') {
       list = sample(pool.filter((q) => (State.qstats[q.id] || {}).last === -1), 20);
       title = 'Your mistakes';
@@ -602,9 +607,17 @@ function examIntro(path) {
 }
 
 function viewExam(path) {
+  hideRail();
   const main = $('#main');
+  if (!path) {
+    main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#practice">Practice &amp; exam</a></p><h1>Choose your licence for the exam</h1><p class="lede">Each exam has ${window.DL_CONTENT.facts.theory.questions.value} questions drawn from the chosen licence path.</p></div>
+      <div class="lanes">${window.DL_CONTENT.paths.map((x) => `<a class="lane" href="#exam.${x.id}" data-pick="${x.id}">${PATH_PICT[x.id] || ''}<span class="cat">${esc(x.badge || '')}</span><h2>${esc(x.title)}</h2><p>${esc(x.blurb || '')}</p><span class="go">${Exam.live && Exam.live.path === x.id && !Exam.live.submitted ? 'Resume exam →' : 'Open exam →'}</span></a>`).join('')}</div>`;
+    $$('.lane', main).forEach((a) => a.addEventListener('click', () => App.setPath(a.dataset.pick, { silent: true })));
+    return 'Choose your licence · Exam';
+  }
   const p = window.DL_CONTENT.paths.find((x) => x.id === path);
-  if (!p) { main.innerHTML = '<p class="empty">Unknown licence path.</p>'; return 'Exam'; }
+  if (!p) return viewNotFound();
+  if (State.path !== p.id) App.setPath(p.id, { silent: true });
   const live = Exam.live;
   if (!live || live.path !== path) {
     main.innerHTML = examIntro(path);
@@ -662,6 +675,7 @@ function renderExamQuestion(main, p) {
   }, 1000);
 
   function confirmFinish() {
+    $$('.dialog-back').forEach((el) => el.remove());
     const unanswered = live.items.filter((x) => x.choice == null).length;
     const flagged = live.items.filter((x) => x.flag).length;
     const back = document.createElement('div');
@@ -674,6 +688,7 @@ function renderExamQuestion(main, p) {
     $('#dlg-yes', back).focus();
     const close = () => back.remove();
     $('#dlg-no', back).addEventListener('click', close);
+    back.addEventListener('click', (e) => { if (e.target === back) close(); });
     back.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
     $('#dlg-yes', back).addEventListener('click', () => { close(); Exam.submit(); App.render(); });
   }
@@ -990,7 +1005,7 @@ function viewSign(id) {
   if (!s) return viewNotFound();
   const cat = C().cats.find((c) => c.id === s.cat);
   const inLessons = C().lessons.filter((l) => l.signs.includes(s.id));
-  const qs = (window.DL_QUESTIONS || []).filter((q) => q.signs.includes(s.id) && !q.gen);
+  const qs = questionsFor(State.path).filter((q) => q.signs.includes(s.id) && !q.gen);
   const related = (s.related || []).map((r) => signMap.get(r)).filter(Boolean);
   const siblings = SIGNS().filter((x) => x.cat === s.cat);
   const idx = siblings.indexOf(s);
@@ -1040,7 +1055,7 @@ function viewDictionary(arg) {
       <span class="btn-row"><a class="btn small ${sortSv ? 'ghost' : ''}" href="#dictionary">Sort A–Z by English</a><a class="btn small ${sortSv ? '' : 'ghost'}" href="#dictionary.sv">Sort A–Ö by Swedish</a></span></div>
     <nav class="letters" aria-label="Jump to letter"><a href="#${base}" ${!letter ? 'aria-current="page"' : ''}>All</a>${letters.map((L) => `<a href="#${sortSv ? 'dictionary.sv-' : 'dictionary.'}${encodeURIComponent(L)}" ${letter === L ? 'aria-current="page"' : ''}>${esc(L.toUpperCase())}</a>`).join('')}</nav>
     <div class="terms" id="terms">${list.map((t) => termCard(t, sortSv)).join('')}</div>
-    <p class="empty" id="terms-empty" hidden>No word matches. Try the search box at the top, which also searches lessons and signs.</p>`;
+    <p class="empty" id="terms-empty" ${list.length ? 'hidden' : ''}>No word matches. Try the search box at the top, which also searches lessons and signs.</p>`;
   const input = $('#dict-filter');
   input.addEventListener('input', () => {
     const q = processTerm(input.value) || '';
@@ -1131,11 +1146,6 @@ function viewPractice() {
 
 function viewQuiz(mode, arg) {
   hideRail();
-  const cur = Practice.session;
-  if (mode === 'sign' && (!cur || cur.mode !== 'sign' || cur.arg !== arg || cur.path !== State.path)) {
-    const qs = questionsFor(State.path).filter((q) => q.signs.includes(arg) && !q.gen);
-    Practice.session = { title: `Questions about ${arg}`, ids: shuffle(qs.map((q) => q.id)), i: 0, right: 0, answered: 0, wrong: [], mode, arg, path: State.path };
-  }
   return viewPracticeRun(mode, arg);
 }
 
@@ -1246,7 +1256,7 @@ function viewProgress() {
     <section class="section"><h2>Start over</h2><p class="muted">Removes finished lessons, answer history and exam results from this browser.</p><p class="btn-row" style="margin-top:.6rem"><button class="btn ghost" id="reset">Clear my progress</button></p><p id="reset-confirm" hidden class="btn-row" style="margin-top:.6rem"><span>Clear everything?</span><button class="btn small" id="reset-yes">Yes, clear</button><button class="btn small ghost" id="reset-no">Cancel</button></p></section>`;
   $('#reset').addEventListener('click', () => { $('#reset-confirm').hidden = false; });
   $('#reset-no').addEventListener('click', () => { $('#reset-confirm').hidden = true; });
-  $('#reset-yes').addEventListener('click', () => { State.resetAll(); Exam.clear(); App.render(); });
+  $('#reset-yes').addEventListener('click', () => { State.resetAll(); Practice.session = null; Exam.clear(); App.render(); });
   return 'Your progress';
 }
 
@@ -1278,6 +1288,10 @@ const App = {
   render(opts = {}) {
     const { view, args } = this.parse();
     clearInterval(Exam.timer);
+    $$('.dialog-back').forEach((el) => el.remove());
+    if (view !== 'quiz' && Practice.session && Practice.session.i >= Practice.session.ids.length) {
+      Practice.session = null;
+    }
     let title;
     switch (view) {
       case 'home': title = viewHome(); break;

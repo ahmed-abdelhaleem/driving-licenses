@@ -1,0 +1,468 @@
+# More questions for the "Getting started" module (the licence process).
+# Same fields and conventions as start.yaml: id, area, paths, lesson, q, options,
+# answer (0-based), explain, src ("source|chapter:section"), fix, exam: false.
+
+# ---------------------------------------------------------------- driving test (car)
+- id: st-dt-time-car
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: How much time is set aside for the category B driving test?
+  options: ["45 minutes", "20 minutes", "90 minutes", "Most of the day"]
+  answer: 0
+  explain: Trafikverket sets aside **45 minutes** for the test. You drive both in town traffic and on country roads.
+  src: [tv-driving-b]
+
+- id: st-dt-price-car
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: You book the car driving test on a weekday during the day. What does the test cost (not counting car hire)?
+  options: ["1,000 SEK", "420 SEK", "1,400 SEK", "2,000 SEK"]
+  answer: 0
+  explain: The car driving test costs **1,000 SEK** on weekdays during the day and **1,400 SEK** after 18:00 and at weekends. Hiring Trafikverket's car costs 800 SEK extra.
+  src: [tv-prices]
+
+- id: st-dt-camera-car
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: The test car has a reversing camera. May you use it during the driving test?
+  options:
+    - Yes, but only as a complement to looking around yourself
+    - No, technical aids must be switched off
+    - Yes, and then you do not need to look around
+    - Only if the examiner is not watching
+  answer: 0
+  explain: You may use technical aids such as a reversing camera, but **only as a complement** to looking around yourself.
+  src: [tv-driving-b]
+
+- id: st-dt-roundabout-car
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: During the driving test you slow down far too much before a roundabout. Why can this lead to a fail?
+  options:
+    - It can show poor planning
+    - It is never a problem – slow is always safe
+    - Roundabouts must be driven at the speed limit
+    - The examiner only checks your indicators in roundabouts
+  answer: 0
+  explain: Slowing down too much or using too low a gear in a roundabout **can lead to a fail**, because it can show **poor planning**.
+  src: [tv-driving-b]
+
+- id: st-dt-id-car
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: What is the most common reason why people are not allowed to take the driving test?
+  options:
+    - An invalid ID document, for example one that has expired
+    - Arriving in their own car
+    - Being nervous
+    - Not having a reversing camera
+  answer: 0
+  explain: The most common reason is an **invalid ID document** – for example one that has expired.
+  src: [tv-driving-b]
+
+- id: st-dt-wrong-turn-car
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: You are driving on your own to a destination during the test and take a wrong turn. What happens?
+  options:
+    - You can turn around and continue
+    - You fail at once
+    - The examiner takes over the driving
+    - The test starts again from the beginning
+  answer: 0
+  explain: If you take a wrong turn, you can **turn around and continue**. The examiner can also ask you to do so.
+  src: [tv-driving-b]
+
+# ---------------------------------------------------------------- code 78
+
+- id: st-78-field12
+  area: rules
+  lesson: code-78
+  paths: [car-automatic]
+  exam: false
+  q: Where on the licence card is code 78 written?
+  options:
+    - On the back, in field 12 with the other conditions
+    - On the front, next to your photo
+    - Only in Transportstyrelsen's register, not on the card
+    - On a separate paper you must carry with the licence
+  answer: 0
+  explain: Conditions and restrictions are written in coded form on the **back** of the card, in **field 12**. Older licences can show the automatic condition as **A.** instead of 78.
+  src: [ts-card, ts-b]
+
+- id: st-78-theory-same
+  area: rules
+  lesson: code-78
+  paths: [car-automatic]
+  exam: false
+  q: You will take the driving test in an automatic car. Which theory test do you take?
+  options:
+    - The same category B theory test as everyone else – questions about manual gearboxes can appear
+    - A special automatic theory test without gearbox questions
+    - No theory test – it is replaced by a longer driving test
+    - The theory test for B96
+  answer: 0
+  explain: There is only **one theory test** for category B. It applies to both manual and automatic drivers, and questions about manual gearboxes **can appear**.
+  src: [tv-theory-b]
+
+- id: st-78-be-test
+  area: rules
+  lesson: code-78
+  paths: [car-automatic]
+  exam: false
+  q: You have had a B licence for manual cars for years. You take the BE driving test in an automatic car. What happens?
+  options:
+    - You do not get code 78
+    - You get code 78 on all your categories
+    - You get code 78 on BE only
+    - You are not allowed to take the test in an automatic car
+  answer: 0
+  explain: If you have, or have had, a B licence for manual cars, you may take the test for B96 or BE (or heavier categories) in an automatic vehicle **without** getting code 78.
+  src: [ts-practice]
+
+- id: st-78-photo
+  area: rules
+  lesson: code-78
+  paths: [car-automatic]
+  exam: false
+  q: You want to remove code 78 by passing a driving test in a manual car. What must you do at Trafikverket before the test?
+  options:
+    - Have a new photo taken
+    - Take the theory test again
+    - Do the risk education again
+    - Apply for a new learner's permit
+  answer: 0
+  explain: You must **have a new photo taken** at Trafikverket before the test. No new theory test, no new risk education and – unless the condition is medical – no new learner's permit.
+  src: [tv-before, "kkl|3:7a", "kkl|3:4b"]
+
+# ---------------------------------------------------------------- journey (car)
+
+- id: st-b-b96
+  area: rules
+  lesson: journey-car
+  paths: [car-manual, car-automatic]
+  q: What does the extended B licence (B96) allow?
+  options:
+    - A car and trailer with a combined total weight over 3,500 kg but not over 4,250 kg
+    - Cars with a total weight up to 4,250 kg without a trailer
+    - Any trailer, whatever its weight
+    - Buses with up to 16 passengers
+  answer: 0
+  explain: "**B96** allows a car and trailer with a combined total weight over 3,500 kg but **not over 4,250 kg**. It needs a special driving test."
+  src: ["kkl|2:7a"]
+
+- id: st-b-heavy-trike
+  area: rules
+  lesson: journey-car
+  paths: [car-manual, car-automatic]
+  q: How old must you be to drive a heavy three-wheeled motorcycle (over 15 kW) with a B licence?
+  options: ["At least 21", "At least 18", "At least 24", "It is not allowed with a B licence"]
+  answer: 0
+  explain: A B licence covers three- and four-wheeled motorcycles, but for a **heavy three-wheeled motorcycle (over 15 kW)** you must be at least **21**.
+  src: ["kkl|2:6"]
+
+- id: st-b-eea
+  area: rules
+  lesson: journey-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: You live in Sweden and already hold a car licence from another EEA country. What applies?
+  options:
+    - You cannot get a Swedish B licence through the tests, but you can exchange your licence for a Swedish one
+    - You must take both Swedish tests to keep driving
+    - You must hold both licences at the same time
+    - You only need to take the Swedish theory test
+  answer: 0
+  explain: You cannot hold a driving licence from another EEA country when you get a Swedish B licence. If you have one, you can **exchange** it for a Swedish one instead.
+  src: [ts-b]
+
+- id: st-b-book-both
+  area: rules
+  lesson: journey-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: What does Trafikverket advise about booking the theory test and the driving test?
+  options:
+    - Book them at the same time, with a few weeks between them
+    - Book the driving test only after you have your theory result
+    - Book both on the same day
+    - Book the driving test first
+  answer: 0
+  explain: Trafikverket advises booking **both tests at the same time**, with **a few weeks between** them – then there is time to retake the theory test before the driving test if needed.
+  src: [tv-theory-b]
+
+# ---------------------------------------------------------------- riding test (motorcycle)
+
+- id: st-rt-traffic-mc
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  exam: false
+  q: How long do you ride in traffic during the motorcycle riding test?
+  options: ["At least 25 minutes", "At least 10 minutes", "Exactly 45 minutes", "At least 2 hours"]
+  answer: 0
+  explain: You ride in and outside towns for **at least 25 minutes** in total, if possible on roads with different surfaces, widths, curves and amounts of traffic.
+  src: [tv-mc]
+
+- id: st-rt-radio-mc
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  exam: false
+  q: How do you and the examiner communicate during the traffic part of the motorcycle test?
+  options:
+    - By radio, provided by Trafikverket
+    - With hand signals only
+    - The examiner rides as a passenger and talks to you
+    - You stop after every junction to get new directions
+  answer: 0
+  explain: You and the examiner talk by **radio**, which Trafikverket provides.
+  src: [tv-mc]
+
+- id: st-rt-push-mc
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  exam: false
+  q: How do you get the motorcycle into the start position for the low-speed part of the manoeuvre test?
+  options:
+    - You push it with the engine off
+    - You ride it in at walking pace
+    - The examiner rides it into position
+    - You reverse it in with the engine running
+  answer: 0
+  explain: You **push the motorcycle with the engine off** into the start position in an angled corridor. Then you crawl through the course.
+  src: [tv-mc]
+
+- id: st-rt-own-bike-mc
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  exam: false
+  q: Who is responsible for the motorcycle used in the category A riding test?
+  options:
+    - You are – and you use the same motorcycle for the whole test
+    - Trafikverket lends you one for the manoeuvre test
+    - The driving school must always provide it
+    - You may switch motorcycles between the manoeuvre test and the traffic part
+  answer: 0
+  explain: '**You are responsible for bringing the motorcycle**, and you use the same motorcycle for the whole test.'
+  src: [tv-mc]
+
+- id: st-rt-power-cert-mc
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  exam: false
+  q: The registration certificate of your test motorcycle does not state the engine power. What should you do?
+  options:
+    - Get a certificate of the power from Transportstyrelsen and bring it
+    - Nothing – the power is not checked
+    - Ask the examiner to measure it at the test
+    - Bring the sales receipt from the dealer
+  answer: 0
+  explain: The motorcycle must be registered in Sweden and you show the current registration certificate. If it does not state the engine power, get a **certificate of the power from Transportstyrelsen** and bring it.
+  src: [tv-mc]
+
+- id: st-rt-price-mc
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  exam: false
+  q: What does the category A riding test cost on a weekday during the day?
+  options: ["2,000 SEK", "1,000 SEK", "2,800 SEK", "420 SEK"]
+  answer: 0
+  explain: The riding test costs **2,000 SEK** on weekdays during the day and **2,800 SEK** after 18:00 and at weekends.
+  src: [tv-prices]
+
+# ---------------------------------------------------------------- journey (motorcycle)
+
+- id: st-a-heavy-trike
+  area: rules
+  lesson: journey-mc
+  paths: [motorcycle]
+  q: What is the lowest age for riding a heavy three-wheeled motorcycle (over 15 kW)?
+  options: ["21", "18", "16", "24"]
+  answer: 0
+  explain: A **heavy three-wheeled motorcycle (over 15 kW)** needs you to be at least **21**.
+  src: [ts-vehicles]
+
+- id: st-a2-age
+  area: rules
+  lesson: journey-mc
+  paths: [motorcycle]
+  q: What is the lowest age for an A2 (medium motorcycle) licence?
+  options: ["18", "16", "20", "24"]
+  answer: 0
+  explain: The lowest ages are **16** for A1, **18** for A2, and **24** for A (or 20 after two years with A2).
+  src: [ts-mc]
+
+- id: st-a1-2009
+  area: rules
+  lesson: journey-mc
+  paths: [motorcycle]
+  exam: false
+  q: You got your A1 licence in 2008 and now want category A. What about the motorcycle risk education?
+  options:
+    - You must do it, because you got A1 before 1 November 2009
+    - You never need it when you already have A1
+    - The car risk education is enough
+    - You only need part 1
+  answer: 0
+  explain: An A1 or A2 licence for which you did the motorcycle risk education counts – but if you took **A1 before 1 November 2009**, you **must** do the risk education.
+  src: [ts-a]
+
+- id: st-a-eea
+  area: rules
+  lesson: journey-mc
+  paths: [motorcycle]
+  exam: false
+  q: You live in Sweden and hold a motorcycle licence from another EEA country. What applies?
+  options:
+    - You can exchange it for a Swedish licence instead of getting a new A licence through the tests
+    - You must take both Swedish tests and keep both licences
+    - It is valid in Sweden only for one year
+    - You must do a new risk education and the theory test
+  answer: 0
+  explain: To get a Swedish A licence you cannot hold a licence from another EEA country; it can be **exchanged** for a Swedish one instead.
+  src: [ts-a]
+
+# ---------------------------------------------------------------- after the test
+- id: st-postnord-rek
+  area: rules
+  lesson: after-the-test
+  exam: false
+  q: How is your new driving licence card delivered, and how long does it wait before being returned?
+  options:
+    - By registered mail (REK) to a PostNord service point, where you collect it in person with a valid physical ID within 14 days
+    - Straight to your home letterbox within five working days
+    - Digitally in BankID, with no physical card sent
+    - To Trafikverket's test office, where it waits for one year
+  answer: 0
+  explain: Transportstyrelsen sends the card by **registered mail (REK)** to a PostNord service point. You must collect it **in person** with a valid physical ID document (e-ID is not accepted), and it waits **14 days** before being returned.
+  src: [ts-delivery]
+
+- id: st-revoked-nonprobation
+  area: rules
+  lesson: after-the-test
+  q: A driver whose probation period has ended has their licence revoked for speeding, with a waiting period (*spärrtid*) of four months. Must they take new tests?
+  options:
+    - No – outside probation, a new licence can be issued without new tests when the waiting period is one year or less
+    - Yes – every revocation requires both the theory test and the driving test again
+    - Only a new theory test is required
+    - Only a new driving test is required
+  answer: 0
+  explain: Outside the probation period, a driver whose waiting period is **one year or less** (for example for speeding or running a red light) can get a new licence without new tests. When the waiting period is **longer than one year**, everyone must take the tests again.
+  src: [ts-revoked]
+
+# ---------------------------------------------------------------- learner's permit
+- id: st-permit-eyetest-age
+  area: rules
+  lesson: learner-permit
+  exam: false
+  q: How old may your eyesight certificate (*synintyg*) be when you apply for a learner's permit?
+  options:
+    - Issued at most two months before you apply
+    - Issued at most one year before you apply
+    - Issued at most five years before you apply
+    - There is no time limit
+  answer: 0
+  explain: The eyesight certificate may **not** be issued more than **two months** before the application is submitted.
+  src: ["kkf|3:1", ts-permit]
+
+- id: st-permit-sparrtid
+  area: rules
+  lesson: learner-permit
+  q: Transportstyrelsen refuses a learner's permit because of the applicant's personal circumstances. How long is the waiting period (*spärrtid*) set?
+  options:
+    - At least one month and at most three years
+    - Always five years
+    - At least one year and at most ten years
+    - One week to six months
+  answer: 0
+  explain: When personal circumstances prevent a learner's permit, Transportstyrelsen sets a **waiting period** (*spärrtid*) of **at least one month and at most three years** during which a licence cannot be issued.
+  src: ["kkl|3:9"]
+
+# ---------------------------------------------------------------- risk education
+- id: st-risk-part2-topics
+  area: rules
+  lesson: risk-education
+  q: What is part 2 of the risk education (*risktvåan*) mainly about?
+  options:
+    - Speed, safety and driving or riding in difficult road and weather conditions
+    - Alcohol, other drugs and tiredness in a classroom
+    - Applying for a learner's permit and checking eyesight
+    - First aid and CPR at an accident scene
+  answer: 0
+  explain: Part 2 is practical and covers **speed, safety and driving in different road and weather conditions** (while part 1 covers alcohol, drugs, tiredness and other risky behaviour).
+  src: [ts-risk-car, ts-risk-mc]
+
+- id: st-risk-report
+  area: rules
+  lesson: risk-education
+  exam: false
+  q: How does Trafikverket see that you have completed the risk education when you arrive for the theory test?
+  options:
+    - The approved course provider reports your completed course to Transportstyrelsen
+    - You hand in a paper certificate signed by your supervisor
+    - You tick a box on the touch screen before starting the test
+    - Only driving schools can report it, so private learners cannot take it
+  answer: 0
+  explain: The approved risk-education provider **reports directly to Transportstyrelsen** when you have completed the course, and Trafikverket checks that both parts are valid.
+  src: [ts-risk-car, tv-theory-b]
+
+- id: st-risk-private-book
+  area: rules
+  lesson: risk-education
+  exam: false
+  q: You practise privately without a driving school. How do you take the compulsory risk education?
+  options:
+    - You contact and book directly with an approved risk-education provider yourself
+    - Private learners do not need to take the risk education
+    - Your private supervisor holds the course for you
+    - Trafikverket gives the course as part of the driving test
+  answer: 0
+  explain: Everyone taking B or A needs valid risk education (unless exempt under step-access or code-78 rules). Private learners **contact an approved risk-education provider themselves** to book parts 1 and 2.
+  src: [ts-risk-car]
+
+# ---------------------------------------------------------------- theory test
+- id: st-theory-cancel
+  area: rules
+  lesson: theory-test
+  exam: false
+  q: How late can you cancel or move a booked theory test free of charge?
+  options:
+    - Up to 24 hours before the test starts
+    - Up to 1 hour before the test starts
+    - Up to 7 days before the test starts
+    - A booked test can never be moved without paying again
+  answer: 0
+  explain: You can cancel or move a test free of charge up to **24 hours** before it starts. Later than that, or if you do not turn up, you still have to pay.
+  src: [tv-booking]
+
+- id: st-theory-per-day
+  area: rules
+  lesson: theory-test
+  exam: false
+  q: If you do not pass the theory test in the morning, may you take another theory test for the same licence category later the same day?
+  options:
+    - No – you may take at most one theory test per day for the same category
+    - Yes, up to two times on the same day
+    - Yes, whenever there is a free slot
+    - No – you must always wait at least 14 days
+  answer: 0
+  explain: Trafikverket allows **only one theory test per day** for the same licence category.
+  src: [tv-theory-b]
+

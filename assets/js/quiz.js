@@ -141,6 +141,11 @@ const Practice = {
       const signIds = arg ? new Set(window.DL_SIGNS.filter((s) => s.cat === arg).map((s) => s.id)) : null;
       list = sample(pool.filter((q) => q.gen === 'sign' && (!signIds || signIds.has(q.signs[0]))), 20);
       title = arg ? `Sign drill: ${(window.DL_CONTENT.cats.find((c) => c.id === arg) || {}).en || arg}` : 'Sign drill';
+    } else if (mode === 'sign') {
+      const s = (window.DL_SIGNS || []).find((x) => x.id.toLowerCase() === String(arg || '').toLowerCase());
+      const signId = s ? s.id : arg;
+      list = shuffle(pool.filter((q) => q.signs.includes(signId) && !q.gen));
+      title = `Questions about ${signId}`;
     } else if (mode === 'mistakes') {
       list = sample(pool.filter((q) => (State.qstats[q.id] || {}).last === -1), 20);
       title = 'Your mistakes';
@@ -280,9 +285,17 @@ function examIntro(path) {
 }
 
 function viewExam(path) {
+  hideRail();
   const main = $('#main');
+  if (!path) {
+    main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#practice">Practice &amp; exam</a></p><h1>Choose your licence for the exam</h1><p class="lede">Each exam has ${window.DL_CONTENT.facts.theory.questions.value} questions drawn from the chosen licence path.</p></div>
+      <div class="lanes">${window.DL_CONTENT.paths.map((x) => `<a class="lane" href="#exam.${x.id}" data-pick="${x.id}">${PATH_PICT[x.id] || ''}<span class="cat">${esc(x.badge || '')}</span><h2>${esc(x.title)}</h2><p>${esc(x.blurb || '')}</p><span class="go">${Exam.live && Exam.live.path === x.id && !Exam.live.submitted ? 'Resume exam →' : 'Open exam →'}</span></a>`).join('')}</div>`;
+    $$('.lane', main).forEach((a) => a.addEventListener('click', () => App.setPath(a.dataset.pick, { silent: true })));
+    return 'Choose your licence · Exam';
+  }
   const p = window.DL_CONTENT.paths.find((x) => x.id === path);
-  if (!p) { main.innerHTML = '<p class="empty">Unknown licence path.</p>'; return 'Exam'; }
+  if (!p) return viewNotFound();
+  if (State.path !== p.id) App.setPath(p.id, { silent: true });
   const live = Exam.live;
   if (!live || live.path !== path) {
     main.innerHTML = examIntro(path);
@@ -340,6 +353,7 @@ function renderExamQuestion(main, p) {
   }, 1000);
 
   function confirmFinish() {
+    $$('.dialog-back').forEach((el) => el.remove());
     const unanswered = live.items.filter((x) => x.choice == null).length;
     const flagged = live.items.filter((x) => x.flag).length;
     const back = document.createElement('div');
@@ -352,6 +366,7 @@ function renderExamQuestion(main, p) {
     $('#dlg-yes', back).focus();
     const close = () => back.remove();
     $('#dlg-no', back).addEventListener('click', close);
+    back.addEventListener('click', (e) => { if (e.target === back) close(); });
     back.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
     $('#dlg-yes', back).addEventListener('click', () => { close(); Exam.submit(); App.render(); });
   }

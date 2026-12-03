@@ -19,6 +19,10 @@ const App = {
   render(opts = {}) {
     const { view, args } = this.parse();
     clearInterval(Exam.timer);
+    $$('.dialog-back').forEach((el) => el.remove());
+    if (view !== 'quiz' && Practice.session && Practice.session.i >= Practice.session.ids.length) {
+      Practice.session = null;
+    }
     let title;
     switch (view) {
       case 'home': title = viewHome(); break;
