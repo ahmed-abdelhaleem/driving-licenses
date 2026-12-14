@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 286" role="img" aria-labelledby="winter-tyre-dates-t winter-tyre-dates-d">
+  <title id="winter-tyre-dates-t">Swedish calendar for winter tyres and studded tyres</title>
+  <desc id="winter-tyre-dates-d">Timeline from October to April showing Swedish tyre dates for cars, light trucks, light buses and their trailers. 1. Compulsory winter tyres (min 3 mm tread; 3PMSF alpine symbol, POR or studs – M+S alone does not count): 1 December to 31 March whenever winter road conditions exist (snow, ice, slush or frost on any part of the road, decided by the Police). 2. Studded tyres (dubbdäck) allowed: 1 October to 15 April, and outside those dates only if winter road conditions exist or are expected (except on streets with sign C44). Never mix studded and non-studded tyres on a car; if the car has studs in winter road conditions, the trailer must also have studs.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="262" rx="12"/>
+  <text class="d-tb" x="28" y="38">Swedish winter-tyre and studded-tyre calendar (cars &amp; trailers)</text>
+
+  <!-- Month header -->
+  <g class="d-ts" text-anchor="middle">
+    <text x="74" y="64">Oct</text>
+    <text x="162" y="64">Nov</text>
+    <text x="250" y="64">Dec</text>
+    <text x="338" y="64">Jan</text>
+    <text x="426" y="64">Feb</text>
+    <text x="514" y="64">Mar</text>
+    <text x="602" y="64">Apr</text>
+  </g>
+
+  <!-- Bar 1: Winter tyres required -->
+  <rect class="d-chip" x="30" y="76" width="616" height="52" rx="8"/>
+  <rect class="d-blue" x="206" y="76" width="352" height="52" rx="8"/>
+  <text class="d-tw-b" x="382" y="98" text-anchor="middle" style="font-size:14.5px">1 Dec – 31 Mar: Winter tyres required</text>
+  <text class="d-tw" x="382" y="116" text-anchor="middle" style="font-size:12.5px">when winter road conditions apply · min 3 mm tread (3PMSF or studs)</text>
+
+  <!-- Bar 2: Studded tyres allowed -->
+  <rect class="d-chip" x="30" y="140" width="616" height="52" rx="8"/>
+  <rect class="d-ok" x="30" y="140" width="572" height="52" rx="8"/>
+  <text class="d-tw-b" x="316" y="162" text-anchor="middle" style="font-size:14.5px">1 Oct – 15 Apr: Studded tyres (dubbdäck) allowed</text>
+  <text class="d-tw" x="316" y="180" text-anchor="middle" style="font-size:12.5px">+ outside these dates if winter road conditions exist or are expected (not on C44 streets)</text>
+
+  <text class="d-ts" x="30" y="220">• Best grip / deepest tread always goes on the REAR axle (prevents rear-wheel oversteer skid).</text>
+  <text class="d-ts" x="30" y="241">• Never mix studded and non-studded on a car · Car with studs + winter conditions ⇒ trailer needs studs too.</text>
+  <text class="d-ts" x="30" y="261">• Summer tread minimum: 1.6 mm · Around 0 °C and black ice (svartis) on bridges/shade are slipperiest.</text>
+</svg>

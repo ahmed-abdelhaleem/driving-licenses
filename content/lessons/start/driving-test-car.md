@@ -13,7 +13,7 @@ sources: [tv-driving-b, tv-prices]
 
 ## The basics
 
-After the theory test comes the driving test (*körprov*). It costs **[[fact:prices.drivingB]]** on weekdays during the day and **[[fact:prices.drivingBEvening]]** after 18:00 and at weekends. You must use a car from Trafikverket or from a driving school – **not your own car**. Hiring Trafikverket's car costs **[[fact:prices.carHire]]** [[src:tv-prices]] [[src:tv-driving-b]].
+After the theory test comes the driving test ([[term:korprov|sv]]). It costs **[[fact:prices.drivingB]]** on weekdays during the day and **[[fact:prices.drivingBEvening]]** after 18:00 and at weekends. You must use a car from Trafikverket or from a driving school – **not your own car**. Hiring Trafikverket's car costs **[[fact:prices.carHire]]** [[src:tv-prices]] [[src:tv-driving-b]].
 
 **[[fact:drivingTest.minutesB]]** are set aside for the test. You drive both in town traffic and on country roads [[src:tv-driving-b]].
 
@@ -31,7 +31,7 @@ The test has three parts [[src:tv-driving-b]]:
 
 [[photo:oil-dipstick|Checking the engine oil – fluids such as washer fluid, coolant and engine oil are among the things the examiner can ask you to check.]]
 
-The examiner asks you to check some of these [[src:tv-driving-b]]:
+The [[term:forarprovare|examiner]] asks you to check some of these [[src:tv-driving-b]]:
 
 - lights, direction indicators, reflectors and the horn,
 - windscreen wipers and washers,

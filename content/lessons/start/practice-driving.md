@@ -13,7 +13,7 @@ sources: [ts-practice, ts-supervisor, ts-intro-removed]
 
 ## Three ways to practise
 
-You can practise with a **driving school** (*trafikskola*), **privately** with an approved [[term:handledare|supervisor]], or with both. Most learners combine them. To practise you need [[src:ts-practice]]:
+You can practise with a **driving school** ([[term:trafikskola|sv]]), **privately** with an approved [[term:handledare|supervisor]], or with both. Most learners combine them. To practise you need [[src:ts-practice]]:
 
 - a valid **learner's permit**,
 - to meet the **age limit** for the vehicle,
@@ -59,7 +59,7 @@ A person **cannot** be approved if, during the last three years, their licence w
 The approval is valid for **[[fact:supervisor.validity]]**, and it ends at once if the supervisor's licence is revoked [[src:kkl|4:8]]. Applying is done in Transportstyrelsen's e-service, and it normally takes up to four weeks [[src:ts-supervisor]].
 
 ::: note Changed on 1 August 2026
-Until 31 July 2026, both the supervisor and the learner had to take an introduction course (*introduktionsutbildning*) before private practice in a car. Since **[[fact:supervisor.introCourseRemoved]]** this course is no longer required. The other requirements remain: the supervisor must still apply and be approved, and the learner must still have a valid learner's permit [[src:ts-intro-removed]].
+Until 31 July 2026, both the supervisor and the learner had to take an introduction course ([[term:introduktionsutbildning|sv]]) before private practice in a car. Since **[[fact:supervisor.introCourseRemoved]]** this course is no longer required. The other requirements remain: the supervisor must still apply and be approved, and the learner must still have a valid learner's permit [[src:ts-intro-removed]].
 :::
 
 ## Rules on every private practice drive
@@ -67,11 +67,11 @@ Until 31 July 2026, both the supervisor and the learner had to take an introduct
 ::: law kkl 4:5
 > Övningskörning ska ske under uppsikt av någon som har vana och skicklighet att köra fordon av det slag som övningskörningen avser …
 
-**In English:** "Practice driving must take place under the supervision of someone with experience of and skill in driving vehicles of the kind the practice is for …"
+**In English:** "[[term:ovningskorning|Practice driving]] must take place under the supervision of someone with experience of and skill in driving vehicles of the kind the practice is for …"
 :::
 
 - **The supervisor counts as the driver** and is responsible for the drive [[src:ts-supervisor]].
-- The supervisor must carry the **supervisor certificate** (*handledarbevis*) – on paper, or shown by logging in to a digital mailbox if the police ask [[src:ts-supervisor]].
+- The supervisor must carry the **supervisor certificate** ([[term:handledarbevis|sv]]) – on paper, or shown by logging in to a digital mailbox if the police ask [[src:ts-supervisor]].
 - The learner must carry an **ID document** [[src:kkl|3:15a]].
 - The green and white **ÖVNINGSKÖR** sign must be clearly visible from behind, without blocking the view [[src:ts-practice]].
 - You may carry passengers, as long as the practice can be done safely [[src:ts-practice]].

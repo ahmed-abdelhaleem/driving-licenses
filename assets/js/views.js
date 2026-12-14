@@ -130,6 +130,7 @@ function viewLearn(pathId) {
   const done = all.filter((id) => State.done.has(id)).length;
   const next = all.find((id) => !State.done.has(id)) || all[0];
   const pct = all.length ? Math.round((done / all.length) * 100) : 0;
+  const pathPool = questionsFor(p.id);
   $('#main').innerHTML = `<div class="page-head">
       <p class="eyebrow">${esc(p.badge || '')}</p>
       <h1>${esc(p.title)}</h1>
@@ -138,16 +139,25 @@ function viewLearn(pathId) {
       <p class="muted small">${done} of ${all.length} lessons marked as done</p>
       <div class="btn-row">${next ? `<a class="btn" href="#lesson.${next}">${done ? 'Continue' : 'Start'}: ${esc(lessonMap.get(next).title)}</a>` : ''}<a class="btn ghost" href="#exam.${p.id}">Exam simulator</a></div>
     </div>
-    ${p.modules.map((m, mi) => `<section class="module" id="m-${m.id}">
-      <div class="module-head"><p class="eyebrow">Part ${mi + 1}</p><h2>${esc(m.title)}</h2>${m.area ? `<span class="chip">${esc(C().areas[m.area] || '')}</span>` : ''}</div>
+    ${p.modules.map((m, mi) => {
+      const mDone = m.lessons.filter((lid) => State.done.has(lid)).length;
+      const mPct = m.lessons.length ? Math.round((mDone / m.lessons.length) * 100) : 0;
+      return `<section class="module" id="m-${m.id}">
+      <div class="module-head"><p class="eyebrow">Part ${mi + 1}</p><h2>${esc(m.title)}</h2>${m.area ? `<span class="chip">${esc(C().areas[m.area] || '')}</span>` : ''}
+        <span class="mod-prog"><span class="progressbar" role="img" aria-label="${mDone} of ${m.lessons.length} done"><span style="width:${mPct}%"></span></span><span>${mDone}/${m.lessons.length}</span></span></div>
       ${m.intro ? `<p class="module-intro">${esc(m.intro)}</p>` : ''}
       <ol class="lesson-list">${m.lessons.map((id) => {
         const l = lessonMap.get(id);
         if (!l) return '';
-        return `<li><a href="#lesson.${id}"><span class="tick ${State.done.has(id) ? 'done' : ''}" aria-hidden="true"></span><span><span class="ltitle">${esc(l.title)}</span><span class="lsum">${esc(l.summary)}</span></span><span class="lmin">${l.minutes} min</span></a></li>`;
+        const lqs = pathPool.filter((q) => q.lesson === id);
+        const lSeen = lqs.filter((q) => State.qstats[q.id]).length;
+        const lOk = lqs.filter((q) => (State.qstats[q.id] || {}).last === 1).length;
+        const scoreTag = lSeen ? `<span class="lscore ${lOk === lqs.length ? 'ok' : ''}">${lOk}/${lqs.length} Q</span>` : '';
+        return `<li><a href="#lesson.${id}"><span class="tick ${State.done.has(id) ? 'done' : ''}" aria-hidden="true"></span><span><span class="ltitle">${esc(l.title)}</span><span class="lsum">${esc(l.summary)}</span></span><span class="lmin"><span>${l.minutes} min</span>${scoreTag}</span></a></li>`;
       }).join('')}</ol>
       <p class="btn-row" style="margin-top:.6rem"><a class="btn ghost small" href="#quiz.module.${m.id}">Practise this part</a></p>
-    </section>`).join('')}`;
+    </section>`;
+    }).join('')}`;
   return p.title;
 }
 
@@ -172,7 +182,18 @@ function viewLesson(id, sectionId) {
     return `<li><strong>${esc(src.title)}</strong>${src.titleEn && src.titleEn !== src.title ? ` (${esc(src.titleEn)})` : ''} — ${esc(src.publisher)}${src.consolidated ? `, ${esc(src.consolidated)}` : ''}. <a href="${esc(src.url)}" target="_blank" rel="noopener">Open the official source</a>.${sections}</li>`;
   }).join('');
   const qs = questionsFor(State.path).filter((q) => q.lesson === id);
+  const doneCount = order.filter((lid) => State.done.has(lid)).length;
+  const mobileCourse = p ? `<details class="mobile-course"><summary>${esc(p.title)} · ${doneCount} of ${order.length} lessons done</summary><div class="mobile-course-body">${p.modules.map((m) => `<div class="rail-mod"><p class="rail-mod-title">${esc(m.title)}</p><ol>${m.lessons.map((lid) => {
+    const ml = lessonMap.get(lid);
+    if (!ml) return '';
+    return `<li><a href="#lesson.${lid}" ${lid === id ? 'aria-current="page"' : ''}><span class="tick ${State.done.has(lid) ? 'done' : ''}" aria-hidden="true"></span><span>${esc(ml.title)}</span></a></li>`;
+  }).join('')}</ol></div>`).join('')}</div></details>` : '';
+  const h2s = (l.headings || []).filter((h) => h.level === 'h2' && h.text && h.text.trim());
+  const tocHtml = h2s.length >= 3
+    ? `<nav class="toc" id="lesson-toc" aria-label="On this page"><span class="toc-label">On this page</span>${h2s.map((h) => `<a href="#lesson.${esc(l.id)}.${esc(h.id)}" data-h="${esc(h.id)}">${esc(h.text)}</a>`).join('')}</nav>`
+    : '';
   $('#main').innerHTML = `<article class="lesson">
+    ${mobileCourse}
     <div class="page-head">
       <p class="crumbs">${p ? `<a href="#learn.${p.id}">${esc(p.title)}</a><span aria-hidden="true">›</span>` : ''}${mod ? `<span>${esc(mod.title)}</span>` : ''}</p>
       <h1>${esc(l.title)}</h1>
@@ -181,6 +202,7 @@ function viewLesson(id, sectionId) {
       ${State.path && !l.paths.includes(State.path) ? `<p class="notice small">This lesson is not part of the ${esc(C().pathLabels[State.path])} path, but you can still read it.</p>` : ''}
     </div>
     ${l.goals.length ? `<div class="goals"><h2>In this lesson</h2><ul>${l.goals.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></div>` : ''}
+    ${tocHtml}
     <div class="prose" id="lesson-body">${l.html}</div>
     ${qs.length ? `<section class="check-yourself"><h2>Check yourself</h2><p class="muted">${plural(Math.min(3, qs.length), 'question')} from this lesson. Answer to see the explanation.</p><div id="cy"></div><p class="btn-row" style="margin-top:1rem"><a class="btn ghost small" href="#quiz.lesson.${id}">All ${qs.length} questions for this lesson</a></p></section>` : ''}
     <p class="btn-row section"><button class="btn ${State.done.has(id) ? 'ghost' : ''}" id="mark-done">${State.done.has(id) ? 'Marked as done ✓ (undo)' : 'Mark lesson as done'}</button></p>
@@ -191,6 +213,26 @@ function viewLesson(id, sectionId) {
     </nav>
   </article>`;
   applyPathFilter($('#lesson-body'));
+  const toc = $('#lesson-toc');
+  if (toc) {
+    let shown = 0;
+    $$('a[data-h]', toc).forEach((a) => {
+      const hEl = document.getElementById(a.dataset.h);
+      const hidden = !hEl || Boolean(hEl.closest('.only.hidden-for-path'));
+      a.hidden = hidden;
+      if (!hidden) shown += 1;
+    });
+    if (shown < 2) toc.hidden = true;
+    toc.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-h]');
+      if (!a) return;
+      const target = document.getElementById(a.dataset.h);
+      if (!target) return;
+      e.preventDefault();
+      try { history.replaceState(null, '', a.getAttribute('href')); } catch (err) { /* ignore */ }
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
   $$('table', $('#lesson-body')).forEach((t) => {
     if (t.parentElement.classList.contains('table-wrap')) return;
     const w = document.createElement('div');
@@ -242,11 +284,34 @@ function viewSigns(catId) {
     $('#main').innerHTML = `<div class="page-head"><h1>Road signs, markings and signals</h1>
       <p class="lede">All ${SIGNS().length} entries in Transportstyrelsen's official catalogue, grouped the way the Road Signs Ordinance (Vägmärkesförordningen) groups them. Tap a sign for its meaning in English, the official Swedish text and the lessons that use it.</p></div>
       ${tabs}
-      <div class="quick">${cats.map((c) => {
+      <div class="filter-row"><label class="visually-hidden" for="all-sign-filter">Filter all signs</label><input class="field" id="all-sign-filter" type="search" placeholder="Filter all ${SIGNS().length} signs by code, English or Swedish name…" style="max-width:26rem"><a class="btn ghost small" href="#quiz.signs">Drill all signs</a></div>
+      <div class="sign-grid" id="all-sign-results" hidden style="margin-bottom:1.5rem"></div>
+      <p class="empty" id="all-sign-empty" hidden>No sign matches that filter.</p>
+      <div class="quick" id="sign-cat-cards">${cats.map((c) => {
         const first = SIGNS().filter((s) => s.cat === c.id).slice(0, 4);
         return `<a href="#signs.${c.id}"><strong>${esc(c.id)} · ${esc(c.en)}</strong><span lang="sv"><i>${esc(c.sv)}</i></span><span class="chips" style="margin-top:.4rem">${first.map((s) => signImgTag(s.img, s.en, 'inline')).join('')}</span><span>${plural(c.count, 'entry', 'entries')}</span></a>`;
       }).join('')}</div>
       <p class="small muted section">Images: Transportstyrelsen, free to use (see <a href="#credits">credits</a>). The codes A1, B2 … are the official codes from the Road Signs Ordinance. "SIG" numbers are Transportstyrelsen's catalogue numbers for traffic signals, which have no legal code.</p>`;
+    const allInput = $('#all-sign-filter');
+    allInput.addEventListener('input', () => {
+      const q = (processTerm(allInput.value) || '').trim();
+      const box = $('#all-sign-results');
+      const empty = $('#all-sign-empty');
+      if (!q) {
+        box.hidden = true;
+        box.innerHTML = '';
+        empty.hidden = true;
+        return;
+      }
+      const matches = SIGNS().filter((s) => {
+        const hay = [s.id, s.en, s.sv, ...s.variants.map((v) => v.key + ' ' + v.en), ...(s.kw || [])].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        return hay.includes(q);
+      });
+      box.innerHTML = matches.slice(0, 80).map((s) => signCard(s, { sv: true })).join('');
+      box.hidden = matches.length === 0;
+      empty.hidden = matches.length > 0;
+      hydrateSigns(box);
+    });
     return 'Road signs';
   }
   const list = SIGNS().filter((s) => s.cat === cat.id);
@@ -313,7 +378,126 @@ function svKey(w) {
   }).join('');
 }
 
+const DictCards = {
+  path: null,
+  dir: 'sv-en',
+  scope: 'unlearned',
+  queue: [],
+  total: 0,
+  done: 0,
+  revealed: false,
+  poolForPath() {
+    const p = pathById(State.path);
+    let pool = C().glossary;
+    if (p) {
+      const pathLessonIds = new Set(lessonsInPath(p));
+      const usedTerms = new Set();
+      C().lessons.filter((l) => pathLessonIds.has(l.id)).forEach((l) => (l.terms || []).forEach((tid) => usedTerms.add(tid)));
+      const filtered = pool.filter((t) => usedTerms.has(t.id) || (t.lessons || []).some((lid) => pathLessonIds.has(lid)));
+      if (filtered.length >= 20) pool = filtered;
+    }
+    return pool;
+  },
+  start() {
+    const allPool = this.poolForPath();
+    const unlearned = allPool.filter((t) => !State.termsDone.has(t.id));
+    const activePool = this.scope === 'unlearned' && unlearned.length ? unlearned : allPool;
+    this.path = State.path || '';
+    this.queue = sample(activePool, 20).map((t) => t.id);
+    this.total = this.queue.length;
+    this.done = 0;
+    this.revealed = false;
+  },
+};
+
+function viewDictionaryCards() {
+  hideRail();
+  if (!DictCards.total || DictCards.path !== (State.path || '')) DictCards.start();
+  const main = $('#main');
+  const allPool = DictCards.poolForPath();
+  const masteredCount = allPool.filter((t) => State.termsDone.has(t.id)).length;
+  const unlearnedCount = allPool.length - masteredCount;
+  const svToEn = DictCards.dir === 'sv-en';
+  const controlsHtml = `<div class="btn-row" style="margin-bottom:1rem">
+    <button type="button" class="btn small ${svToEn ? '' : 'ghost'}" id="fc-dir-sv">Swedish → English</button>
+    <button type="button" class="btn small ${!svToEn ? '' : 'ghost'}" id="fc-dir-en">English → Swedish</button>
+    <button type="button" class="btn small ${DictCards.scope === 'unlearned' ? '' : 'ghost'}" id="fc-scope-un">Unlearned (${unlearnedCount})</button>
+    <button type="button" class="btn small ${DictCards.scope === 'all' ? '' : 'ghost'}" id="fc-scope-all">All (${allPool.length})</button>
+  </div>`;
+  const bindControls = () => {
+    $('#fc-dir-sv', main)?.addEventListener('click', () => { DictCards.dir = 'sv-en'; DictCards.revealed = false; App.render({ keepScroll: true }); });
+    $('#fc-dir-en', main)?.addEventListener('click', () => { DictCards.dir = 'en-sv'; DictCards.revealed = false; App.render({ keepScroll: true }); });
+    $('#fc-scope-un', main)?.addEventListener('click', () => { DictCards.scope = 'unlearned'; DictCards.start(); App.render({ keepScroll: true }); });
+    $('#fc-scope-all', main)?.addEventListener('click', () => { DictCards.scope = 'all'; DictCards.start(); App.render({ keepScroll: true }); });
+  };
+  if (!DictCards.queue.length) {
+    main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#dictionary">Dictionary</a></p><h1>Swedish word flashcards</h1>
+      <p class="lede">You finished all <strong>${DictCards.total}</strong> words in this round (${masteredCount} of ${allPool.length} mastered overall).</p></div>
+      ${controlsHtml}
+      <div class="btn-row"><button type="button" class="btn" id="fc-restart">Practise another round</button><a class="btn ghost" href="#dictionary">Back to dictionary</a></div>`;
+    bindControls();
+    $('#fc-restart').addEventListener('click', () => { DictCards.start(); App.render(); });
+    return 'Flashcards · Dictionary';
+  }
+  const t = termMap.get(DictCards.queue[0]);
+  const p = pathById(State.path);
+  const promptEyebrow = svToEn ? 'What does this Swedish traffic word mean?' : 'What is the Swedish term for this?';
+  const promptWord = svToEn
+    ? `<p class="flashcard-word" lang="sv">${esc(t.sv)}</p>`
+    : `<p class="flashcard-word">${esc(t.en)}</p>`;
+  const answerHeading = svToEn
+    ? `<p style="font-family:var(--font-display);font-weight:700;font-size:1.45rem">${esc(t.en)}${t.also.length ? ` <span class="muted" style="font-weight:400;font-size:1rem">(${t.also.map(esc).join(', ')})</span>` : ''}</p>`
+    : `<p style="font-family:var(--font-display);font-weight:700;font-size:1.45rem" lang="sv">${esc(t.sv)}</p>`;
+  main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#dictionary">Dictionary</a></p><h1>Swedish word flashcards</h1>
+    <p class="muted tabular">${DictCards.done} of ${DictCards.total} in this round · ${plural(DictCards.queue.length, 'card')} left · ${masteredCount}/${allPool.length} mastered${p ? ` · ${esc(p.title)}` : ''}</p></div>
+    ${controlsHtml}
+    <article class="flashcard" aria-live="polite">
+      <p class="eyebrow">${promptEyebrow}</p>
+      ${promptWord}
+      ${DictCards.revealed ? `<div class="flashcard-answer">
+        ${answerHeading}
+        <p>${t.def}</p>
+        ${t.imageHtml || ''}
+        ${t.lawHtml ? `<p class="small muted">Law: ${t.lawHtml}</p>` : ''}
+        <p class="small"><a href="#term.${esc(t.id)}">Open full dictionary entry →</a></p>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn" id="fc-got">Got it</button>
+        <button type="button" class="btn ghost" id="fc-again">Ask me again</button>
+        <button type="button" class="btn ghost small" id="fc-new" style="margin-left:auto">New set</button>
+      </div>
+      <p class="kbd-hint">Keyboard: 1 = Ask me again · 2 or → = Got it</p>` : `<div class="btn-row">
+        <button type="button" class="btn" id="fc-reveal">${svToEn ? 'Show English meaning' : 'Show Swedish word'}</button>
+        <button type="button" class="btn ghost small" id="fc-new" style="margin-left:auto">New set</button>
+      </div>
+      <p class="kbd-hint">Keyboard: Space to reveal</p>`}
+    </article>`;
+  bindControls();
+  const rev = $('#fc-reveal', main);
+  if (rev) rev.addEventListener('click', () => { DictCards.revealed = true; App.render({ keepScroll: true }); $('#fc-got')?.focus({ preventScroll: true }); });
+  const got = $('#fc-got', main);
+  if (got) got.addEventListener('click', () => {
+    State.markTerm(t.id, true);
+    DictCards.queue.shift();
+    DictCards.done += 1;
+    DictCards.revealed = false;
+    App.render({ keepScroll: true });
+    ($('#fc-reveal') || $('#fc-restart'))?.focus({ preventScroll: true });
+  });
+  const again = $('#fc-again', main);
+  if (again) again.addEventListener('click', () => {
+    State.markTerm(t.id, false);
+    DictCards.queue.push(DictCards.queue.shift());
+    DictCards.revealed = false;
+    App.render({ keepScroll: true });
+    $('#fc-reveal')?.focus({ preventScroll: true });
+  });
+  $('#fc-new', main)?.addEventListener('click', () => { DictCards.start(); App.render({ keepScroll: true }); $('#fc-reveal')?.focus({ preventScroll: true }); });
+  return 'Flashcards · Dictionary';
+}
+
 function viewDictionary(arg) {
+  if (arg === 'cards') return viewDictionaryCards();
   hideRail();
   const sortSv = arg === 'sv' || (arg || '').startsWith('sv-');
   const letter = (arg || '').replace(/^sv-?/, '').toLowerCase();
@@ -325,7 +509,7 @@ function viewDictionary(arg) {
   $('#main').innerHTML = `<div class="page-head"><h1>Dictionary</h1>
     <p class="lede">Swedish traffic and licence words explained in simple English. Words underlined with dots in the lessons open these explanations.</p></div>
     <div class="filter-row"><label class="visually-hidden" for="dict-filter">Filter the dictionary</label><input class="field" id="dict-filter" type="search" placeholder="Filter in English or Swedish">
-      <span class="btn-row"><a class="btn small ${sortSv ? 'ghost' : ''}" href="#dictionary">Sort A–Z by English</a><a class="btn small ${sortSv ? '' : 'ghost'}" href="#dictionary.sv">Sort A–Ö by Swedish</a></span></div>
+      <span class="btn-row"><a class="btn small ${sortSv ? 'ghost' : ''}" href="#dictionary">Sort A–Z by English</a><a class="btn small ${sortSv ? '' : 'ghost'}" href="#dictionary.sv">Sort A–Ö by Swedish</a><a class="btn small ghost" href="#dictionary.cards">Flashcards</a></span></div>
     <nav class="letters" aria-label="Jump to letter"><a href="#${base}" ${!letter ? 'aria-current="page"' : ''}>All</a>${letters.map((L) => `<a href="#${sortSv ? 'dictionary.sv-' : 'dictionary.'}${encodeURIComponent(L)}" ${letter === L ? 'aria-current="page"' : ''}>${esc(L.toUpperCase())}</a>`).join('')}</nav>
     <div class="terms" id="terms">${list.map((t) => termCard(t, sortSv)).join('')}</div>
     <p class="empty" id="terms-empty" ${list.length ? 'hidden' : ''}>No word matches. Try the search box at the top, which also searches lessons and signs.</p>`;
@@ -349,7 +533,10 @@ function termThumb(t) {
   const m = /data-sign="([^"]+)"/.exec(t.imageHtml || '');
   if (m) return `<span class="thumb">${signImgTag(m[1], '')}</span>`;
   const p = /src="(assets\/photos\/[^"]+)"/.exec(t.imageHtml || '');
-  if (p) return `<span class="thumb"><img src="${p[1]}" alt="" loading="lazy" style="border-radius:6px;object-fit:cover"></span>`;
+  if (p) return `<span class="thumb"><img src="${p[1]}" alt="" loading="lazy" width="52" height="52" style="border-radius:6px;object-fit:cover"></span>`;
+  if ((t.imageHtml || '').includes('<figure class="diagram"')) {
+    return `<span class="thumb thumb-fig" title="Includes an illustration" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span>`;
+  }
   return '';
 }
 
@@ -383,6 +570,21 @@ function viewTerm(id) {
 }
 
 // ---------------------------------------------------------------- practice hub
+function weakLessonsFor(path, limit = 6) {
+  const pool = questionsFor(path);
+  const counts = new Map();
+  for (const q of pool) {
+    if (!q.lesson || (State.qstats[q.id] || {}).last !== -1) continue;
+    const l = lessonMap.get(q.lesson);
+    if (!l || (path && !l.paths.includes(path))) continue;
+    counts.set(q.lesson, (counts.get(q.lesson) || 0) + 1);
+  }
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, limit)
+    .map(([id, wrong]) => ({ lesson: lessonMap.get(id), wrong }));
+}
+
 function viewPractice() {
   hideRail();
   // A finished round is not resumed: choosing it again from here starts a new one.
@@ -391,7 +593,9 @@ function viewPractice() {
   const p = pathById(path);
   const pool = questionsFor(path);
   const mistakes = pool.filter((q) => (State.qstats[q.id] || {}).last === -1).length;
+  const savedCount = pool.filter((q) => State.saved.has(q.id)).length;
   const unseen = pool.filter((q) => !State.qstats[q.id]).length;
+  const weakLessons = weakLessonsFor(path, 4);
   const areas = C().areas;
   const recent = State.exams.slice(0, 5);
   $('#main').innerHTML = `<div class="page-head"><h1>Practice and exam</h1>
@@ -403,8 +607,11 @@ function viewPractice() {
       <section class="mode"><p class="eyebrow">Warm-up</p><h3>Quick 10</h3><p>Ten random questions with instant feedback.</p><div class="btn-row"><a class="btn" href="#quiz.quick">Start</a></div></section>
       <section class="mode"><p class="eyebrow">Signs</p><h3>Sign drill</h3><p>See a sign, choose what it means. Twenty signs per round.</p><div class="btn-row"><a class="btn" href="#quiz.signs">All signs</a><a class="btn ghost small" href="#quiz.signs.A">Warning</a><a class="btn ghost small" href="#quiz.signs.C">Prohibitory</a><a class="btn ghost small" href="#quiz.signs.M">Markings</a></div></section>
       <section class="mode"><p class="eyebrow">Repeat</p><h3>Your mistakes</h3><p>${mistakes ? `${plural(mistakes, 'question')} you last answered wrong.` : 'Questions you answer wrong collect here.'}</p><div class="btn-row"><a class="btn ${mistakes ? '' : 'ghost'}" href="#quiz.mistakes">Practise mistakes</a></div></section>
+      <section class="mode"><p class="eyebrow">Bookmarks</p><h3>Saved questions</h3><p>${savedCount ? `${plural(savedCount, 'question')} you saved to review.` : 'Click “☆ Save” on any question to collect tricky ones here.'}</p><div class="btn-row"><a class="btn ${savedCount ? '' : 'ghost'}" href="#quiz.saved">Practise saved</a></div></section>
       <section class="mode"><p class="eyebrow">Something new</p><h3>Unseen questions</h3><p>${plural(unseen, 'question')} you have not answered yet.</p><div class="btn-row"><a class="btn ghost" href="#quiz.new">Start</a></div></section>
+      <section class="mode"><p class="eyebrow">Swedish words</p><h3>Word flashcards</h3><p>Practise Swedish traffic and licence terms in either direction (${State.termsDone.size}/${C().glossary.length} mastered).</p><div class="btn-row"><a class="btn ghost" href="#dictionary.cards">Open flashcards</a></div></section>
     </div>
+    ${weakLessons.length ? `<section class="section"><h2>Lessons to revisit</h2><p class="muted" style="margin:-.5rem 0 1rem">Lessons behind questions you last answered wrong.</p><div class="quick">${weakLessons.map(({ lesson, wrong }) => `<a href="#lesson.${esc(lesson.id)}"><strong>${esc(lesson.title)}</strong><span>${plural(wrong, 'question')} to review →</span></a>`).join('')}</div></section>` : ''}
     <section class="section"><h2>By test area</h2><p class="muted" style="margin:-.5rem 0 1rem">The five areas of Trafikverket's theory test ${citeHtml('tv-theory-b')}.</p>
       <div class="quick">${AREA_ORDER.map((a) => `<a href="#quiz.area.${a}"><strong>${esc(areas[a])}</strong><span>${plural(pool.filter((q) => q.area === a).length, 'question')}</span></a>`).join('')}</div></section>
     ${p ? `<section class="section"><h2>By part of the course</h2><div class="quick">${p.modules.map((m) => {
@@ -492,7 +699,7 @@ function viewCredits() {
     <section class="panel" style="max-width:60rem"><h2>Road signs, markings and signals</h2>
       <p>All ${SIGNS().length} sign entries use the official image files from <a href="https://www.transportstyrelsen.se/sv/vagtrafik/vagmarken/" target="_blank" rel="noopener">Transportstyrelsen's road sign catalogue</a>, converted to WebP. Transportstyrelsen states: <i lang="sv">“Du kan ladda ner filer av vägmärken och använda fritt för olika ändamål utan Transportstyrelsens godkännande.”</i> (You can download road sign files and use them freely for different purposes without the Transport Agency's approval.) ${citeHtml('ts-press')}</p></section>
     <section class="panel" style="max-width:60rem;margin-top:1rem"><h2>Illustrations</h2><p>Diagrams marked “Illustration made for this site” were drawn for this site to show situations that a photo cannot show clearly.</p></section>
-    <section class="section"><h2>Photos</h2>${photos.length ? `<div class="credits-list">${photos.map((p) => `<figure class="credit-card"><img src="assets/photos/${esc(p.id)}.webp" alt="${esc(p.alt)}" loading="lazy"><div><p><strong>${esc(p.title || p.alt)}</strong></p><p>${esc(p.author)} · ${p.licenseUrl ? `<a href="${esc(p.licenseUrl)}" target="_blank" rel="noopener">${esc(p.license)}</a>` : esc(p.license)}</p><p><a href="${esc(p.page)}" target="_blank" rel="noopener">Original on ${esc(p.via)}</a></p></div></figure>`).join('')}</div>` : '<p class="muted">No photos yet.</p>'}</section>
+    <section class="section"><h2>Photos</h2>${photos.length ? `<div class="credits-list">${photos.map((p) => `<figure class="credit-card"><img src="assets/photos/${esc(p.id)}.webp" alt="${esc(p.alt)}" loading="lazy" width="${p.w || 900}" height="${p.h || 600}"><div><p><strong>${esc(p.title || p.alt)}</strong></p><p>${esc(p.author)} · ${p.licenseUrl ? `<a href="${esc(p.licenseUrl)}" target="_blank" rel="noopener">${esc(p.license)}</a>` : esc(p.license)}</p><p><a href="${esc(p.page)}" target="_blank" rel="noopener">Original on ${esc(p.via)}</a></p></div></figure>`).join('')}</div>` : '<p class="muted">No photos yet.</p>'}</section>
     <section class="section"><h2>Software and fonts</h2><ul><li>Fonts: Atkinson Hyperlegible (Braille Institute) and Barlow Semi Condensed (Jeremy Tribby), both under the SIL Open Font License, served by Google Fonts.</li><li>Search: MiniSearch by Luca Ongaro, MIT License.</li></ul></section>`;
   return 'Image credits';
 }
@@ -515,18 +722,69 @@ function viewAbout() {
 
 function viewProgress() {
   hideRail();
+  const pool = questionsFor(State.path);
   const stats = Object.values(State.qstats);
   const seen = stats.length;
   const right = stats.filter((s) => s.last === 1).length;
+  const weakLessons = weakLessonsFor(State.path, 6);
+  const areas = C().areas;
+  const areaBars = seen ? `<div class="bars" style="margin-top:1rem">${AREA_ORDER.map((a) => {
+    const qs = pool.filter((q) => q.area === a);
+    const ok = qs.filter((q) => (State.qstats[q.id] || {}).last === 1).length;
+    const pct = qs.length ? Math.round((ok / qs.length) * 100) : 0;
+    return `<div class="bar-row"><span><a href="#quiz.area.${a}">${esc(areas[a])}</a></span><span class="bar" role="img" aria-label="${ok} of ${qs.length} answered right (${pct}%)"><span style="width:${pct}%"></span></span><span class="pct">${ok}/${qs.length}</span></div>`;
+  }).join('')}</div>` : '';
+  const weakArea = seen
+    ? AREA_ORDER.map((a) => {
+      const qs = pool.filter((q) => q.area === a);
+      const ans = qs.filter((q) => State.qstats[q.id]);
+      const ok = ans.filter((q) => State.qstats[q.id].last === 1).length;
+      return { area: a, pct: ans.length ? ok / ans.length : 1, wrong: ans.length - ok };
+    }).filter((x) => x.wrong > 0).sort((a, b) => a.pct - b.pct)[0] || null
+    : null;
+  const savedCount = pool.filter((q) => State.saved.has(q.id)).length;
   $('#main').innerHTML = `<div class="page-head"><h1>Your progress</h1><p class="lede">Saved in this browser only.</p></div>
     <div class="quick">${C().paths.map((p) => {
       const all = lessonsInPath(p);
       const done = all.filter((id) => State.done.has(id)).length;
       return `<a href="#learn.${p.id}"><strong>${esc(p.title)}</strong><span>${done} of ${all.length} lessons done</span><span class="progressbar"><span style="width:${all.length ? Math.round((done / all.length) * 100) : 0}%"></span></span></a>`;
     }).join('')}</div>
-    <section class="section"><h2>Questions</h2><p>${seen ? `You have answered ${plural(seen, 'question')}. Your latest answer was right for ${right} of them (${Math.round((right / seen) * 100)}%).` : 'You have not answered any questions yet.'}</p></section>
+    <section class="section"><h2>Questions &amp; vocabulary</h2><p>${seen ? `You have answered ${plural(seen, 'question')}. Your latest answer was right for ${right} of them (${Math.round((right / seen) * 100)}%).` : 'You have not answered any questions yet.'}</p>
+      <p style="margin-top:.45rem">Saved questions: ${savedCount ? `<a href="#quiz.saved"><strong>${plural(savedCount, 'question')}</strong></a>` : '<span class="muted">none saved yet</span>'} · Swedish word flashcards mastered: <a href="#dictionary.cards"><strong>${State.termsDone.size} of ${C().glossary.length}</strong></a>.</p>
+      ${seen ? `<p class="small muted" style="margin-top:.7rem">Questions answered right so far${State.path ? ` for <strong>${esc(C().pathLabels[State.path])}</strong>` : ''} across Trafikverket's five test areas:</p>${areaBars}` : ''}
+      ${weakArea ? `<p class="btn-row" style="margin-top:.9rem"><a class="btn small" href="#quiz.area.${weakArea.area}">Practise weakest area: ${esc(areas[weakArea.area])}</a></p>` : ''}</section>
+    ${weakLessons.length ? `<section class="section"><h2>Lessons to revisit</h2><p class="muted" style="margin:-.5rem 0 1rem">Lessons where you have questions currently marked wrong.</p><div class="quick">${weakLessons.map(({ lesson, wrong }) => `<a href="#lesson.${esc(lesson.id)}"><strong>${esc(lesson.title)}</strong><span>${plural(wrong, 'question')} to review · open lesson →</span></a>`).join('')}</div></section>` : ''}
     <section class="section"><h2>Exams</h2>${State.exams.length ? `<ul>${State.exams.map((e) => `<li>${fmtDate(e.date)} · ${esc(C().pathLabels[e.path] || e.path)} · <strong>${e.right}/${e.total}</strong> ${e.pass ? '(pass)' : '(fail)'}</li>`).join('')}</ul>` : '<p class="muted">No exams yet.</p>'}</section>
+    <section class="section"><h2>Back up or move devices</h2><p class="muted">Export your progress to a JSON file, or restore a saved backup on another browser or device.</p>
+      <p class="btn-row" style="margin-top:.6rem"><button type="button" class="btn ghost small" id="export-prog">Download backup (.json)</button><label class="btn ghost small" for="import-prog" style="cursor:pointer">Restore from file</label><input id="import-prog" type="file" accept=".json,application/json" hidden></p>
+      <p class="small" id="backup-msg" aria-live="polite" style="margin-top:.45rem"></p></section>
     <section class="section"><h2>Start over</h2><p class="muted">Removes finished lessons, answer history and exam results from this browser.</p><p class="btn-row" style="margin-top:.6rem"><button class="btn ghost" id="reset">Clear my progress</button></p><p id="reset-confirm" hidden class="btn-row" style="margin-top:.6rem"><span>Clear everything?</span><button class="btn small" id="reset-yes">Yes, clear</button><button class="btn small ghost" id="reset-no">Cancel</button></p></section>`;
+  $('#export-prog').addEventListener('click', () => {
+    const data = JSON.stringify(State.exportData(), null, 2);
+    const blob = new Blob([data], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `ovningskor-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    $('#backup-msg').textContent = 'Backup downloaded.';
+  });
+  $('#import-prog').addEventListener('change', async (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (!f) return;
+    try {
+      const parsed = JSON.parse(await f.text());
+      State.importData(parsed);
+      $('#pathsel').value = State.path || '';
+      if (typeof syncThemeBtn === 'function') syncThemeBtn();
+      Practice.session = null;
+      App.render();
+      $('#backup-msg').textContent = 'Backup restored.';
+    } catch (err) {
+      $('#backup-msg').textContent = 'Could not read backup file. Choose a JSON file exported from Övningskör.';
+    }
+  });
   $('#reset').addEventListener('click', () => { $('#reset-confirm').hidden = false; });
   $('#reset-no').addEventListener('click', () => { $('#reset-confirm').hidden = true; });
   $('#reset-yes').addEventListener('click', () => { State.resetAll(); Practice.session = null; Exam.clear(); App.render(); });

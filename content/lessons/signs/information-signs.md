@@ -13,7 +13,7 @@ sources: [vmf, tf, tsfs-2019-74]
 
 ## How information signs work
 
-Information signs (*anvisningsmärken*) tell you about the conditions on a place, a road or a stretch of road [[src:vmf|2:11]]. Most are **blue rectangles or squares**; the motorway and expressway signs are **green**. An information sign applies **from the sign until an end sign** – usually the same sign with a red diagonal line [[src:vmf|2:11]].
+Information signs (*anvisningsmärken*) tell you about the conditions on a place, a road or a stretch of road [[src:vmf|2:11]]. Most are **blue rectangles or squares**; the motorway and expressway signs are **green**. An [[term:anvisningsmarke|information sign]] applies **from the sign until an end sign** – usually the same sign with a red diagonal line [[src:vmf|2:11]].
 
 Several of these signs switch on a whole set of rules from the Road Traffic Ordinance. Those are the ones to learn best.
 

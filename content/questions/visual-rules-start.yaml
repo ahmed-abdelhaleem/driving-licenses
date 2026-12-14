@@ -1,0 +1,780 @@
+# Visual and scenario questions for Rules, Signs and Start modules so every lesson
+# has at least 12 written questions per licence path and at least 1 visual question.
+
+# ---------------------------------------------------------------- basic-duties
+- id: vrs-basic-emergency-yield
+  area: rules
+  lesson: basic-duties
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:ambulance-blue-lights"
+  q: "An ambulance approaches from behind using blue flashing lights and siren. What does TrF 2 kap. 5 § require you to do?"
+  options:
+    - "Give way as early and smoothly as possible – pull over safely and stop if necessary so the emergency vehicle has a free path"
+    - "Accelerate through the red traffic light ahead to clear the junction even if cross-traffic has green"
+    - "Stay in your lane at exact speed until the ambulance flashes its main beam"
+    - "Emergency vehicles only have priority outside built-up areas"
+  answer: 0
+  explain: "When an emergency vehicle uses its alarm devices (blue lights and siren), every road user must **give way** and leave a **clear passage**, stopping safely if needed (TrF 2 kap. 5 §). You should stay calm and never endanger cross-traffic."
+  src: ["tf|2:5"]
+
+# ---------------------------------------------------------------- meeting-and-overtaking
+- id: vrs-overtaking-forbidden-fig
+  area: rules
+  lesson: meeting-and-overtaking
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:overtaking-forbidden"
+  q: "Look at the three traffic situations illustrated. In which one is overtaking allowed only if you can complete the manoeuvre strictly on your own half of the road without crossing into the oncoming lane?"
+  options:
+    - "Panel 3: at a hill crest or blind bend where sight ahead is obscured"
+    - "Panel 1: directly before or on an uncontrolled pedestrian crossing"
+    - "Panel 2: inside an ordinary uncontrolled junction governed by the right-hand rule"
+    - "None of them – overtaking is forbidden in all three even on a two-lane one-way road"
+  answer: 0
+  explain: "Before an uncontrolled pedestrian crossing, cycle crossing or cycle passage, overtaking is **strictly prohibited** (TrF 3:40). At an uncontrolled junction it is prohibited except past two-wheeled cycles/mopeds or when cross-traffic has give way/stop. At a **blind bend or hill crest**, overtaking is banned only if you need the **oncoming lane** (TrF 3:39)."
+  src: ["tf|3:39", "tf|3:40"]
+
+# ---------------------------------------------------------------- motorways
+- id: vrs-motorway-accel-lane
+  area: rules
+  lesson: motorways
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:acceleration-lane"
+  q: "Look at the acceleration lane diagram. What applies under Swedish law when joining from a slip road with an acceleration lane?"
+  options:
+    - "Match your speed to traffic, mirror-signal-shoulder-check, and merge smoothly when safe; drivers already on the road must adjust their speed to help"
+    - "Traffic on the acceleration lane has strict legal priority over motorway traffic, which must brake sharply"
+    - "Stop at the end of the acceleration lane every time and wait for a 10-second gap"
+    - "Switch on hazard warning lights until you reach 110 km/h"
+  answer: 0
+  explain: "In an **acceleration lane**, match your speed to the main carriageway and merge without danger or unnecessary obstruction (TrF 3:23), while motorway traffic adjusts speed to make joining easier (TrF 3:43). Only where there is **no** acceleration lane do joining drivers have a strict duty to give way (TrF 3:21)."
+  src: ["tf|3:23", "tf|3:43", "tf|3:21"]
+
+- id: vrs-motorway-e22-rules
+  area: rules
+  lesson: motorways
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:motorway-e22"
+  q: "You are driving on a Swedish motorway like the E22 shown in the photo. Which minimum design-speed requirement and stopping rule apply here under TrF 9 kap. 1 §?"
+  options:
+    - "Only motor vehicles built for and allowed to go at least 40 km/h (excluding class I mopeds) may enter, and you may only stop or park at signed parking places or rest areas"
+    - "Vehicles capable of 30 km/h may use the hard shoulder, and you may stop anywhere along the verge to check a map"
+    - "Class I mopeds (45 km/h) may use the right lane outside built-up areas"
+    - "Drivers may reverse up to 50 metres on the shoulder if they just missed an exit"
+  answer: 0
+  explain: "**TrF 9 kap. 1 §** restricts motorways (and expressways) to motor vehicles constructed and permitted for **at least 40 km/h**, explicitly **excluding class I mopeds**, forbids turning round or reversing, and allows stopping/parking only at signed parking places or rest areas (apart from emergencies or buses at designated stops)."
+  src: ["tf|9:1"]
+
+# ---------------------------------------------------------------- passengers-and-loads
+- id: vrs-child-stages-airbag
+  area: rules
+  lesson: passengers-and-loads
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:child-restraints-stages"
+  q: "According to the law and Transportstyrelsen's guidance shown here, what applies regarding rear-facing seats, height thresholds and the front passenger airbag?"
+  options:
+    - "Child restraints are compulsory below 135 cm, rear-facing is safest until ~4 years (five times lower risk than forward-facing), and no child or seat may sit in front of an active passenger airbag until ~140 cm"
+    - "Rear-facing child seats are only required up to 6 months, and front passenger airbags protect children in rear-facing seats"
+    - "The legal requirement for a child restraint stops at 110 cm if the child is over five years old"
+    - "Parents must wear the seat belt, while drivers are never responsible for unrelated passengers under 15"
+  answer: 0
+  explain: "By law, children **under 135 cm** must use a special child restraint (TrF 4:10) and the **driver** is responsible for passengers **under 15** (TrF 4:10c). Transportstyrelsen advises **rear-facing seats until about 4 years** and warns that an **active front passenger airbag** is deadly to child seats and children shorter than about **140 cm**."
+  src: ["tf|4:10", "tf|4:10c", ts-children]
+
+- id: vrs-baby-seat-rear
+  area: rules
+  lesson: passengers-and-loads
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:baby-car-seat"
+  q: "You want to install a rear-facing baby car seat (*babyskydd*) like the one shown. If it is placed on the front passenger seat, what must be done – and what applies in an occasional taxi trip for a child under three?"
+  options:
+    - "The passenger airbag must be deactivated; in a taxi where no child restraint is available, a child under three may only travel in the rear seat"
+    - "Keep the front airbag switched on so it cushions the back of the baby seat"
+    - "Place the baby seat on the front seat facing forwards so the airbag hits the harness"
+    - "A child under three can travel on an adult's lap in the front seat of any private car"
+  answer: 0
+  explain: "Never place any child restraint on a seat with an **active front passenger airbag** (side airbags are safe). Under TrF 4:10, a child **under 3** may never travel without a child restraint except on occasional short trips by **taxi**, and even then **not in the front seat**."
+  src: ["tf|4:10", ts-children]
+
+# ---------------------------------------------------------------- pedestrians-and-cyclists
+- id: vrs-crossings-compare-fig
+  area: rules
+  lesson: pedestrians-and-cyclists
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:pedestrian-vs-cycle-crossings"
+  q: "Compare the three crossings in the diagram. At which crossing must you give way to a cyclist who is **riding** their bicycle onto the road even when you are driving straight ahead on a priority road without turning?"
+  options:
+    - "At a cycle crossing (cykelöverfart, marked with sign B8), where traffic speeds are limited/built for max 30 km/h"
+    - "At an ordinary pedestrian crossing (övergångsställe, B3) when the cyclist stays mounted"
+    - "At every unmarked cycle passage (cykelpassage) even when driving straight on"
+    - "Never – cyclists must always dismount and push their bike across every road"
+  answer: 0
+  explain: "At a **cycle crossing** (*cykelöverfart*, sign **B8**, speed-calmed to 30 km/h), drivers must **give way** to cyclists and class II mopeds on or about to ride onto it (TrF 3:61a). At an ordinary **pedestrian crossing** (B3), drivers owe give-way duty to **pedestrians** (including someone pushing a bike), not someone riding across."
+  src: ["tf|3:61", "tf|3:61a", ts-bike-crossings]
+
+- id: vrs-zebra-crossing-photo
+  area: rules
+  lesson: pedestrians-and-cyclists
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:zebra-crossing"
+  q: "This pedestrian crossing has traffic lights. When your light turns green, an elderly pedestrian who started crossing correctly on their green light is still halfway across the second carriageway. What applies?"
+  options:
+    - "Wait and let them finish crossing safely – even on a green light you must let pedestrians who stepped out lawfully complete the crossing"
+    - "Sound your horn and drive close behind them so the junction clears during your green phase"
+    - "Green light always cancels all duties towards pedestrians already in the crossing"
+    - "Overtake any car stopped next to you before the light turns amber"
+  answer: 0
+  explain: "At a **supervised** crossing (lights or police), **TrF 3 kap. 60 §** requires you to obey the signals **and** give pedestrians who stepped out lawfully time to finish crossing – **even when your own light is green**."
+  src: ["tf|3:60", ts-crossings]
+
+# ---------------------------------------------------------------- phones-and-distraction
+- id: vrs-phone-handheld-photo
+  area: rules
+  lesson: phones-and-distraction
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:phone-handheld"
+  q: "A driver holds their smartphone briefly in one hand only to skip a music track or check a map while cruising on an empty road. Does TrF 4 kap. 10 e § allow this?"
+  options:
+    - "No – holding a mobile phone or communication device in your hand while driving a motor vehicle is completely banned, regardless of whether it visibly affects your driving"
+    - "Yes, as long as you hold it for fewer than five seconds on a straight road"
+    - "Yes, if you are only changing music rather than making a voice call"
+    - "Only during private practice driving, because the supervisor watches the road"
+  answer: 0
+  explain: "**TrF 4 kap. 10 e §** forbids using a phone or communication device **in any way that involves holding it in the hand** while driving any motor vehicle (including by a supervisor during practice, who counts as the driver). Looking down for just **2 seconds at 40 km/h** sends the car **22 metres** blind."
+  src: ["tf|4:10e", ts-mobile]
+
+- id: vrs-phone-handsfree-risk
+  area: rules
+  lesson: phones-and-distraction
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "You mount your phone securely in a dashboard holder and talk hands-free during a complex motorway merge. Why can this still break the law?"
+  options:
+    - "Even without holding the device, you may only use communication equipment if it does not negatively affect your driving – demanding conversations can still dangerously distract you"
+    - "Sweden forbids all Bluetooth hands-free calls inside cars completely"
+    - "Hands-free use is only legal for motorcycles, not cars"
+    - "Navigation mounts may only be used on roads with a speed limit below 50 km/h"
+  answer: 0
+  explain: "**TrF 4 kap. 10 e §** has two rules: never hold the device in your hand, **and** never engage in communication activities if they adversely affect your driving. Transportstyrelsen stresses that **the conversation itself** pulls mental focus away in complex traffic."
+  src: ["tf|4:10e", ts-mobile]
+
+# ---------------------------------------------------------------- railway-crossings
+- id: vrs-level-crossing-fig
+  area: rules
+  lesson: railway-crossings
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:level-crossing-signals"
+  q: "Review the level-crossing guide. The red lights have just stopped, or are still flashing while the barriers start **rising** back up after a train has passed. When may you drive onto the tracks?"
+  options:
+    - "Only after the barriers are fully up, the red lights have stopped flashing, and you have checked both ways and confirmed space on the far side"
+    - "As soon as the barrier rises high enough for the roof of your car to scrape clear"
+    - "Immediately when the first train's last carriage clears the road, even with red lights flashing"
+    - "When the flashing white light shows, you never need to look or listen for trains"
+  answer: 0
+  explain: "Under **TrF 2 kap. 7 §**, you may **not** enter a level crossing while a barrier is going down, is down, **or is rising**, nor while red lights flash or the bell rings. On multi-track lines another train can approach immediately from the opposite direction."
+  src: ["tf|2:7", tv-level-crossings]
+
+- id: vrs-level-crossing-tram-photo
+  area: rules
+  lesson: railway-crossings
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:level-crossing-tram"
+  q: "This road crosses a dedicated rail line with half/full barriers and red signals. What is the minimum **no-parking** zone before and after a level crossing, and where do you find the 5-digit crossing ID if you break down on the rails?"
+  options:
+    - "No parking within 30 m before and 30 m after the crossing; the 5-digit ID is on the back of the St Andrew's cross (A39) on the right side before the crossing"
+    - "No parking within 10 m before only; the 5-digit ID is painted on the railway sleepers"
+    - "No parking within 50 m; there is no crossing ID system in Sweden"
+    - "Parking is allowed 5 m past the barrier; call local council offices instead of 112"
+  answer: 0
+  explain: "Parking is forbidden within **30 metres before and 30 metres after** a level crossing (TrF 3:55). If stranded on the tracks, get everyone out immediately, call **112**, and read the **5-digit ID number** on the **back of the St Andrew's cross** (right-hand side) so trains can be halted."
+  src: ["tf|3:55", tv-level-crossings]
+
+# ---------------------------------------------------------------- right-of-way
+- id: vrs-right-hand-rule-fig
+  area: rules
+  lesson: right-of-way
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:right-hand-rule"
+  q: "Look at the right-hand-rule diagram at a four-way junction with no priority signs, no traffic lights and no exit-rule situation. Which vehicle must the blue car wait for first?"
+  options:
+    - "Any vehicle approaching from its right – even if the blue car is going straight on and the vehicle from the right is smaller (such as a cyclist)"
+    - "Traffic from its left if the blue car is on the wider, straighter road"
+    - "Only heavy trucks and buses; passenger cars must give way to straight-going traffic"
+    - "No one – straight-on traffic always has priority over turning traffic from the right"
+  answer: 0
+  explain: "Where no signs, traffic lights or exit rule override it, the **right-hand rule** (*högerregeln*, TrF 3:18) requires you to **give way to every vehicle coming from your right** – including cyclists and mopeds, regardless of road width."
+  src: ["tf|3:18"]
+
+# ---------------------------------------------------------------- road-position
+- id: vrs-road-parts-fig
+  area: rules
+  lesson: road-position
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:road-parts-and-lanes"
+  q: "Look at the diagram showing road terms and multi-lane rules. When driving at 75 km/h on a signed **80 km/h** road with two lanes in your direction and no destination gantry signs (F8), which lane must you normally use?"
+  options:
+    - "The right-hand lane – you may freely choose any suitable lane only on roads with a speed limit of 70 km/h or lower (or where F8 assigns lanes to destinations)"
+    - "Either lane, because you are driving slower than 80 km/h"
+    - "The left-hand lane so joining traffic can enter smoothly"
+    - "The shoulder (*vägren*), because passenger cars must keep furthest right"
+  answer: 0
+  explain: "Under **TrF 3 kap. 7 §**, the lane-choice exception applies only where the **signed/applicable speed limit is 70 km/h or lower** (or where F8 overhead signs direct lanes). Above 70 km/h, you must drive in the **right-hand lane** unless overtaking."
+  src: ["tf|3:7"]
+
+- id: vrs-traffic-island-pass
+  area: rules
+  lesson: road-position
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "On a **one-way** street (with no D2 sign stating otherwise), a small traffic island sits ahead in the road. How may you pass it under TrF 3 kap. 13 §?"
+  options:
+    - "You may pass on either the right or the left – just as you may when an island sits to the right of the centre on a two-way carriageway"
+    - "You must always pass strictly to the right even on a one-way street"
+    - "You must reverse back to the previous junction unless sign D2 is posted"
+    - "You may pass on the left only if you drive a motorcycle"
+  answer: 0
+  explain: "On a two-way carriageway you pass an island in the middle on the **right**; however, on a **one-way carriageway** – or when the island lies to the **right of the centre** – you may pass on either side unless a sign (such as D2) orders one side (TrF 3:13)."
+  src: ["tf|3:13"]
+
+# ---------------------------------------------------------------- special-areas
+- id: vrs-special-streets-fig
+  area: rules
+  lesson: special-areas
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:special-streets-compare"
+  q: "Compare the three street types in the diagram. On which of them are motor vehicles **forbidden** from driving through as ordinary through-traffic (allowed only to cross, or for specific exceptions like deliveries, residents, hotel guests or disabled transport)?"
+  options:
+    - "A pedestrian street (gågata, E7) – whereas a walking-speed area (E9) allows through-traffic at walking pace and a cycle street (E33) allows driving up to 30 km/h"
+    - "A walking-speed area (gångfartsområde, E9) only"
+    - "A cycle street (cykelgata, E33) only"
+    - "All three prohibit motor vehicles completely except buses"
+  answer: 0
+  explain: "On a **pedestrian street (E7)**, motor vehicles may not drive through except to **cross** or for the four statutory exceptions in **TrF 8 kap. 1 §** (deliveries, residents/goods, hotel guests, sick/disabled transport). All three trigger the **exit rule** when leaving."
+  src: ["tf|8:1", "tf|8:1a", "tf|3:21"]
+
+- id: vrs-tunnel-rules-safety
+  area: rules
+  lesson: special-areas
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "You enter a 2.5 km road tunnel (signed E26). Which stopping rule and sign reminder apply inside tunnels?"
+  options:
+    - "Stopping or parking is forbidden inside the tunnel (TrF 3:53), E26 repeats every kilometre, and overhead lane signals may close a lane with a red cross"
+    - "You may stop for up to 3 minutes inside the tunnel to clean your windscreen"
+    - "Use main beam throughout every urban tunnel regardless of lighting"
+    - "Daytime running lights alone are required inside well-lit tunnels even if tail lights stay off"
+  answer: 0
+  explain: "Stopping and parking in a tunnel or underpass is **strictly forbidden** (TrF 3:53). Long tunnels repeat **E26** every kilometre, provide **emergency lay-bys (E27)** and **escape routes (E28/E29)**, and often use overhead lane signals."
+  src: ["tf|3:53", "vmf|2:12", "vmf|3:15"]
+
+# ---------------------------------------------------------------- speed-limits
+- id: vrs-speed-limits-fig
+  area: rules
+  lesson: speed-limits
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:speed-limits-sweden"
+  q: "Look at the speed-limit chart. You drive a car towing a small unbraked trailer whose total weight is 600 kg on an **expressway** signed 100 km/h. Your car's kerb weight is 1,400 kg. What is your legal maximum speed?"
+  options:
+    - "80 km/h – because the unbraked trailer's total weight (600 kg) is ≤ 750 kg and ≤ half the car's kerb weight (700 kg)"
+    - "100 km/h – because there is no lower speed sign for trailers on expressways"
+    - "40 km/h – because every unbraked trailer is limited to 40 km/h"
+    - "70 km/h – because expressways always have a 70 km/h vehicle cap"
+  answer: 0
+  explain: "Under **TrF 4 kap. 20 §**, a car towing an unbraked trailer may drive up to **80 km/h** if the trailer's total weight (or kerb weight when unladen) is **at most 750 kg** AND **at most half the towing car's kerb weight** (600 ≤ 700 kg). Otherwise the trailer cap drops to **40 km/h**."
+  src: ["tf|4:20"]
+
+- id: vrs-speed-15-situations
+  area: rules
+  lesson: speed-limits
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "Under TrF 3 kap. 15–16 §§, which two duties stand alongside the basic requirement never to drive faster than you can stop within the clear road ahead?"
+  options:
+    - "Keep a specifically low speed in the 15 listed hazard situations (such as approaching children, animals, dirty roads, hill crests or stopped buses), and never drive unnecessarily slowly or brake suddenly without reason"
+    - "Keep at least the signed limit everywhere outside towns and overtake any vehicle below 70 km/h"
+    - "Only reduce speed below the signed limit if a warning sign is posted ahead"
+    - "Flash main beam before every hill crest instead of slowing down"
+  answer: 0
+  explain: "**TrF 3 kap. 15 §** requires a specifically adapted **low speed** in 15 hazardous situations (including children, dirty roads risking splashes, sharp bends, hill crests, crossings and stopped buses), while **3 kap. 16 §** prohibits impeding others by driving **unnecessarily slowly** or braking suddenly without reason."
+  src: ["tf|3:15", "tf|3:16"]
+
+# ---------------------------------------------------------------- stopping-and-parking
+- id: vrs-parking-10m-fig
+  area: rules
+  lesson: stopping-and-parking
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:parking-rules-10m"
+  q: "Look at the 10-metre no-stopping diagram. Which statement about stopping near a pedestrian crossing and a T-junction is true under TrF 3 kap. 53 §?"
+  options:
+    - "On a one-way or two-way road you may never stop or park **within 10 m before** a pedestrian crossing (yet you may stop immediately **after** it), whereas at a **junction** the 10 m ban extends in **every** direction from the crossing carriageway's nearest outer edge"
+    - "The 10 m no-stopping zone applies both 10 m before and 10 m after a pedestrian crossing"
+    - "Stopping briefly for 15 seconds to drop off a passenger is allowed inside a junction as long as hazard lights are on"
+    - "A 5-metre distance suffices before a pedestrian crossing in a 30 km/h zone"
+  answer: 0
+  explain: "At a **pedestrian crossing, cycle passage or cycle crossing**, **TrF 3 kap. 53 §** bans stopping/parking **on** it or within **10 metres before** it (so approaching drivers can see people waiting to cross), whereas you may stop straight after it if no other ban applies. At a **junction**, stopping/parking is banned across the whole junction and within **10 metres** of every nearest outer edge of the crossing carriageway."
+  src: ["tf|3:53"]
+
+# ---------------------------------------------------------------- towing-trailers
+- id: vrs-vehicle-weights-fig
+  area: rules
+  lesson: towing-trailers
+  paths: [car-manual, car-automatic]
+  image: "fig:vehicle-weights"
+  q: "Look at the weight chart. A car has a kerb weight of 1,500 kg and a total weight of 2,000 kg. You couple an **empty** trailer whose kerb weight is 500 kg and total weight is 1,600 kg. Why is a plain **B** licence NOT enough here?"
+  options:
+    - "Licence rules (B, B96, BE) count the **total weights** from the registration certificates (2,000 + 1,600 = 3,600 kg > 3,500 kg), regardless of whether the trailer is empty"
+    - "Because any trailer heavier than 400 kg empty requires BE"
+    - "Because you must add kerb weight plus total weight (1,500 + 2,000 = 3,500 kg) first"
+    - "A plain B licence covers 3,600 kg as long as the trailer is empty"
+  answer: 0
+  explain: "With a **B** licence, a trailer over **750 kg total weight** is only light enough if the **car's and trailer's registered total weights** added together do not exceed **3,500 kg** (KKL 2:5; VTDL 2 §). Because 2,000 + 1,600 = **3,600 kg**, you need **B96** (allows up to 4,250 kg) or **BE** even when the trailer is empty."
+  src: ["kkl|2:5", "vtdl|2", "kkl|2:7a"]
+
+- id: vrs-trailer-rules-fig
+  area: rules
+  lesson: towing-trailers
+  paths: [car-manual, car-automatic]
+  image: "fig:trailer-rules"
+  q: "Suppose your B96/BE combination is allowed under licence rules, and you check field **O.1**, **O.2** and **F.3** (*tågvikt*) on the car's registration certificate. What do those car limits measure?"
+  options:
+    - "The **actual weight** (gross weight / *bruttovikt* and *släpvagnsvikt*) of the trailer and combined train right now – never just the empty kerb weight"
+    - "The colour of the trailer's registration plate"
+    - "Only the vertical nose weight on the tow ball"
+    - "The length of the combination in decimetres"
+  answer: 0
+  explain: "While **licence** eligibility uses fixed **total weights**, the **car's** technical limits (**O.1** braked trailer, **O.2** unbraked trailer, and **F.3** maximum train weight *tågvikt*) compare against the **actual gross weight** (*bruttovikt* / *släpvagnsvikt*) right now."
+  src: [ts-trailer-weights, "vtdl|2"]
+
+# ---------------------------------------------------------------- turning-and-lanes
+- id: vrs-roundabout-fig
+  area: rules
+  lesson: turning-and-lanes
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:roundabout"
+  q: "Look at the roundabout diagram. You enter a two-lane roundabout from the left lane to take the **third** exit (turning left). According to Transportstyrelsen's official guide, what must you remember before crossing the right-hand lane to leave?"
+  options:
+    - "Treat moving into the right lane / exiting as a **lane change**: check mirrors and blind spot carefully for traffic still circulating in the right lane, and **signal right** when leaving"
+    - "Signal left continuously until you have exited the roundabout, without checking the right lane"
+    - "You have strict priority over any car in the right-hand lane because you are leaving"
+    - "Signal right when entering the roundabout to show you are turning left later"
+  answer: 0
+  explain: "Exiting a roundabout from the left-hand lane counts as a **lane change** – you may not cross into the right lane without checking mirrors and blind spots and ensuring no danger/obstruction (TrF 3:43), and you must **signal right** as you approach and take your exit."
+  src: [ts-roundabout, "tf|3:43", "tf|3:65"]
+
+- id: vrs-roundabout-umea-photo
+  area: rules
+  lesson: turning-and-lanes
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:roundabout-umea"
+  q: "At a roundabout like this one (marked with D3), are you legally required to use your indicator when **entering** the roundabout, and who has priority?"
+  options:
+    - "You must give way to every vehicle already in the roundabout (TrF 3:22); there is no legal requirement to signal on entry (since traffic can only drive anticlockwise), but you must signal right when leaving"
+    - "Vehicles already inside the roundabout must yield under the right-hand rule"
+    - "You must always signal left on entry and switch off all indicators before exiting"
+    - "You must stop completely at the give-way line even when the roundabout is empty"
+  answer: 0
+  explain: "On entry you must **give way** to every vehicle already circulating (TrF 3:22). Transportstyrelsen notes that **signalling on entry is not required** (traffic only moves anticlockwise), whereas **signalling right when leaving** is mandatory."
+  src: ["tf|3:22", ts-roundabout]
+
+# ---------------------------------------------------------------- vehicle-lights
+- id: vrs-car-lights-fig
+  area: rules
+  lesson: vehicle-lights
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:car-lights-guide"
+  q: "Check the Swedish lighting chart. Which combination is **forbidden** on a passenger car even in bright daylight?"
+  options:
+    - "Using dipped beam together with front fog lights or daytime running lights at the same time"
+    - "Using daytime running lights (varselljus) alone in clear daylight"
+    - "Using front fog lights instead of dipped beam in thick daytime fog"
+    - "Using parking lights and tail lights when parked on an unlit country road at night"
+  answer: 0
+  explain: "Under **TrF 3 kap. 71 §**, a car may **not** use **dipped beam and front fog lights** (or daytime running lights) **together** – choose one or the other. (Only **motorcycles** in daylight are permitted to combine them.)"
+  src: ["tf|3:71", ts-lighting]
+
+- id: vrs-headlight-beams-fig
+  area: rules
+  lesson: vehicle-lights
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:headlight-beams"
+  q: "Look at the headlight beam diagram. In which situation in darkness is **main beam** (*helljus*) **forbidden** by TrF 3 kap. 70 §?"
+  options:
+    - "When driving closely behind another vehicle, when meeting oncoming traffic within dazzling range, when meeting a train/ship with dazzle risk, or where the road is adequately lit"
+    - "On an unlit country road at 80 km/h when no other vehicle is near"
+    - "Only inside 30 km/h zones; everywhere else main beam is optional"
+    - "When meeting a pedestrian on an unlit rural road – you must switch to parking lights"
+  answer: 0
+  explain: "**TrF 3 kap. 70 §** requires main beam when dipped beam's reach is too short for your speed, **except** where it is forbidden: on an **adequately lit road**, within **dazzling distance of an oncoming vehicle**, **close behind another vehicle**, or when meeting a **rail vehicle or ship** along the road with dazzle risk."
+  src: ["tf|3:70"]
+
+# ---------------------------------------------------------------- additional-panels
+- id: vrs-time-panel-fig
+  area: rules
+  lesson: additional-panels
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:time-panel-and-disc"
+  q: "You park under a P sign with a parking-disc panel (T17), “2 tim” (T18) and time panel `8–18 (8–15)` (no red figures) on a **Tuesday at 11:10**. What must you set on your parking disc, and until what time may you stay?"
+  options:
+    - "Set the disc to **11:30** (next half hour) and leave by **13:30**; on a Sunday or public holiday this panel's limit does not apply because there are no red numbers"
+    - "Set the disc to **11:00** and leave by **13:00**"
+    - "Set the disc to **11:10** exactly and leave by **13:10**"
+    - "You must always pay a ticket at a machine as well as displaying a parking disc"
+  answer: 0
+  explain: "Under **TrF 3 kap. 49 a §**, a parking disc is set forward to the **next half hour** (11:10 → **11:30**), giving 2 hours until **13:30**. Because the T6 time panel has **no red numbers**, Sundays and public holidays are outside its restriction."
+  src: ["tf|3:49a", "vmf|2:30"]
+
+# ---------------------------------------------------------------- direction-signs
+- id: vrs-dir-colours-fig
+  area: rules
+  lesson: direction-signs
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:direction-sign-colours"
+  q: "Look at the direction-sign colour chart. What does a **yellow signpost with a red border** and black text mean under Swedish road-sign rules (VMF 2 kap. 14 §)?"
+  options:
+    - "It leads to a **private road** (*enskild väg*)"
+    - "It marks a temporary orange roadworks diversion"
+    - "It shows a motorway exit"
+    - "It marks a UNESCO World Heritage tourist site"
+  answer: 0
+  explain: "Swedish direction sign colours (VMF 2:14): **green** = motorway/expressway, **blue** = public road, **yellow with a red border** = private road (*enskild väg*), **white** = local town destination, **brown** = tourist destination, **orange** = temporary diversion."
+  src: ["vmf|2:14"]
+
+- id: vrs-dir-f10-trap
+  area: rules
+  lesson: direction-signs
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "Driving along a 70 km/h rural road, you pass a blue **F10 place name sign** reading the name of a small village, with no E5 built-up area sign and no C31 speed sign. What speed limit applies?"
+  options:
+    - "70 km/h still applies – F10 only gives the place name for orientation and never starts the 50 km/h built-up area rule"
+    - "50 km/h automatically starts at every F10 place name sign"
+    - "30 km/h applies for the next 500 metres"
+    - "80 km/h applies once you pass any municipal border sign"
+  answer: 0
+  explain: "Only the **E5 built-up area sign** (*tättbebyggt område*) starts the general 50 km/h urban speed limit (TrF 3:17). **F10** is strictly an orientation sign giving a town or village name."
+  src: ["vmf|2:17", "tf|3:17"]
+
+# ---------------------------------------------------------------- mandatory-signs
+- id: vrs-mandatory-d11-end
+  area: rules
+  lesson: mandatory-signs
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "sign:D11"
+  q: "What does this blue sign with a red diagonal bar (D11) mean?"
+  options:
+    - "End of a compulsory cycle track, footpath, shared path, bridle path, off-road route or reserved public-transport lane (signs D4–D10)"
+    - "End of a one-way street (E16)"
+    - "End of a 50 km/h built-up area (E6)"
+    - "No pedestrians or cyclists permitted for the next kilometre"
+  answer: 0
+  explain: "**D11** marks the **end** of a compulsory path, lane or route that started with one of the mandatory signs **D4–D10** (such as a cycle track D4 or bus lane D10). It may be omitted where the end is obvious."
+  src: ["vmf|2:10"]
+
+- id: vrs-mandatory-d7-separated
+  area: rules
+  lesson: mandatory-signs
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "sign:D7-1"
+  q: "Where you see this sign (D7) separating tracks by a continuous strip or line, what do the positions of the two symbols tell you?"
+  options:
+    - "Cyclists/class II mopeds must use the side shown under the bicycle symbol (left here), and pedestrians must use the side shown under the pedestrian symbol (right here); other vehicles are barred"
+    - "It marks a two-lane street where cars may overtake cyclists on the pavement"
+    - "Pedestrians and cyclists may freely swap sides across the strip"
+    - "It is a shared path with no division between walking and cycling halves"
+  answer: 0
+  explain: "Unlike D6 (shared undivided path), **D7** marks **separated paths** for pedestrians and cyclists/class II mopeds – the left/right placement of the symbols on the sign matches which track each group must use (VMF 2:10)."
+  src: ["vmf|2:10"]
+
+# ---------------------------------------------------------------- after-the-test
+- id: vrs-probation-fig
+  area: rules
+  lesson: after-the-test
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:probation"
+  q: "Eighteen months after passing your category B test, you drive 35 km/h over the limit on an 80 km/h road and your licence is revoked for two months. Look at the probation diagram – what must you do to get a licence back?"
+  options:
+    - "Apply for a new learner's permit, repeat the risk education (parts 1 and 2), and pass **both** the theory test and the driving test again – followed by a new two-year probation"
+    - "Simply wait two months and order a replacement card with a new photo"
+    - "Retake only the theory test, since the waiting period is under one year"
+    - "Retake only the risk education classroom session"
+  answer: 0
+  explain: "During the **two-year probation** (*prövotid*, KKL 3:18), **any revocation** – even a 2-month waiting period for speeding – requires a new **learner's permit**, new **risk education**, and passing **both tests** again (KKL 5:15)."
+  src: ["kkl|3:18", "kkl|5:15", ts-revoked]
+
+- id: vrs-after-collect-card-id
+  area: rules
+  lesson: after-the-test
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "You passed your driving test today and your licence card is issued and on its way by registered mail (REK). May you drive immediately before picking up the physical card, and how must you collect it from PostNord?"
+  options:
+    - "Yes, within two months of issue while carrying a valid ID document; you must collect the REK letter in person at PostNord with valid physical ID (e-ID is not accepted) within 14 days"
+    - "No – driving without the physical plastic card in your hand is always unlawful driving even on the day after passing"
+    - "Yes – simply show mobile BankID at PostNord to collect the card, or ask a friend to sign for it"
+    - "The plastic card stays valid even if you wait two years to collect it"
+  answer: 0
+  explain: "Under **KKL 3 kap. 15 §**, if your card has been issued but not yet handed out, you may drive for up to **two months** from issue carrying valid **ID**. Cards must be collected **in person** at PostNord with **physical ID** within **14 days** (unclaimed licences become invalid after 1 year)."
+  src: ["kkl|3:15", "kkl|3:13", ts-delivery]
+
+# ---------------------------------------------------------------- code-78
+- id: vrs-code78-selector-photo
+  area: rules
+  lesson: code-78
+  paths: [car-automatic]
+  image: "photo:auto-selector"
+  q: "You take your B driving test in a car with a selector like this (no clutch pedal) – or in a battery-electric car. What restriction goes on your licence, and where is it printed?"
+  options:
+    - "Condition code **78** (automatic transmission only), printed in **field 12** on the back of your licence card"
+    - "Code **78** on the front windscreen of any car you drive for two years"
+    - "No restriction applies if you took the test in an electric car"
+    - "Code **10.02** forbidding driving on motorways"
+  answer: 0
+  explain: "Passing the B driving test in any vehicle with an automatic gearbox **without a clutch pedal** (including most electric cars) adds **condition code 78** in **field 12** on the back of the licence card (TS/Trafikverket)."
+  src: [tv-theory-b, ts-faq, ts-card]
+
+- id: vrs-code78-remove-supervisor
+  area: rules
+  lesson: code-78
+  paths: [car-automatic]
+  q: "You already hold a B licence with code 78 (not for medical reasons) and now want to practise privately and take the test to drive manual cars. Which rule applies?"
+  options:
+    - "You need no new learner's permit and no new risk education for the manual test, and if you practise privately your approved supervisor must NOT have code 78"
+    - "You must retake both parts of the theory test and risk education first"
+    - "Because you already have a B licence, anyone with code 78 can supervise you in a manual car"
+    - "You must apply for a brand-new learner's permit before booking the driving test"
+  answer: 0
+  explain: "Removing non-medical **code 78** requires passing only a **manual driving test** (with a new photo at Trafikverket) – **no** new learner's permit (KKL 3:7a), **no** risk education (KKL 3:4b), and **no** theory test. Private manual practice still needs an approved supervisor **without** code 78."
+  src: ["kkl|3:7a", "kkl|3:4b", ts-practice]
+
+# ---------------------------------------------------------------- driving-test-car
+- id: vrs-driving-test-check-fig
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  image: "fig:car-safety-check-points"
+  q: "During the safety check at the start of the category B driving test, the examiner asks you to inspect a fluid or system and you spot a fault. What does Trafikverket expect you to do – and how can you check brake lights if you cannot reach pedal and tail lights at once?"
+  options:
+    - "Suggest what should be done about the fault, and ask the examiner to help (or use a reflection in a window/wall) when a check takes two people"
+    - "Ignore faults unless the car refuses to start, and never ask the examiner for help"
+    - "Drive your own private car onto the test lane without booking dual controls"
+    - "Only check the engine oil level while the engine is revving at 3,000 rpm"
+  answer: 0
+  explain: "At the B test (*körprov*), you must be able to **check** items from the safety list, **suggest measures** if you find a fault, and **ask the examiner for help** on checks you cannot perform alone (such as brake or reversing lights)."
+  src: [tv-driving-b]
+
+- id: vrs-driving-test-car-mistakes
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  q: "During the 45-minute car driving test, you stall the engine once when moving off or forget to signal out of one roundabout, and also get asked to drive independently towards signed destinations. What is Trafikverket's policy on minor slips?"
+  options:
+    - "Isolated minor slips that do not affect safety (such as a single stall or one forgotten indicator you acknowledge) can be accepted – unlike repeated mistakes, poor roundabout planning, or arriving with an expired ID"
+    - "Stalling the engine once automatically ends the test on the spot"
+    - "Driving independently towards signs is forbidden; examiners only give left/right commands at every corner"
+    - "You may record video of your test drive on your phone for feedback afterwards"
+  answer: 0
+  explain: "Trafikverket explains that **small isolated errors** with no safety impact are tolerated if not repeated, whereas **expired physical ID** prevents taking the test at all and **filming/recording** during the test is prohibited."
+  src: [tv-driving-b, tv-general]
+
+# ---------------------------------------------------------------- journey-car
+- id: vrs-journey-car-steps-fig
+  area: rules
+  lesson: journey-car
+  paths: [car-manual, car-automatic]
+  image: "fig:licence-steps-car"
+  q: "Look at the step-by-step chart for a category B licence. Which requirement must be fulfilled **before** you are allowed to sit the theory test (*kunskapsprov*), and can someone with a category B licence ride a class I moped?"
+  options:
+    - "Valid learner's permit AND both parts of the risk education completed; yes, every licence category includes AM (class I moped)"
+    - "You only need part 1 of the risk education before the theory test; AM requires a separate moped test after B"
+    - "You must take the driving test first and the theory test second"
+    - "You must be 18 to apply for a learner's permit for a passenger car"
+  answer: 0
+  explain: "There is no minimum age to apply for a learner's permit, and you can practise cars from 16, **but** both parts of **risk education** must be valid before taking the **theory test**. Once you hold B, it includes **AM (class I moped)** and **class II mopeds** (KKL 2:7b)."
+  src: ["kkl|2:7b", tv-theory-b, ts-b]
+
+- id: vrs-journey-car-weights-b
+  area: rules
+  lesson: journey-car
+  paths: [car-manual, car-automatic]
+  q: "Besides a passenger car up to 3,500 kg total weight, which other motor vehicles may you drive with an ordinary Swedish category B licence (provided you meet any age condition)?"
+  options:
+    - "Light trucks (≤ 3,500 kg total weight), class I & II mopeds, tractors/class I motor implements, terrain vehicles (*terrängvagn*), and 3- or 4-wheeled motorcycles (heavy 3-wheeler > 15 kW from age 21)"
+    - "Any two-wheeled 125 cc light motorcycle (A1) immediately at age 18"
+    - "Heavy trucks up to 7,500 kg as long as they carry no cargo"
+    - "Buses built for 16 passengers on private trips"
+  answer: 0
+  explain: "Under **KKL 2 kap. 5–7b §§**, category B covers cars/light trucks ≤ 3,500 kg (+ light trailer), tractors, class I motor implements, *terrängvagn*, mopeds I & II, and **3- and 4-wheeled motorcycles** (heavy 3-wheelers > 15 kW from **21**), but **not** two-wheeled A1/A2/A motorcycles."
+  src: ["kkl|2:5", "kkl|2:6", "kkl|2:7b", ts-vehicles]
+
+# ---------------------------------------------------------------- journey-mc
+- id: vrs-journey-mc-cats-fig
+  area: rules
+  lesson: journey-mc
+  paths: [motorcycle]
+  image: "fig:mc-categories"
+  q: "Look at the motorcycle categories chart. A rider wants to qualify for **A2** at age 18. Which technical limits must an A2 motorcycle meet – and what if it is restricted down from a higher-powered model?"
+  options:
+    - "Max 35 kW, max 0.2 kW/kg power-to-weight ratio, and if restricted it must not be derived from a motorcycle originally above 70 kW"
+    - "Max 125 cm³ and max 11 kW, with no restriction on the donor motorcycle"
+    - "Max 50 kW and max 0.35 kW/kg from age 18"
+    - "Unlimited power as long as the engine is under 600 cm³"
+  answer: 0
+  explain: "**A2** covers motorcycles up to **35 kW** and **0.2 kW/kg**, and any restricted bike may come from a model with at most **70 kW** original power (KKL 2:5; TS)."
+  src: ["kkl|2:5", ts-mc]
+
+- id: vrs-journey-mc-other-vehicles
+  area: rules
+  lesson: journey-mc
+  paths: [motorcycle]
+  q: "Besides motorcycles, which other vehicles does a Swedish category **A** licence let you drive – and if you already hold **A2 for 2 years** at age **20**, which tests do you need for **A**?"
+  options:
+    - "Class I and II mopeds, class a tractors and class II motor implements (not passenger cars); upgrading via 2 years of A2 at age 20 requires **only the riding test** (no theory test)"
+    - "Passenger cars up to 3,500 kg and class I mopeds; upgrading from A2 requires both theory and riding tests"
+    - "Two-wheeled motorcycles only; mopeds require a separate AM test"
+    - "Both category A and B theory tests must always be retaken at age 20"
+  answer: 0
+  explain: "Category **A** also lets you drive mopeds (I & II), class a tractors and class II motor implements – **not** B cars (TS). Stepping up from A2 after 2 years (at least **age 20**) requires **only a riding test**, provided you already did MC risk education."
+  src: [ts-vehicles, ts-a, "kkl|3:1", "kkl|3:4"]
+
+# ---------------------------------------------------------------- learner-permit
+- id: vrs-learner-eye-photo
+  area: rules
+  lesson: learner-permit
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:eye-chart"
+  q: "Before applying for your group 1 learner's permit (*körkortstillstånd*), you have your eyes checked at an optician. Which visual acuity is required and how recent must the eyesight certificate (*synintyg*) be when you apply?"
+  options:
+    - "At least **0.5** binocular visual acuity (with both eyes together; glasses or lenses allowed), and the certificate may be at most **2 months old** when applying"
+    - "At least **1.0** without glasses, and the certificate is valid for 2 years before applying"
+    - "At least **0.3** with one eye, valid up to 6 months before applying"
+    - "Only applicants over 45 years old need an eyesight certificate"
+  answer: 0
+  explain: "For group 1 (car/MC), you need at least **0.5** decimal visual acuity looking with **both eyes together** (corrective lenses allowed), and the eyesight certificate (*synintyg*) must not be older than **2 months** on application (KKF 3:1)."
+  src: [ts-medical, ts-permit]
+
+- id: vrs-learner-validity-adhd
+  area: rules
+  lesson: learner-permit
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "How long is a Swedish learner's permit valid, can it be extended, and what changed on **15 January 2026** regarding ADHD or autism?"
+  options:
+    - "Valid for **5 years** and **cannot be extended** (apply again if it expires); since 15 January 2026, applicants with ADHD or autism no longer need to submit a doctor's certificate"
+    - "Valid for 1 year, extendable up to 3 times; all applicants with ADHD must supply three specialist certificates"
+    - "Valid for 10 years, automatically renewed when you book a driving test"
+    - "Valid only until your first failed theory test"
+  answer: 0
+  explain: "A learner's permit costs 150 kr, normally processes in 1–2 weeks, stays valid for **5 years**, and **cannot be extended**. Since **15 January 2026**, applicants with **ADHD or autism** no longer have to attach a doctor's certificate (TS)."
+  src: [ts-permit, ts-medical]
+
+# ---------------------------------------------------------------- practice-driving
+- id: vrs-practice-sign-photo
+  area: rules
+  lesson: practice-driving
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:learner-sign"
+  q: "Look at the green-and-white **ÖVNINGSKÖR** sign. Where must it be placed during private practice, and what applies if you are practising on a **motorcycle** instead of a car?"
+  options:
+    - "Clearly visible from behind without blocking the driver's view; on a motorcycle it may be printed on clothing as long as it is clearly visible from behind, and the supervisor must ride on the bike or follow on their own motorcycle (never in a car)"
+    - "Taped inside the front windscreen on the passenger side; motorcycle supervisors follow behind in a passenger car"
+    - "Optional for private practice since 1 August 2026 when the introduction course was removed"
+    - "Only needed on motorways and 80+ km/h roads"
+  answer: 0
+  explain: "Every practice vehicle must show **ÖVNINGSKÖR** clearly from **behind** (for motorcycles, it can be worn on clothing clearly visible from behind, and the supervisor must sit behind the learner or ride their **own motorcycle** – never supervise from a car)."
+  src: [ts-practice]
+
+- id: vrs-practice-supervisor-rules
+  area: rules
+  lesson: practice-driving
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "Since **1 August 2026**, the introduction course (*introduktionsutbildning*) is no longer required for private car practice. Which requirements STILL apply to a private supervisor (*handledare*)?"
+  options:
+    - "At least 24 years old, held the licence for that category for at least 5 of the last 10 years, approved by Transportstyrelsen for that learner (max 15 learners), clean recent licence history, and must carry the supervisor certificate during every drive"
+    - "Only having held any driving licence for 1 year with no application to Transportstyrelsen"
+    - "Anyone aged 20 or older in the household can supervise without applying"
+    - "A supervisor can no longer supervise more than 1 learner in total"
+  answer: 0
+  explain: "Although the introduction course ended on **1 August 2026**, all **supervisor approval** rules remain strictly in force (age ≥ 24, ≥ 5 of last 10 years' licence experience, clean recent record, max 15 simultaneous learners, valid for 5 years, carrying the *handledarbevis*)."
+  src: [ts-intro-removed, ts-supervisor, "kkl|4:7"]
+
+# ---------------------------------------------------------------- riding-test-mc
+- id: vrs-mc-test-check-fig
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  image: "fig:mc-check-points"
+  q: "At the category A riding test, you bring your own motorcycle and begin with the **safety check** (points 1–10 illustrated). Which technical minimums must a **petrol** motorcycle you bring for **category A** meet under Trafikverket's test rules?"
+  options:
+    - "At least 595 cm³, at least 50 kW net power, kerb weight over 175 kg, capable of at least 100 km/h, and fitted with a manual gearbox and clutch lever (unless testing for automatic-only)"
+    - "At least 245 cm³ and 20 kW net power, with no minimum kerb weight"
+    - "At least 400 cm³ and 35 kW, with automatic transmission"
+    - "Trafikverket supplies the motorcycle free at all test centres"
+  answer: 0
+  explain: "You bring your own roadworthy, taxed, insured, Swedish-registered motorcycle. For **category A** at the riding test, it must do **≥ 100 km/h**, produce **≥ 50 kW** net power, have kerb weight **> 175 kg**, and (if combustion) at least **595 cm³** (electric: ≥ 0.25 kW/kg)."
+  src: [tv-mc]
+
+- id: vrs-mc-test-three-parts
+  area: rules
+  lesson: riding-test-mc
+  paths: [motorcycle]
+  q: "What are the two **high-speed** requirements in the closed-area manoeuvre test and the minimum riding time in **traffic** for the category A riding test?"
+  options:
+    - "Evasive manoeuvre and serpentine at **at least 50 km/h**, controlled braking from **70 and 90 km/h**, followed by at least **25 minutes** riding in traffic with examiner radio instructions"
+    - "Serpentine at 30 km/h, braking from 50 km/h only, and 10 minutes in traffic"
+    - "Evasive manoeuvre at 80 km/h, braking from 110 km/h, and 60 minutes on a motorway"
+    - "Low-speed crawling only – high-speed manoeuvres are tested only during risk education part 2"
+  answer: 0
+  explain: "In Trafikverket's category A *manöverprov*, the high-speed section runs at **≥ 50 km/h** (evasive manoeuvre + serpentine) plus controlled stops from **70 and 90 km/h**, followed by **at least 25 minutes** of traffic riding guided by radio."
+  src: [tv-mc]
+
+# ---------------------------------------------------------------- risk-education
+- id: vrs-risk-part2-fig
+  area: rules
+  lesson: risk-education
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:stopping-distance"
+  q: "In **Risk Education Part 2** (*risktvåan*), car learners experience why stopping distances explode on a slippery skid track (*halkbana*) while motorcycle riders train on a manoeuvre track. How long is completed risk education valid – and does a car Part 1 + 2 count for a motorcycle licence?"
+  options:
+    - "Valid until you receive your licence (at most **5 years**); **no** – the car and motorcycle courses are separate and cannot be swapped"
+    - "Valid for 6 months only; Part 1 is shared and transfers freely between car and motorcycle"
+    - "Valid for life even if your licence is later revoked during probation"
+    - "Only Part 2 is required if you practise privately without a driving school"
+  answer: 0
+  explain: "Completed risk education (both parts) is valid until the day your licence is issued, **up to 5 years** (TS), and **stops** being valid once the licence is issued (so probation revocation means repeating it). Car and motorcycle risk courses are **completely separate**."
+  src: [ts-risk-car, ts-risk-mc, ts-faq]
+
+- id: vrs-risk-car-mc-specs
+  area: rules
+  lesson: risk-education
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "Under TSFS 2012:40 and Transportstyrelsen's rules for Risk Education, what is the minimum classroom teaching time per part for cars (excluding breaks) and what happens in Part 1?"
+  options:
+    - "At least **180 minutes** (3 hours) of teaching per part (max 16 students); Part 1 covers alcohol, drugs, tiredness and risky attitudes/distraction"
+    - "At least 45 minutes per part with up to 100 students"
+    - "Part 1 is a practical skid-track test and Part 2 is an online questionnaire"
+    - "Both parts together take 60 minutes including breaks"
+  answer: 0
+  explain: "Under **TSFS 2012:40**, each part of car risk education includes at least **180 minutes** of active instruction (excluding breaks) in groups of **at most 16 students**. Part 1 (*riskettan*) covers **alcohol, drugs, fatigue and risky behaviour**; Part 2 covers **speed, safety and difficult conditions**."
+  src: [tsfs-2012-40, ts-risk-car]
+
+# ---------------------------------------------------------------- theory-test
+- id: vrs-theory-format-fig
+  area: rules
+  lesson: theory-test
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:theory-test-format"
+  q: "Look at the theory-test summary. You take the English category B theory test at Trafikverket and score **51 points** out of the 65 scored questions. What happens next – and if you later pass, how long is your passed theory test valid?"
+  options:
+    - "51 is 1 point short of the **52** pass mark – Trafikverket tells you which of the **5 subject areas** had mistakes (not which questions), and once you pass (from 1 June 2026 onwards) the pass is valid for **1 year**"
+    - "51 is enough to pass if you got all 5 trial questions right; a passed test is valid for 4 months"
+    - "Trafikverket emails you copies of all 14 wrong questions so you can memorise them for next week"
+    - "You can retake the theory test three times on the same afternoon"
+  answer: 0
+  explain: "You need **52 of 65 scored questions** (70 total minus 5 trial questions) in **50 minutes** (max 1 test per day per category). Trafikverket reports weak **areas**, never individual questions. Tests passed on or after **1 June 2026** remain valid for **1 year** (TSFS 2026:47)."
+  src: [tv-theory-b, "tsfs-2026-47|5:1"]
+
+- id: vrs-theory-id-accepted
+  area: rules
+  lesson: theory-test
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "What is the **most common reason** candidates are turned away before the theory or driving test starts, and what should you bring to Trafikverket?"
+  options:
+    - "Missing or invalid **physical ID** (digital IDs such as Freja eID or mobile BankID card are **not** accepted); bring an accepted physical ID (e.g. Swedish/EU passport or Swedish national ID) and arrive at least 20 minutes early"
+    - "Forgetting to bring a paper copy of the Swedish Road Traffic Ordinance"
+    - "Arriving 5 minutes late without a printout of your health declaration"
+    - "Forgetting your own calculator and headphones for the computer station"
+  answer: 0
+  explain: "Trafikverket warns that an invalid or digital **ID document** is the #1 reason people cannot sit their test – digital e-IDs (Freja eID / digital BankID card) are **not** accepted. Arrive **20 minutes early** for photography with an accepted valid **physical ID**."
+  src: [tv-before, tv-driving-b, tv-theory-b]

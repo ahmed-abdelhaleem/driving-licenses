@@ -14,13 +14,15 @@ sources: [tv-vehicle-safety, tv-car-safety, tf, ts-children, tsfs-2011-20]
 The curriculum requires you to explain the car's **protection systems**, how they work, and why it matters to **use** them [[src:tsfs-2011-20|2:2]]. Cars have two kinds:
 
 - **Passive safety** – protects you **in** a crash: seat belts, airbags, head restraints, the car body.
-- **Active safety** – helps **avoid** the crash: ABS, ESC, emergency braking, lane-keeping and more.
+- **[[term:aktiv-passiv-sakerhet|Active safety]]** – helps **avoid** the crash: ABS, ESC, emergency braking, lane-keeping and more.
+
+[[fig:active-vs-passive-safety]]
 
 ## Seat belts
 
 [[fig:seat-belt-position]]
 
-The seat belt is the most important protection in the car. According to Trafikverket's research summary, the belt reduced deaths among front-seat occupants of cars by about **45 %** [[src:tv-vehicle-safety]]. It holds you in place, spreads the forces over the strong parts of your body, and keeps you from being thrown out or into other people.
+The [[term:bilbalte|seat belt]] is the most important protection in the car. According to Trafikverket's research summary, the belt reduced deaths among front-seat occupants of cars by about **45 %** [[src:tv-vehicle-safety]]. It holds you in place, spreads the forces over the strong parts of your body, and keeps you from being thrown out or into other people.
 
 Using it is the law for everyone, with few exceptions – see [[lesson:passengers-and-loads]] [[src:tf|4:10]]. Most cars have a **seat belt reminder**; studies cited by Trafikverket show that belt use in the front seats rises to about **99 %** in cars with an effective reminder [[src:tv-vehicle-safety]].
 
@@ -30,7 +32,7 @@ Wear the belt **tight**, with the lap part **low over the hips** and the shoulde
 
 ## Airbags
 
-Airbags inflate in a fraction of a second in a collision and catch the head and body. Trafikverket's summary reports that a driver airbag reduced deaths in **frontal** crashes by about **29 %**, and **belt and airbag together** by about **61 %** in frontal crashes [[src:tv-vehicle-safety]]. An airbag is made to work **with** the belt – without the belt it can injure you.
+Airbags inflate in a fraction of a second in a collision and catch the head and body. Trafikverket's summary reports that a driver [[term:krockkudde|airbag]] reduced deaths in **frontal** crashes by about **29 %**, and **belt and airbag together** by about **61 %** in frontal crashes [[src:tv-vehicle-safety]]. An airbag is made to work **with** the belt – without the belt it can injure you.
 
 - Sit at a normal distance from the steering wheel, and keep your hands on the outside of the wheel.
 - **Never** place a child seat – or a child in a booster – in front of an **active** passenger airbag. A child is not safe in front of an active airbag until about **140 cm** tall [[src:ts-children]].
@@ -38,7 +40,7 @@ Airbags inflate in a fraction of a second in a collision and catch the head and 
 
 ## Head restraints
 
-A correctly adjusted **head restraint** – high enough and close to the back of your head – protects your neck in a **rear-end collision**, where neck injuries (*whiplash*) are common. Adjust it for every person in the car.
+A correctly adjusted **head restraint** – high enough and close to the back of your head – protects your neck in a **rear-end collision**, where neck injuries (*[[term:whiplash|whiplash]]*) are common. Adjust it for every person in the car.
 
 ## Electronic assistance systems
 
@@ -47,7 +49,7 @@ A correctly adjusted **head restraint** – high enough and close to the back of
 | **ABS** | Stops the wheels locking when you brake hard, so you can steer. See [[lesson:brakes-and-abs]]. |
 | **ESC** (anti-skid) | Brakes single wheels to stop a skid. See [[lesson:skids-and-traction]]. |
 | **FCW** – collision warning | Warns when you are about to run into a vehicle or road user ahead [[src:tv-vehicle-safety]]. |
-| **AEB** – automatic emergency braking | Brakes by itself to avoid or reduce a collision with vehicles – and in some cars also pedestrians and cyclists [[src:tv-vehicle-safety]]. |
+| **AEB** – [[term:automatisk-nodbroms|automatic emergency braking]] | Brakes by itself to avoid or reduce a collision with vehicles – and in some cars also pedestrians and cyclists [[src:tv-vehicle-safety]]. |
 | **LDW** – lane departure warning | Warns when the car is about to leave its lane, generally from about 65 km/h [[src:tv-vehicle-safety]]. |
 | **LKA** – lane keeping assist | Steers to keep the car in its lane, generally from about 50–65 km/h [[src:tv-vehicle-safety]]. |
 | **ISA** – intelligent speed assistance | Shows the speed limit and helps you stay within it. Standard equipment in all **new cars in the EU from 2024** [[src:tv-vehicle-safety]]. |

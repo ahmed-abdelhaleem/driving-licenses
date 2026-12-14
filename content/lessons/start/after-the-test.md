@@ -30,7 +30,7 @@ You must show the licence (or the ID document) if a police officer or vehicle in
 ::: law kkl 3:18
 > För ett körkort som utfärdats efter godkänt förarprov gäller en prövotid av ett år för behörigheten AM och två år för övriga behörigheter från dagen för provet.
 
-**In English:** "A licence issued after a passed licence test has a probation period of one year for category AM and two years for other categories, counted from the day of the test."
+**In English:** "A licence issued after a passed licence test has a [[term:provotid|probation period]] of one year for category AM and two years for other categories, counted from the day of the test."
 :::
 
 During probation the traffic rules are the same for you as for every other driver. The difference is what happens **if your licence is revoked**:
@@ -53,7 +53,7 @@ The back of the card lists your categories with symbols, the date each category 
 
 ## Changes coming from the EU
 
-The EU has adopted a fourth driving licence directive. Most of its rules apply in Sweden from **26 November 2029**, and Sweden still has to decide how some of them will work [[src:ts-future]]. The changes that matter most for new drivers:
+The EU has adopted a fourth [[term:korkort|driving licence]] directive. Most of its rules apply in Sweden from **26 November 2029**, and Sweden still has to decide how some of them will work [[src:ts-future]]. The changes that matter most for new drivers:
 
 | Change | When |
 |---|---|

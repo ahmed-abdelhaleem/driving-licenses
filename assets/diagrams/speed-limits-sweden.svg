@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-labelledby="speed-limits-sweden-t speed-limits-sweden-d">
+  <title id="speed-limits-sweden-t">Default and vehicle speed limits in Sweden</title>
+  <desc id="speed-limits-sweden-d">Chart of key Swedish speed limits when no lower sign applies: walking pace on pedestrian streets and in walking-speed areas; 30 km/h on cycle streets and when towing a broken-down car on a rope; 50 km/h default in built-up areas; 70 km/h base speed outside built-up areas; 80 km/h with a braked trailer or light unbraked trailer up to half the car's kerb weight; 110 km/h default on motorways.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="306" rx="12"/>
+  <text class="d-tb" x="28" y="42">Key Swedish speed rules when no lower limit is signed</text>
+
+  <!-- Row 1: Walking pace -->
+  <rect class="d-blue" x="28" y="60" width="84" height="30" rx="6"/>
+  <text class="d-tw-b" x="70" y="81" text-anchor="middle" font-size="14">Walking</text>
+  <text class="d-t" x="126" y="81">Pedestrian street (gågata, E7) &amp; walking-speed area (gångfartsområde, E9)</text>
+
+  <!-- Row 2: 30 km/h -->
+  <rect class="d-car-b" x="28" y="100" width="104" height="30" rx="6"/>
+  <text class="d-tw-b" x="80" y="121" text-anchor="middle" font-size="15">30 km/h</text>
+  <text class="d-t" x="146" y="121">Cycle street (cykelgata, E33) · Towing on a rope or bar (never motorway)</text>
+
+  <!-- Row 3: 50 km/h -->
+  <rect class="d-car-a" x="28" y="140" width="128" height="30" rx="6"/>
+  <text class="d-tw-b" x="92" y="161" text-anchor="middle" font-size="15">50 km/h</text>
+  <text class="d-t" x="170" y="161">Built-up area (tättbebyggt område, E5) default (often signed 30 or 40)</text>
+
+  <!-- Row 4: 70 km/h -->
+  <rect class="d-car-a" x="28" y="180" width="152" height="30" rx="6"/>
+  <text class="d-tw-b" x="104" y="201" text-anchor="middle" font-size="15">70 km/h</text>
+  <text class="d-t" x="194" y="201" style="font-size:13.5px">Base speed (bashastighet) outside built-up areas · expressways if unsigned</text>
+
+  <!-- Row 5: 80 km/h -->
+  <rect class="d-car-c" x="28" y="220" width="168" height="30" rx="6"/>
+  <text class="d-tw-b" x="112" y="241" text-anchor="middle" font-size="15">80 km/h</text>
+  <text class="d-t" x="210" y="241" style="font-size:14px">Braked trailer, or unbraked ≤ 750 kg &amp; ≤ ½ kerb weight · MC + trailer</text>
+
+  <!-- Row 6: 110 km/h -->
+  <rect class="d-ok" x="28" y="260" width="204" height="30" rx="6"/>
+  <text class="d-tw-b" x="130" y="281" text-anchor="middle" font-size="15">110 km/h</text>
+  <text class="d-t" x="246" y="281">Motorway (motorväg, E1) default (120 km/h only where signed)</text>
+
+  <text class="d-ts" x="28" y="308" style="font-size:12.5px">Above every number stands TrF 3 kap. 14 §: never faster than you can stop within the distance you see clear.</text>
+</svg>

@@ -30,13 +30,13 @@ On **ice** the grip can be only a small fraction of the grip on dry asphalt. The
 
 ## Weight transfer
 
-When you **brake**, the car's weight shifts **forward**: the front wheels press harder and grip better, the rear wheels get lighter. When you **accelerate**, the weight shifts **backward**. In a **bend**, the weight shifts to the **outer** wheels. That is why sudden movements can make a wheel pair lose grip.
+When you **brake**, the car's [[term:viktoverforing|weight shifts]] **forward**: the front wheels press harder and grip better, the rear wheels get lighter. When you **accelerate**, the weight shifts **backward**. In a **bend**, the weight shifts to the **outer** wheels. That is why sudden movements can make a wheel pair lose grip.
 
 ## Understeer and oversteer
 
-Skids are usually caused by **braking, accelerating or steering too harshly**, or by driving **too fast** for the road conditions [[src:uk-hc-general|rule 119]].
+[[term:sladd|Skids]] are usually caused by **braking, accelerating or steering too harshly**, or by driving **too fast** for the road conditions [[src:uk-hc-general|rule 119]].
 
-| | Understeer | Oversteer |
+| | [[term:understyrning|Understeer]] | [[term:overstyrning|Oversteer]] |
 |---|---|---|
 | What happens | The **front** wheels slide. The car goes **straighter** – wider – than you steer. | The **rear** wheels slide. The back swings out and the car **turns more** than you steer, or spins. |
 | Common cause | Too much speed into a bend, steering harder and harder | Lifting off or braking hard in a bend, accelerating hard in a rear-wheel-drive car |
@@ -52,7 +52,7 @@ Recovering from a skid needs space, practice and luck. Adapt your speed **before
 
 The curriculum also asks you to explain how different **drive systems** affect handling [[src:tsfs-2011-20|2:2]]:
 
-- **Front-wheel drive** – the front wheels pull. Usually stable; tends to **understeer** if you go too fast into a bend.
+- **[[term:drivning|Front-wheel drive]]** – the front wheels pull. Usually stable; tends to **understeer** if you go too fast into a bend.
 - **Rear-wheel drive** – the rear wheels push. Too much power in a bend or on a slippery road can make the rear slide – **oversteer**.
 - **Four-wheel drive** – all wheels drive. Better **traction when accelerating** on snow and gravel. But it does **not** help you **brake or steer** better – it can give a false feeling of safety.
 
@@ -64,7 +64,7 @@ Signs: the steering suddenly feels **light and unresponsive** [[src:uk-hc-weathe
 
 ## ESC – the anti-skid system
 
-**ESC** (*Electronic Stability Control*, in Swedish *antisladdsystem*) senses when the car starts to skid and brakes individual wheels – and may reduce engine power – to keep the car on course. A flashing ESC light on the dashboard means the system is working: **the road is slippery – slow down**.
+**ESC** (*Electronic Stability Control*, in Swedish [[term:antisladdsystem|sv]]) senses when the car starts to skid and brakes individual wheels – and may reduce engine power – to keep the car on course. A flashing ESC light on the dashboard means the system is working: **the road is slippery – slow down**.
 
 According to Trafikverket's research summary, ESC reduced single-vehicle, head-on and overtaking crashes with injuries by about **31 %** – and by about **41 %** for such crashes where someone was **killed or seriously injured**. The effect on these injury crashes was about 23 % on dry roads, **56 % on wet roads** and **49 % on ice and snow** [[src:tv-vehicle-safety]].
 

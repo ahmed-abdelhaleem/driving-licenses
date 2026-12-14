@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-labelledby="car-lights-guide-t car-lights-guide-d">
+  <title id="car-lights-guide-t">Which vehicle lights to use in daylight, darkness, fog and when parked</title>
+  <desc id="car-lights-guide-d">Four rows summarising Swedish vehicle lighting rules (TrF 3 kap. 68–75 §§). 1. Daylight, good visibility: dipped beam (halvljus) OR daytime running lights (varselljus) OR front fog lights (dimljus) – never dipped beam together with fog lights or DRL on a car. 2. Darkness, dusk, dawn or rain: dipped beam (tail lights on) or main beam (helljus, except on lit roads, when meeting or close behind). 3. Dense fog or heavy snow/rain: dipped beam or front fog lights; rear fog light (dimbakljus) only in really poor visibility and switched off when followed closely. 4. Parked on an unlit road at night: parking lights (parkeringsljus) and rear lights only.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="306" rx="12"/>
+  <text class="d-tb" x="28" y="40">Swedish lighting rules at a glance (TrF 3 kap. 68–75 §§)</text>
+
+  <!-- Row 1 -->
+  <rect class="d-chip" x="26" y="54" width="628" height="56" rx="8"/>
+  <rect class="d-car-b" x="38" y="66" width="128" height="32" rx="6"/>
+  <text class="d-tw-b" x="102" y="87" text-anchor="middle" style="font-size:14px">Daylight (clear)</text>
+  <text class="d-tb" x="182" y="77" style="font-size:15px">Dipped beam OR DRL (varselljus) OR front fog lights (dimljus)</text>
+  <text class="d-ts" x="182" y="97">Car: never combine dipped beam + fog lights or DRL (MC may in daylight).</text>
+
+  <!-- Row 2 -->
+  <rect class="d-chip" x="26" y="120" width="628" height="56" rx="8"/>
+  <rect class="d-blue" x="38" y="132" width="128" height="32" rx="6"/>
+  <text class="d-tw-b" x="102" y="153" text-anchor="middle" style="font-size:14px">Dark / dusk / rain</text>
+  <text class="d-tb" x="182" y="143" style="font-size:15px">Dipped beam (halvljus) – or main beam (helljus) on unlit roads</text>
+  <text class="d-ts" x="182" y="163">DRL is forbidden here (tail lights often stay off). Dip before dazzling others.</text>
+
+  <!-- Row 3 -->
+  <rect class="d-chip" x="26" y="186" width="628" height="56" rx="8"/>
+  <rect class="d-car-c" x="38" y="198" width="128" height="32" rx="6"/>
+  <text class="d-tw-b" x="102" y="219" text-anchor="middle" style="font-size:14px">Fog / heavy snow</text>
+  <text class="d-tb" x="182" y="209" style="font-size:15px">Dipped beam OR front fog lights · Rear fog light (dimbakljus)</text>
+  <text class="d-ts" x="182" y="229">Turn rear fog light OFF as soon as visibility improves or a car catches up behind.</text>
+
+  <!-- Row 4 -->
+  <rect class="d-chip" x="26" y="252" width="628" height="54" rx="8"/>
+  <rect class="d-ok" x="38" y="263" width="128" height="32" rx="6"/>
+  <text class="d-tw-b" x="102" y="284" text-anchor="middle" style="font-size:14px">Parked at night</text>
+  <text class="d-tb" x="182" y="274" style="font-size:15px">Parking lights (parkeringsljus) + rear &amp; number-plate lights</text>
+  <text class="d-ts" x="182" y="294">Required on an unlit road/shoulder; headlights must be off while stopped.</text>
+</svg>

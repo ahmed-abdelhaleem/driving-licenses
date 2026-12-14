@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 318" role="img" aria-labelledby="emergency-scene-l-abc-t emergency-scene-l-abc-d">
+  <title id="emergency-scene-l-abc-t">At a traffic accident: protect, call 112 and follow L-ABC first aid</title>
+  <desc id="emergency-scene-l-abc-d">Order of action at a road accident. Top bar: Stay at the scene (leaving is smitning, TBL 5 §) – protect the scene with hazard lights, reflective vest and warning triangle, then call 112 on speakerphone. Four first-aid cards below (L-ABC): L – Life-threatening danger (move only from immediate fire or traffic danger); A – Airway and breathing (breathing normally: recovery position; not breathing normally: CPR 30 chest compressions to 2 breaths plus AED defibrillator); B – Bleeding (press hard directly on the wound); C – Circulatory shock (lay flat, keep warm, nothing to eat or drink).</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="294" rx="12"/>
+  <text class="d-tb" x="28" y="38">At an accident: 1. Protect the scene · 2. Call 112 · 3. Help in L-ABC order</text>
+
+  <!-- Step 0: Scene & legal duty -->
+  <rect class="d-chip" x="26" y="50" width="628" height="44" rx="8"/>
+  <text class="d-t" x="40" y="77" style="font-size:14px">Stay at the scene (TrF 2:8; leaving is smitning) · Hazard lights + vest + warning triangle · 112 on speaker</text>
+
+  <!-- L -->
+  <rect class="d-chip" x="26" y="106" width="304" height="88" rx="10"/>
+  <circle class="d-bad" cx="54" cy="134" r="16"/>
+  <text class="d-tw-b" x="54" y="140" text-anchor="middle" style="font-size:16px">L</text>
+  <text class="d-tb" x="80" y="132" style="font-size:15.5px">Life-threatening danger</text>
+  <text class="d-ts" x="40" y="156">Move an injured person only from immediate</text>
+  <text class="d-ts" x="40" y="174">danger (fire, oncoming traffic). Keep helmet on.</text>
+
+  <!-- A -->
+  <rect class="d-chip" x="350" y="106" width="304" height="88" rx="10"/>
+  <circle class="d-blue" cx="378" cy="134" r="16"/>
+  <text class="d-tw-b" x="378" y="140" text-anchor="middle" style="font-size:16px">A</text>
+  <text class="d-tb" x="404" y="132" style="font-size:15.5px">Airway &amp; breathing</text>
+  <text class="d-ts" x="364" y="156">Breathing normally → recovery position.</text>
+  <text class="d-ts" x="364" y="174">Not breathing → CPR (HLR) 30:2 + AED.</text>
+
+  <!-- B -->
+  <rect class="d-chip" x="26" y="204" width="304" height="88" rx="10"/>
+  <circle class="d-bad" cx="54" cy="232" r="16"/>
+  <text class="d-tw-b" x="54" y="238" text-anchor="middle" style="font-size:16px">B</text>
+  <text class="d-tb" x="80" y="230" style="font-size:15.5px">Bleeding (heavy)</text>
+  <text class="d-ts" x="40" y="254">Press hard directly on the wound and keep</text>
+  <text class="d-ts" x="40" y="272">pressing. Do not pull out embedded objects.</text>
+
+  <!-- C -->
+  <rect class="d-chip" x="350" y="204" width="304" height="88" rx="10"/>
+  <circle class="d-car-b" cx="378" cy="232" r="16"/>
+  <text class="d-tw-b" x="378" y="238" text-anchor="middle" style="font-size:16px">C</text>
+  <text class="d-tb" x="404" y="230" style="font-size:15.5px">Circulatory shock</text>
+  <text class="d-ts" x="364" y="254">Pale, cold, fast pulse: lay flat (legs raised),</text>
+  <text class="d-ts" x="364" y="272">keep warm &amp; calm – nothing to eat or drink.</text>
+</svg>

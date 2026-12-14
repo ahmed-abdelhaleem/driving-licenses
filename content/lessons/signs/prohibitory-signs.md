@@ -45,7 +45,7 @@ A ban aimed at **vehicles** does not apply to someone who walks beside a bicycle
 
 - **[[sign:C16|C16 width limit]]**, **[[sign:C17|C17 height limit]]** and **[[sign:C18|C18 length limit]]** give the maximum width, height or length allowed. C17 is used when the free height is lower than **4.5 metres** [[src:vmf|2:8]]. Remember a roof box, a bike on the roof or a high load.
 - **[[sign:C19|C19 minimum distance]]** – you may not drive closer than the distance shown to the **motor vehicle in front** going the same way [[src:vmf|2:8]].
-- **[[sign:C20|C20]]** and **[[sign:C21|C21 weight limits]]** – C20 limits the gross weight of each vehicle; C21 also limits a **vehicle combination**, such as a car with a trailer [[src:vmf|2:8]].
+- **[[sign:C20|C20]]** and **[[sign:C21|C21 weight limits]]** – C20 limits the [[term:bruttovikt|gross weight]] of each vehicle; C21 also limits a **vehicle combination**, such as a car with a trailer [[src:vmf|2:8]].
 - **[[sign:C22|C22 bearing capacity class]]**, **[[sign:C23|C23 axle load]]**, **[[sign:C24|C24 bogie load]]** and **[[sign:C46|C46 triple axle load]]** – mostly matter for heavy vehicles.
 
 ::: law vtdl 2

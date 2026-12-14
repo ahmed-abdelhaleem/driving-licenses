@@ -31,7 +31,7 @@ Some streets and areas have their own rules on top of the general ones. They are
 > 3. transporter av gäster till eller från hotell eller motsvarande vid gågatan, eller
 > 4. transporter av sjuka eller rörelsehindrade personer till eller från adress vid gågatan.
 
-**In English:** "On a pedestrian street and in a walking-speed area the following applies: 1. Vehicles may not be driven faster than walking pace. 2. Vehicles may not be parked. 3. Drivers must give way to pedestrians. On a pedestrian street, motor vehicles may only be driven to cross it. However, they may be driven there when needed for 1. deliveries of goods to or from shops or similar on the street, 2. transport of goods or residents to or from an address on the street, 3. transport of guests to or from a hotel or similar on the street, or 4. transport of sick or disabled people to or from an address on the street."
+**In English:** "On a [[term:gagata|pedestrian street]] and in a [[term:gangfartsomrade|walking-speed area]] the following applies: 1. Vehicles may not be driven faster than walking pace. 2. Vehicles may not be parked. 3. Drivers must give way to pedestrians. On a pedestrian street, motor vehicles may only be driven to cross it. However, they may be driven there when needed for 1. deliveries of goods to or from shops or similar on the street, 2. transport of goods or residents to or from an address on the street, 3. transport of guests to or from a hotel or similar on the street, or 4. transport of sick or disabled people to or from an address on the street."
 :::
 
 | | Pedestrian street ([[sign:E7|E7]]) | Walking-speed area ([[sign:E9|E9]]) |
@@ -47,7 +47,7 @@ A walking-speed area is designed so that pedestrians use the **whole surface** [
 
 [[signs:E33,E34]]
 
-On a **cycle street** (*cykelgata*) [[src:tf|8:1a]]:
+On a **cycle street** ([[term:cykelgata|sv]]) [[src:tf|8:1a]]:
 
 1. the speed limit is **30 km/h**,
 2. you may only park in **specially arranged** parking places,
@@ -56,11 +56,13 @@ On a **cycle street** (*cykelgata*) [[src:tf|8:1a]]:
 
 Leaving a cycle street, you give way to traffic on the road you enter [[src:tf|3:21]].
 
+[[fig:special-streets-compare]]
+
 ## Bus lanes
 
 [[signs:D10,D11]]
 
-A lane or carriageway for **vehicles in scheduled services** (*linjetrafik*) may only be used by those vehicles – and, if it is on the right-hand side, by bicycles and class II mopeds. A panel may allow other vehicles, such as taxis, or set times [[src:tf|8:2]] [[src:vmf|2:10]]. Other drivers may only **cross** the lane [[src:tf|3:10]] and may not stop or park in it [[src:tf|3:53]].
+A lane or carriageway for **vehicles in scheduled services** ([[term:linjetrafik|sv]]) may only be used by those vehicles – and, if it is on the right-hand side, by bicycles and class II mopeds. A panel may allow other vehicles, such as taxis, or set times [[src:tf|8:2]] [[src:vmf|2:10]]. Other drivers may only **cross** the lane [[src:tf|3:10]] and may not stop or park in it [[src:tf|3:53]].
 
 ## Environmental zones
 

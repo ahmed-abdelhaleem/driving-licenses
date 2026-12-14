@@ -38,7 +38,7 @@ You must keep a low enough speed at **hill crests**, in **sharp bends** and wher
 
 ## Roads with a central barrier (2+1 roads)
 
-Many Swedish main roads have a **central barrier** (often a steel cable barrier) and alternate between **one and two lanes** in each direction. The barrier separates the directions, which greatly reduces head-on crashes.
+Many Swedish main roads have a **[[term:motesfri-vag|central barrier]]** (often a steel cable barrier) and alternate between **one and two lanes** in each direction. The barrier separates the directions, which greatly reduces head-on crashes.
 
 [[photo:road-2plus1]]
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 288" role="img" aria-labelledby="dashboard-warning-colours-t dashboard-warning-colours-d">
+  <title id="dashboard-warning-colours-t">Dashboard warning and indicator light colours</title>
+  <desc id="dashboard-warning-colours-d">Three colour bands on a car's instrument panel. Red warning light: serious danger or fault (brake system or low brake fluid, low engine oil pressure, high coolant temperature, battery charging, airbag or unfastened seat belt) – stop as soon as safely possible. Yellow or amber warning light: fault or active system that needs attention (engine check, ABS fault, ESC, low tyre pressure, low fuel) – drive carefully and check soon. Green or blue indicator light: system switched on for information (direction indicators and dipped beam green; main beam blue).</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="264" rx="12"/>
+  <text class="d-tb" x="28" y="40">Instrument panel lights: colour tells you how urgently to act</text>
+
+  <!-- Red -->
+  <rect class="d-panel-bad" x="26" y="54" width="628" height="66" rx="10"/>
+  <circle class="d-bad" cx="62" cy="87" r="20"/>
+  <text class="d-tw-b" x="62" y="93" text-anchor="middle" style="font-size:16px">!</text>
+  <text class="d-tb" x="98" y="78">RED – Serious fault or immediate danger: stop as soon as it is safe</text>
+  <text class="d-t" x="98" y="101" style="font-size:14px">Brake system / fluid · Oil pressure · Coolant temp · Charging · Seat belt / airbag</text>
+
+  <!-- Yellow -->
+  <rect class="d-chip" x="26" y="130" width="628" height="66" rx="10"/>
+  <circle class="d-yellow" cx="62" cy="163" r="20"/>
+  <text fill="#15202b" font-family="var(--font-display)" font-weight="700" font-size="16" x="62" y="169" text-anchor="middle">!</text>
+  <text class="d-tb" x="98" y="154">YELLOW / ORANGE – Check or reduced function: drive carefully &amp; inspect</text>
+  <text class="d-t" x="98" y="177" style="font-size:14px">Engine check · ABS or ESC fault · Tyre pressure · Rear fog light on · Low fuel</text>
+
+  <!-- Green / Blue -->
+  <rect class="d-chip" x="26" y="206" width="628" height="56" rx="10"/>
+  <circle class="d-ok" cx="50" cy="234" r="14"/>
+  <circle class="d-blue" cx="74" cy="234" r="14"/>
+  <text class="d-tb" x="102" y="229">GREEN / BLUE – Information only: a light or system is switched on</text>
+  <text class="d-t" x="102" y="250" style="font-size:14px">Green: indicators, dipped beam · Blue: main beam (dip so you do not dazzle)</text>
+</svg>

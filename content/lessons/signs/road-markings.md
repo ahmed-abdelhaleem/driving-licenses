@@ -13,7 +13,7 @@ sources: [vmf, tf, vtdf]
 
 ## Markings are white – with some exceptions
 
-Road markings (*vägmarkeringar*) regulate, warn or guide, alone or together with signs [[src:vmf|4:2]]. They are **white** unless something else is stated [[src:vmf|4:3]]. Two kinds of yellow marking exist:
+[[term:vagmarkering|Road markings]] (*vägmarkeringar*) regulate, warn or guide, alone or together with signs [[src:vmf|4:2]]. They are **white** unless something else is stated [[src:vmf|4:3]]. Two kinds of yellow marking exist:
 
 - **Temporary yellow lines** at road works. They apply **instead of** the ordinary white markings [[src:vmf|4:3]]. If you see both, follow the yellow.
 - **Yellow stopping and parking lines** at the kerb ([[sign:M21|M21]]–[[sign:M23|M23]]), explained below.
@@ -26,13 +26,13 @@ The **ratio between line and gap** tells you which line it is [[src:vmf|4:4]]:
 
 | Marking | Line : gap | Meaning |
 |---|---|---|
-| **[[sign:M1|M1 centre line or lane line]]** | 1:3 or 1:1 – **short lines, long gaps** | A **centre line** separates lanes for opposite directions; a **lane line** separates lanes in the same direction. |
-| **[[sign:M3|M3 warning line]]** | 3:1 – **long lines, short gaps** | Separates opposite directions where it is **unsuitable to cross** because of the traffic conditions. It can also warn that a **solid line is coming**. |
+| **[[sign:M1|M1 centre line or lane line]]** | 1:3 or 1:1 – **short lines, long gaps** | A **[[term:mittlinje|centre line]]** separates lanes for opposite directions; a **lane line** separates lanes in the same direction. |
+| **[[sign:M3|M3 warning line]]** | 3:1 – **long lines, short gaps** | Separates opposite directions where it is **unsuitable to cross** because of the traffic conditions. It can also warn that a **[[term:heldragen-linje|solid line]] is coming**. |
 | **[[sign:M2|M2 edge line]]** | 1:2 | Marks the outer edge of the carriageway. |
 | **[[sign:M4|M4 guide line]]** | 1:1 | Shows a suitable path through a complicated junction. |
 
 ::: key Warning line = think twice
-Crossing a **warning line** is not forbidden, but it tells you the road ahead is not suitable for it – for example for overtaking. The more paint you see, the more careful you must be: short dashes → long dashes → solid line.
+Crossing a **[[term:varningslinje|warning line]]** is not forbidden, but it tells you the road ahead is not suitable for it – for example for overtaking. The more paint you see, the more careful you must be: short dashes → long dashes → solid line.
 :::
 
 [[signs:M5,M6,M7]]
@@ -45,7 +45,7 @@ Crossing a **warning line** is not forbidden, but it tells you the road ahead is
 
 [[signs:M8,M9]]
 
-Solid lines are used instead of broken lines where, for safety reasons, it is **not allowed** to cross into the opposite lane, change lanes or drive out onto the shoulder [[src:vmf|4:5]]. A solid centre line can be single or double [[src:vmf|4:6]]. **[[sign:M9|M9 restricted area]]** (*spärrområde*) is an area marked with angled or diagonal stripes inside a solid line [[src:vtdf|2]].
+Solid lines are used instead of broken lines where, for safety reasons, it is **not allowed** to cross into the opposite lane, change lanes or drive out onto the shoulder [[src:vmf|4:5]]. A solid centre line can be single or double [[src:vmf|4:6]]. **[[sign:M9|M9 restricted area]]** ([[term:sparromrade|sv]]) is an area marked with angled or diagonal stripes inside a solid line [[src:vtdf|2]].
 
 ::: law tf 3:11
 > Ett fordon får inte med något hjul föras på ett spärrområde eller över en heldragen linje.
@@ -60,7 +60,7 @@ Solid lines are used instead of broken lines where, for safety reasons, it is **
 **In English:** "A vehicle may not be driven with any wheel on a restricted area or over a solid line. With special care, exceptions may however be made if 1. it is needed to get past an obstacle on the road, 2. there is otherwise not enough room in a junction for the vehicle, 3. a solid line has to be crossed to drive to or from a property or similar, or 4. a broken line runs immediately to the right of the solid line, seen in the vehicle's direction of travel."
 :::
 
-So **not one wheel** on or over a solid line or a restricted area – unless one of the four exceptions applies, and then only with special care. A solid **edge line** may be crossed when you are one of the road users who must use the shoulder, such as a cyclist [[src:tf|3:11]] [[src:tf|3:12]].
+So **not one wheel** on or over a solid line or a restricted area – unless one of the four exceptions applies, and then only with special care. A solid **[[term:kantlinje|edge line]]** may be crossed when you are one of the road users who must use the shoulder, such as a cyclist [[src:tf|3:11]] [[src:tf|3:12]].
 
 ### Combined lines
 

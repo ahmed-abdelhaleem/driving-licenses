@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" role="img" aria-labelledby="mc-rail-and-lane-hazards-t mc-rail-and-lane-hazards-d">
+  <title id="mc-rail-and-lane-hazards-t">Crossing rails on a motorcycle and where surface hazards collect</title>
+  <desc id="mc-rail-and-lane-hazards-d">Left panel: crossing wet tram or railway rails at a shallow angle (red) can catch a motorcycle tyre, so swing out first and cross upright at 45 to 90 degrees (green). Right panel: in a traffic lane approaching a junction or bend, oil and diesel drips collect in the centre strip of the lane while loose winter gravel collects along the road edge and outside of bends; the wheel tracks usually offer the cleanest grip.</desc>
+  <defs>
+    <marker id="mc-rail-and-lane-hazards-ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-ok"/></marker>
+    <marker id="mc-rail-and-lane-hazards-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-bad"/></marker>
+  </defs>
+  <!-- Left panel: Crossing rails -->
+  <rect class="d-panel" x="10" y="12" width="322" height="286" rx="12"/>
+  <text class="d-tb" x="26" y="40">1. Crossing tram or railway rails</text>
+  <rect class="d-asphalt" x="26" y="54" width="290" height="162" rx="8"/>
+  <!-- Diagonal rails -->
+  <line stroke="#c9d1d8" stroke-width="5" x1="40" y1="196" x2="300" y2="74"/>
+  <line stroke="#c9d1d8" stroke-width="5" x1="54" y1="208" x2="314" y2="86"/>
+  <!-- Shallow bad path -->
+  <path class="d-arrow-r" stroke-dasharray="7 5" d="M 56 178 L 236 100" marker-end="url(#mc-rail-and-lane-hazards-ar)"/>
+  <!-- Good 45-90 deg path -->
+  <path class="d-arrow-g" d="M 110 202 Q 124 166 144 152 L 194 94" marker-end="url(#mc-rail-and-lane-hazards-ag)"/>
+  <text class="d-tw-b" x="218" y="184" font-size="14">45–90° upright</text>
+  <text class="d-t" x="26" y="242">Shallow angles let the rail catch the tyre.</text>
+  <text class="d-t" x="26" y="264">Move out and cross cleanly at <tspan font-weight="700">45–90°</tspan>.</text>
+
+  <!-- Right panel: Lane surface zones -->
+  <rect class="d-panel" x="348" y="12" width="322" height="286" rx="12"/>
+  <text class="d-tb" x="364" y="40">2. Where hazards build up in a lane</text>
+  <rect class="d-asphalt" x="364" y="54" width="144" height="162" rx="8"/>
+  <line class="d-line" x1="370" y1="54" x2="370" y2="216" stroke-width="2" stroke-dasharray="10 8"/>
+  <line class="d-line" x1="370" y1="68" x2="504" y2="68" stroke-width="4"/>
+  <!-- Centre oil strip -->
+  <rect class="d-blind" x="424" y="74" width="24" height="132" rx="6"/>
+  <!-- Right edge gravel -->
+  <rect fill="#ffd204" fill-opacity="0.45" x="488" y="58" width="16" height="154" rx="4"/>
+  <!-- Clean wheel tracks -->
+  <rect class="d-see" x="390" y="74" width="22" height="132" rx="4"/>
+  <rect class="d-see" x="458" y="74" width="22" height="132" rx="4"/>
+  <text class="d-t" x="520" y="92"><tspan font-weight="700">Centre:</tspan> oil &amp;</text>
+  <text class="d-ts" x="520" y="110">diesel drips near</text>
+  <text class="d-ts" x="520" y="126">junctions</text>
+  <text class="d-t" x="520" y="158"><tspan font-weight="700">Edge:</tspan> loose</text>
+  <text class="d-ts" x="520" y="176">winter gravel</text>
+  <text class="d-t" x="520" y="206"><tspan font-weight="700">Wheel tracks:</tspan></text>
+  <text class="d-ts" x="520" y="224">usually cleanest</text>
+  <text class="d-t" x="364" y="242">Slow down <tspan font-weight="700">before</tspan> gravel, diesel or wet</text>
+  <text class="d-t" x="364" y="264">paint – cross <tspan font-weight="700">upright and smoothly</tspan>.</text>
+</svg>

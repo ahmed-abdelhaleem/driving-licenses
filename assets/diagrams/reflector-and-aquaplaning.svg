@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-labelledby="reflector-and-aquaplaning-t reflector-and-aquaplaning-d">
+  <title id="reflector-and-aquaplaning-t">Night visibility with a reflector and aquaplaning on a wet road</title>
+  <desc id="reflector-and-aquaplaning-d">Top panel: at night on dipped headlights, a pedestrian in dark clothes without a reflector is spotted very late, whereas a pedestrian wearing a reflector shines brightly far ahead. Bottom panel: in heavy rain at high speed or with worn tyre tread, a wedge of water builds up under the tyre and lifts it off the road (aquaplaning), removing steering and braking grip.</desc>
+  <!-- Top panel: Night & reflector -->
+  <rect class="d-night" x="10" y="10" width="660" height="142" rx="12"/>
+  <rect class="d-asphalt-night" x="10" y="64" width="660" height="76"/>
+  <polygon class="d-beam" points="104,96 340,70 340,132 104,112"/>
+  <polygon class="d-beam" points="104,100 590,66 590,136 104,108" fill-opacity="0.22"/>
+  <rect class="d-car-a" x="34" y="88" width="70" height="32" rx="7"/>
+  <!-- Pedestrian without reflector (close, barely visible) -->
+  <circle fill="#5b6670" cx="290" cy="84" r="7"/>
+  <rect fill="#5b6670" x="284" y="92" width="12" height="24" rx="3"/>
+  <text class="d-tw" x="290" y="134" text-anchor="middle" font-size="12">Dark clothes: seen late</text>
+  <!-- Pedestrian with reflector (far, shining) -->
+  <circle fill="#8a96a3" cx="548" cy="82" r="7"/>
+  <rect fill="#8a96a3" x="542" y="90" width="12" height="24" rx="3"/>
+  <circle class="d-yellow" cx="548" cy="103" r="6"/>
+  <circle fill="#ffffff" cx="548" cy="103" r="3"/>
+  <text class="d-tw-b" x="548" y="134" text-anchor="middle" font-size="13">With reflector (reflex): seen early</text>
+  <text class="d-tw-b" x="28" y="36" font-size="16">1. Darkness: dipped beam has a short reach – keep speed within what your lights show</text>
+
+  <!-- Bottom panel: Aquaplaning -->
+  <rect class="d-panel" x="10" y="166" width="660" height="154" rx="12"/>
+  <text class="d-tb" x="28" y="194">2. Aquaplaning (vattenplaning): a water wedge lifts the tyre off the asphalt</text>
+  <rect class="d-asphalt" x="28" y="286" width="266" height="18" rx="3"/>
+  <!-- Water layer and wedge -->
+  <path fill="#1f6fb5" fill-opacity="0.7" d="M 28 286 L 294 286 L 294 276 L 204 266 Q 164 260 142 278 L 28 278 Z"/>
+  <!-- Lifted wheel -->
+  <circle class="d-wheel" cx="162" cy="236" r="32"/>
+  <circle class="d-panel" cx="162" cy="236" r="13"/>
+  <text class="d-tb" x="314" y="220" font-size="15">Risk rises with:</text>
+  <text class="d-t" x="314" y="240">• High speed, worn tread, wide tyres &amp; wet ruts</text>
+  <text class="d-tb" x="314" y="266" font-size="15">If it happens:</text>
+  <text class="d-t" x="314" y="286">• Ease off accelerator &amp; declutch</text>
+  <text class="d-t" x="314" y="305">• Do not brake or steer sharply</text>
+</svg>

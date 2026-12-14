@@ -15,7 +15,7 @@ The curriculum wants you to understand how **driver behaviour and crash risk** a
 
 ## Vision Zero
 
-Sweden's road safety work is built on **Vision Zero** (*Nollvisionen*): **no one should be killed or seriously injured in traffic**. The Riksdag (Swedish parliament) decided on it in **1997**. The current target is at most **133 deaths** in road traffic in **2030** – half the average of 2017–2019 [[src:tv-vision-zero]].
+Sweden's road safety work is built on **Vision Zero** ([[term:nollvisionen|sv]]): **no one should be killed or seriously injured in traffic**. The Riksdag (Swedish parliament) decided on it in **1997**. The current target is at most **133 deaths** in road traffic in **2030** – half the average of 2017–2019 [[src:tv-vision-zero]].
 
 Roads, vehicles and speed limits are built to protect you – but the system only works if drivers **follow the rules**.
 
@@ -49,7 +49,7 @@ The risk education asks you to know the differences in crash statistics between 
 
 ## Group pressure and passengers
 
-The curriculum asks how **group pressure** arises and how it affects drivers [[src:tsfs-2011-20|5:2]], and that you can judge your own ability to **resist group pressure** and **impulsive actions** [[src:tsfs-2011-20|5:3]].
+The curriculum asks how **[[term:grupptryck|group pressure]]** arises and how it affects drivers [[src:tsfs-2011-20|5:2]], and that you can judge your own ability to **resist group pressure** and **impulsive actions** [[src:tsfs-2011-20|5:3]].
 
 - **You are the driver** – you decide the speed and how you drive, not the passengers.
 - Friends who cheer you on, a loud car, music and phones all take attention from the road. Ask for **calm** in the car.

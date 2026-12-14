@@ -45,9 +45,11 @@ The Police's advice [[src:polisen-wildlife-2025]]:
 
 - **Brake as hard as you can.** The lower your speed at impact, the less violent the crash. With **ABS** you keep the ability to steer while braking hard [[src:uk-hc-general|rule 120]].
 - Do not let a swerve take you into the **oncoming lane** or **off the road**.
-- An **elk** has long legs and a heavy body, so in a collision the body can hit the **windscreen and roof** of a car rather than the bonnet.
+- An **elk** has long legs and a heavy body, so in a [[term:viltolycka|collision]] the body can hit the **windscreen and roof** of a car rather than the bonnet.
 
 ## After a collision – what the law requires
+
+[[fig:wildlife-after-crash]]
 
 ::: law polisen-wildlife
 > Har ett djur av arterna björn, varg, järv, lo, älg, hjort, rådjur, utter, vildsvin, mufflonfår eller örn varit inblandat i en sammanstötning med ett motorfordon, är fordonets förare skyldig att snarast möjligt märka ut olycksplatsen och underrätta Polismyndigheten.
@@ -58,7 +60,7 @@ The Police's advice [[src:polisen-wildlife-2025]]:
 ::: steps
 1. **Stop** at a safe place, turn on the **hazard lights**, and put out the **warning triangle** if needed to warn other traffic [[src:polisen-wildlife]].
 2. **Help anyone who is injured** and call **112** – also to report the animal. This applies **even if the animal does not look injured or lies dead at the spot** [[src:polisen-wildlife]].
-3. **Mark the place** – preferably on the side of the road where the animal **disappeared**. Use the special marking strip (*viltolycksremsa*) or anything clearly visible, such as a plastic bag or a scarf [[src:polisen-wildlife]].
+3. **Mark the place** – preferably on the side of the road where the animal **disappeared**. Use the special marking strip ([[term:viltolycksremsa|sv]]) or anything clearly visible, such as a plastic bag or a scarf [[src:polisen-wildlife]].
 4. Be ready to tell the police: your **name and vehicle**, **where** it happened (place, road number, landmarks, GPS position if you can – the 112 app shows it), **which animal**, and whether it is still there or which way it went [[src:polisen-wildlife]].
 5. **Do not follow or track an injured animal yourself.** The police contact a specially trained tracker [[src:polisen-wildlife]]. Stay reachable by phone for a while afterwards – the tracker may need to call you [[src:viltolycka-faq]].
 :::

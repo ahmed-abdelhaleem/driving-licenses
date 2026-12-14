@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-labelledby="parking-rules-10m-t parking-rules-10m-d">
+  <title id="parking-rules-10m-t">The 10-metre no-stopping rule at crossings and junctions</title>
+  <desc id="parking-rules-10m-d">Top view of a two-way street with a pedestrian crossing on the left and a side-road junction on the right. Red zones mark 10 metres before the pedestrian crossing in the direction of travel, and the junction itself plus 10 metres from every outer edge of the crossing carriageway, where both stopping and parking are forbidden. Green cars show legal positions further than 10 metres away on the right-hand side.</desc>
+  <defs>
+    <marker id="parking-rules-10m-aw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-white"/></marker>
+  </defs>
+  <rect class="d-grass" x="0" y="0" width="680" height="250" rx="10"/>
+  <rect class="d-asphalt" x="0" y="96" width="680" height="104"/>
+  <rect class="d-asphalt" x="456" y="0" width="92" height="100"/>
+  <line class="d-line" x1="0" y1="148" x2="210" y2="148" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <line class="d-line" x1="252" y1="148" x2="450" y2="148" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <line class="d-line" x1="554" y1="148" x2="680" y2="148" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <line class="d-line" x1="502" y1="0" x2="502" y2="40" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <line class="d-line" x1="502" y1="74" x2="502" y2="92" stroke-width="2.5"/>
+  <!-- Pedestrian crossing stripes -->
+  <g class="d-white">
+    <rect x="220" y="102" width="22" height="10" rx="1"/>
+    <rect x="220" y="120" width="22" height="10" rx="1"/>
+    <rect x="220" y="138" width="22" height="10" rx="1"/>
+    <rect x="220" y="156" width="22" height="10" rx="1"/>
+    <rect x="220" y="174" width="22" height="10" rx="1"/>
+    <rect x="220" y="190" width="22" height="6" rx="1"/>
+  </g>
+  <!-- 10 m forbidden zone BEFORE crossing (driving left -> right in bottom lane) -->
+  <rect class="d-blind" x="116" y="152" width="104" height="48"/>
+  <line class="d-line" x1="116" y1="208" x2="220" y2="208" stroke-width="2"/>
+  <line class="d-line" x1="116" y1="203" x2="116" y2="213" stroke-width="2"/>
+  <line class="d-line" x1="220" y1="203" x2="220" y2="213" stroke-width="2"/>
+  <text class="d-tw-b" x="168" y="182" text-anchor="middle">10 m</text>
+  <!-- Legal car before the 10 m zone -->
+  <rect class="d-see" x="20" y="156" width="88" height="40" rx="4"/>
+  <rect class="d-ok" x="34" y="163" width="60" height="26" rx="7"/>
+  <text class="d-tw-b" x="64" y="181" text-anchor="middle" font-size="13">OK</text>
+  <!-- Travel direction arrows -->
+  <path class="d-arrow-w" d="M 272 174 L 330 174" marker-end="url(#parking-rules-10m-aw)"/>
+  <path class="d-arrow-w" d="M 188 122 L 130 122" marker-end="url(#parking-rules-10m-aw)"/>
+  <!-- 10 m forbidden zone around T-junction (both lanes + 10m into side road) -->
+  <rect class="d-blind" x="366" y="96" width="272" height="104"/>
+  <rect class="d-blind" x="456" y="18" width="92" height="78"/>
+  <line class="d-line" x1="366" y1="208" x2="456" y2="208" stroke-width="2"/>
+  <line class="d-line" x1="366" y1="203" x2="366" y2="213" stroke-width="2"/>
+  <line class="d-line" x1="456" y1="203" x2="456" y2="213" stroke-width="2"/>
+  <line class="d-line" x1="548" y1="208" x2="638" y2="208" stroke-width="2"/>
+  <line class="d-line" x1="548" y1="203" x2="548" y2="213" stroke-width="2"/>
+  <line class="d-line" x1="638" y1="203" x2="638" y2="213" stroke-width="2"/>
+  <text class="d-tw-b" x="411" y="182" text-anchor="middle">10 m</text>
+  <text class="d-tw-b" x="593" y="182" text-anchor="middle">10 m</text>
+  <text class="d-tw" x="502" y="142" text-anchor="middle" font-size="13">Junction</text>
+  <text class="d-tw-b" x="502" y="64" text-anchor="middle">10 m</text>
+  <!-- Legend below -->
+  <rect class="d-blind" x="14" y="268" width="24" height="18" rx="3"/>
+  <text class="d-tb" x="48" y="283">Never stop or park (TrF 3 kap. 53 §)</text>
+  <text class="d-t" x="48" y="306">10 m before a pedestrian crossing, cycle passage or cycle crossing – and in a junction</text>
+  <text class="d-t" x="48" y="326">or within 10 m of the crossing carriageway's nearest outer edge (about two car lengths).</text>
+</svg>

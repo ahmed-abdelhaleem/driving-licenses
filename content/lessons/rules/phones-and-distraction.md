@@ -38,6 +38,8 @@ Hands-free is **not required** – and it does not remove the risk, because the 
 
 ## Why it matters
 
+[[fig:phone-distraction-distance]]
+
 ::: key Two seconds = 22 metres blind
 If you look down for **two seconds** at **40 km/h**, the car rolls **22 metres** without your control [[src:ts-mobile]]. At 90 km/h, two seconds is 50 metres.
 :::

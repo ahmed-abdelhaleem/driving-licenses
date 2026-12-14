@@ -18,8 +18,8 @@ The law defines both words [[src:vtdf|2]] – see the full text in [[lesson:proh
 | Situation | What it is |
 |---|---|
 | Standing still in a queue, at a red light or to avoid danger | **Neither** – it is part of driving |
-| Letting someone get in or out, or loading or unloading goods | **Stopping** (*stannande*) |
-| Everything else – also waiting in the car with the engine running | **Parking** (*parkering*) |
+| Letting someone get in or out, or loading or unloading goods | **Stopping** ([[term:stannande|sv]]) |
+| Everything else – also waiting in the car with the engine running | **Parking** ([[term:parkering|sv]]) |
 
 Where **parking** is forbidden, you may still **stop** briefly. Where **stopping** is forbidden, you may do neither.
 
@@ -64,7 +64,7 @@ Transportstyrelsen sums the rules up in two principles: you must not stop or par
 > 9. i en cirkulationsplats, eller
 > 10. i ett körfält eller en körbana för fordon i linjetrafik m.fl.
 
-**In English:** "A vehicle may not be stopped or parked 1. on, or within 10 metres before, a pedestrian crossing, a cycle passage or a cycle crossing, 2. in a junction or within 10 metres of the nearest edge of a crossing carriageway, 3. on, or within 10 metres before, a crossing cycle track or footpath, 4. in an underpass or tunnel, 5. on or near a hill crest, or in or near a bend where the view is blocked, 6. along a solid line between lanes if there are less than 3 metres between the vehicle and the line – unless a broken line runs between them, 7. in a cycle lane, 8. in a restricted (hatched) area, 9. in a roundabout, or 10. in a lane or carriageway for buses (vehicles in scheduled services)."
+**In English:** "A vehicle may not be stopped or parked 1. on, or within 10 metres before, a pedestrian crossing, a cycle passage or a cycle crossing, 2. in a junction or within 10 metres of the nearest edge of a crossing carriageway, 3. on, or within 10 metres before, a crossing cycle track or footpath, 4. in an underpass or tunnel, 5. on or near a hill crest, or in or near a bend where the view is blocked, 6. along a solid line between lanes if there are less than 3 metres between the vehicle and the line – unless a broken line runs between them, 7. in a [[term:cykelfalt|cycle lane]], 8. in a restricted (hatched) area, 9. in a roundabout, or 10. in a lane or carriageway for buses (vehicles in scheduled services)."
 :::
 
 Also never [[src:tf|3:47]] [[src:tf|9:1]]:
@@ -76,6 +76,8 @@ Also never [[src:tf|3:47]] [[src:tf|9:1]]:
 ::: key Remember the number 10
 **10 metres** before a pedestrian crossing, cycle passage, cycle crossing, crossing cycle track or footpath – and 10 metres from the edge of a crossing road in a junction. Ten metres is about two car lengths.
 :::
+
+[[fig:parking-rules-10m]]
 
 ## Never park here (stopping is allowed)
 
@@ -113,7 +115,7 @@ Where conditions apply [[src:tf|3:49a]]:
 
 - **Pay** as shown at the place, according to the tariff.
 - Put a **parking ticket** at the **front** of the vehicle (or on it if that is not possible), easy to read from outside – even if parking is free.
-- Set a **parking disc** to the **next half hour** after you parked. If you park before a time limit starts and will stay after it, set the time the limit begins. You do not need a disc if you only park when no time limit applies.
+- Set a **[[term:p-skiva|parking disc]]** to the **next half hour** after you parked. If you park before a time limit starts and will stay after it, set the time the limit begins. You do not need a disc if you only park when no time limit applies.
 
 How to read the signs and panels is explained in [[lesson:additional-panels]].
 
@@ -130,4 +132,4 @@ If an accident, engine failure or similar leaves your vehicle where stopping or 
 
 ## Parking fines and removal
 
-On public streets, the police and municipal parking attendants can issue a **parking fine** (*felparkeringsavgift*); the **vehicle owner** is responsible for paying it, even if they want to appeal. On private land, the landowner can set rules and charge a fee (*kontrollavgift*) if the rules are shown on signs [[src:ts-parking]]. A wrongly parked vehicle can also be **removed** – for example if it obstructs traffic or snow clearing, stands in a bus lane, on a footpath or cycle track, or within 5 metres before a pedestrian crossing, or has stood in the same place for at least **three days** [[src:ts-parking]].
+On public streets, the police and municipal parking attendants can issue a **parking fine** ([[term:felparkeringsavgift|sv]]); the **vehicle owner** is responsible for paying it, even if they want to appeal. On private land, the landowner can set rules and charge a fee ([[term:kontrollavgift|sv]]) if the rules are shown on signs [[src:ts-parking]]. A wrongly parked vehicle can also be **removed** – for example if it obstructs traffic or snow clearing, stands in a bus lane, on a footpath or cycle track, or within 5 metres before a pedestrian crossing, or has stood in the same place for at least **three days** [[src:ts-parking]].

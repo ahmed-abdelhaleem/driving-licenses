@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 326" role="img" aria-labelledby="pedestrian-vs-cycle-crossings-t pedestrian-vs-cycle-crossings-d">
+  <title id="pedestrian-vs-cycle-crossings-t">Pedestrian crossing, cycle crossing and cycle passage compared</title>
+  <desc id="pedestrian-vs-cycle-crossings-d">Three columns comparing unsupervised crossings in Sweden. 1. Pedestrian crossing (övergångsställe, sign B3 + zebra stripes M15): drivers have a clear duty to give way to pedestrians on or about to step onto it. 2. Cycle crossing (cykelöverfart, sign B8 + M16 squares + painted give-way triangles M14, speed-calmed to 30 km/h): drivers must give way to cyclists and class II moped riders on or about to ride onto it. 3. Cycle passage (cykelpassage, M16 squares without sign B8): cyclists coming from a cycle track must slow down and cross only when safe, while drivers adapt speed (and let cyclists cross after turning or leaving a roundabout). Shared rule for all three: no overtaking before/on them, and no stopping or parking within 10 m before them.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="302" rx="12"/>
+  <text class="d-tb" x="28" y="38">Unsupervised crossings: know who has the duty to give way</text>
+
+  <!-- Col 1: Övergångsställe -->
+  <rect class="d-chip" x="24" y="52" width="200" height="224" rx="10"/>
+  <rect class="d-blue" x="36" y="64" width="176" height="30" rx="6"/>
+  <text class="d-tw-b" x="124" y="84" text-anchor="middle" style="font-size:14px">Pedestrian crossing</text>
+  <text class="d-ts" x="124" y="110" text-anchor="middle">övergångsställe (B3 + M15)</text>
+  <text class="d-tb" x="38" y="138" style="font-size:14px">Driver duty:</text>
+  <text class="d-ts" x="38" y="158">• Give way to pedestrians</text>
+  <text class="d-ts" x="38" y="176">  on or about to step out</text>
+  <text class="d-ts" x="38" y="198">• Cyclist riding across has</text>
+  <text class="d-ts" x="38" y="216">  NO pedestrian priority</text>
+  <text class="d-ts" x="38" y="234">  (unless walking the bike)</text>
+
+  <!-- Col 2: Cykelöverfart -->
+  <rect class="d-chip" x="240" y="52" width="200" height="224" rx="10"/>
+  <rect class="d-ok" x="252" y="64" width="176" height="30" rx="6"/>
+  <text class="d-tw-b" x="340" y="84" text-anchor="middle" style="font-size:14px">Cycle crossing</text>
+  <text class="d-ts" x="340" y="110" text-anchor="middle">cykelöverfart (sign B8 + M14)</text>
+  <text class="d-tb" x="254" y="138" style="font-size:14px">Driver duty:</text>
+  <text class="d-ts" x="254" y="158">• Built for max 30 km/h</text>
+  <text class="d-ts" x="254" y="176">• Give way to cyclists &amp;</text>
+  <text class="d-ts" x="254" y="194">  class II mopeds on or</text>
+  <text class="d-ts" x="254" y="212">  about to ride onto it</text>
+  <text class="d-ts" x="254" y="234">  (TrF 3 kap. 61 a §)</text>
+
+  <!-- Col 3: Cykelpassage -->
+  <rect class="d-chip" x="456" y="52" width="200" height="224" rx="10"/>
+  <rect class="d-car-b" x="468" y="64" width="176" height="30" rx="6"/>
+  <text class="d-tw-b" x="556" y="84" text-anchor="middle" style="font-size:14px">Cycle passage</text>
+  <text class="d-ts" x="556" y="110" text-anchor="middle">cykelpassage (M16 only)</text>
+  <text class="d-tb" x="470" y="138" style="font-size:14px">Shared duties:</text>
+  <text class="d-ts" x="470" y="158">• No B8 sign</text>
+  <text class="d-ts" x="470" y="176">• Cyclist lowers speed &amp;</text>
+  <text class="d-ts" x="470" y="194">  crosses only if safe</text>
+  <text class="d-ts" x="470" y="214">• Driver adapts speed; lets</text>
+  <text class="d-ts" x="470" y="232">  cyclists pass after a turn</text>
+  <text class="d-ts" x="470" y="250">  or exiting a roundabout</text>
+
+  <text class="d-ts" x="24" y="298" style="font-size:12.5px">At all three: no overtaking directly before/on them (TrF 3:40), and no stopping/parking within 10 m before (TrF 3:53).</text>
+</svg>

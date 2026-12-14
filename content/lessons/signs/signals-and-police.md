@@ -13,7 +13,7 @@ sources: [vmf, tf]
 
 ## Who goes first: police, signals, signs
 
-A **police officer's** directions override everything – traffic lights, signs, markings and the general rules [[src:tf|2:3]]. A **traffic light with a steady light** overrides give-way and stop signs [[src:tf|2:2]]. If the lights are switched off or only flash yellow, the signs and the general rules apply. See [[lesson:signs-basics]].
+A **police officer's** directions override everything – traffic lights, signs, markings and the general rules [[src:tf|2:3]]. A **[[term:flerfargssignal|traffic light]] with a steady light** overrides give-way and stop signs [[src:tf|2:2]]. If the lights are switched off or only flash yellow, the signs and the general rules apply. See [[lesson:signs-basics]].
 
 ## The traffic light
 

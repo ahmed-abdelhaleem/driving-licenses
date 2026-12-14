@@ -28,7 +28,7 @@ The limit tells you the **highest** speed allowed in **good** conditions. You mu
 On top of the general rule, the law lists situations where you must keep a speed that is **low enough for the circumstances** [[src:tf|3:15]]:
 
 ::: steps
-1. in a **built-up area**,
+1. in a **[[term:tattbebyggt-omrade|built-up area]]**,
 2. when **visibility is reduced** by light or weather,
 3. at **pedestrian crossings** and other places where people cross,
 4. where **crossing traffic** may come,
@@ -63,7 +63,9 @@ You must also not drive **unnecessarily slowly** or brake suddenly without good 
 | **Outside built-up areas** | **[[fact:speed.outsideBuiltUp]]** – the [[term:bashastighet|base speed]] | 80, 90, 100 or 110 km/h by Trafikverket [[src:tf|3:17]] |
 | **Motorway** (after sign [[sign:E1|E1]]) | **[[fact:speed.motorway]]** | 120 km/h by Trafikverket [[src:tf|9:1]] |
 
-Lower limits can also be set by **local traffic regulations** where safety, traffic flow or the environment calls for it [[src:tf|10:1]]. All limits other than the default ones are shown with [[sign:C31-5|C31 speed limit signs]]. An **expressway** has no default limit of its own – follow the signs, or the base speed of 70 km/h.
+Lower limits can also be set by **[[term:lokal-trafikforeskrift|local traffic regulations]]** where safety, traffic flow or the environment calls for it [[src:tf|10:1]]. All limits other than the default ones are shown with [[sign:C31-5|C31 speed limit signs]]. An **expressway** has no default limit of its own – follow the signs, or the base speed of 70 km/h.
+
+[[fig:speed-limits-sweden]]
 
 [[signs:C31-4,C31-5,C31-7,C31-9,C31-11,C31-12]]
 

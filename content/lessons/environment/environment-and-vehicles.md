@@ -17,12 +17,14 @@ The curriculum requires you to explain the **environmental requirements** for yo
 
 | What | Where it comes from | Why it matters |
 |---|---|---|
-| **Carbon dioxide** (CO₂) | Burning fuel in the engine | The main greenhouse gas from traffic – **climate change** |
-| **Nitrogen dioxide** and **organic substances** | The exhaust | Harmful to **health**; they also help form **ground-level ozone** |
-| **Particles** | The exhaust **and** wear of **brakes, tyres and the road surface** | Harmful to **health**, especially in towns |
+| **[[term:koldioxid|Carbon dioxide]]** (CO₂) | Burning fuel in the engine | The main greenhouse gas from traffic – **climate change** |
+| **[[term:kvavedioxid|Nitrogen dioxide]]** and **organic substances** | The exhaust | Harmful to **health**; they also help form **ground-level ozone** |
+| **[[term:partiklar|Particles]]** | The exhaust **and** wear of **brakes, tyres and the road surface** | Harmful to **health**, especially in towns |
 | **Noise** | Engine, exhaust, and **tyres on the road** | Disturbs sleep and concentration, and can harm health |
 
 Transportstyrelsen describes exhaust as containing, among other things, **particles, nitrogen dioxide and organic substances** that contribute to **ground-level ozone**, and notes that traffic also releases **wear particles** from brakes, tyres and the road surface [[src:ts-air]]. Cleaner engines have cut exhaust emissions a lot, but many people live in towns, so exposure is still high [[src:ts-air]].
+
+[[fig:vehicle-emissions]]
 
 ## Climate
 
@@ -47,7 +49,7 @@ A municipality can **ban studded tyres** on a certain street, stretch of road or
 
 ## Noise
 
-Noise is the environmental problem that affects the **most people** in Sweden. Almost **20 percent** of the population – about **2 million people** – are exposed to traffic noise above **55 dBA** outside their homes, and **road traffic** is by far the largest source. Noise disturbs people and can harm their sleep, learning and performance; long-term exposure has been linked to a higher risk of **heart and circulatory disease** [[src:ts-noise]].
+Noise is the environmental problem that affects the **most people** in Sweden. Almost **20 percent** of the population – about **2 million people** – are exposed to [[term:buller|traffic noise]] above **55 dBA** outside their homes, and **road traffic** is by far the largest source. Noise disturbs people and can harm their sleep, learning and performance; long-term exposure has been linked to a higher risk of **heart and circulatory disease** [[src:ts-noise]].
 
 - At **low speeds**, the **engine** makes most of the noise – here electric vehicles are much quieter.
 - At **higher speeds**, the noise from **tyres on the road** dominates [[src:ts-noise]].
@@ -56,9 +58,9 @@ You reduce noise by driving **smoothly**, avoiding **high engine speed** and har
 
 ## Emission standards – the Euro classes
 
-New vehicles must meet **EU limits** for exhaust emissions, set in steps called **Euro classes** (for example Euro 5 and Euro 6). Newer classes have **stricter** limits. Transportstyrelsen advises anyone who wants to be sure of being able to drive everywhere in towns to choose a vehicle with the **latest Euro class** [[src:ts-zones]].
+New vehicles must meet **EU limits** for exhaust emissions, set in steps called **Euro classes** (for example Euro 5 and Euro 6). Newer classes have **stricter** limits. Transportstyrelsen advises anyone who wants to be sure of being able to drive everywhere in towns to choose a vehicle with the **latest [[term:euroklass|Euro class]]** [[src:ts-zones]].
 
-This matters most in **environmental zones** (*miljözoner*) – areas where a municipality has decided that only cleaner vehicles may drive [[src:ts-zones]]:
+This matters most in **environmental zones** (*[[term:miljozon|miljözoner]]*) – areas where a municipality has decided that only cleaner vehicles may drive [[src:ts-zones]]:
 
 [[signs:E31-2,E31-3]]
 

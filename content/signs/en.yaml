@@ -21,6 +21,7 @@ A1:
 A2:
   en: Several dangerous bends
   text: Warns of several dangerous bends and shows which way the first one turns.
+  tip: "Slow down before the first bend and stay ready – a distance panel under A2 gives the length of the winding stretch."
   variants: { A2-2: "Several bends, the first one to the right (A2 shows the first bend to the left)" }
   kw: [curves, winding road, double bend]
   related: [A1]
@@ -35,34 +36,40 @@ A3:
 A4:
   en: Steep ascent
   text: Warns of a steep uphill slope. The number gives the gradient in per cent and is set to match the actual slope at the place.
+  tip: "With a heavy load or trailer, select a suitable gear early so the engine does not labour on the climb, and never overtake near a blind crest."
   kw: [uphill, gradient, hill, slope, uppförsbacke]
   related: [A3]
   lesson: warning-signs
 A5:
   en: Road narrows
   text: Warns that the road or lane gets narrower. The symbol is drawn to match the actual narrowing at the place.
+  tip: "Look at which side of the symbol bends inwards – avoid meeting wide vehicles at the narrowest point and watch for priority signs B6 or B7."
   variants: { A5-2: Road narrows on the right side, A5-3: Road narrows on the left side }
   kw: [narrowing, narrow road]
   lesson: warning-signs
 A6:
   en: Opening bridge
   text: Warns of a bridge that can be opened (for example to let boats pass).
+  tip: "Be ready for red lights and barriers ahead – switch off the engine if you have to wait while the bridge opens."
   kw: [swing bridge, lifting bridge, drawbridge, bro]
   lesson: warning-signs
 A7:
   en: Quay or river bank
   text: Warns of a place where the road ends at water.
+  tip: "Take extra care in darkness, fog or slippery conditions near ferries and harbours where the carriageway ends at open water."
   kw: [quayside, harbour, water, ferry, kaj]
   lesson: warning-signs
 A8:
   en: Uneven road
   text: Warns of bumps or damage in the road surface that make it wise to drive more slowly than you otherwise would.
+  tip: "Slow down smoothly before the rough stretch – especially on a motorcycle or when towing a trailer, where bumps can unsettle steering and grip."
   kw: [bumpy road, potholes, rough surface]
   related: [A9]
   lesson: warning-signs
 A9:
   en: Speed bump or dip
   text: Warns of a raised hump or a dip that has been built on purpose to make traffic slow down.
+  tip: "Brake before the bump, release the brake just before your front wheels roll over it, and cross straight rather than swerving around it."
   variants: { A9-2: "Dip (a hollow built to slow traffic). A9 shows a raised speed bump." }
   kw: [speed hump, traffic calming, farthinder, gupp]
   related: [A8]
@@ -82,6 +89,7 @@ A11:
 A12:
   en: Falling rocks
   text: Warns of the risk of rock falls, and that stones from a rock fall may lie on the road. The symbol is drawn to match the place.
+  tip: "Even if no rocks are falling right now, fallen stones may already be lying around the next bend – keep speed within your clear sightline."
   variants: { A12-2: "Falling rocks, with the rock face on the left side (A12 shows it on the right)" }
   kw: [rockfall, landslide, stenras]
   lesson: warning-signs
@@ -95,6 +103,7 @@ A13:
 A14:
   en: Pedestrians
   text: Warns of a stretch of road where pedestrians often cross or walk on or beside the road.
+  tip: "Unlike A13 (pedestrian crossing ahead), A14 warns of people walking along or crossing the road where there is no marked crossing."
   kw: [people walking, walkers, gående]
   related: [A13, A15]
   lesson: warning-signs
@@ -108,11 +117,13 @@ A15:
 A16:
   en: Cyclists and moped riders
   text: Warns of a stretch of road where cyclists or moped riders often cross the road or ride out onto it.
+  tip: "Expect cyclists or moped riders joining or crossing the carriageway – check mirrors and blind spots carefully before turning."
   kw: [bicycles, bikes, cycle crossing, cyklister]
   lesson: warning-signs
 A17:
   en: Skiers
   text: Warns of a place where skiers often cross or spend time on the road.
+  tip: "Slow down early before winter crossing points – skiers crossing on snow-covered trails need longer to clear the road and cannot hear quiet cars easily."
   kw: [ski track, skiing, skidåkare]
   lesson: warning-signs
 A18:
@@ -144,17 +155,20 @@ A20:
 A21:
   en: End of road works
   text: Marks the end of a stretch of road works that was marked with sign A20. It is left out if it is clear anyway where the stretch ends.
+  tip: "Marks where roadworks end, though temporary loose stones or fresh road markings may remain just beyond the sign."
   kw: [roadworks end]
   related: [A20]
   lesson: warning-signs
 A22:
   en: Traffic signals ahead
   text: Warns of a place where traffic is controlled by traffic lights with three lamps (red, yellow, green). Inside built-up areas it is only put up if there are special reasons.
+  tip: "Often placed before signals hidden behind a bend or crest, or on a fast road where you would not expect traffic lights."
   kw: [traffic lights, stop lights, trafikljus]
   lesson: warning-signs
 A23:
   en: Low-flying aircraft
   text: Warns of low-flying aircraft, for example near the end of a runway.
+  tip: "Do not be startled by sudden engine roar or shadows right overhead near runway approaches – keep your eyes on the road ahead."
   variants: { A23-2: "The same warning with the aircraft drawn in the other direction" }
   kw: [airport, planes, airfield]
   lesson: warning-signs
@@ -168,17 +182,20 @@ A24:
 A25:
   en: Two-way traffic
   text: Warns that a carriageway with one-way traffic becomes a carriageway with traffic in both directions.
+  tip: "Common where a motorway, 2+1 section or one-way street ends – remember that traffic in the left lane is now oncoming."
   kw: [oncoming traffic, two way, mötande trafik]
   lesson: warning-signs
 A26:
   en: Tunnel
   text: Warns of a tunnel ahead.
+  tip: "Switch on dipped beam (daytime running lights often leave tail lights dark), take off sunglasses and keep a generous gap inside the tunnel."
   kw: [tunnel]
   related: [E26]
   lesson: warning-signs
 A27:
   en: Soft verge or high road edge
   text: Warns of a weak road edge, or of a high step down from the edge of the carriageway.
+  tip: "Keep away from the extreme edge – dropping a wheel off a high asphalt lip or onto a soft verge can pull the vehicle into a skid if you wrench the wheel back."
   kw: [soft shoulder, verge, edge drop]
   lesson: warning-signs
 A28:
@@ -226,27 +243,32 @@ A30:
 A31:
   en: Slow-moving vehicles
   text: Warns of a place where slow vehicles often cross the road or drive out onto it, for example tractors.
+  tip: "Expect tractors, forestry machines or mowers pulling out or travelling at 30–40 km/h – keep distance and overtake only with clear visibility."
   kw: [tractor, farm vehicles]
   lesson: warning-signs
 A32:
   en: Horse-drawn vehicles
   text: Warns of a stretch of road where vehicles pulled by animals often cross or travel on the road. Other symbols can be used.
+  tip: "Slow down gently, keep a wide sideways margin, and avoid sounding the horn or revving near horses."
   variants: { A32-2: Dog sled, A32-3: Trotting horse with a sulky }
   kw: [horse and cart, carriage, dragdjur]
   lesson: warning-signs
 A33:
   en: Snowmobiles
   text: Warns of a place where snowmobiles and other off-road scooters often cross the road or drive out onto it.
+  tip: "Where snowmobile trails cross a road, snowbanks often hide approaching sleds – slow down and scan both sides."
   kw: [snowmobile, skoter, terrängskoter]
   lesson: warning-signs
 A34:
   en: Queues likely
   text: Warns of a stretch of road where there is a risk of queues building up.
+  tip: "Look far ahead past the car directly in front, increase your following gap and be ready to brake smoothly if stationary traffic appears."
   kw: [traffic jam, queue, congestion, kö]
   lesson: warning-signs
 A35:
   en: Level crossing with barriers
   text: Warns of a crossing with a railway or tramway where there are barriers.
+  tip: "Never rely on open barriers alone – always look and listen for trains, and never drive onto the tracks unless you can clear the other side without stopping."
   kw: [railway crossing, train, gates, bommar]
   related: [A36, A37, A39]
   lesson: railway-crossings
@@ -260,12 +282,14 @@ A36:
 A37:
   en: Tramway crossing without barriers
   text: Warns of a crossing with a tramway that has no barriers.
+  tip: "Trams are heavy, quiet and have long braking distances – check both directions carefully, and motorcyclists should cross wet rails upright at 45–90°."
   kw: [tram, streetcar, spårväg]
   related: [A35, A36]
   lesson: railway-crossings
 A38:
   en: Distance to level crossing
   text: Count-down markers that show the distance to a level crossing in thirds. Outside built-up areas the marker with three stripes is placed under sign A35, A36 or A37. The marker with two stripes means two thirds of the distance is left, and the one with one stripe marks the last third.
+  tip: "Three red bars stand under the warning sign, two bars at two-thirds of the distance, and one bar closest to the tracks – use them to regulate your speed early."
   variants: { A38-2: Two stripes – two thirds of the distance left, A38-3: One stripe – the last third }
   kw: [countdown markers, railway, level crossing]
   related: [A35, A36]
@@ -285,6 +309,7 @@ A39:
 A40:
   en: Other danger
   text: Warns of a danger that no other warning sign covers. An additional panel below it says what the danger is.
+  tip: "Always read the additional panel beneath A40 – it states the exact hazard that no standard warning symbol covers."
   kw: [danger, exclamation mark, caution]
   lesson: warning-signs
 A41:
@@ -312,6 +337,7 @@ B2:
 B3:
   en: Pedestrian crossing
   text: Marks a pedestrian crossing. The two versions mean exactly the same and can be used alone or together. At an unguarded crossing (one without traffic lights or police), drivers must give way to pedestrians who are on the crossing or about to step onto it, and pedestrians must take account of the distance and speed of approaching vehicles.
+  tip: "Never overtake just before or on an unguarded pedestrian crossing, and never stop or park on it or within 10 metres before it."
   variants: { B3-2: "The same sign with a different figure – both versions mean the same" }
   kw: [zebra crossing, crosswalk, övergångsställe]
   related: [A13, B8]
@@ -326,12 +352,14 @@ B4:
 B5:
   en: End of main road
   text: Marks the end of a main road (priority road). After this sign you no longer have priority over side roads because of the main road.
+  tip: "From here the right-hand rule applies at junctions again unless other signs or signals say otherwise."
   kw: [end of priority road, huvudled upphör]
   related: [B4]
   lesson: priority-signs
 B6:
   en: Give way to oncoming traffic
   text: You may not drive into the stretch ahead (often a narrow section) if doing so would hinder vehicles coming towards you. Let them pass first.
+  tip: "The red arrow is your direction – red means wait if you cannot pass each other without hindering oncoming traffic."
   kw: [narrow road, priority to oncoming traffic, single lane]
   related: [B7]
   lesson: priority-signs
@@ -361,24 +389,28 @@ C1:
 C2:
   en: No vehicles
   text: Traffic with all vehicles is prohibited, in both directions.
+  tip: "An empty yellow circle with a red border bans every vehicle in both directions – including bicycles. Compare C1 (no entry from this direction, often at the end of a one-way street)."
   kw: [closed to vehicles, road closed, no traffic]
   related: [C1]
   lesson: prohibitory-signs
 C3:
   en: No motor vehicles (except class II mopeds)
   text: Traffic with motor vehicles other than class II mopeds is prohibited. If class II mopeds are also prohibited, a panel says so.
+  tip: "Bans both cars and motorcycles (and class I mopeds), whereas C4 only bans motor vehicles with more than two wheels."
   kw: [no cars, no motorcycles, motor vehicles prohibited]
   related: [C4, C5]
   lesson: prohibitory-signs
 C4:
   en: No motor vehicles with more than two wheels
   text: Traffic with motor vehicles that have more than two wheels is prohibited – for example cars. Two-wheeled motorcycles and mopeds may still use the road.
+  tip: "Two-wheeled motorcycles and mopeds without a sidecar may drive past this sign; cars, trucks and three- or four-wheeled motor vehicles may not."
   kw: [no cars]
   related: [C3, C5]
   lesson: prohibitory-signs
 C5:
   en: No motorcycles or class I mopeds
   text: Traffic with motorcycles and class I mopeds is prohibited.
+  tip: "Applies to motorcycles and class I mopeds; class II mopeds and bicycles are not covered."
   kw: [no motorcycles, no mopeds, no MC]
   related: [C3, C4, C11]
   lesson: prohibitory-signs
@@ -391,55 +423,65 @@ C6:
 C7:
   en: No heavy trucks
   text: Traffic with heavy trucks (total weight over 3,500 kg) is prohibited. If the ban also covers light trucks, a panel says so.
+  tip: "A B-licence car or light truck (total weight up to 3,500 kg) is unaffected unless an additional panel sets a lower total-weight threshold."
   kw: [no lorries, no HGV, lastbil]
   related: [C29]
   lesson: prohibitory-signs
 C8:
   en: No tractors or class II motor implements
   text: Traffic with tractors (class a) and class II motor implements (machines built for at most 30 km/h) is prohibited. If the ban also covers class b tractors or class I motor implements, a panel says so.
+  tip: "Forbids tractors (class a) and slow class II motor implements (≤ 30 km/h) – an additional panel may give exceptions."
   kw: [no tractors, traktor]
   lesson: prohibitory-signs
 C9:
   en: No vehicles carrying dangerous goods
   text: Traffic with vehicles carrying a load that must be marked with orange plates under the rules on transport of dangerous goods is prohibited. With panel T23 the sign shows the category of a road tunnel.
+  tip: "Bars vehicles carrying dangerous goods marked with orange plates; check panel T23 if shown before tunnels for categories B–E."
   kw: [hazardous goods, ADR, dangerous goods, farligt gods]
   related: [D12]
   lesson: prohibitory-signs
 C10:
   en: No cycles or class II mopeds
   text: Traffic with bicycles and class II mopeds is prohibited. If class I mopeds are also banned, a panel says so.
+  tip: "Applies to riding a bicycle or class II moped – dismounting and pushing a bicycle on foot counts as walking unless pedestrians are also barred."
   kw: [no bikes, no bicycles, no cycling]
   related: [C11]
   lesson: prohibitory-signs
 C11:
   en: No class II mopeds
   text: Traffic with class II mopeds is prohibited. If class I mopeds are also banned, a panel says so.
+  tip: "Class II mopeds (max 25 km/h) are barred; faster class I mopeds (max 45 km/h) are allowed unless a panel or C5 bars them too."
   kw: [no mopeds]
   related: [C10, C5]
   lesson: prohibitory-signs
 C12:
   en: No horse-drawn vehicles
   text: Traffic with vehicles pulled by animals is prohibited.
+  tip: "Protects sensitive streets or busy junctions by keeping slow animal-drawn carriages off the stretch."
   kw: [no carts, no horses]
   lesson: prohibitory-signs
 C13:
   en: No off-road vehicles
   text: Traffic with off-road motor vehicles (such as snowmobiles) and off-road trailers is prohibited. If the ban does not cover terrain vehicles over 450 kg (terrängvagn), a panel says so.
+  tip: "Forbids snowmobiles and off-road motor vehicles from using the signed road or trail."
   kw: [no snowmobiles, terräng, skoter]
   lesson: prohibitory-signs
 C14:
   en: No horse riding
   text: Riding is prohibited. If leading a horse is also prohibited, a panel says so.
+  tip: "Bars riding horses on the road; leading a horse on foot stays allowed unless an additional panel bars that too."
   kw: [no horses, no riding]
   lesson: prohibitory-signs
 C15:
   en: No pedestrians
   text: Pedestrian traffic is prohibited.
+  tip: "Often seen on urban motorways, bridges or tunnels where walking is dangerous – look for a separate signed pedestrian route."
   kw: [no walking, no pedestrians]
   lesson: prohibitory-signs
 C16:
   en: Width limit
   text: Vehicles wider than the width shown on the sign are prohibited.
+  tip: "Include wing mirrors and any sideways-projecting load when checking whether your vehicle fits within the signed width."
   kw: [maximum width, narrow, bredd]
   lesson: prohibitory-signs
 C17:
@@ -451,11 +493,13 @@ C17:
 C18:
   en: Length limit
   text: Vehicles or vehicle combinations longer than the length shown on the sign are prohibited.
+  tip: "When towing a trailer, add the full length of the car, drawbar and trailer together – C18 applies to vehicle combinations as well as single vehicles."
   kw: [maximum length, längd]
   lesson: prohibitory-signs
 C19:
   en: Minimum distance
   text: It is prohibited to keep a shorter distance than the one shown to the motor vehicle in front of you going in the same direction.
+  tip: "Often used on bridges or ice roads. Even if traffic moves slowly, keep at least the distance in metres shown on the sign."
   kw: [keep distance, following distance, avstånd, bridge]
   lesson: prohibitory-signs
 C20:
@@ -468,12 +512,14 @@ C20:
 C21:
   en: Weight limit for a vehicle or combination
   text: Vehicles and vehicle combinations whose gross weight (actual weight, load included) is higher than the weight shown are prohibited.
+  tip: "Applies to the actual combined gross weight right now (car + trailer + load together), not the registered total weight."
   kw: [weight limit, combination, trailer, bruttovikt]
   related: [C20]
   lesson: prohibitory-signs
 C22:
   en: Bearing capacity class
   text: Shows the road's bearing capacity class (BK), which sets the highest axle, bogie and gross weights allowed. It matters mostly for heavy vehicles.
+  tip: "Swedish roads belong to bearing-capacity classes BK1 (heaviest), BK2, BK3 or BK4 – check total and axle limits if driving a heavy load."
   variants: { C22-2: "Bearing capacity class 2 (BK2). The main image shows BK3." }
   kw: [BK1, BK2, BK3, bärighetsklass, weight class]
   lesson: prohibitory-signs
@@ -481,16 +527,19 @@ C22:
 C23:
   en: Axle load limit
   text: The highest axle load allowed (the weight the wheels on one axle put on the road) is shown on the sign.
+  tip: "Total weight transmitted through all wheels on a single axle must not exceed the tonnage shown (applies to actual gross weight, not empty kerb weight)."
   kw: [axle weight, axeltryck]
   lesson: prohibitory-signs
 C24:
   en: Bogie load limit
   text: The highest bogie load allowed (the weight that two axles less than 2 metres apart put on the road) is shown on the sign.
+  tip: "Applies to two adjacent axles less than 2 metres apart – overloading exceeds the bridge or road structure even if gross vehicle weight is legal."
   kw: [bogie weight, boggitryck]
   lesson: prohibitory-signs
 C25:
   en: No turning
   text: Turning in the direction shown is prohibited at the junction (or similar place) where the sign stands or that it is placed before. It can cover several junctions; the length of the stretch is then shown on a panel. The symbol is drawn to match the place.
+  tip: "Applies at the junction it stands at or before (unlike mandatory D1, which orders the only permitted direction)."
   variants: { C25-2: "No right turn (the main image shows no left turn)" }
   kw: [no left turn, no right turn, sväng förbjuden]
   related: [C26]
@@ -498,6 +547,7 @@ C25:
 C26:
   en: No U-turns
   text: U-turns are prohibited at the junction (or similar place) where the sign stands or that it is placed before. It can cover several junctions; the length of the stretch is then shown on a panel.
+  tip: "Applies at the junction where the sign stands – drive on and turn safely further ahead instead."
   kw: [no u-turn, turning around, vändning]
   related: [C25]
   lesson: prohibitory-signs
@@ -511,18 +561,21 @@ C27:
 C28:
   en: End of no overtaking
   text: Marks the end of the overtaking ban that started with sign C27.
+  tip: "C28 lifts the sign-posted C27 ban, though general overtaking bans (blind bends, crests, junctions and uncontrolled crossings) still apply."
   kw: [overtaking allowed again]
   related: [C27]
   lesson: meeting-and-overtaking
 C29:
   en: No overtaking by heavy trucks
   text: Drivers of heavy trucks may not overtake motor vehicles other than two-wheeled mopeds and two-wheeled motorcycles without a sidecar. The ban applies until sign C30.
+  tip: "Heavy trucks (> 3,500 kg) may not overtake motor vehicles other than two-wheeled motorcycles/mopeds without sidecars."
   kw: [lorry overtaking ban, lastbil]
   related: [C27, C30]
   lesson: meeting-and-overtaking
 C30:
   en: End of no overtaking by heavy trucks
   text: Marks the end of the overtaking ban for heavy trucks that started with sign C29.
+  tip: "Ends the heavy-truck overtaking ban that began at C29 – general overtaking rules still apply."
   kw: [heavy truck overtaking]
   related: [C29]
   lesson: meeting-and-overtaking
@@ -546,6 +599,7 @@ C31:
 C32:
   en: End of temporary speed limit
   text: Marks the end of a temporary speed limit that was shown with sign C31. After it, the speed limit that applied before the temporary limit applies again.
+  tip: "Takes you back to the speed limit that applied before the temporary C31 sign (for example the road's ordinary signed limit or the 70 km/h base speed)."
   variants:
     C32-2: End of temporary 20 km/h
     C32-4: End of temporary 40 km/h
@@ -562,12 +616,14 @@ C32:
 C33:
   en: Stop at customs
   text: You must stop for customs formalities, at the stop line or, if there is none, at the sign. The text below the bar is given in a suitable language.
+  tip: "Come to a complete standstill at the stop line (or at the sign if there is no line) before proceeding as directed."
   variants: { C33-2: Customs in Swedish and Norwegian, C33-3: Customs in Swedish and Finnish, C33-4: Customs in Swedish and German }
   kw: [customs, border, tull]
   lesson: prohibitory-signs
 C34:
   en: Stop for the reason given
   text: You must stop for the reason written below the bar – at the stop line or, if there is none, at the sign. If the sign stands before a traffic signal (STOPP SIGNAL), vehicles that are to pass the signal must stop when it shows red.
+  tip: "Read the text below the black horizontal bar (for example AVGIFT for toll or KONTROLL) and come to a full stop at the stop line or sign."
   variants: { C34-3: "STOPP FÄRJA – stop for the ferry", C34-4: "STOPP KONTROLL – stop for an inspection or check", C34-5: "STOPP VAKT – stop for a guard (for example at road works)" }
   kw: [stop signal, ferry, police check, control]
   lesson: prohibitory-signs
@@ -581,18 +637,21 @@ C35:
 C36:
   en: No parking on odd dates
   text: Parking is prohibited on days with an odd date (1st, 3rd, 5th …). Otherwise the same rules as for sign C35 apply.
+  tip: "One vertical bar = odd dates (1, 3, 5 …). Stopping briefly to let passengers in or out or to load is still allowed."
   kw: [odd date, date parking]
   related: [C37, C38, C35]
   lesson: stopping-and-parking
 C37:
   en: No parking on even dates
   text: Parking is prohibited on days with an even date (2nd, 4th, 6th …). Otherwise the same rules as for sign C35 apply.
+  tip: "Two vertical bars = even dates (2, 4, 6 …). Check a panel underneath in case the ban only applies between certain hours, such as night-time street cleaning."
   kw: [even date, date parking]
   related: [C36, C38, C35]
   lesson: stopping-and-parking
 C38:
   en: Date parking
   text: Parking is prohibited on days with an even date on the side of the road with even house numbers, and on days with an odd date on the side with odd house numbers. Otherwise the same rules as for sign C35 apply.
+  tip: "Memory rule: NO parking on the EVEN-numbered house side on EVEN dates, and NO parking on the ODD-numbered house side on ODD dates."
   kw: [date parking, datumparkering, house numbers]
   related: [C36, C37]
   lesson: stopping-and-parking
@@ -606,6 +665,7 @@ C39:
 C40:
   en: Special-purpose place
   text: A place reserved for a stated purpose. Vehicles may not park or stop there except for that purpose, but may stop briefly to let people get in or out if this does not hinder the purpose. If the purpose is given as lastplats, it means loading or unloading of heavy or bulky goods.
+  tip: "Other drivers may only stop briefly to let passengers get in or out, and only if that does not hinder the stated purpose."
   variants:
     C40-2: Taxiplats – taxi place
     C40-3: Bokbussplats – mobile library bus place
@@ -618,6 +678,7 @@ C40:
 C41:
   en: End of special-purpose place
   text: Marks the end of a special-purpose place (sign C40). It is left out if it is clear anyway where the place ends.
+  tip: "Ends a special-purpose zone (C40) such as a loading zone, so ordinary stopping/parking rules resume beyond it."
   variants:
     C41-2: End of taxi place
     C41-3: End of mobile library bus place
@@ -631,6 +692,7 @@ C41:
 C42:
   en: Turning place
   text: Marks a place meant for turning vehicles around, where parking is prohibited. If the no-stopping symbol (C39) is shown in the sign instead, both stopping and parking are prohibited.
+  tip: "A turning place is for turning round, not parking. With the C35 symbol you may stop briefly; with the C39 red cross you may not stop there either."
   variants: { C42-2: "Turning place where stopping and parking are prohibited" }
   kw: [turning area, vändplats]
   related: [C43]
@@ -638,6 +700,7 @@ C42:
 C43:
   en: End of turning place
   text: Marks the end of a turning place (sign C42). It is left out if it is clear anyway where it ends.
+  tip: "Marks the far boundary of a turning place (C42) where stopping and parking were prohibited."
   variants: { C43-2: "End of a turning place where stopping was prohibited" }
   kw: [end of turning area]
   related: [C42]
@@ -652,6 +715,7 @@ C44:
 C45:
   en: Special rules for stopping and parking
   text: A panel that contains a small prohibitory sign and conditions, for example times. It applies the ban shown inside it, or it gives an exception to the sign it is placed under. Times work as on panel T6. It is placed under signs such as C35–C40, C42, D10, E19 or E20.
+  tip: "Read from top to bottom just like a normal sign pole – the small prohibitory roundel inside C45 tells you whether stopping or parking is restricted during the listed times."
   variants:
     C45-2: No parking during the times shown
     C45-3: No parking on odd dates during the times shown
@@ -667,6 +731,7 @@ C45:
 C46:
   en: Triple axle load limit
   text: The highest triple axle load allowed (the weight that three axles close together put on the road) is shown on the sign.
+  tip: "Restricts the combined weight of three closely spaced axles (tridem bogie) – important mainly for heavy vehicles and cranes."
   kw: [triple axle, trippelaxeltryck]
   lesson: prohibitory-signs
 
@@ -674,6 +739,7 @@ C46:
 D1:
   en: Mandatory direction
   text: Vehicles may only be driven in the direction of the arrow, or, where there are two arrows, in the direction of either arrow. The symbol is drawn to match the place.
+  tip: "Compare D1 and D2: a D1 arrow points straight ahead or sideways and orders your direction at a junction; a D2 arrow points diagonally down at the side of an island you must pass."
   variants:
     D1-2: Drive to the right
     D1-3: Drive straight ahead
@@ -688,6 +754,7 @@ D1:
 D2:
   en: Pass this side
   text: Vehicles may only pass the sign on the side the arrow points to, or where there are two arrows, on either side. The symbol is drawn to match the place.
+  tip: "The arrow points diagonally down towards the lane you must use past the island or obstacle."
   variants: { D2-2: Pass on the left, D2-3: Pass on either side }
   kw: [keep right, keep left, traffic island, refuge]
   related: [D1]
@@ -695,6 +762,7 @@ D2:
 D3:
   en: Roundabout
   text: Marks a roundabout (cirkulationsplats). Drive anticlockwise around the centre, and give way to every vehicle already in the roundabout when you enter.
+  tip: "Always combined with B1 (give way) or B2 (stop) at the entry. Signal right when you leave the roundabout."
   kw: [roundabout, rondell, cirkulationsplats]
   related: [A30]
   lesson: right-of-way
@@ -708,18 +776,21 @@ D4:
 D5:
   en: Footpath
   text: Marks a path for pedestrians only.
+  tip: "Motor vehicles and cyclists may not travel along a footpath – drivers crossing it from an exit must give way to pedestrians."
   kw: [pedestrian path, gångbana, walkway]
   related: [D6, D11]
   lesson: special-areas
 D6:
   en: Shared path for pedestrians and cyclists
   text: Marks a path shared by pedestrians and cyclists (and class II mopeds unless a panel says otherwise).
+  tip: "A horizontal line means pedestrians and cyclists share the same surface without a dividing line. Compare D7 (vertical line = separated sides)."
   kw: [shared path, gång- och cykelbana]
   related: [D4, D7]
   lesson: special-areas
 D7:
   en: Separated paths for pedestrians and cyclists
   text: Marks paths that are divided by a road marking, kerb or similar into one part for pedestrians and one for cyclists. The position of the symbols on the sign shows which side is for whom. Class II mopeds may use the cycle part unless a panel says otherwise.
+  tip: "A vertical line means separated sides – look at whether the pedestrian and cycle symbols stand on the left or right."
   variants: { D7-2: "Cyclists on the left, pedestrians on the right" }
   kw: [segregated path, split path]
   related: [D6]
@@ -727,11 +798,13 @@ D7:
 D8:
   en: Bridle path
   text: Marks a path for horse riding. Walking is also allowed on it.
+  tip: "Forbids motor vehicles and bicycles – only riders on horseback and pedestrians may use this path."
   kw: [riding path, ridväg, horses]
   lesson: special-areas
 D9:
   en: Route for off-road vehicles
   text: Marks a route for off-road motor vehicles (such as snowmobiles) and off-road trailers. Walking is also allowed on it.
+  tip: "Marks a legal route for snowmobiles and terrain vehicles; pedestrians may still walk along it."
   kw: [snowmobile trail, skoterled]
   lesson: special-areas
 D10:
@@ -744,6 +817,7 @@ D10:
 D11:
   en: End of compulsory path, lane or route
   text: Marks the end of a path, lane, road or route marked with one of the signs D4–D10. It is left out if it is clear anyway that the rule has ended. The symbol in it is the same as on the sign that started the stretch.
+  tip: Watch for cyclists merging back onto the carriageway when a cycle track ends with D11-2, and remember bus-lane restrictions lift only beyond D11.
   variants:
     D11-2: End of cycle track
     D11-3: End of footpath
@@ -757,6 +831,7 @@ D11:
 D12:
   en: Mandatory direction for vehicles with dangerous goods
   text: Shows the direction that vehicles carrying dangerous goods (marked with orange plates) must take. A letter on the sign means the rule only applies to vehicles that may not go through a tunnel of that category.
+  tip: "Vehicles marked with orange dangerous-goods plates must follow the signed arrow route through towns or around sensitive tunnels."
   variants: { D12-2: "The same sign for vehicles that may not pass a category B tunnel" }
   kw: [dangerous goods route, ADR]
   related: [C9]
@@ -774,6 +849,7 @@ E1:
 E2:
   en: End of motorway
   text: Marks the end of a motorway. Used as an advance notice, a panel gives the distance. It is not used where a motorway turns into an expressway (motortrafikled).
+  tip: "Watch for oncoming traffic (often warned by A25) and check your speedometer – motorway speed and motorway rules end here, and speed discomfort makes 70 km/h feel slow."
   kw: [motorway ends]
   related: [E1]
   lesson: motorways
@@ -787,6 +863,7 @@ E3:
 E4:
   en: End of expressway
   text: Marks the end of an expressway. Used as an advance notice, a panel gives the distance. It is not used where an expressway turns into a motorway.
+  tip: "After leaving an expressway, junctions on the same level, slow vehicles and oncoming traffic without a central barrier can appear immediately."
   kw: [expressway ends]
   related: [E3]
   lesson: motorways
@@ -807,12 +884,14 @@ E6:
 E7:
   en: Pedestrian street
   text: Marks a pedestrian street (gågata). Vehicles may drive at walking speed only, may not park, and must give way to pedestrians. Motor vehicles may only cross it, except for deliveries to shops, transport of goods or residents to and from addresses, transport of hotel guests, and transport of sick or disabled people. A panel can prohibit even that traffic.
+  tip: "Leaving a pedestrian street, you must give way to all traffic on the road you enter (the exit rule)."
   kw: [pedestrian zone, walking street, gågata]
   related: [E8, E9]
   lesson: special-areas
 E8:
   en: End of pedestrian street
   text: Marks the end of a pedestrian street. It is left out if it is clear anyway where the street ends.
+  tip: "When driving out of a pedestrian street onto another road, the exit rule (*utfartsregeln*) applies – give way to every road user on the road you enter."
   kw: [pedestrian zone ends]
   related: [E7]
   lesson: special-areas
@@ -826,6 +905,7 @@ E9:
 E10:
   en: End of walking-speed area
   text: Marks the end of a walking-speed area. It is left out if it is clear anyway where the area ends.
+  tip: "Leaving a walking-speed area triggers the exit rule (*utfartsregeln*) – give way to pedestrians, cyclists and all vehicles on the street you enter."
   kw: [end of home zone]
   related: [E9]
   lesson: special-areas
@@ -849,6 +929,7 @@ E11:
 E12:
   en: End of recommended lower speed
   text: Marks the end of a stretch with a recommended lower speed. It is left out if it is clear anyway where the stretch ends.
+  tip: "Ends the advisory minimum-speed section started at E11."
   variants:
     E12-2: The same sign for another recommended speed
     E12-3: The same sign for another recommended speed
@@ -865,6 +946,7 @@ E12:
 E13:
   en: Recommended maximum speed
   text: Used only as a variable (electronic) sign. It shows that conditions are temporarily such that it is not suitable to drive faster than the speed shown, for example because of queues, an accident or bad weather. The speed shown is always lower than the speed limit.
+  tip: "Shown on overhead electronic gantries. Because it has no red ring it is a recommendation rather than a C31 legal limit, though hazards ahead make slowing down important."
   variants:
     E13-2: The same sign showing another speed
     E13-3: The same sign showing another speed
@@ -882,6 +964,7 @@ E13:
 E14:
   en: End of recommended maximum speed
   text: Shows that the temporary conditions behind a recommended maximum speed (E13) have ended. It is left out if that is clear anyway.
+  tip: "Ends the temporary lower recommended maximum speed (E13), for example after passing temporary works or a queue zone."
   kw: [end of advisory speed]
   related: [E13]
   lesson: speed-limits
@@ -895,6 +978,7 @@ E15:
 E16:
   en: One-way traffic
   text: Shows that vehicle traffic on the road goes one way only, in the direction of the arrow. An upward arrow means traffic goes one way straight ahead.
+  tip: "On a one-way street you may stop or park on the left side as well as the right (unless signs or the 10-metre rules forbid it), and position yourself far left before turning left."
   variants: { E16-2: "One-way traffic straight ahead (upward arrow)" }
   kw: [one way street, enkelriktad]
   related: [C1, D1]
@@ -902,6 +986,7 @@ E16:
 E17:
   en: Dead end
   text: Shows that you cannot drive through. The symbol is drawn to match the place and can be part of a direction sign. If cyclists and class II moped riders can get through, the bicycle symbol (S8) is added to the sign.
+  tip: "If a red-and-blue bicycle or pedestrian patch sits at the top of the bar, cyclists or pedestrians can still pass through even though motor vehicles cannot."
   variants: { E17-2: Dead-end road to the right, E17-3: Dead-end road to the left, E17-4: "Dead end, but bicycles and class II mopeds can get through" }
   kw: [no through road, cul-de-sac, återvändsväg]
   lesson: information-signs
@@ -921,6 +1006,7 @@ E19:
 E20:
   en: Zone sign
   text: Marks the start of an area (zone) where the prohibition or permission shown inside the sign applies. It stands at every entrance to the area and applies until sign E21 (end of zone) or until it is otherwise clear that it no longer applies. Exceptions inside the area are shown with other signs and panels, and the zone rule applies again after them without a new sign. Times can be shown in the sign.
+  tip: "Unlike an ordinary C35 sign by the kerb, a zone sign applies past junctions throughout the whole area until the matching E21 end-of-zone sign."
   variants:
     E20-2: Zone with no vehicles
     E20-3: Zone with no motor vehicles (except class II mopeds)
@@ -942,6 +1028,7 @@ E20:
 E21:
   en: End of zone
   text: Marks the end of a zone that started with sign E20. It looks like the sign that was inside the E20 sign.
+  tip: "Ends the zone rules (such as a no-parking zone) that began at E20 – ordinary general stopping and parking rules apply again beyond this sign."
   variants:
     E21-2: End of zone with no vehicles
     E21-3: End of zone (other rule)
@@ -971,32 +1058,38 @@ E22:
 E23:
   en: Taxi rank
   text: Marks the far end (in the direction of travel) of a special place where taxis wait.
+  tip: "On an ordinary taxi rank (E23 without a no-stopping sign), other vehicles may stop briefly to let a passenger in or out if they do not hinder a taxi, but may never park."
   kw: [taxi stand, taxi rank]
   lesson: information-signs
 E24:
   en: Automatic traffic surveillance
   text: Shows that automatic monitoring with a camera or similar may take place at the spot or along the stretch – to check traffic rules (for example speed), or for taxes or fees. Personal data may be recorded. For a longer stretch, the length is shown on panel T1, and the sign is repeated at suitable distances.
+  tip: "Cameras enforce the signed speed limit to save lives on crash-prone stretches – keep a steady legal speed rather than braking only at the camera."
   kw: [speed camera, ATK, traffic camera, surveillance]
   lesson: speed-limits
 E25:
   en: Toll road or charge
   text: Shows that a fee or special tax must be paid to drive on a certain road or within a certain area, for example congestion tax or a bridge toll.
+  tip: "Congestion tax and infrastructure charges are billed automatically to the vehicle owner – you do not stop at a toll booth."
   kw: [toll, congestion charge, trängselskatt, infrastructure charge, betalväg]
   lesson: information-signs
 E26:
   en: Tunnel
   text: Marks a tunnel. The length of the tunnel is shown, and its name may be shown. The sign is repeated after every kilometre, then showing the remaining length.
+  tip: "Stopping, parking, reversing and turning round are prohibited in a tunnel. Use dipped beam (or main beam only if unlit and no one is dazzled) and watch for lane signals."
   kw: [tunnel length]
   related: [A26]
   lesson: information-signs
 E27:
   en: Emergency lay-by
   text: Marks a place to stop a vehicle after a breakdown, engine failure or similar. A symbol for an emergency telephone or a fire extinguisher may be added. With a panel showing distance, it gives advance notice.
+  tip: "Use an emergency lay-by only for breakdowns or emergencies – never for routine stops, phone calls or rest."
   kw: [emergency stopping place, breakdown bay, SOS]
   lesson: motorways
 E28:
   en: Emergency exit
   text: Marks an emergency exit for people on foot, for example in a tunnel.
+  tip: "In a tunnel fire or emergency, leave your vehicle unlocked with the key inside and follow the green escape signs on foot to the nearest emergency exit."
   variants: { E28-2: The same sign mirrored }
   kw: [emergency exit, tunnel exit, nödutgång]
   related: [E29]
@@ -1004,12 +1097,14 @@ E28:
 E29:
   en: Escape route
   text: Shows the direction and distance to an emergency exit or similar for people on foot. The signs are placed at most 25 metres apart.
+  tip: "Inside long tunnels, E29 arrows stand at most 25 m apart pointing towards the nearest E28 emergency exit."
   kw: [evacuation route, tunnel, emergency exit direction]
   related: [E28]
   lesson: information-signs
 E30:
   en: Special rules for parking
   text: A panel showing that parking is allowed with the conditions shown in it, for example a time limit. It can also make an exception to the sign it is placed under. Times work as on panel T6.
+  tip: "Read the conditions inside the blue panel carefully – for example a parking-disc symbol, fee times or maximum stay."
   kw: [parking time limit, parking conditions]
   related: [E19, C45]
   lesson: additional-panels
@@ -1017,6 +1112,7 @@ E30:
 E31:
   en: Environmental zone
   text: Marks the start of an environmental zone (miljözon), where only vehicles meeting certain emission standards may be driven (Road Traffic Ordinance, chapter 4, sections 22–24 a). Class 1 covers heavy trucks and buses, class 2 covers cars, light trucks and light buses, and class 3 has the strictest rules for both groups. The zone applies until sign E6 (end of built-up area), E32 (end of zone) or another zone sign.
+  tip: "Class 2 requires at least Euro 5 for petrol cars and Euro 6 for diesel cars; class 3 allows mainly electric, fuel-cell and Euro 6 gas vehicles. Motorcycles are not covered by classes 1–3."
   variants: { E31-2: Environmental zone class 2, E31-3: Environmental zone class 3, E31-4: Environmental zone classes 1 and 2 }
   kw: [low emission zone, miljözon, clean air zone]
   related: [E32]
@@ -1024,6 +1120,7 @@ E31:
 E32:
   en: End of environmental zone
   text: Marks the end of an environmental zone.
+  tip: "Ends an environmental zone (E31); a zone can also end where the built-up area ends or another class begins."
   variants: { E32-2: End of environmental zone class 2, E32-3: End of environmental zone class 3, E32-4: End of environmental zone classes 1 and 2 }
   kw: [end of low emission zone]
   related: [E31]
@@ -1031,12 +1128,14 @@ E32:
 E33:
   en: Cycle street
   text: Marks a cycle street (cykelgata). Vehicles may not drive faster than 30 km/h, may only park in specially arranged parking spaces, and drivers of motor vehicles must adapt their speed to the cyclists. A driver who comes onto a cycle street from another road must give way to vehicles on the cycle street.
+  tip: "Remember all four rules: max 30 km/h, adapt your speed to cyclists, park only in marked bays, and give way both when entering a cycle street and when leaving it onto another road."
   kw: [bicycle street, cykelgata, cycle priority street]
   related: [E34]
   lesson: special-areas
 E34:
   en: End of cycle street
   text: Marks the end of a cycle street.
+  tip: "When driving out of a cycle street onto another road, you have a duty to give way under the exit rule (*utfartsregeln*)."
   kw: [end of bicycle street]
   related: [E33]
   lesson: special-areas
@@ -1056,6 +1155,7 @@ F1:
 F2:
   en: Advance direction sign for a banned turn
   text: Gives advance information that turning is prohibited at the junction ahead, and shows another way to reach the destination.
+  tip: "Follow the diagram on F2 rather than forcing the banned turn at the junction ahead."
   kw: [turn ban, detour, diversion]
   lesson: direction-signs
   quiz: false
@@ -1068,12 +1168,14 @@ F3:
 F4:
   en: Advance exit sign
   text: Gives advance information about an exit. The distance shown is adjusted to the place.
+  tip: "Signal and move into the right-hand lane in good time – once the deceleration lane starts at F7, move onto it immediately."
   kw: [exit ahead, avfart]
   lesson: direction-signs
   quiz: false
 F5:
   en: Direction sign
   text: Placed at a junction and points the way to a destination. Distances, if shown, are given in whole kilometres.
+  tip: "Stands right at the turn itself – note its background colour (green motorway, blue public road, yellow with red border private road)."
   kw: [signpost, vägvisare, finger post]
   lesson: direction-signs
   quiz: false
@@ -1086,12 +1188,14 @@ F6:
 F7:
   en: Exit sign
   text: Placed where an exit begins.
+  tip: "Marks the exact point where the exit leaves the main carriageway – if you miss it on a motorway or expressway, never stop or reverse; take the next exit."
   kw: [exit, avfart]
   lesson: direction-signs
   quiz: false
 F8:
   en: Lane direction sign (overhead)
   text: Shows which lane or lanes are suitable for reaching a destination. It hangs above the lane or lanes it refers to. It can also give advance notice of an exit; the distance to the exit is then shown under it.
+  tip: "Where F8 assigns lanes to destinations, you may use whichever lane suits your route best, and passing vehicles in adjacent lanes does not count as overtaking (TrF 3:7, 3:41)."
   variants: { F8-2: "Lane direction signs that also give advance notice of an exit, with the distance" }
   kw: [gantry sign, overhead sign, lane sign, körfältsvägvisare]
   lesson: turning-and-lanes
@@ -1099,12 +1203,14 @@ F8:
 F9:
   en: Collective direction sign
   text: The destinations inside the bracket are all reached by the same choice of route, which is given under the point of the bracket. The distance to the exit or junction can be shown on a panel.
+  tip: "All destinations inside the curly bracket are reached via the single route or road number shown under the point of the bracket."
   kw: [grouped destinations]
   lesson: direction-signs
   quiz: false
 F10:
   en: Place name sign
   text: Shows the name of a town or other place that helps with orientation. A municipal, town or county coat of arms may be shown.
+  tip: "Classic test trap: F10 only gives a geographic place name – it does NOT start a built-up area or a 50 km/h speed limit (only sign E5 does that)."
   kw: [town name, place name, platsmärke]
   lesson: direction-signs
   quiz: false
@@ -1123,6 +1229,7 @@ F12:
 F13:
   en: Distance sign
   text: Shows distances to destinations in whole kilometres. A road name or road number may be shown.
+  tip: "Listed from top to bottom in descending distance: the furthest destination is at the top and the nearest town is at the bottom."
   kw: [distances, km, avståndstavla]
   lesson: direction-signs
   quiz: false
@@ -1136,12 +1243,14 @@ F14:
 F15:
   en: Permanent diversion route
   text: Shows a permanent alternative route for a numbered road.
+  tip: "Marked with a solid symbol (such as a square or triangle) – if the main road is blocked, following that symbol leads you back to the same numbered road further on."
   kw: [diversion route, omledning]
   lesson: direction-signs
   quiz: false
 F16:
   en: More lanes ahead
   text: Shows that the number of lanes increases. The sign is drawn to match the place, and symbols for vehicle types, road numbers or a physical barrier between opposite lanes may be added. Used in advance, the distance is shown on a panel. At temporary diversions it may have an orange background.
+  tip: "Common where a 2+1 overtaking section begins – check mirrors before moving out, and keep right once you have finished overtaking."
   variants: { F16-2: More lanes ahead (another layout), F16-3: "More lanes ahead, with a barrier between the directions", F16-4: More lanes ahead (another layout) }
   kw: [extra lane, lane gain, overtaking lane]
   related: [F17]
@@ -1159,6 +1268,7 @@ F17:
 F18:
   en: Lane layout on the road ahead
   text: Shows the direction of traffic in each lane. The sign is drawn to match the place, and symbols for vehicle types, road numbers or a physical barrier between opposite lanes may be added. Used in advance, the distance is shown on a panel. At temporary diversions it may have an orange background.
+  tip: "Check the arrows carefully so you know which lanes are in your direction and which carry oncoming traffic."
   variants:
     F18-2: Lane layout with a barrier between the directions
     F18-3: Lane layout (another layout)
@@ -1171,6 +1281,7 @@ F18:
 F19:
   en: Joining road with acceleration lane
   text: Shows that a road joins with an acceleration lane. The sign is drawn to match the place. At temporary diversions it may have an orange background.
+  tip: "Traffic joining on an acceleration lane has no automatic priority, and neither does main-road traffic – both sides must show mutual consideration and help merging (TrF 3:44)."
   variants: { F19-2: Joining road with acceleration lane (another layout), F19-3: Joining road with acceleration lane (another layout), F19-4: Joining road with acceleration lane (another layout), F19-5: Joining road with acceleration lane (another layout) }
   kw: [slip road, merge, acceleration lane, påfart]
   lesson: motorways
@@ -1178,6 +1289,7 @@ F19:
 F20:
   en: Joining road with its own lane
   text: Shows that a road joins with a separate lane of its own. The sign is drawn to match the place. At temporary diversions it may have an orange background.
+  tip: "Unlike F19, the joining road continues as its own separate lane, so joining vehicles do not need to merge immediately."
   variants: { F20-2: Joining road with its own lane (another layout), F20-3: Joining road with its own lane (another layout), F20-4: Joining road with its own lane (another layout) }
   kw: [added lane, slip road]
   lesson: motorways
@@ -1185,6 +1297,7 @@ F20:
 F21:
   en: Lanes before a junction
   text: Shows the suitable lane for the onward journey before a junction. The sign is drawn to match the place.
+  tip: "Choose the lane matching your turn early – if you end up in the wrong lane close to the junction, follow that lane safely rather than swerving across solid lines."
   kw: [lane choice, junction lanes]
   lesson: turning-and-lanes
   quiz: false
@@ -1198,18 +1311,21 @@ F22:
 F23:
   en: Diversion advance sign
   text: Shows the diversion route when the normal road is temporarily closed.
+  tip: "Orange background always signals a temporary diversion – slow down and follow the orange F24 arrows rather than your sat-nav."
   kw: [detour, diversion, road closed]
   lesson: direction-signs
   quiz: false
 F24:
   en: Diversion direction
   text: Shows the direction to follow during a temporary diversion of traffic.
+  tip: "Temporary orange diversion sign – keep following F24 signs until you rejoin your normal route."
   kw: [detour arrow, diversion]
   lesson: direction-signs
   quiz: false
 F25:
   en: Lane closed – move to another lane
   text: Shows that a lane is temporarily closed and that another lane in your direction can be used. The sign is drawn to match the place.
+  tip: "Merge calmly in zip-like turn order into the open lane in your own direction, keeping safe spacing and adapting to roadworks speed limits."
   variants: { F25-3: Lane closed (another layout), F25-4: Lane closed (another layout) }
   kw: [road works, lane closure]
   related: [F26]
@@ -1218,6 +1334,7 @@ F25:
 F26:
   en: Lane closed – traffic in the opposite lane
   text: Shows that a lane is temporarily closed and that no other lane in your direction can be used (you share the road with oncoming traffic). The sign is drawn to match the place.
+  tip: "Unlike F25, F26 directs your traffic across onto the opposite carriageway – expect oncoming traffic without a barrier and lower speed limits."
   variants: { F26-2: Lane closed (another layout) }
   kw: [road works, contraflow]
   related: [F25]
@@ -1226,6 +1343,7 @@ F26:
 F27:
   en: Junction number
   text: Shows the number of the junction (exit). It may be completed with the exit's designation.
+  tip: "Matches the exit numbers used in navigation systems and traffic reports (*trafikplatsnummer*)."
   kw: [exit number, junction number, trafikplatsnummer]
   lesson: motorways
   quiz: false
@@ -1238,6 +1356,7 @@ F28:
 F29:
   en: Park and ride
   text: Marks a car park connected to public transport. The symbol shows the type of public transport available. The car park's name may be shown.
+  tip: "Shows where you can park your car and switch directly to train, metro, tram or bus (*infartsparkering*)."
   variants: { F29-2: "Park and ride with a bus", F29-3: "Park and ride (another type of public transport)" }
   kw: [park and ride, infartsparkering, commuter parking]
   lesson: direction-signs
@@ -1281,6 +1400,7 @@ F32:
 F33:
   en: Rescue point
   text: Marks a rescue point at road works or similar. The number is the rescue point's number.
+  tip: "If an accident happens inside roadworks, quote the F33 rescue-point number to 112 so emergency services find the right access gate immediately."
   kw: [rescue point, R1]
   lesson: direction-signs
   quiz: false
@@ -1369,11 +1489,13 @@ I4: { en: World Heritage Site, text: "Marks a World Heritage Site decided by UNE
 J2:
   en: Information sign
   text: Gives information that matters for traffic flow or safety and that cannot be given in another way – for example that road salting ends. Warning or prohibitory signs and road numbers can be shown in it as advance information.
+  tip: "Commonly warns that winter road salting ends (*Vägsaltning upphör*) – expect sudden slipperiness beyond the sign."
   kw: [yellow information sign, notice, vägsaltning upphör]
   lesson: direction-signs
 J3:
   en: Dangerous overhead power line
   text: Warns that there is an electric line over the road or route that can be dangerous (livsfarlig ledning means "deadly line").
+  tip: "Electricity can arc across air even without touching the wire – take special care with high loads, roof racks, tippers or boat masts."
   variants: { J3-2: "A smaller version of the same sign" }
   kw: [power line, high voltage, electricity, livsfarlig ledning]
   lesson: direction-signs
@@ -1384,12 +1506,14 @@ J3:
 T1:
   en: Length of stretch
   text: Shows where a stretch begins and ends, measured from the sign. For example "200–800 m" means the sign above applies from 200 metres ahead to 800 metres ahead; "0–1.2 km" means it applies from here for 1.2 kilometres.
+  tip: "Two numbers with a dash (for example 0–1,2 km or 200–800 m) always mean the length of the stretch where the sign applies. Compare T2 (one number without a dash = distance to it)."
   kw: [stretch length, distance range]
   related: [T2]
   lesson: additional-panels
 T2:
   en: Distance
   text: Shows the distance to what the sign above refers to – for example to a danger, a ban or a give-way point.
+  tip: "A single distance without a dash (for example 200 m) tells you how far ahead the hazard or rule begins."
   kw: [distance ahead, meters]
   related: [T1, T3]
   lesson: additional-panels
@@ -1403,6 +1527,7 @@ T3:
 T4:
   en: Free width
   text: Shows the free width of the road, for example where the road narrows.
+  tip: "Compare T4 against your vehicle width including mirrors and load before entering a narrow bridge or roadworks pinch point."
   kw: [width, road width]
   lesson: additional-panels
 T5:
@@ -1421,6 +1546,7 @@ T6:
 T7:
   en: Disabled parking permit
   text: Used only under sign E19 (parking). The parking applies to people who may park with a parking permit for people with disabilities. Times on panel T6 work as usual.
+  tip: "Without a valid disabled parking permit you may not park here – only stop briefly to let a passenger in or out without hindering permit holders."
   kw: [disabled parking, handicap parking, wheelchair]
   related: [E19, T8]
   lesson: stopping-and-parking
@@ -1444,18 +1570,21 @@ T8:
 T9:
   en: People with impaired sight
   text: Shows that people with impaired sight are often found here.
+  tip: "Give extra time and space near crossings – a person using a white cane may not see eye contact or hand gestures."
   kw: [blind people, visually impaired]
   related: [T10]
   lesson: additional-panels
 T10:
   en: People with impaired hearing
   text: Shows that people with impaired hearing are often found here. This panel is always yellow.
+  tip: "Always yellow – never rely on your horn being heard here; slow down and keep wide visual margins."
   kw: [deaf people, hearing impaired]
   related: [T9]
   lesson: additional-panels
 T11:
   en: Extent
   text: A panel with arrows pointing both ways (horizontal or vertical) means the rule applies on both sides of the sign. An arrow pointing down means the rule ends here. An arrow to the right or left shows that the rule applies in that direction. Under a parking sign (E19) it has black arrows on white without a border.
+  tip: "Arrow pointing down = the rule ends at the sign. Double-headed arrow = applies both before and after the sign."
   variants:
     T11-2: Rule ends here (arrow pointing down)
     T11-3: Rule applies in the direction of the arrow
@@ -1471,6 +1600,7 @@ T11:
 T12:
   en: Direction
   text: Shows the direction to what the sign above refers to.
+  tip: "Follow the arrow on T12 to see which turn-off the main sign above refers to (for instance a side car park or cycle track)."
   variants:
     T12-2: Direction (half right)
     T12-3: Direction (straight ahead)
@@ -1514,6 +1644,7 @@ T15:
 T16:
   en: Fee
   text: Parking costs money according to the price list on the parking meter, ticket machine or similar, and any other conditions written there must be followed. Times on panel T6 work as usual.
+  tip: "Read the machine or app sign carefully – if you park outside the hours when a fee applies, check whether a time limit or other rule still applies."
   kw: [paid parking, avgift, parking meter]
   related: [E19, T20]
   lesson: stopping-and-parking
@@ -1527,34 +1658,40 @@ T17:
 T18:
   en: Time limit for parking
   text: Shows the longest time you may park. Times on panel T6 work as usual.
+  tip: "Often combined on the same panel with T17 (P-skiva) and T6 (hours); instructions on the same panel apply together."
   kw: [max parking time, 2 tim, hours]
   related: [T17]
   lesson: stopping-and-parking
 T19:
   en: Residents
   text: Residents of an area who have a special permit may park under special conditions. An area code may be added. Times on panel T6 work as usual.
+  tip: "Resident parking (*boendeparkering*) permits only apply where T19 is posted and still require obeying street-cleaning days or payment rules attached to the permit."
   kw: [resident parking, boende]
   lesson: stopping-and-parking
 T20:
   en: Parking ticket
   text: Parking is free of charge, but you must use a parking ticket. Times on panel T6 work as usual.
+  tip: "Even though no money is charged, you must still fetch and display the ticket visibly inside the windscreen."
   kw: [free ticket, P-biljett]
   related: [T16]
   lesson: stopping-and-parking
 T21:
   en: How to park
   text: Shows how vehicles must be placed in a car park – for example at right angles, in a line, or at an angle. The panel is drawn to match the place.
+  tip: "Park in the exact orientation shown on the diagram (for example angled or parallel) so neighbouring bays are not blocked."
   variants: { T21-2: Park in a line along the road, T21-3: Park at an angle, T21-4: Park at an angle (other direction) }
   kw: [parking layout, angle parking]
   lesson: stopping-and-parking
 T22:
   en: Text panel
   text: Gives an extra instruction in words that no other panel, or combination of panels, can give. Times on panel T6 work as usual.
+  tip: "Used when no standard symbol exists (for example Avgift or Boende) – it modifies the main sign directly above it."
   kw: [text, written panel]
   lesson: additional-panels
 T23:
   en: Tunnel category
   text: Used under sign C9 (no vehicles with dangerous goods). The letter B, C, D or E gives the tunnel's category, which decides which dangerous goods are banned. Times may be shown.
+  tip: "Letters B–E denote European tunnel restriction categories under sign C9, with E the strictest for dangerous-goods vehicles."
   variants: { T23-2: Tunnel category C, T23-3: Tunnel category D, T23-4: Tunnel category E }
   kw: [tunnel category, dangerous goods]
   related: [C9]
@@ -1570,6 +1707,7 @@ T24:
 T25:
   en: Open 24 hours
   text: Shows that a café or restaurant is open around the clock. It is used under sign H5 or H6.
+  tip: "Confirms the café or restaurant signed under H5/H6 is open 24 hours."
   kw: [24 hours, open all night]
   lesson: direction-signs
   quiz: false
@@ -1602,6 +1740,7 @@ M1:
 M2:
   en: Edge line
   text: A broken line marking the outer edge of the carriageway. Ratio 1:2 between dash and gap.
+  tip: "Outside the edge line lies the shoulder (vägren). A broken edge line may be crossed, for example to let faster traffic pass when safe; a solid line (M8) normally may not."
   kw: [edge marking, kantlinje, road edge]
   related: [M8]
   lesson: road-markings
@@ -1615,21 +1754,25 @@ M3:
 M4:
   en: Guide line
   text: A broken line (ratio 1:1) showing a suitable path through complicated junctions, or elsewhere where guidance is needed.
+  tip: "Follow the short 1:1 dashes to stay in your own turning lane through wide multi-lane junctions."
   kw: [guidance line, junction line, ledlinje]
   lesson: road-markings
 M5:
   en: Cycle lane line
   text: A broken line (ratio 1:1) marking the border between a cycle lane and another lane.
+  tip: "Notice the 1:1 dash-to-gap ratio – do not drive or stop motor vehicles inside the cycle lane."
   kw: [bike lane line, cykelfält]
   lesson: road-markings
 M6:
   en: Bus lane line
   text: A broken line (ratio 1:1) marking the border between a lane for buses in scheduled service (and others allowed) and another lane.
+  tip: "Marks a reserved public-transport lane – cross it only where allowed, for instance when moving across in good time for an immediate turn if local rules permit."
   kw: [bus lane marking]
   lesson: road-markings
 M7:
   en: Reversible lane line
   text: A double broken line (ratio 1:1) marking a lane that is used by traffic in one direction at some times and the other direction at other times.
+  tip: "Do NOT drive into a reversible lane unless the overhead green arrow (SIG14) or lane signal is active for your direction."
   kw: [tidal flow, reversible lane]
   lesson: road-markings
 M8:
@@ -1642,41 +1785,48 @@ M8:
 M9:
   en: Restricted area (hatched area)
   text: An area marked with angled or diagonal stripes and bordered by a solid line. Vehicles may not drive on it (Road Traffic Ordinance chapter 3, section 11). Part or all of the area can be painted white.
+  tip: "Never drive, stop or park on a hatched restricted area – not even with one wheel."
   kw: [hatched area, chevrons, spärrområde]
   lesson: road-markings
 M10:
   en: Centre or lane line combined with a solid line
   text: Used where vehicles on the side of the solid line may not change lanes or cross, while vehicles on the side of the broken line may.
+  tip: "Look at the line closest to your own lane: broken on your side = you may cross if safe; solid on your side = you may not cross."
   kw: [double line, one side solid]
   related: [M8, M11]
   lesson: road-markings
 M11:
   en: Warning line combined with a solid line
   text: Used where vehicles on the side of the solid line may not change lanes or cross, while vehicles on the warning-line side may (if it is safe).
+  tip: "Look at the line nearest your own lane: if the solid line is on your side you must not cross it; if the broken warning line is on your side you may cross only when safe."
   kw: [double line]
   related: [M10, M3]
   lesson: road-markings
 M12:
   en: Centre line combined with a warning line
   text: Used where crossing the warning line is unsuitable because of the traffic conditions, while crossing from the centre-line side is less of a problem.
+  tip: "If the shorter gaps (warning line) are on your side, sight ahead is limited further on – do not start an overtake unless you can finish well before a solid line."
   kw: [double broken line]
   related: [M3]
   lesson: road-markings
 M13:
   en: Stop line
   text: Marks where a vehicle must stop because of a sign, a traffic signal or a level-crossing light signal (Y1).
+  tip: "At a stop sign (B2) or red light, stop before the stop line – if there is no stop line at B2, stop immediately before entering the crossing road."
   kw: [stop line, wide line across the road, stopplinje]
   related: [B2, M14]
   lesson: road-markings
 M14:
   en: Give-way line
   text: A row of triangles across the road ("shark's teeth") that marks the line vehicles should not pass when giving way.
+  tip: "Shark's teeth reinforce give way (B1) – and together with sign B8 they mark a cycle crossing where you must give way to cyclists."
   kw: [shark teeth, give way line, väjningslinje, triangles]
   related: [B1, M13]
   lesson: road-markings
 M15:
   en: Pedestrian crossing marking
   text: Stripes across the road marking a pedestrian crossing. It is used where sign B3 is placed.
+  tip: "Even if snow partially covers M15 stripes, watch for the blue square B3 sign standing at the kerb – the pedestrian crossing rules still apply fully."
   kw: [zebra stripes, crosswalk]
   related: [B3]
   lesson: road-markings
@@ -1690,107 +1840,126 @@ M16:
 M17:
   en: Speed bump marking
   text: Marks a speed bump, dip or similar.
+  tip: "Marks raised speed humps or dips early so you can finish braking smoothly before rolling onto them."
   kw: [speed hump marking]
   related: [A9]
   lesson: road-markings
 M17a:
   en: Cycle box
   text: Marks a suitable waiting position for cyclists and class II moped riders, for example in front of cars at traffic lights. It is adapted to the place.
+  tip: "At a red light, stop behind the first stop line before the cycle box so cyclists can wait safely ahead of your vehicle."
   kw: [advanced stop box, bike box, cykelbox]
   lesson: road-markings
 M18:
   en: Give-way or stop ahead
   text: A triangle painted on the road warning that you will have to give way or stop further ahead.
+  tip: "Ease off the accelerator early: an empty painted triangle warns of B1 (give way) ahead; if STOPP is also painted, B2 (stop sign) awaits."
   kw: [triangle on road, give way ahead]
   related: [B1, B2]
   lesson: road-markings
 M19:
   en: Lane arrows
   text: Show the suitable lane for the next junction. If the lane is bordered by solid lane lines, drivers must follow the direction or directions of the arrows (except when entering or leaving a reserved lane near the junction). Double arrows in the same direction show the lane for the next junction and the one after. The arrows also mean you may not drive in the opposite direction.
+  tip: "Once your lane is bordered by solid lane lines, you must follow the direction(s) shown by the arrow in your lane."
   variants: { M19a: "Lane arrows before a roundabout" }
   kw: [arrows on road, turn lane, körfältspilar]
   lesson: turning-and-lanes
 M20:
   en: Change lanes
   text: An arrow showing that you must change lane as soon as possible, because your lane ends.
+  tip: "Check mirrors, signal and check your blind spot early so you merge smoothly before the ending lane runs out."
   variants: { M20a: "Advance notice of a solid centre line or a physical barrier ahead" }
   kw: [lane ends arrow, merge arrow]
   lesson: turning-and-lanes
 M21:
   en: No stopping or parking (yellow line)
   text: A solid yellow line at the edge of the carriageway showing that stopping and parking are prohibited.
+  tip: "Solid yellow along the kerb = no stopping and no parking (same rule as C39), even without a post sign."
   kw: [yellow line, kerb marking, no stopping]
   related: [C39, M22]
   lesson: stopping-and-parking
 M22:
   en: No parking (yellow broken line)
   text: A broken yellow line at the edge of the carriageway showing that parking is prohibited. It is also used to show the extent of a bus stop.
+  tip: "Broken yellow along the kerb = no parking (same rule as C35, or marks a bus stop). Brief stopping for passengers or loading is allowed if it does not hinder a bus."
   kw: [yellow dashed line, no parking]
   related: [C35, M21]
   lesson: stopping-and-parking
 M23:
   en: Yellow zigzag line
   text: A yellow zigzag that reinforces markings M21 (no stopping or parking) and M22 (no parking).
+  tip: "Yellow zigzags visually reinforce M21/M22 at bus stops or crossings – no parking (or no stopping under M21) along the length."
   kw: [zigzag, yellow zigzag]
   related: [M21, M22]
   lesson: stopping-and-parking
 M24:
   en: Parking space marking
   text: Marks the border of a space where vehicles may be placed. It can be a broken line.
+  tip: "All wheels of your parked vehicle must stand completely inside the painted bay lines."
   kw: [parking bay lines]
   lesson: stopping-and-parking
 M25:
   en: Pedestrian and cycle arrow
   text: Shows a suitable route for pedestrians or for cyclists and class II moped riders.
+  tip: "Keep clear of lanes marked for pedestrians and cyclists, and follow arrows when riding."
   kw: [path arrow]
   lesson: road-markings
 M26:
   en: Bicycle symbol
   text: Shows a track or a suitable route for cyclists and class II moped riders.
+  tip: "Confirms a cycle track or cycle lane for bicycles and class II mopeds – watch for cyclists joining from these lanes when turning."
   kw: [bike symbol on road]
   lesson: road-markings
 M27:
   en: Pedestrian symbol
   text: Shows a path or suitable route for pedestrians.
+  tip: "Marks paths reserved for people on foot (including pushing a bike, skiing or wheelchairs at walking pace)."
   kw: [walking symbol on road]
   lesson: road-markings
 M28:
   en: BUSS marking
   text: Shows that the lane is meant for buses in scheduled service and others allowed there.
+  tip: "Cars and ordinary motorcycles may NOT drive along BUSS lanes unless local panels allow them – cross only briefly where permitted (TrF 3:10, 8:2)."
   kw: [bus lane text, BUSS]
   related: [D10]
   lesson: road-markings
 M29:
   en: Speed limit marking
   text: Painted on the road to remind you of the speed limit.
+  tip: "Check your actual speedometer whenever M29 reminds you of the speed limit on the asphalt, especially after motorway slip roads."
   kw: [speed number on road, 30 painted]
   related: [C31]
   lesson: road-markings
 M30:
   en: Road number marking
   text: Shows the road number painted on the road.
+  tip: "Confirms the route number painted directly into your lane before complex motorway splits so you can commit early without swerving."
   kw: [E4 on road]
   lesson: road-markings
 M31:
   en: Purpose place marking
   text: Shows that a parking space is meant for a certain purpose, for example LASTPLATS (loading place). The text matches the purpose.
+  tip: "Read the painted word (e.g. LASTPLATS loading bay or TAXI) – general parking is banned even if a kerb post is not right beside your bonnet."
   kw: [loading place text]
   related: [C40]
   lesson: road-markings
 M32:
   en: STOPP marking
   text: The word STOPP painted on the road. Used together with sign B2 to reinforce the duty to stop.
+  tip: "Always paired with octagonal sign B2 – stop completely right before the solid stop line M13, never rolling over it."
   kw: [stop painted]
   related: [B2]
   lesson: road-markings
 M33:
   en: Disabled parking marking
   text: Shows a parking space only for people with reduced mobility (with a disabled parking permit).
+  tip: "Requires a valid parking permit for people with reduced mobility – without one you may stop only briefly to let a passenger in or out without hindering permit holders."
   kw: [wheelchair symbol, disabled bay]
   lesson: road-markings
 M34:
   en: Information marking
   text: Text painted on the road that gives information, a warning or guidance that matters to road users, for example SKOLA (school).
+  tip: "Road paint such as SKOLA warns of hazards directly ahead without cluttering verges with extra posts."
   kw: [SKOLA, text on road]
   lesson: road-markings
 
@@ -1799,12 +1968,14 @@ M34:
 SIG1:
   en: Red light
   text: Stop. Vehicles may not pass the stop line, or the signal if there is no stop line. A red arrow outline in the lamp means the red light only applies to the direction of the arrow.
+  tip: "Police signals always override traffic lights; working traffic lights override priority signs (such as B1, B2 and B4); priority signs override the right-hand rule."
   kw: [red light, stop light, rött ljus, traffic light]
   related: [SIG2, SIG4]
   lesson: signals-and-police
 SIG2:
   en: Red and yellow light
   text: The light is about to turn green. Otherwise it means the same as red – you may not drive yet.
+  tip: "Keep waiting behind the stop line – prepare to move off, and check for late cross-traffic or pedestrians finishing their crossing before moving on green."
   kw: [red amber, red yellow]
   related: [SIG1, SIG3]
   lesson: signals-and-police
@@ -1818,18 +1989,21 @@ SIG3:
 SIG4:
   en: Yellow light
   text: Stop. Vehicles may not pass the stop line (or the signal) unless they were so close when the light changed from green to yellow that they cannot stop safely.
+  tip: "Steady yellow means STOP – not speed up. Pass only if you were already so close when green turned yellow that braking hard would cause danger."
   kw: [amber light, yellow light, gult ljus]
   related: [SIG1, SIG5]
   lesson: signals-and-police
 SIG5:
   en: Flashing yellow light
   text: Take special care when passing. It is shown only when the signals are out of order or temporarily not working for a short time; the normal priority rules and signs then apply.
+  tip: "Because the traffic lights are inactive, check the priority signs on the post (B1, B2, B4) – or apply the right-hand rule if there are no priority signs."
   kw: [flashing amber, signals out of order]
   related: [SIG4, SIG18]
   lesson: signals-and-police
 SIG6:
   en: Red pedestrian light
   text: A standing figure, often with a slow ticking sound. Pedestrians may not step onto the carriageway, cycle track or crossing. Someone already on the road when it turns red should continue to the other side, or stop on a refuge if there is one.
+  tip: "Do not step onto the crossing on red; if it turns red after you started, walk steadily across to the other side or refuge island."
   kw: [red man, don't walk]
   related: [SIG7]
   lesson: signals-and-police
@@ -1843,24 +2017,28 @@ SIG7:
 SIG8:
   en: Public transport signal "S"
   text: Stop. A white S in a signal for buses and trams. It applies to vehicles in scheduled service and trams – and to everyone using a bus lane where the signal stands by that lane.
+  tip: "Applies not only to buses and trams, but also to cyclists/taxis or anyone else permitted to travel inside that reserved public-transport lane."
   kw: [bus signal, tram signal, kollektivtrafiksignal]
   related: [SIG9, SIG10, SIG11]
   lesson: signals-and-police
 SIG9:
   en: Public transport signal "S" with a horizontal bar
   text: The signal is about to show the vertical bar (go). Otherwise it means the same as S – stop.
+  tip: "Warning for public-transport drivers (and anyone using that bus lane) that the go vertical bar is next – remain stopped."
   kw: [bus signal]
   related: [SIG8]
   lesson: signals-and-police
 SIG10:
   en: Public transport signal with a vertical bar or arrow
   text: Go. Buses and trams may continue. An arrow means it applies to that direction.
+  tip: "Vertical bar/arrow means proceed for public transport in that direction; if an S or horizontal bar is shown instead, wait."
   kw: [bus signal go]
   related: [SIG8]
   lesson: signals-and-police
 SIG11:
   en: Public transport signal with a horizontal bar
   text: Stop, unless the vehicle was so close when the signal changed from a vertical to a horizontal bar that it cannot stop safely. A flashing horizontal bar means take special care.
+  tip: "Horizontal bar means STOP for public transport; if it flashes, proceed only with extreme caution."
   kw: [bus signal stop]
   related: [SIG8]
   lesson: signals-and-police
@@ -1874,29 +2052,34 @@ SIG12:
 SIG13:
   en: Lane signal – yellow arrow
   text: A yellow diagonal arrow (or arrows) above a lane means you must change to another lane in the direction shown.
+  tip: "Check your mirror and blind spot at once and merge smoothly into the indicated lane before reaching the red cross ahead."
   kw: [lane change arrow, move over]
   related: [SIG12, SIG14]
   lesson: signals-and-police
 SIG14:
   en: Lane signal – green arrow
   text: A green arrow pointing down above a lane means the lane may be used. A road sign may be shown instead of the green arrow.
+  tip: "Used over reversible or motorway/tunnel lanes – if a lane switches to a yellow diagonal arrow or red cross (SIG12), leave or stay out of that lane immediately."
   kw: [lane open]
   related: [SIG12, SIG13]
   lesson: signals-and-police
 SIG16:
   en: Flashing red lights (bridge, fire station, tunnel …)
   text: Two red lights flashing alternately mean stop. You may not pass the stop line, or the signal. They are used where a road is temporarily closed, for example at an opening bridge, a fire or ambulance station, an airfield, road works or a tunnel. A ringing sound may be added.
+  tip: "Absolute stop – never drive past two alternating flashing red lights, even if a bridge has not started opening or no fire engine is visible yet."
   kw: [alternating red lights, bridge signal]
   related: [Y1]
   lesson: signals-and-police
 SIG17:
   en: Steady red light (road closed)
   text: A steady red light means the road is completely closed.
+  tip: "Often seen at tunnel portals or road closures – stop before the signal and wait."
   kw: [road closed light]
   lesson: signals-and-police
 SIG18:
   en: Flashing yellow light (take special care)
   text: Used where a road is partly closed, or to make a sign or other device easier to notice. It can also be combined with a sound to warn pedestrians of a crossing tram or bus.
+  tip: "Does not give priority or abolish road signs – slow down and pay extra attention to the crossing, roadworks or sign it highlights."
   kw: [flashing amber beacon, caution light]
   related: [SIG5]
   lesson: signals-and-police
@@ -1912,54 +2095,63 @@ P1:
 P2:
   en: Police – stop (raised hand)
   text: Stop for the road user that the palm of the hand is facing. It can be given with a stop paddle.
+  tip: "A police officer's signal overrides both traffic lights and road signs – stop even if the traffic light next to the officer is green."
   kw: [police hand, stop]
   related: [P1]
   lesson: signals-and-police
 P3:
   en: Police – stop (lamp)
   text: Stop for the road user that the lamp is facing. Used in darkness and when visibility is poor; the lamp is held where it is easiest to see.
+  tip: "A police officer’s signal overrides both traffic lights and road signs – stop safely even if the traffic light shows green."
   kw: [police torch, red lamp]
   related: [P2]
   lesson: signals-and-police
 P4:
   en: Police – drive on
   text: Road users in the direction of the officer's waving movement may continue.
+  tip: "Even when waved forward by a police officer, drive with care and watch for pedestrians or vehicles still clearing the junction."
   kw: [wave on, proceed]
   related: [P1]
   lesson: signals-and-police
 P5:
   en: Police – slow down
   text: The road user the officer is facing must reduce speed. In darkness or poor visibility it can be made clearer with a lamp or reflector showing white or yellow light.
+  tip: "Ease off smoothly and be ready for an accident scene, road hazard or a full stop signal further ahead."
   kw: [slow down signal]
   related: [P8, P9]
   lesson: signals-and-police
 P6:
   en: Control point
   text: Drivers must drive into the control point to be checked. If a symbol for a vehicle type is shown, only drivers of those vehicles must drive in.
+  tip: "Slow down and steer into the signed inspection lane or bay when the sign applies to your vehicle category."
   kw: [police check, inspection, kontroll]
   related: [P7]
   lesson: signals-and-police
 P7:
   en: Control point ahead
   text: Advance notice of a control point.
+  tip: "Expect reduced speed or stopped traffic ahead for police/customs/weight inspection at P6."
   kw: [checkpoint ahead]
   related: [P6]
   lesson: signals-and-police
 P8:
   en: Police vehicle – slow down (traffic behind)
   text: Road users behind the police vehicle must reduce speed. In darkness it can be made clearer with white or yellow light or a reflector.
+  tip: "Slow down steadily behind the police vehicle; look out for red/blue alternating flash (P11) or amber lights."
   kw: [police car, slow down]
   related: [P9, P5]
   lesson: signals-and-police
 P9:
   en: Police vehicle – slow down (oncoming traffic)
   text: Road users meeting the police vehicle must reduce speed. In darkness it can be made clearer with white or yellow light or a reflector.
+  tip: "Slow down on meeting a police vehicle displaying P9 – a collision, obstacle or speed restriction may lie just ahead."
   kw: [police car, slow down]
   related: [P8, P5]
   lesson: signals-and-police
 P10:
   en: Police vehicle – follow and stop behind it
   text: The driver of the vehicle behind the police vehicle must follow it and stop when it stops. It can be given with a stop paddle.
+  tip: "Notice the difference: P10 is shown on a police car IN FRONT of you (follow it and stop behind it); P11 (alternating blue and red lights) comes from BEHIND you (pull over and stop in front of it)."
   kw: [follow me, police car]
   related: [P11]
   lesson: signals-and-police
@@ -1975,18 +2167,21 @@ P11:
 V1:
   en: Guard – stop
   text: Stop for the road user the guard is facing. In darkness it is given with a lamp showing red light. It can also be given with sign C34 with the text VAKT (guard).
+  tip: "You have a legal duty to obey a roadwork traffic guard (*vakt*) wearing V3 identification – stop before the guard or work zone."
   kw: [flagman, road works guard, vakt]
   related: [V2, C34]
   lesson: signals-and-police
 V2:
   en: Guard – drive on
   text: The road user may continue. Given with a waving movement in the direction of travel.
+  tip: "Drive past roadworkers at low speed with wide lateral space even after being waved on."
   kw: [flagman wave]
   related: [V1]
   lesson: signals-and-police
 V3:
   en: Guard's identification
   text: A guard who directs traffic wears identification marking on both the front and the back.
+  tip: "Confirms an authorised roadwork traffic guard (*trafikvakt*) whose stop and go signals road users must obey."
   kw: [guard vest]
   lesson: signals-and-police
   quiz: false
@@ -1995,17 +2190,20 @@ V3:
 X1:
   en: Marker arrow
   text: Yellow arrow(s) showing that drivers must turn sharply in the direction of the arrow(s), for example because of a bend. The number of arrows matches the place. At road works or other temporary places it has a red background.
+  tip: "Shows that the bend ahead turns much more sharply than you might expect – finish braking before turning in."
   kw: [chevron sign, bend marker, markeringspil]
   related: [A1]
   lesson: signals-and-police
 X2:
   en: Obstacle marker board
   text: Shows that the road is narrowed by an obstacle. It can also show that a road is completely or partly closed. The number of yellow fields matches the obstacle. At road works or other temporary places it has a red background.
+  tip: "Yellow-and-red diagonal stripes slant down towards the side where you must pass safely around the narrowing obstacle."
   kw: [barrier board, obstacle marker]
   lesson: signals-and-police
 X3:
   en: Side obstacle marker
   text: Marks the edge of a road or carriageway, or separates the directions of traffic at complicated places. Vehicles must pass on the side the yellow stripes slope down towards. At road works or other temporary places it has a red background; the yellow fields may then be horizontal, and you may pass on either side.
+  tip: "Pass on the side towards which the stripes slope downwards – if stripes slope down on both sides, traffic may pass on either side."
   variants: { X3-2: "Temporary version (red and yellow) – pass on the side the stripes slope towards", X3-3: "Temporary version with horizontal stripes – pass on either side" }
   kw: [bollard marker, keep left marker, refuge marker]
   related: [D2]
@@ -2013,16 +2211,19 @@ X3:
 X4:
   en: Exit marker
   text: Marks the split between a main carriageway and an exit that has a deceleration lane.
+  tip: "Marks the physical nose where the deceleration lane splits off from the main carriageway – never reverse or cut across the gore area."
   kw: [gore marker, exit split]
   lesson: motorways
 X5:
   en: Yellow light arrow(s)
   text: Road users must pass on the side shown by the arrow or arrows, which may be flashing.
+  tip: "Slow down early and move over to the side towards which the yellow arrow or arrows are pointing."
   kw: [arrow board, flashing arrows, road works]
   lesson: signals-and-police
 X6:
   en: Special warning device
   text: A triangle with a text showing that the road is restricted by a temporary obstacle or similar. The text matches the reason.
+  tip: "Warning triangle with explicit text such as OLYCKA or VÄGARBETE – be prepared to stop abruptly."
   variants:
     X6-2: KONTROLL – a check or inspection
     X6-3: POLIS – police
@@ -2034,23 +2235,27 @@ X6:
 X7:
   en: Road barrier
   text: Shows that a road is completely or partly closed to traffic. It may carry more devices to make it easier to see.
+  tip: "A road barrier means the carriageway behind it is physically closed – never squeeze past barriers or cones into works."
   kw: [barrier, road closed, vägbom]
   lesson: signals-and-police
 X8:
   en: Temporary closure
   text: Shows that a direction sign's information about the way to a place, facility or similar does not apply for the time being.
+  tip: "Orange bar masking an entry means that destination cannot be reached via that exit/route while works or closure last."
   kw: [crossed-out sign, temporarily closed]
   lesson: direction-signs
   quiz: false
 X9:
   en: Roundabout centre marker
   text: Marks the centre of a roundabout, around which vehicles must drive.
+  tip: "Always keep right and pass anticlockwise around X9 at the central island of a roundabout (TrF 3:13)."
   kw: [roundabout marker]
   related: [D3]
   lesson: right-of-way
 X10:
   en: Post marker
   text: Placed on the post of a sign or device to make it easier to notice. It usually has the same colours as the sign it sits under.
+  tip: "Helps mark posts along bends, islands or verges in darkness and fog when dipped beam catches its reflectors."
   kw: [post marking]
   lesson: signals-and-police
   quiz: false
@@ -2066,6 +2271,7 @@ Y1:
 Y2:
   en: Level crossing bell
   text: A ringing sound means stop. Road users may not pass the stop line, or the signal.
+  tip: "Stop before the stop line or signal as soon as the bell starts ringing, and wait until both bell and red lights have stopped completely."
   kw: [bell, ringing, railway]
   related: [Y1]
   lesson: railway-crossings
@@ -2080,6 +2286,7 @@ Y3:
 Y4:
   en: Level crossing marker board
   text: Makes a level crossing easier to notice. It is adapted to the place and may be placed lying down.
+  tip: "Placed vertically or horizontally under level-crossing signs to make the crossing stand out against busy or dark backgrounds."
   kw: [crossing board]
   related: [A39]
   lesson: railway-crossings

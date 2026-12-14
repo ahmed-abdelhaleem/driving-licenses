@@ -11,7 +11,7 @@ goals:
 sources: [tf, tbl, vti-fatigue, vti-fatigue-law, tv-alcohol-effects, tsfs-2012-40]
 ---
 
-The risk education requires you to explain what **sleep** means, how **tiredness** affects you when you drive, how to **recognise** tiredness, and how to **avoid** its risks [[src:tsfs-2012-40|5:3]].
+The risk education requires you to explain what **sleep** means, how **[[term:trotthet|tiredness]]** affects you when you drive, how to **recognise** tiredness, and how to **avoid** its risks [[src:tsfs-2012-40|5:3]].
 
 ## What the law says
 
@@ -41,7 +41,7 @@ Tiredness and **alcohol** make each other worse: alcohol has a dampening effect,
 - You find it hard to keep your **head up**.
 - You **cannot remember** the last few kilometres.
 - You **miss** a sign, an exit or a change of speed limit.
-- The vehicle **drifts** in the lane or onto the rumble strips, and your **speed** varies without you meaning it to.
+- The vehicle **drifts** in the lane or onto the [[term:rafflor|rumble strips]], and your **speed** varies without you meaning it to.
 - You start to feel **cold**, restless or irritated.
 :::
 
@@ -58,6 +58,8 @@ VTI recommends that you **avoid driving** if [[src:vti-fatigue-law]]:
 | The body clock is at its **lowest** | Late at night, about **03:00–06:00** |
 
 Also avoid **long periods** of driving without breaks, especially at night. If you have a **sleep disorder** – treated or not – be careful about driving, especially when you have slept badly [[src:vti-fatigue-law]].
+
+[[fig:fatigue-risks]]
 
 ## When tiredness hits
 

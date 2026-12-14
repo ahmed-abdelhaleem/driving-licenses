@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 278" role="img" aria-labelledby="direction-sign-colours-t direction-sign-colours-d">
+  <title id="direction-sign-colours-t">Background colours of Swedish direction signs</title>
+  <desc id="direction-sign-colours-d">Six Swedish direction-sign colour schemes (VMF 2 kap. 14 §). Green with white text: motorway or expressway. Blue with white text: public road. Yellow with a red border and black text: private road (enskild väg). White with black border and black text: local destination or facility in a town. Brown with white text: tourist interest. Orange with black text: temporary diversion route.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="254" rx="12"/>
+  <text class="d-tb" x="28" y="40">Direction-sign colours tell you what kind of road or place they lead to</text>
+
+  <!-- Row 1: Green, Blue -->
+  <rect fill="#007a3d" stroke="#ffffff" stroke-width="2" x="28" y="56" width="136" height="44" rx="5"/>
+  <text class="d-tw-b" x="96" y="84" text-anchor="middle" style="font-size:16px">MALMÖ</text>
+  <text class="d-tb" x="178" y="75" style="font-size:15px">Green</text>
+  <text class="d-ts" x="178" y="94">Motorway / expressway</text>
+
+  <rect fill="#005596" stroke="#ffffff" stroke-width="2" x="352" y="56" width="136" height="44" rx="5"/>
+  <text class="d-tw-b" x="420" y="84" text-anchor="middle" style="font-size:16px">UPPSALA</text>
+  <text class="d-tb" x="502" y="75" style="font-size:15px">Blue</text>
+  <text class="d-ts" x="502" y="94">Public road</text>
+
+  <!-- Row 2: Yellow/red border (Enskild väg), White -->
+  <rect fill="#ffd204" stroke="#d92c34" stroke-width="3.5" x="28" y="120" width="136" height="44" rx="5"/>
+  <text fill="#15202b" font-family="var(--font-display)" font-weight="700" font-size="16" x="96" y="148" text-anchor="middle">BYVÄGEN</text>
+  <text class="d-tb" x="178" y="139" style="font-size:15px">Yellow, red border</text>
+  <text class="d-ts" x="178" y="158">Private road (enskild väg)</text>
+
+  <rect fill="#ffffff" stroke="#15202b" stroke-width="2.5" x="352" y="120" width="136" height="44" rx="5"/>
+  <text fill="#15202b" font-family="var(--font-display)" font-weight="700" font-size="16" x="420" y="148" text-anchor="middle">CENTRUM</text>
+  <text class="d-tb" x="502" y="139" style="font-size:15px">White</text>
+  <text class="d-ts" x="502" y="158">Local destination / facility</text>
+
+  <!-- Row 3: Brown, Orange -->
+  <rect fill="#6e3f1d" stroke="#ffffff" stroke-width="2" x="28" y="184" width="136" height="44" rx="5"/>
+  <text class="d-tw-b" x="96" y="212" text-anchor="middle" style="font-size:16px">SLOTTET</text>
+  <text class="d-tb" x="178" y="203" style="font-size:15px">Brown</text>
+  <text class="d-ts" x="178" y="222">Tourist destination</text>
+
+  <rect fill="#ef7d00" stroke="#15202b" stroke-width="2.5" x="352" y="184" width="136" height="44" rx="5"/>
+  <text fill="#15202b" font-family="var(--font-display)" font-weight="700" font-size="16" x="420" y="212" text-anchor="middle">OMLEDNING</text>
+  <text class="d-tb" x="502" y="203" style="font-size:15px">Orange</text>
+  <text class="d-ts" x="502" y="222">Temporary diversion</text>
+
+  <text class="d-ts" x="28" y="252">A plate of another colour inside a sign shows the road type leading to that destination (VMF 2:14).</text>
+</svg>

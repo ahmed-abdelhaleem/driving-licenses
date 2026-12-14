@@ -33,6 +33,8 @@ A car **turning left across your path**, or **pulling out from a side road**, be
 
 ## Lane position
 
+[[fig:mc-lane-positioning]]
+
 There is no single "right" position – choose it for three things:
 
 - **See** – a position that gives you the best view ahead, through bends and past vehicles.

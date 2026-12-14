@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" role="img" aria-labelledby="road-parts-and-lanes-t road-parts-and-lanes-d">
+  <title id="road-parts-and-lanes-t">Parts of a road and when you may choose lanes</title>
+  <desc id="road-parts-and-lanes-d">Top: a road (väg) consists of the carriageway (körbana) divided into lanes (körfält) between the edge lines (kantlinjer), plus the road shoulders (vägrenar) outside the edge lines. Bottom: with two or more marked lanes in your direction, you may choose the most suitable lane if the speed limit is 70 km/h or lower; above 70 km/h you must keep to the right-hand lane except when overtaking or following destination lane signs.</desc>
+  <defs>
+    <marker id="road-parts-and-lanes-aw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-white"/></marker>
+  </defs>
+  <!-- Top: Road anatomy -->
+  <rect class="d-grass" x="10" y="60" width="660" height="122" rx="10"/>
+  <rect class="d-asphalt-2" x="40" y="70" width="600" height="102"/>
+  <rect class="d-asphalt" x="130" y="70" width="420" height="102"/>
+  <!-- Edge lines & centre line -->
+  <line class="d-line" x1="130" y1="70" x2="130" y2="172" stroke-width="3" stroke-dasharray="10 8"/>
+  <line class="d-line" x1="550" y1="70" x2="550" y2="172" stroke-width="3" stroke-dasharray="10 8"/>
+  <line class="d-line" x1="340" y1="70" x2="340" y2="172" stroke-width="3" stroke-dasharray="14 10"/>
+  <!-- Dimension brackets -->
+  <line class="d-ink-s" x1="40" y1="26" x2="640" y2="26" stroke-width="2"/>
+  <line class="d-ink-s" x1="40" y1="20" x2="40" y2="32" stroke-width="2"/>
+  <line class="d-ink-s" x1="640" y1="20" x2="640" y2="32" stroke-width="2"/>
+  <text class="d-tb" x="340" y="21" text-anchor="middle" style="font-size:15px">Road (väg)</text>
+  <line class="d-ink-s" x1="130" y1="48" x2="550" y2="48" stroke-width="2"/>
+  <line class="d-ink-s" x1="130" y1="42" x2="130" y2="54" stroke-width="2"/>
+  <line class="d-ink-s" x1="550" y1="42" x2="550" y2="54" stroke-width="2"/>
+  <text class="d-tb" x="340" y="43" text-anchor="middle" style="font-size:14px">Carriageway (körbana)</text>
+  <!-- Labels inside road -->
+  <text class="d-tw" x="85" y="114" text-anchor="middle" font-size="13">Shoulder</text>
+  <text class="d-tw" x="85" y="132" text-anchor="middle" font-size="12">(vägren)</text>
+  <text class="d-tw-b" x="235" y="114" text-anchor="middle" font-size="15">Lane (körfält)</text>
+  <path class="d-arrow-w" d="M 235 152 L 235 126" marker-end="url(#road-parts-and-lanes-aw)"/>
+  <text class="d-tw-b" x="445" y="132" text-anchor="middle" font-size="15">Lane (körfält)</text>
+  <path class="d-arrow-w" d="M 445 82 L 445 108" marker-end="url(#road-parts-and-lanes-aw)"/>
+  <text class="d-tw" x="595" y="114" text-anchor="middle" font-size="13">Shoulder</text>
+  <text class="d-tw" x="595" y="132" text-anchor="middle" font-size="12">(vägren)</text>
+  <!-- Bottom two cards: Lane choice rules -->
+  <rect class="d-panel" x="10" y="196" width="322" height="152" rx="10"/>
+  <circle class="d-yellow" cx="44" cy="230" r="20" stroke="#c4232c" stroke-width="4"/>
+  <text class="d-num-t" x="44" y="236" text-anchor="middle" font-size="16">70</text>
+  <text class="d-tb" x="76" y="226">70 km/h or lower</text>
+  <text class="d-ts" x="76" y="244">2+ marked lanes in your direction</text>
+  <text class="d-t" x="26" y="276">You may use whichever lane best</text>
+  <text class="d-t" x="26" y="296">suits your onward journey – then</text>
+  <text class="d-t" x="26" y="316">stay in it (no weaving, TrF 3:7, 3:9).</text>
+
+  <rect class="d-panel" x="348" y="196" width="322" height="152" rx="10"/>
+  <circle class="d-yellow" cx="382" cy="230" r="20" stroke="#c4232c" stroke-width="4"/>
+  <text class="d-num-t" x="382" y="236" text-anchor="middle" font-size="15">100</text>
+  <text class="d-tb" x="414" y="226">Above 70 km/h</text>
+  <text class="d-ts" x="414" y="244">e.g. 80, 90, 100, 110 or 120 km/h</text>
+  <text class="d-t" x="364" y="276">Drive in the rightmost lane.</text>
+  <text class="d-t" x="364" y="296">Use left lanes only to overtake or</text>
+  <text class="d-t" x="364" y="316">where destination signs assign lanes.</text>
+</svg>

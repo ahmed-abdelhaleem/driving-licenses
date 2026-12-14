@@ -12,6 +12,7 @@
   en: learner's permit
   also: [licence permit, provisional permit]
   def: "A decision from Transportstyrelsen that you meet the health and personal requirements to get a licence. You need it before you may practise or take any test. It is valid for five years."
+  image: "fig:licence-steps-car"
   law: ["kkl|1:1", "kkl|3:2"]
   related: [halsodeklaration, synintyg, handledare]
   lessons: [learner-permit]
@@ -30,6 +31,7 @@
   en: licence category
   also: [entitlement]
   def: "A letter code on the licence that says which kind of vehicle you may drive, for example B for cars and A for motorcycles."
+  image: "fig:mc-categories"
   law: ["kkl|2:5"]
   related: [korkort]
   lessons: [journey-car, journey-mc]
@@ -55,6 +57,7 @@
   en: supervisor (for private practice)
   also: [private instructor]
   def: "A person approved by Transportstyrelsen to supervise your private practice. They must be at least 24 and have held a licence for the vehicle type for at least five of the last ten years. During practice the supervisor counts as the driver."
+  image: "photo:learner-sign"
   law: ["kkl|4:7"]
   related: [ovningskorning, handledarbevis, korkortstillstand]
   lessons: [practice-driving]
@@ -63,6 +66,7 @@
   sv: handledarbevis
   en: supervisor certificate
   def: "The document showing that someone is approved as your supervisor. The supervisor must carry it during private practice (on paper or in a digital mailbox)."
+  image: "photo:learner-sign"
   related: [handledare]
   lessons: [practice-driving]
 
@@ -87,6 +91,7 @@
   sv: riskutbildning
   en: risk education
   def: "A compulsory two-part course before the licence tests. Part 1 covers alcohol, drugs, tiredness and other risks; part 2 covers speed, safety and difficult conditions on a skid track (car) or manoeuvre track (motorcycle). Valid until you get your licence, at most five years."
+  image: "fig:licence-steps-car"
   law: ["kkl|3:4b"]
   related: [halkbana]
   lessons: [risk-education]
@@ -96,6 +101,7 @@
   en: skid track
   also: [skid pan, slippery track]
   def: "A practice area with a very slippery surface, used in part 2 of the car risk education so you feel how far a car slides and how long it takes to stop."
+  image: "fig:understeer-oversteer"
   related: [riskutbildning, vaggrepp]
   lessons: [risk-education, skids-and-traction]
 
@@ -104,6 +110,7 @@
   en: theory test
   also: [teoriprov, knowledge test]
   def: "The written part of the licence test at Trafikverket: 70 multiple-choice questions in 50 minutes, of which 65 count. You pass with 52 points or more."
+  image: "fig:theory-test-format"
   related: [korprov, forarprov]
   lessons: [theory-test]
 
@@ -112,6 +119,7 @@
   en: driving test
   also: [practical test, riding test]
   def: "The practical part of the licence test, where an examiner from Trafikverket assesses your driving or riding."
+  image: "fig:licence-steps-car"
   related: [kunskapsprov, forarprov, forarprovare]
   lessons: [driving-test-car, riding-test-mc]
 
@@ -119,6 +127,7 @@
   sv: förarprov
   en: licence test
   def: "The whole test for a licence: the theory test and the driving test together (for AM only a theory test)."
+  image: "fig:theory-test-format"
   law: ["kkl|3:4"]
   related: [kunskapsprov, korprov]
   lessons: [theory-test]
@@ -134,6 +143,7 @@
   sv: prövotid
   en: probation period
   def: "The first two years after you pass the test (one year for AM). If your licence is revoked for an offence during this time, you must take the tests again."
+  image: "fig:probation"
   law: ["kkl|3:18"]
   related: [aterkallelse, sparrtid]
   lessons: [after-the-test, consequences]
@@ -143,6 +153,7 @@
   en: revocation (of the licence)
   also: [licence withdrawal, losing your licence]
   def: "When the authorities take away your right to drive, for example after speeding, drink-driving or running a red light. A waiting period (spärrtid) is set."
+  image: "fig:licence-seized"
   law: ["kkl|5:3"]
   related: [sparrtid, provotid, varning]
   lessons: [consequences]
@@ -153,6 +164,7 @@
   also: [disqualification period]
   def: "A period during which you cannot get a licence. It is set when a licence is revoked, or when a learner's permit is refused for personal reasons."
   more: "After a revocation the period is at least one month and at most three years. If the licence is revoked for a grave offence such as aggravated drink-driving, it is at least one year."
+  image: "fig:licence-seized"
   law: ["kkl|3:9", "kkl|5:6"]
   related: [aterkallelse, korkortstillstand]
   lessons: [consequences]
@@ -161,6 +173,7 @@
   sv: varning
   en: warning (instead of revocation)
   def: "A milder decision than revocation, used for less serious cases. You keep your licence."
+  image: "fig:licence-seized"
   law: ["kkl|5:9"]
   related: [aterkallelse]
   lessons: [consequences]
@@ -170,6 +183,7 @@
   en: code 78 – automatic only
   also: [automatic restriction]
   def: "A condition on the licence after a driving test in a car without a clutch pedal. You may only drive vehicles with automatic transmission until you pass a test in a manual car."
+  image: "photo:auto-selector"
   related: [automatlada, behorighet]
   lessons: [code-78]
 
@@ -186,6 +200,7 @@
   sv: personbil
   en: passenger car
   def: "A car made mainly to carry people, with at most eight seats besides the driver's seat. Motorhomes are class II passenger cars."
+  image: "sign:S3"
   law: ["vtdl|2"]
   related: [lastbil, totalvikt]
   lessons: [journey-car]
@@ -195,6 +210,7 @@
   en: truck
   also: [lorry]
   def: "A car made mainly to carry goods. A light truck (lätt lastbil) has a total weight of at most 3,500 kg; heavier ones are heavy trucks."
+  image: "sign:S1"
   law: ["vtdl|2"]
   related: [personbil, totalvikt]
   lessons: [journey-car]
@@ -203,6 +219,7 @@
   sv: motorcykel
   en: motorcycle
   def: "A motor vehicle more powerful or faster than a moped, with two wheels, or three symmetrical wheels (up to 1,000 kg), or four wheels with limits on weight and power. Divided into light and heavy motorcycles."
+  image: "sign:S7"
   law: ["vtdl|2"]
   related: [moped]
   lessons: [journey-mc]
@@ -211,6 +228,7 @@
   sv: moped
   en: moped
   def: "A small motor vehicle built for at most 45 km/h. Class I mopeds (EU mopeds) need licence AM; class II mopeds are built for at most 25 km/h."
+  image: ["sign:S8", "sign:C5"]
   law: ["vtdl|2"]
   related: [motorcykel]
   lessons: [pedestrians-and-cyclists]
@@ -220,6 +238,7 @@
   en: total weight
   also: [gross vehicle weight rating, maximum authorised mass]
   def: "The vehicle's kerb weight plus the heaviest load of people and goods it is built for. It is written in the registration certificate and does not change with what you carry today."
+  image: ["fig:vehicle-weights", "sign:T5"]
   law: ["vtdl|2"]
   related: [tjanstevikt, bruttovikt, latt-slapfordon]
   lessons: [journey-car, towing-trailers]
@@ -229,6 +248,7 @@
   en: kerb weight
   also: [curb weight, service weight]
   def: "The weight of the vehicle ready to drive, with fuel, oil, water, tools and spare wheel – and for a car, the driver."
+  image: "fig:vehicle-weights"
   law: ["vtdl|2"]
   related: [totalvikt, maxlast]
   lessons: [towing-trailers]
@@ -238,6 +258,7 @@
   en: maximum load
   also: [maximilast, maximum payload]
   def: "The heaviest load – passengers and goods – a vehicle may carry: the total weight minus the kerb weight. Transportstyrelsen calls it maximilast."
+  image: "fig:vehicle-weights"
   law: ["ts-weights"]
   related: [totalvikt, tjanstevikt]
   lessons: [passengers-and-loads]
@@ -255,6 +276,7 @@
   sv: lätt släpfordon
   en: light trailer
   def: "A trailer with a total weight of at most 750 kg – or a heavier trailer, as long as the towing car and the trailer together have a total weight of at most 3,500 kg. A B licence allows one light trailer."
+  image: "fig:trailer-rules"
   law: ["vtdl|2", "kkl|2:5"]
   related: [totalvikt, slapkarra]
   lessons: [towing-trailers]
@@ -263,6 +285,7 @@
   sv: släpkärra
   en: light trailer with a fixed drawbar
   def: "A trailer with a rigid drawbar whose vertical load on the towing vehicle is at most 10 % of the trailer's total weight or 1 tonne – the usual small car trailer."
+  image: "sign:S9"
   law: ["vtdl|2"]
   related: [latt-slapfordon]
   lessons: [towing-trailers]
@@ -272,6 +295,7 @@
   sv: väg
   en: road
   def: "In law, any road, street, square or other place generally used for motor traffic, plus cycle routes and footpaths or bridle paths next to them."
+  image: "fig:road-parts-and-lanes"
   law: ["vtdf|2"]
   related: [korbana, vagren]
   lessons: [road-position]
@@ -281,6 +305,7 @@
   en: carriageway
   also: [roadway]
   def: "The part of the road meant for vehicles – not the cycle track and not the shoulder."
+  image: "fig:road-parts-and-lanes"
   law: ["vtdf|2"]
   related: [korfalt, vagren]
   lessons: [road-position]
@@ -289,6 +314,7 @@
   sv: körfält
   en: lane
   def: "A strip of the carriageway along the road, marked with lines, or wide enough for one line of four-wheeled vehicles if there are no lines."
+  image: "fig:road-parts-and-lanes"
   law: ["vtdf|2"]
   related: [korbana]
   lessons: [road-position, turning-and-lanes]
@@ -298,6 +324,7 @@
   en: road shoulder
   also: [hard shoulder, verge strip]
   def: "The part of the road outside the edge line, meant for vehicles but not part of the carriageway. Slow vehicles, cyclists without a cycle track and class I mopeds must use it if it is wide enough."
+  image: "fig:road-parts-and-lanes"
   law: ["vtdf|2", "tf|3:12"]
   related: [korbana, kantlinje]
   lessons: [road-position]
@@ -350,6 +377,7 @@
   en: junction
   also: [intersection, crossroads]
   def: "A place where roads meet or cross. Exits from car parks, petrol stations, properties and similar places do not count as junctions: drivers coming out of them must give way to everyone, and signs such as speed limits continue past them."
+  image: ["sign:A28", "fig:right-hand-rule"]
   related: [hogerregeln, vajningsplikt]
   lessons: [right-of-way, turning-and-lanes]
 
@@ -394,6 +422,7 @@
   en: slip road / acceleration lane
   also: [on-ramp, merging lane]
   def: "The lane you use to reach the speed of the traffic before joining a motorway or other road. Leave it as soon as you can do so without danger or causing obstruction."
+  image: "fig:acceleration-lane"
   law: ["tf|3:23", "vtdf|2"]
   related: [motorvag, avfart]
   lessons: [motorways]
@@ -403,6 +432,7 @@
   en: exit / deceleration lane
   also: [off-ramp]
   def: "The lane for leaving a road. Move into it as early as possible and slow down there, not on the main carriageway."
+  image: "sign:F7"
   law: ["tf|3:23", "vtdf|2"]
   related: [pafart]
   lessons: [motorways]
@@ -420,6 +450,7 @@
   sv: bashastighet
   en: base speed limit
   def: "The general speed limit of 70 km/h outside built-up areas, which applies where no other limit is signed."
+  image: "fig:speed-limits-sweden"
   law: ["tf|3:17"]
   related: [tattbebyggt-omrade]
   lessons: [speed-limits]
@@ -447,6 +478,7 @@
   sv: cykelpassage
   en: cycle passage
   def: "A place marked on the road where cyclists cross, without sign B8. Drivers must adapt their speed so cyclists on it are not put in danger."
+  image: "sign:M16"
   law: ["tf|3:61", "vtdf|2"]
   related: [cykeloverfart]
   lessons: [pedestrians-and-cyclists]
@@ -464,6 +496,7 @@
   sv: cykelfält
   en: cycle lane
   def: "A lane on the carriageway marked for cyclists and class II mopeds. You may not stop or park in it."
+  image: "sign:M5"
   law: ["tf|3:53", "vtdf|2"]
   related: [cykelbana]
   lessons: [stopping-and-parking]
@@ -530,6 +563,7 @@
   sv: omkörning
   en: overtaking
   def: "Driving past a vehicle going in the same direction. Normally on the left; on the right if the vehicle ahead is turning left."
+  image: "fig:overtaking-forbidden"
   law: ["tf|3:31", "tf|3:32"]
   related: [mote]
   lessons: [meeting-and-overtaking]
@@ -538,6 +572,7 @@
   sv: möte
   en: meeting oncoming traffic
   def: "When vehicles going in opposite directions pass each other. Keep to the right and leave a safe gap at the side."
+  image: ["sign:A25", "sign:B6", "sign:E18"]
   law: ["tf|3:30"]
   related: [omkorning]
   lessons: [meeting-and-overtaking]
@@ -546,6 +581,7 @@
   sv: parkering
   en: parking
   def: "Leaving a vehicle standing, with or without the driver, for any reason other than the traffic, avoiding danger, letting people in or out, or loading and unloading goods."
+  image: "fig:parking-rules-10m"
   law: ["vtdf|2"]
   related: [stannande]
   lessons: [stopping-and-parking]
@@ -554,6 +590,7 @@
   sv: stannande
   en: stopping
   def: "Standing still with a vehicle for a short time, for example to let a passenger out or to load – but not because of the traffic or to avoid danger, and not parking."
+  image: "fig:parking-rules-10m"
   law: ["vtdf|2"]
   related: [parkering]
   lessons: [stopping-and-parking]
@@ -582,6 +619,7 @@
   sv: varselljus
   en: daytime running lights
   def: "Lights that make the vehicle easier to see in daylight. They may be used instead of dipped headlights in daylight, but not in darkness, at dawn or dusk, or in bad weather."
+  image: "fig:car-lights-guide"
   law: ["tf|3:71"]
   related: [halvljus]
   lessons: [vehicle-lights]
@@ -590,6 +628,7 @@
   sv: vinterdäck
   en: winter tyres
   def: "Tyres made for snow and ice, with or without studs. From 1 December to 31 March cars must have winter tyres or equivalent when there are winter road conditions; tread depth at least 3 mm."
+  image: "photo:winter-tyre-symbol"
   law: ["tf|4:18a"]
   related: [dubbdack, monsterdjup, vintervaglag]
   lessons: [tyres, winter-driving]
@@ -598,6 +637,7 @@
   sv: dubbdäck
   en: studded tyres
   def: "Winter tyres with metal studs for grip on ice. Allowed from 1 October to 15 April, and outside that period if there is or may be winter road conditions."
+  image: "photo:studded-tyre"
   related: [vinterdack]
   lessons: [tyres]
 
@@ -613,6 +653,7 @@
   sv: vinterväglag
   en: winter road conditions
   def: "Snow, ice, slush or frost on any part of the road. The police decide whether it applies where you are."
+  image: "fig:winter-tyre-dates"
   related: [vinterdack]
   lessons: [tyres, winter-driving]
 
@@ -621,6 +662,7 @@
   en: road grip
   also: [friction, traction]
   def: "How well the tyres hold the road. It falls sharply on wet, icy or snowy roads, which makes braking distances much longer."
+  image: "fig:understeer-oversteer"
   related: [halkbana, vattenplaning]
   lessons: [skids-and-traction, winter-driving]
 
@@ -629,6 +671,7 @@
   en: aquaplaning
   also: [hydroplaning]
   def: "When a layer of water lifts the tyres off the road, so the car or motorcycle cannot be steered or braked. More likely at high speed, with worn tyres and in deep water."
+  image: "fig:reflector-and-aquaplaning"
   related: [vaggrepp]
   lessons: [darkness-and-weather]
 
@@ -636,6 +679,7 @@
   sv: reaktionstid
   en: reaction time
   def: "The time from when you see a danger until you start to brake. During that time the vehicle keeps going at full speed."
+  image: "fig:stopping-distance"
   related: [reaktionsstracka, stoppstracka]
   lessons: [speed-and-stopping-distance]
 
@@ -643,6 +687,7 @@
   sv: reaktionssträcka
   en: reaction distance
   def: "The distance travelled during your reaction time, before the brakes start to work. It grows in step with your speed."
+  image: "fig:stopping-distance"
   related: [reaktionstid, bromsstracka, stoppstracka]
   lessons: [speed-and-stopping-distance]
 
@@ -650,6 +695,7 @@
   sv: bromssträcka
   en: braking distance
   def: "The distance from when the brakes start to work until the vehicle stops. Double the speed and it becomes about four times as long."
+  image: "fig:stopping-distance"
   related: [reaktionsstracka, stoppstracka]
   lessons: [speed-and-stopping-distance]
 
@@ -657,6 +703,7 @@
   sv: stoppsträcka
   en: stopping distance
   def: "Reaction distance plus braking distance: the whole distance you travel from seeing a danger until you stand still."
+  image: "fig:stopping-distance"
   related: [reaktionsstracka, bromsstracka]
   lessons: [speed-and-stopping-distance]
 
@@ -673,6 +720,7 @@
   en: drink-driving / drug-driving
   also: [driving under the influence, DUI]
   def: "Driving a motor vehicle with at least 0.2 per mille alcohol in the blood (0.10 mg per litre in breath), with any narcotic substance in the blood that was not prescribed, or so affected that you cannot drive safely."
+  image: "fig:alcohol-limits-and-burn"
   law: ["tbl|4"]
   related: [grovt-rattfylleri]
   lessons: [alcohol-and-drugs]
@@ -681,6 +729,7 @@
   sv: grovt rattfylleri
   en: aggravated drink-driving
   def: "Drink- or drug-driving judged as grave, especially with at least 1.0 per mille in the blood (0.50 mg/l in breath), when considerably affected, or when the driving meant an obvious danger to traffic safety. Up to two years in prison."
+  image: "fig:alcohol-limits-and-burn"
   law: ["tbl|4a"]
   related: [rattfylleri]
   lessons: [alcohol-and-drugs]
@@ -690,6 +739,7 @@
   en: leaving the scene of an accident
   also: [hit and run]
   def: "Driving away from an accident you were involved in without helping or without giving your name and address. It is a crime."
+  image: "fig:emergency-scene-l-abc"
   law: ["tbl|5", "tf|2:8"]
   related: []
   lessons: [accidents-first-aid]
@@ -717,6 +767,7 @@
   sv: varningstriangel
   en: warning triangle
   def: "A red reflective triangle placed on the road behind a broken-down vehicle to warn traffic, when the vehicle must carry one and the rules say it should be used."
+  image: "photo:warning-triangle"
   law: ["tf|3:57"]
   related: []
   lessons: [accidents-first-aid]
@@ -734,6 +785,7 @@
   sv: frikopplingspunkt
   en: biting point
   def: "The point, as you lift the clutch pedal (or let out the clutch lever on a motorcycle), where the clutch starts to grip and the vehicle wants to move. Finding it smoothly is the key to moving off without stalling."
+  image: "photo:pedals-manual"
   related: [koppling, kopplingshandtag]
   lessons: [manual-gearbox, mc-controls]
 
@@ -774,6 +826,7 @@
   sv: motorbroms
   en: engine braking
   def: "Slowing down by lifting off the accelerator with a gear engaged, so that the engine holds the vehicle back. A lower gear gives stronger engine braking. Use it on long descents so the brakes do not overheat."
+  image: "fig:abs-vs-locked-wheels"
   related: [fardbroms, regenerativ-bromsning, manuell-vaxellada]
   lessons: [manual-gearbox, automatic-gearbox, brakes-and-abs]
 
@@ -781,6 +834,7 @@
   sv: färdbroms
   en: service brake (foot brake)
   def: "The vehicle's main brake, worked with the brake pedal. On a car it brakes all four wheels. It is hydraulic: the pedal pushes brake fluid that presses the brake pads against the discs."
+  image: "photo:pedals-manual"
   related: [parkeringsbroms, bromsservo, abs, bromsvatska]
   lessons: [brakes-and-abs]
 
@@ -788,6 +842,7 @@
   sv: bromsservo
   en: brake servo
   def: "A device that helps you press the brake pedal. It works when the engine is running – if the engine stops, the pedal feels much heavier and you must press much harder."
+  image: "fig:abs-vs-locked-wheels"
   related: [fardbroms]
   lessons: [brakes-and-abs]
 
@@ -795,6 +850,7 @@
   sv: parkeringsbroms (handbroms)
   en: parking brake (handbrake)
   def: "The brake that holds the vehicle still when it is parked – a lever, a pedal or an electric button. It is too weak for normal braking while driving, but it helps you start on a hill."
+  image: "fig:car-safety-check-points"
   related: [fardbroms, vaxelvaljare]
   lessons: [car-controls, brakes-and-abs, automatic-gearbox]
 
@@ -802,6 +858,7 @@
   sv: ABS (låsningsfria bromsar)
   en: ABS – anti-lock brakes
   def: "A system that stops the wheels from locking when you brake hard, so you can still steer. It does not create more grip, and you must not assume that the vehicle stops in a shorter distance. When it works you feel the pedal pulse – keep pressing."
+  image: "fig:abs-vs-locked-wheels"
   related: [antisladdsystem, fardbroms, automatisk-nodbroms]
   lessons: [brakes-and-abs, mc-braking]
 
@@ -810,6 +867,7 @@
   en: ESC – electronic stability control
   also: [anti-skid system, ESP]
   def: "A system that senses when the car starts to skid and brakes individual wheels – and may reduce engine power – to keep the car on course. A flashing ESC light means the system is working: the road is slippery, slow down."
+  image: "fig:active-vs-passive-safety"
   related: [abs, sladd, understyrning, overstyrning]
   lessons: [skids-and-traction, safety-systems-car]
 
@@ -817,6 +875,7 @@
   sv: automatisk nödbroms
   en: AEB – automatic emergency braking
   def: "A system that brakes by itself to avoid or reduce a collision with a vehicle ahead – in some cars also with pedestrians and cyclists. It works only in certain conditions and cannot see everything: you are still the driver."
+  image: "fig:active-vs-passive-safety"
   related: [abs, antisladdsystem]
   lessons: [safety-systems-car, brakes-and-abs]
 
@@ -824,6 +883,7 @@
   sv: bromsvätska
   en: brake fluid
   def: "The liquid that carries the force from the brake pedal to the brakes. The level in its reservoir should be between MIN and MAX. A falling level can mean a leak or worn brake pads – go to a workshop."
+  image: "fig:car-safety-check-points"
   related: [fardbroms, kylvatska, oljesticka]
   lessons: [safety-check-car]
 
@@ -831,6 +891,7 @@
   sv: kylvätska
   en: coolant
   def: "The liquid that cools the engine. Check the level in the expansion tank, between MIN and MAX, when the engine is cold. Never open the cap on a hot engine – the hot liquid is under pressure."
+  image: "fig:car-safety-check-points"
   related: [bromsvatska, oljesticka]
   lessons: [safety-check-car]
 
@@ -846,6 +907,7 @@
   sv: varningslampa
   en: warning light
   def: "A symbol that lights up on the dashboard. Most cars use colours: **red** = serious fault or danger, stop as soon as it is safe; **yellow/orange** = fault or something to check, get it checked soon; **green/blue** = information. The owner's manual explains each symbol."
+  image: "fig:dashboard-warning-colours"
   related: [oljesticka, abs, antisladdsystem]
   lessons: [car-controls, safety-check-car]
 
@@ -854,6 +916,7 @@
   en: direction indicator
   also: [indicator, turn signal, blinker]
   def: "The flashing orange lights you use to show that you will pull out from the roadside, turn, turn around, change lanes or otherwise move noticeably sideways. Signal in good time before the manoeuvre, and make sure the signal stops when it is done."
+  image: "fig:car-safety-check-points"
   law: ["tf|3:65"]
   related: [varningsblinkers]
   lessons: [car-controls, basic-duties]
@@ -862,6 +925,7 @@
   sv: varningsblinkers
   en: hazard warning lights
   def: "All the indicators flashing at the same time – the button with a red triangle. Use them when your vehicle is standing still after a breakdown or accident and temporarily obstructs traffic."
+  image: "fig:emergency-scene-l-abc"
   related: [varningstriangel, korriktningsvisare]
   lessons: [vehicle-lights, accidents-first-aid, motorways]
 
@@ -869,6 +933,7 @@
   sv: dimljus
   en: front fog lights
   def: "Extra low, wide lights at the front. In daylight they may be used instead of dipped beam, and in fog or heavy rain or snow instead of dipped beam – but not together with dipped beam (except on a motorcycle in daylight)."
+  image: "fig:car-lights-guide"
   law: ["tf|3:71"]
   related: [dimbakljus, halvljus, varselljus]
   lessons: [vehicle-lights]
@@ -877,6 +942,7 @@
   sv: dimbakljus
   en: rear fog light
   def: "A very bright red light at the back. It may only be used in fog, heavy rain or snow or similarly poor visibility, and in a way that does not dazzle the drivers behind you. Switch it off when visibility improves."
+  image: "fig:car-lights-guide"
   law: ["tf|3:72"]
   related: [dimljus, halvljus]
   lessons: [vehicle-lights, darkness-and-weather]
@@ -885,6 +951,7 @@
   sv: parkeringsljus (positionsljus)
   en: parking lights (position lights)
   def: "Weak lights at the front and back that show the vehicle's position. In darkness, dusk or dawn a vehicle stopped or parked on the road must show parking lights and rear lights, unless an exception applies."
+  image: "fig:car-lights-guide"
   law: ["tf|3:74", "tf|3:75"]
   related: [halvljus, stannande, parkering]
   lessons: [vehicle-lights]
@@ -893,6 +960,7 @@
   sv: bilbälte
   en: seat belt
   def: "The most important protection in a car. Everyone in the vehicle must use it, with few exceptions. Wear it tight: the lap part low over the hips and the diagonal part over the middle of the shoulder."
+  image: "fig:seat-belt-position"
   law: ["tf|4:10"]
   related: [krockkudde, nackstod, bilbarnstol]
   lessons: [safety-systems-car, passengers-and-loads]
@@ -911,6 +979,7 @@
   sv: krockkudde
   en: airbag
   def: "A bag that inflates in a fraction of a second in a collision and catches the head and body. It is made to work together with the seat belt. A child is not safe in front of an active airbag until about 140 cm tall."
+  image: "fig:active-vs-passive-safety"
   related: [bilbalte, bilbarnstol]
   lessons: [safety-systems-car, passengers-and-loads]
 
@@ -918,6 +987,7 @@
   sv: nackstöd
   en: head restraint
   def: "The cushion on top of the seat back. Adjusted high enough and close to the back of the head, it protects the neck in a rear-end collision."
+  image: "fig:seat-belt-position"
   related: [whiplash, bilbalte]
   lessons: [car-controls, safety-systems-car]
 
@@ -925,6 +995,7 @@
   sv: whiplashskada
   en: whiplash injury
   def: "A neck injury caused when the head is thrown back and forth – common in rear-end collisions. A correctly adjusted head restraint reduces the risk."
+  image: "fig:seat-belt-position"
   related: [nackstod]
   lessons: [safety-systems-car]
 
@@ -932,6 +1003,7 @@
   sv: aktiv och passiv säkerhet
   en: active and passive safety
   def: "**Active** safety helps you avoid a crash – for example ABS, ESC and automatic emergency braking. **Passive** safety protects you in a crash – for example seat belts, airbags, head restraints and the car body."
+  image: "fig:active-vs-passive-safety"
   related: [abs, antisladdsystem, bilbalte, krockkudde]
   lessons: [safety-systems-car]
 
@@ -939,6 +1011,7 @@
   sv: framhjulsdrift / bakhjulsdrift / fyrhjulsdrift
   en: front-, rear- and four-wheel drive
   def: "Which wheels the engine drives. Front-wheel drive tends to understeer if you go too fast into a bend; rear-wheel drive can oversteer with too much power; four-wheel drive gives better traction when accelerating, but does **not** help you brake or steer better."
+  image: "fig:understeer-oversteer"
   related: [understyrning, overstyrning, vaggrepp]
   lessons: [skids-and-traction]
 
@@ -947,6 +1020,7 @@
   sv: sladd
   en: skid
   def: "When tyres lose their grip and slide, so the vehicle no longer goes where you steer. Skids are usually caused by braking, accelerating or steering too harshly, or by driving too fast for the road conditions."
+  image: "fig:understeer-oversteer"
   related: [understyrning, overstyrning, vaggrepp, antisladdsystem, halkbana]
   lessons: [skids-and-traction, winter-driving]
 
@@ -970,6 +1044,7 @@
   sv: viktöverföring
   en: weight transfer
   def: "How the vehicle's weight moves when you brake, accelerate or turn: forward when you brake, backward when you accelerate, and to the outer wheels in a bend. The wheels with less weight on them grip less."
+  image: "fig:mc-brake-share"
   related: [vaggrepp, sladd]
   lessons: [skids-and-traction, mc-braking]
 
@@ -978,6 +1053,7 @@
   sv: slitbana
   en: tread
   def: "The patterned part of the tyre that touches the road. Grip on wet roads, snow and ice gets much worse as the tread wears – long before it reaches the legal minimum depth."
+  image: "fig:tread-depth"
   related: [monsterdjup, vinterdack, vattenplaning]
   lessons: [tyres]
 
@@ -994,6 +1070,7 @@
   sv: lufttryck (däcktryck)
   en: tyre pressure
   def: "How much air there is in a tyre. The wrong pressure affects handling, fuel consumption and how long the tyre lasts. Find the right pressure in the owner's manual, check it with cold tyres, and increase it as the manual says when the car is fully loaded."
+  image: "fig:car-safety-check-points"
   related: [slitbana, monsterdjup]
   lessons: [tyres, safety-check-car]
 
@@ -1001,6 +1078,7 @@
   sv: svartis (blank is)
   en: black ice
   def: "Thin, transparent ice that makes the road look just wet. Watch out especially on bridges and viaducts, which freeze earlier than the road around them, and in shaded places, which stay icy longer."
+  image: "fig:winter-tyre-dates"
   related: [vintervaglag, vaggrepp]
   lessons: [winter-driving]
 
@@ -1016,6 +1094,7 @@
   sv: lätt motorcykel
   en: light motorcycle (category A1)
   def: "A motorcycle with an engine of at most 125 cm³ and at most 11 kW, and at most 0.1 kW per kg of kerb weight. Licence A1, from age 16."
+  image: "fig:mc-categories"
   law: ["vtdl|2", "kkl|2:5"]
   related: [mellanstor-motorcykel, tung-motorcykel, behorighet]
   lessons: [journey-mc]
@@ -1024,6 +1103,7 @@
   sv: mellanstor motorcykel
   en: medium motorcycle (category A2)
   def: "A two-wheeled motorcycle with at most 35 kW and at most 0.2 kW per kg of kerb weight. If it has been restricted, it may not come from a motorcycle with more than double the power (70 kW). Licence A2, from age 18."
+  image: "fig:mc-categories"
   law: ["kkl|2:5"]
   related: [latt-motorcykel, tung-motorcykel, behorighet]
   lessons: [journey-mc]
@@ -1032,6 +1112,7 @@
   sv: tung motorcykel
   en: heavy motorcycle (category A)
   def: "Any two- or three-wheeled motorcycle, whatever its size or power. Licence A, from age 24 – or from 20 if you have held A2 for at least two years."
+  image: "fig:mc-categories"
   law: ["kkl|2:5", "kkl|3:1"]
   related: [latt-motorcykel, mellanstor-motorcykel, behorighet]
   lessons: [journey-mc]
@@ -1048,6 +1129,7 @@
   sv: kurvtagning
   en: cornering
   def: "Riding through a bend. Slow down before the bend while the motorcycle is upright, look through the bend to where you want to go, lean with a push on the grip and keep a smooth, steady throttle."
+  image: "fig:counter-steering"
   related: [motstyrning, vaggrepp]
   lessons: [mc-cornering]
 
@@ -1055,6 +1137,7 @@
   sv: gasreglage
   en: throttle (twist grip)
   def: "The right handlebar grip on a motorcycle. Twist it towards you for more power."
+  image: "fig:mc-controls-overview"
   related: [kopplingshandtag, frambroms]
   lessons: [mc-controls]
 
@@ -1062,6 +1145,7 @@
   sv: kopplingshandtag
   en: clutch lever
   def: "The lever on the left handlebar of a motorcycle, worked by the left hand. Pull it in to disconnect the engine from the gearbox, for example when you change gear or stop. At the riding test the motorcycle must have a manual gearbox and a clutch lever, unless the licence is for automatic motorcycles only."
+  image: "fig:mc-controls-overview"
   related: [frikopplingspunkt, vaxelpedal, krypkorning]
   lessons: [mc-controls]
 
@@ -1077,6 +1161,7 @@
   sv: frambroms
   en: front brake (motorcycle)
   def: "The motorcycle brake worked by the lever on the right handlebar. It gives about three-quarters of the braking power, so use both brakes to stop quickly. Squeeze it progressively – do not grab it."
+  image: "fig:mc-brake-share"
   related: [bakbroms, abs, kombinerade-bromsar]
   lessons: [mc-braking]
 
@@ -1084,6 +1169,7 @@
   sv: bakbroms
   en: rear brake (motorcycle)
   def: "The motorcycle brake worked by the pedal by the right footrest. It adds stability and some extra braking force, and helps you control the speed when riding slowly. In an emergency stop you use both brakes."
+  image: "fig:mc-controls-overview"
   related: [frambroms, krypkorning]
   lessons: [mc-braking, mc-controls]
 
@@ -1091,6 +1177,7 @@
   sv: kombinerade bromsar (CBS)
   en: combined brakes (CBS)
   def: "A system that links a motorcycle's front and rear brakes, so that one lever or pedal also applies the other brake. Under EU rules, new motorcycles over 125 cm³ must have ABS; for smaller motorcycles the manufacturer may choose between ABS and combined brakes."
+  image: "fig:mc-brake-share"
   related: [abs, frambroms, bakbroms]
   lessons: [mc-braking]
 
@@ -1098,6 +1185,7 @@
   sv: nödstoppreglage
   en: kill switch (engine stop switch)
   def: "The red switch on the right handlebar of a motorcycle that stops the engine quickly, for example after a fall. It is part of the safety check at the riding test."
+  image: "fig:mc-controls-overview"
   related: [gasreglage]
   lessons: [mc-controls, mc-safety-check]
 
@@ -1105,6 +1193,7 @@
   sv: krypkörning
   en: crawling (riding at walking pace)
   def: "Riding very slowly, where balance is hardest. Control the speed mainly with the clutch at the biting point, with a little steady throttle and light rear brake, and look ahead – not down. Part of the manoeuvre test."
+  image: "fig:mc-controls-overview"
   related: [kopplingshandtag, bakbroms, manoverprov]
   lessons: [mc-controls, riding-test-mc]
 
@@ -1112,6 +1201,7 @@
   sv: manöverprov
   en: manoeuvre test (motorcycle)
   def: "The part of the motorcycle riding test on a closed area: a low-speed part (crawling through a course with turns), a high-speed part (an evasive manoeuvre and a slalom at at least 50 km/h) and braking to a stop from 70 and 90 km/h with both brakes."
+  image: "fig:mc-controls-overview"
   related: [krypkorning, undanmanover, korprov]
   lessons: [riding-test-mc]
 
@@ -1119,6 +1209,7 @@
   sv: undanmanöver
   en: evasive manoeuvre
   def: "Quickly steering around an obstacle you cannot stop in front of. On a motorcycle it is done with counter-steering. In the riding test it is done at at least 50 km/h."
+  image: "fig:counter-steering"
   related: [motstyrning, manoverprov]
   lessons: [mc-cornering, riding-test-mc]
 
@@ -1143,6 +1234,7 @@
   sv: drivkedja
   en: drive chain
   def: "The chain that takes the power from the gearbox to the rear wheel on many motorcycles. Check its slack (the right value is in the manual) and keep it clean and lubricated. Too loose and it can jump off; too tight and it wears the gearbox and wheel bearings."
+  image: "fig:mc-check-points"
   related: [nodstoppreglage]
   lessons: [mc-safety-check]
 
@@ -1262,6 +1354,7 @@
   sv: räfflor
   en: rumble strips
   def: "Grooves milled into the centre or edge of the road that make a loud noise and vibration when a wheel drifts onto them. If they wake you, it is a sign to stop and rest – not to carry on."
+  image: "fig:fatigue-risks"
   related: [motesfri-vag]
   lessons: [fatigue]
 
@@ -1286,6 +1379,7 @@
   sv: utfart
   en: exit (from a property, car park etc.)
   def: "A way out onto a road from a car park, a property, a petrol station, a path or a similar place. When you drive out from an exit you give way to **every** vehicle on the road – the right-hand rule does not apply. A raised kerb or a pavement that continues across is a typical sign of an exit."
+  image: "fig:special-streets-compare"
   law: ["tf|3:21"]
   related: [vajningsplikt, hogerregeln]
   lessons: [right-of-way]
@@ -1302,6 +1396,7 @@
   sv: enskild väg
   en: private road
   def: "A road that is not kept by the state or a municipality. Direction signs to a private road are yellow with a red border."
+  image: "fig:direction-sign-colours"
   related: [vag]
   lessons: [direction-signs]
 
@@ -1309,7 +1404,7 @@
   sv: P-skiva
   en: parking disc
   def: "A disc you set to the time you parked and place visible in the windscreen, where panel T17 says it is required."
-  image: "sign:T17"
+  image: ["sign:T17", "fig:time-panel-and-disc"]
   law: ["vmf|2:30"]
   related: [parkering, tillaggstavla]
   lessons: [stopping-and-parking, additional-panels]
@@ -1332,6 +1427,7 @@
   sv: skolpatrull
   en: school crossing patrol
   def: "A patrol that helps children cross the road near a school. Road users must show special consideration for school patrols."
+  image: "fig:basic-duties-core"
   law: ["tf|2:1"]
   related: [overgangsstalle]
   lessons: [basic-duties, vulnerable-road-users]
@@ -1341,6 +1437,7 @@
   sv: avsökning
   en: scanning
   def: "Looking systematically all around – far ahead, near, to the sides, in the mirrors and over the shoulder – so that you discover risks early. The curriculum requires good scanning routines (*avsökningsrutiner*)."
+  image: "fig:scanning-routine"
   law: ["tsfs-2011-20|3:2", "tsfs-2011-19|3:2"]
   related: [sakerhetsmarginal, dodvinkel]
   lessons: [seeing-and-planning]
@@ -1349,6 +1446,7 @@
   sv: säkerhetsmarginal
   en: safety margin
   def: "Extra time and space around you – distance to the vehicle in front, to the side and to the road edge – so that you can handle the unexpected. The aim is to drive with such margins that you do not end up in critical situations at all."
+  image: "fig:time-gap"
   law: ["tsfs-2011-20|3:1"]
   related: [avsokning, stoppstracka]
   lessons: [seeing-and-planning]
@@ -1357,6 +1455,7 @@
   sv: bländning
   en: dazzle (glare)
   def: "Being blinded by strong light – from oncoming headlights or a low sun. Your eyes need some seconds to recover, and during that time you see very little. If you are dazzled, slow down at once and stop if needed. Dip your own lights in good time so that you do not dazzle others."
+  image: "fig:headlight-beams"
   law: ["tf|3:70", "tf|3:15"]
   related: [halvljus, helljus]
   lessons: [darkness-and-weather, vehicle-lights]
@@ -1365,6 +1464,7 @@
   sv: reflex
   en: reflector (for pedestrians)
   def: "A small reflective tag or band – or reflective clothing – worn in the dark. It makes a person visible from much further away in a vehicle's headlights."
+  image: "fig:reflector-and-aquaplaning"
   related: [halvljus, blandning]
   lessons: [darkness-and-weather, vulnerable-road-users]
 
@@ -1380,6 +1480,7 @@
   sv: viltolycksremsa
   en: wildlife accident marking strip
   def: "A special strip for marking the place of a wildlife collision – preferably on the side of the road where the animal disappeared. If you have none, use anything clearly visible, such as a plastic bag or a scarf."
+  image: "fig:wildlife-after-crash"
   related: [viltolycka]
   lessons: [wildlife]
 
@@ -1396,6 +1497,7 @@
   sv: HLR (hjärt-lungräddning)
   en: CPR – cardiopulmonary resuscitation
   def: "Chest compressions and rescue breaths – 30 compressions, then 2 breaths – for a person who does not respond and does not breathe normally. Call 112 first. If you cannot give rescue breaths, chest compressions alone are much better than nothing."
+  image: "fig:emergency-scene-l-abc"
   related: [hjartstartare, stabilt-sidolage]
   lessons: [accidents-first-aid]
 
@@ -1403,6 +1505,7 @@
   sv: hjärtstartare
   en: defibrillator (AED)
   def: "A portable device that checks the heart's rhythm and, if needed, gives an electric shock so that the heart can start beating normally again. Use one as soon as it is available – it gives spoken instructions and cannot harm the person."
+  image: "fig:emergency-scene-l-abc"
   related: [hlr]
   lessons: [accidents-first-aid]
 
@@ -1411,6 +1514,7 @@
   sv: Nollvisionen
   en: Vision Zero
   def: "The basis of Sweden's road safety work, decided by the Riksdag in 1997: no one should be killed or seriously injured in traffic. The current target is at most 133 deaths in road traffic in 2030."
+  image: "fig:road-deaths-2025"
   related: [grupptryck]
   lessons: [attitudes-and-risk]
 
@@ -1425,6 +1529,7 @@
   sv: trötthet (uttröttning)
   en: tiredness (fatigue)
   def: "A vehicle may not be driven by anyone who, because of illness, exhaustion, alcohol or other substances, cannot drive it safely. Opening a window or loud music does not remove tiredness – only rest and sleep do."
+  image: "fig:fatigue-risks"
   law: ["tf|3:1"]
   related: [rafflor, rattfylleri]
   lessons: [fatigue]
@@ -1457,6 +1562,7 @@
   sv: omhändertagande av körkort
   en: the police taking your licence
   def: "When the police take your licence on the spot – for example when you show clear signs of being affected by alcohol, or when the licence is likely to be revoked. The police send it to Transportstyrelsen within 48 hours, and Transportstyrelsen decides. For some offences, such as speeding, the police may let you drive for 48 hours."
+  image: "fig:licence-seized"
   law: ["kkl|5:7"]
   related: [aterkallelse, sparrtid, ordningsbot]
   lessons: [consequences]
@@ -1472,6 +1578,7 @@
   sv: säkerhetskontroll
   en: safety check
   def: "Checking that the vehicle is roadworthy – for example lights, brakes, tyres, steering and fluids. The driving test (car) and the riding test (motorcycle) start with a safety check, where the examiner asks you to check some of these."
+  image: "fig:mc-check-points"
   related: [oljesticka, monsterdjup, korforbud]
   lessons: [safety-check-car, mc-safety-check]
 
@@ -1480,6 +1587,7 @@
   sv: koldioxid (CO₂)
   en: carbon dioxide (CO₂)
   def: "The main greenhouse gas from traffic, formed when fuel is burnt in the engine. It causes climate change. Road traffic causes most of the greenhouse gas emissions from domestic transport in Sweden."
+  image: "fig:vehicle-emissions"
   related: [partiklar, sparsam-korning, euroklass]
   lessons: [environment-and-vehicles, eco-driving]
 
@@ -1487,6 +1595,7 @@
   sv: partiklar
   en: particles (particulate matter)
   def: "Tiny particles in the air from exhaust and from wear of brakes, tyres and the road surface. They are harmful to health, especially in towns. Reducing the wear between tyres and road is one reason for the rules on studded tyres. PM10 means inhalable particles."
+  image: "fig:vehicle-emissions"
   related: [dubbdack, kvavedioxid]
   lessons: [environment-and-vehicles]
 
@@ -1494,6 +1603,7 @@
   sv: kvävedioxid
   en: nitrogen dioxide
   def: "A gas in vehicle exhaust that is harmful to health and helps form ground-level ozone."
+  image: "fig:vehicle-emissions"
   related: [partiklar, euroklass]
   lessons: [environment-and-vehicles]
 
@@ -1501,6 +1611,7 @@
   sv: buller
   en: noise
   def: "Unwanted sound. Noise is the environmental problem that affects the most people in Sweden, and road traffic is by far the largest source. At low speeds the engine makes most of the noise; at higher speeds the tyres on the road dominate."
+  image: "fig:vehicle-emissions"
   related: [dubbdack]
   lessons: [environment-and-vehicles]
 
@@ -1508,6 +1619,7 @@
   sv: euroklass
   en: Euro class (emission standard)
   def: "EU limits for exhaust emissions from new vehicles, set in steps such as Euro 5 and Euro 6 – newer classes are stricter. The Euro class decides, for example, whether a car may drive in an environmental zone of class 2."
+  image: "sign:E31"
   related: [miljozon, kvavedioxid]
   lessons: [environment-and-vehicles]
 
@@ -1522,6 +1634,7 @@
   sv: sparsam körning
   en: eco-driving
   def: "Driving in a way that uses less fuel and causes less emissions: plan ahead, change up early, keep an even speed within the limits, use engine braking and do not idle. It is part of the curriculum and is assessed at both the theory test and the driving test. On average it saves about 7 percent of the fuel."
+  image: "fig:air-resistance"
   related: [motorbroms, tomgangskorning, motorvarmare, koldioxid]
   lessons: [eco-driving]
 
@@ -1529,6 +1642,7 @@
   sv: regenerativ bromsning
   en: regenerative braking
   def: "In electric and hybrid vehicles, the electric motor works as a generator when you lift off the accelerator, so it slows the vehicle while charging the battery. Use the foot brake whenever you need to stop properly."
+  image: "fig:electrified-cars"
   related: [elbil, motorbroms]
   lessons: [electric-and-hybrid, brakes-and-abs]
 
@@ -1536,6 +1650,7 @@
   sv: elbil
   en: battery electric car (BEV)
   def: "A car with only an electric motor and a large battery, charged from the grid. No exhaust from the car. Most have no clutch pedal and no gears to change, so they are driven like an automatic – a driving test in one gives code 78."
+  image: "fig:electrified-cars"
   related: [laddhybrid, elhybrid, regenerativ-bromsning, laddplats, villkor-78]
   lessons: [electric-and-hybrid]
 
@@ -1543,6 +1658,7 @@
   sv: laddhybrid
   en: plug-in hybrid (PHEV)
   def: "A car with a combustion engine and an electric motor with a battery you can charge from the grid, so shorter trips can be driven on electricity."
+  image: "fig:electrified-cars"
   related: [elbil, elhybrid, laddplats]
   lessons: [electric-and-hybrid]
 
@@ -1550,6 +1666,7 @@
   sv: elhybrid
   en: hybrid (HEV)
   def: "A car with a combustion engine plus a small electric motor and battery that are charged while driving and braking. It cannot be plugged in – so it may not park at a charging place."
+  image: "fig:electrified-cars"
   related: [elbil, laddhybrid, laddplats]
   lessons: [electric-and-hybrid]
 
@@ -1581,6 +1698,7 @@
   sv: Polisen
   en: the Swedish Police
   def: "Checks traffic – speed, alcohol and drugs, vehicles – gives on-the-spot fines, takes licences on the spot when needed, and must be notified after some accidents and wildlife collisions. Emergency number: 112."
+  image: ["sign:P2", "sign:P11"]
   related: [ordningsbot, omhandertagande, viltolycka]
   lessons: [consequences, wildlife, accidents-first-aid]
 
@@ -1603,6 +1721,7 @@
   sv: B96 (utökad behörighet B)
   en: B96 – extended B
   def: "A licence code that lets you tow a trailer over 750 kg where the car's and trailer's total weights together are over 3,500 kg but at most 4,250 kg. You get it after a special driving test."
+  image: "fig:trailer-rules"
   law: ["kkl|2:7a"]
   related: [behorighet, tagvikt, latt-slapfordon]
   lessons: [towing-trailers]
@@ -1611,6 +1730,7 @@
   sv: tågvikt
   en: maximum train weight
   def: "The highest combined total weight that the car and its trailer may have together, as set for the car. It is shown in the registration certificate (field F.3)."
+  image: "fig:vehicle-weights"
   related: [totalvikt, b96, slapkarra]
   lessons: [towing-trailers]
 
@@ -1618,5 +1738,6 @@
   sv: påskjutsbroms
   en: overrun brake
   def: "A trailer brake that works by itself: when the car slows down, the trailer pushes against the tow bar, and that push applies the trailer's brakes. Typical on braked caravans and car trailers."
+  image: "fig:speed-limits-sweden"
   related: [slapkarra, tagvikt]
   lessons: [towing-trailers]

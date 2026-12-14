@@ -13,7 +13,7 @@ sources: [tf, vmf]
 
 ## Meeting other vehicles
 
-When you meet another vehicle, **keep to the right** and leave a **safe sideways distance** [[src:tf|3:30]].
+When you [[term:mote|meet another vehicle]], **keep to the right** and leave a **safe sideways distance** [[src:tf|3:30]].
 
 ::: law tf 3:30
 > Om det finns något hinder för möte skall den förare stanna som har hindret på sin sida, om det är nödvändigt för att den mötande skall kunna passera.
@@ -25,7 +25,7 @@ So if a parked car blocks **your** side of a narrow street, **you** wait. On nar
 
 ## Overtaking – the basic rules
 
-*Overtaking* (*omkörning*) means passing a vehicle that travels in the same direction. Normally you overtake on the **left** [[src:tf|3:31]].
+*Overtaking* ([[term:omkorning|sv]]) means passing a vehicle that travels in the same direction. Normally you overtake on the **left** [[src:tf|3:31]].
 
 Before you start, **all** of these must be true:
 
@@ -70,6 +70,8 @@ Overtaking is also forbidden [[src:tf|3:39]]:
 The same section ends with an exception: **two-wheeled vehicles without a sidecar** – bicycles, two-wheeled mopeds and motorcycles – may still be overtaken [[src:tf|3:39]], but only when it is safe [[src:tf|3:32]].
 
 There is **no** such exception here: you may not overtake any vehicle **just before or on an uncontrolled pedestrian crossing**, an uncontrolled **cycle passage** or a **cycle crossing** [[src:tf|3:40]].
+
+[[fig:overtaking-forbidden]]
 
 ::: warning A queue at a pedestrian crossing
 If the car in front has stopped before a pedestrian crossing, it may be stopping for a pedestrian you cannot see. Never pass it. Even passing in another lane where this does not count as overtaking (see below), you must go so slowly that you can stop at once if someone is on the crossing [[src:tf|3:41]].

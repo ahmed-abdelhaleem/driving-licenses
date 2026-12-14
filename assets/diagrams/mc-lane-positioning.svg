@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-labelledby="mc-lane-positioning-t mc-lane-positioning-d">
+  <title id="mc-lane-positioning-t">Choosing lane position on a motorcycle: see, be seen and keep space</title>
+  <desc id="mc-lane-positioning-d">Top view of a two-way road with a car waiting to pull out from a right-hand side road. On an open straight behind a car, riding slightly left of the lane's centre keeps the motorcyclist visible in the car's mirrors and to oncoming traffic. Approaching a side-road vehicle waiting to pull out, a hill crest, oncoming wide vehicles or a left-hand bend, adjusting position (and slowing down while covering the brakes and watching the waiting car's front wheels) creates sightlines and an escape buffer.</desc>
+  <defs>
+    <marker id="mc-lane-positioning-ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-ok"/></marker>
+  </defs>
+  <rect class="d-grass" x="0" y="0" width="680" height="202" rx="10"/>
+  <rect class="d-asphalt" x="0" y="42" width="680" height="112"/>
+  <rect class="d-asphalt" x="456" y="150" width="92" height="52"/>
+  <line class="d-line" x1="0" y1="98" x2="680" y2="98" stroke-width="2.5" stroke-dasharray="12 10"/>
+
+  <!-- Car ahead in right lane -->
+  <rect class="d-car-a" x="220" y="110" width="76" height="34" rx="7"/>
+  <!-- Waiting car in side road on right -->
+  <rect class="d-car-b" x="466" y="160" width="34" height="40" rx="6"/>
+  <text class="d-tw-b" x="588" y="182" text-anchor="middle" style="font-size:13px">Side-road car</text>
+
+  <!-- Motorcycle position slightly left of lane centre to be seen in mirror & away from side road -->
+  <rect class="d-ok" x="78" y="108" width="44" height="16" rx="5"/>
+  <text class="d-tw-b" x="100" y="120" text-anchor="middle" style="font-size:11px">MC</text>
+  <path class="d-arrow-g" d="M 126 116 L 208 116" marker-end="url(#mc-lane-positioning-ag)"/>
+  <path class="d-arrow-g" stroke-dasharray="7 5" d="M 304 114 L 540 114" marker-end="url(#mc-lane-positioning-ag)"/>
+
+  <!-- Explanation panel below -->
+  <rect class="d-panel" x="10" y="212" width="660" height="80" rx="10"/>
+  <text class="d-tb" x="26" y="236" style="font-size:15.5px">Adjust lane position continuously for 3 goals: See · Be seen · Space (escape route)</text>
+  <text class="d-ts" x="26" y="258">• Slightly left of lane centre shows up in mirrors &amp; adds buffer from right-side driveways (watch front wheels!).</text>
+  <text class="d-ts" x="26" y="277">• Move right before hill crests, narrow meetings &amp; left-hand bends where oncoming cars may cut the line.</text>
+</svg>

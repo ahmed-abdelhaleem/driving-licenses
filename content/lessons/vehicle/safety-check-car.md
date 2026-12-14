@@ -13,17 +13,19 @@ sources: [tv-driving-b, tsfs-2011-20, ts-tyres, tf]
 
 ## Why check the car?
 
-The curriculum says you must be able to carry out **simple checks** and **suggest measures** so that the car is roadworthy [[src:tsfs-2011-20|2:2]]. The driving test starts with a **safety check** (*säkerhetskontroll*). The examiner tells you what to check, and you may be asked, for example, about [[src:tv-driving-b]]:
+The curriculum says you must be able to carry out **simple checks** and **suggest measures** so that the car is roadworthy [[src:tsfs-2011-20|2:2]]. The driving test starts with a **safety check** ([[term:sakerhetskontroll|sv]]). The examiner tells you what to check, and you may be asked, for example, about [[src:tv-driving-b]]:
 
 - lights, direction indicators, reflectors and horn,
 - windscreen wipers and washers,
 - steering,
 - brakes,
 - tyres and wheel rims,
-- fluids – for example washer fluid, coolant and engine oil,
+- fluids – for example washer fluid, [[term:kylvatska|coolant]] and engine oil,
 - warning systems.
 
 If you find a fault, you must be able to **suggest what to do**. If there is a part you cannot do alone, ask the examiner for help [[src:tv-driving-b]].
+
+[[fig:car-safety-check-points]]
 
 ## Lights, indicators, reflectors and horn
 
@@ -50,10 +52,10 @@ With the engine running and the car standing still, turn the wheel gently. The w
 ## Brakes
 
 - **Foot brake:** with the engine running, press the pedal. It should stop **well above the floor** and feel **firm**, not spongy, and not sink slowly under steady pressure.
-- **Brake fluid:** the level in the reservoir between the **MIN and MAX** marks.
+- **[[term:bromsvatska|Brake fluid]]:** the level in the reservoir between the **MIN and MAX** marks.
 - **Parking brake:** it should hold the car on a slope.
 - **Test on the move:** at low speed where it is safe, brake gently – the car should stop straight without pulling or noises.
-- A **red brake warning light** that stays on means stop and check.
+- A **red brake [[term:varningslampa|warning light]]** that stays on means stop and check.
 
 **Fault?** A soft pedal, falling fluid level or a red brake light: do not drive – contact a workshop.
 
@@ -70,7 +72,7 @@ Tyres are explained in detail in [[lesson:tyres]].
 
 | Fluid | How to check | If low |
 |---|---|---|
-| **Engine oil** | On level ground, engine off and preferably cold. Pull the **dipstick**, wipe it, push it in fully, pull it out again: the level should be between the **MIN and MAX** marks. Some cars show it on the dashboard instead. | Top up with the oil type in the owner's manual. A **red oil-pressure light** while driving: stop at once. |
+| **Engine oil** | On level ground, engine off and preferably cold. Pull the **[[term:oljesticka|dipstick]]**, wipe it, push it in fully, pull it out again: the level should be between the **MIN and MAX** marks. Some cars show it on the dashboard instead. | Top up with the oil type in the owner's manual. A **red oil-pressure light** while driving: stop at once. |
 | **Coolant** | The level in the expansion tank between **MIN and MAX**, when the engine is cold. **Never open the cap on a hot engine** – the hot liquid is under pressure. | Top up with the right coolant. Keep it frost-proof in winter. |
 | **Brake fluid** | The reservoir level between MIN and MAX. | A falling level can mean a leak or worn brake pads – go to a workshop. |
 | **Washer fluid** | The tank level. | Top up – with antifreeze washer fluid in winter. |
@@ -83,4 +85,4 @@ Switch on the ignition: most warning lights come on for a moment as a **self-tes
 
 ## Driving a car with faults
 
-The owner must make sure the car is not used in breach of the rules [[src:tf|1:5]], and you may never drive in a way that is unsafe for the conditions [[src:tf|3:14]]. Faults in **brakes, steering, tyres** or **lights in darkness** make the car dangerous – do not drive it until it is fixed. A car with serious faults can also be given a **driving ban** (*körförbud*) at a roadside check or an inspection.
+The owner must make sure the car is not used in breach of the rules [[src:tf|1:5]], and you may never drive in a way that is unsafe for the conditions [[src:tf|3:14]]. Faults in **brakes, steering, tyres** or **lights in darkness** make the car dangerous – do not drive it until it is fixed. A car with serious faults can also be given a **driving ban** ([[term:korforbud|sv]]) at a roadside check or an inspection.

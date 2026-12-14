@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" role="img" aria-labelledby="vehicle-emissions-t vehicle-emissions-d">
+  <title id="vehicle-emissions-t">Four main environmental impacts of road traffic</title>
+  <desc id="vehicle-emissions-d">Four cards summarizing road traffic's impacts: 1. Carbon dioxide (CO2) from burning fuel drives climate change, with a national target of at least 70 percent lower domestic transport emissions by 2030 compared with 2010. 2. Exhaust nitrogen dioxide and organic substances harm health and help form ground-level ozone. 3. Inhalable particles (PM10) come from both exhaust and wear of tyres, brakes and the road surface (especially studded tyres). 4. Noise comes mainly from the engine at low speeds and tyres on the road at higher speeds, exposing nearly 2 million people in Sweden above 55 dBA.</desc>
+  <rect class="d-panel" x="10" y="12" width="322" height="134" rx="10"/>
+  <rect class="d-car-a" x="24" y="26" width="68" height="28" rx="6"/>
+  <text class="d-tw-b" x="58" y="46" text-anchor="middle" font-size="15">CO₂</text>
+  <text class="d-tb" x="104" y="46">Climate (greenhouse gas)</text>
+  <text class="d-t" x="24" y="76">Formed whenever fossil fuel burns.</text>
+  <text class="d-t" x="24" y="98">Sweden's 2030 target: at least <tspan font-weight="700">70 %</tspan></text>
+  <text class="d-t" x="24" y="120">lower than in 2010 for domestic transport.</text>
+
+  <rect class="d-panel" x="348" y="12" width="322" height="134" rx="10"/>
+  <rect class="d-car-b" x="362" y="26" width="68" height="28" rx="6"/>
+  <text class="d-tw-b" x="396" y="46" text-anchor="middle" font-size="14">NO₂/HC</text>
+  <text class="d-tb" x="442" y="46">Exhaust &amp; ozone</text>
+  <text class="d-t" x="362" y="76">Nitrogen dioxide and organic gases</text>
+  <text class="d-t" x="362" y="98">harm airways and form <tspan font-weight="700">ground-level</tspan></text>
+  <text class="d-t" x="362" y="120"><tspan font-weight="700">ozone</tspan>. Cut by Euro classes &amp; warm starts.</text>
+
+  <rect class="d-panel" x="10" y="160" width="322" height="138" rx="10"/>
+  <rect class="d-bad" x="24" y="174" width="68" height="28" rx="6"/>
+  <text class="d-tw-b" x="58" y="194" text-anchor="middle" font-size="14">PM10</text>
+  <text class="d-tb" x="104" y="194">Exhaust + wear particles</text>
+  <text class="d-t" x="24" y="224">From exhaust <tspan font-weight="700">and</tspan> wear of <tspan font-weight="700">brakes, tyres</tspan></text>
+  <text class="d-t" x="24" y="246"><tspan font-weight="700">and road</tspan> (also EVs!). Studded tyres</text>
+  <text class="d-t" x="24" y="268">raise PM10 – some streets ban studs (C44).</text>
+
+  <rect class="d-panel" x="348" y="160" width="322" height="138" rx="10"/>
+  <rect class="d-car-c" x="362" y="174" width="68" height="28" rx="6"/>
+  <text class="d-tw-b" x="396" y="194" text-anchor="middle" font-size="14">Noise</text>
+  <text class="d-tb" x="442" y="194">Affects the most people</text>
+  <text class="d-t" x="362" y="224">~<tspan font-weight="700">2 million</tspan> Swedes live above 55 dBA.</text>
+  <text class="d-t" x="362" y="246">Low speed: <tspan font-weight="700">engine</tspan> dominates. Higher</text>
+  <text class="d-t" x="362" y="268">speed: <tspan font-weight="700">tyres on the road</tspan> dominate.</text>
+</svg>

@@ -13,13 +13,15 @@ sources: [vmf, tf, tsfs-2019-74]
 
 ## The colour tells you the kind of road
 
+[[fig:direction-sign-colours]]
+
 Direction signs (*lokaliseringsmärken för vägvisning*) show the way to places. Their **background colour** tells you what kind of road or destination the sign leads to [[src:vmf|2:14]]:
 
 | Background | Leads along or to … |
 |---|---|
 | **Green**, white text | a **motorway** or **expressway** |
 | **Blue**, white text | a **public road** |
-| **Yellow with a red border**, black text | a **private road** (*enskild väg*) |
+| **Yellow with a red border**, black text | a **private road** ([[term:enskild-vag|sv]]) |
 | **White**, black text | a **local destination** in a town, or an institution or facility |
 | **Brown**, white text | a destination of **tourist interest** |
 | **Orange**, black text | a **temporary diversion** |
@@ -60,7 +62,7 @@ Read F1 and F8 in good time, move into the right lane before the junction, and t
 
 - **[[sign:F4|F4 advance exit sign]]** – warns that an exit is coming [[src:vmf|2:17]]. Outside built-up areas it stands **300–500 m** before the exit; where the limit is 70 km/h or more, it is also put up at **double that distance** [[src:tsfs-2019-74|8:12]].
 - **[[sign:F7|F7 exit sign]]** – stands where the exit **begins** [[src:vmf|2:17]].
-- **[[sign:F27|F27 junction number]]** – the number of the interchange (*trafikplats*) [[src:vmf|2:17]]. Useful when you follow a route description or a navigator.
+- **[[sign:F27|F27 junction number]]** – the number of the interchange ([[term:trafikplats|sv]]) [[src:vmf|2:17]]. Useful when you follow a route description or a navigator.
 
 When you want to leave the road, move into the lane best suited for it in good time, and if there is a deceleration lane, move into it as soon as possible [[src:tf|3:23]].
 

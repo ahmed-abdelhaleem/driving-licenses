@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-labelledby="time-panel-and-disc-t time-panel-and-disc-d">
+  <title id="time-panel-and-disc-t">Reading a time panel (T6) and setting a parking disc (P-skiva)</title>
+  <desc id="time-panel-and-disc-d">Left: additional panel T6 showing 8–17 without brackets for normal weekdays Monday to Friday, (8–14) in brackets for a weekday before a Sunday or public holiday such as Saturday, and 8–13 in red for Sundays and public holidays. Right: a parking disc where arriving at 10:10 means setting the arrow forward to the next half hour, 10:30.</desc>
+  <defs>
+    <marker id="time-panel-and-disc-ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-ok"/></marker>
+  </defs>
+  <!-- Left card: Time panel T6 -->
+  <rect class="d-panel" x="10" y="12" width="380" height="276" rx="12"/>
+  <text class="d-tb" x="28" y="42">1. Time panel (T6)</text>
+  <rect class="d-yellow" x="28" y="62" width="108" height="148" rx="10" stroke="#15202b" stroke-width="3"/>
+  <text class="d-num-t" x="82" y="98" text-anchor="middle" font-size="22">8 – 17</text>
+  <text class="d-num-t" x="82" y="142" text-anchor="middle" font-size="22">(8 – 14)</text>
+  <text fill="#c4232c" font-family="var(--font-display)" font-weight="700" font-size="22" x="82" y="186" text-anchor="middle">8 – 13</text>
+  <text class="d-tb" x="152" y="88" font-size="15">No brackets</text>
+  <text class="d-ts" x="152" y="106">Weekdays (except day before</text>
+  <text class="d-ts" x="152" y="122">Sunday or public holiday)</text>
+  <text class="d-tb" x="152" y="146" font-size="15">(In brackets)</text>
+  <text class="d-ts" x="152" y="164">Day before Sunday/holiday (Sat)</text>
+  <text class="d-tb" x="152" y="190" font-size="15">Red numbers</text>
+  <text class="d-ts" x="152" y="208">Sundays and public holidays</text>
+  <text class="d-ts" x="28" y="246">No red numbers on the panel = does not apply on</text>
+  <text class="d-ts" x="28" y="264">Sundays or public holidays.</text>
+  <!-- Right card: P-skiva -->
+  <rect class="d-panel" x="406" y="12" width="264" height="276" rx="12"/>
+  <text class="d-tb" x="424" y="42">2. Parking disc (P-skiva)</text>
+  <rect class="d-blue" x="466" y="60" width="144" height="132" rx="12"/>
+  <text class="d-tw-b" x="484" y="86" font-size="22">P</text>
+  <circle class="d-white" cx="538" cy="134" r="46"/>
+  <text class="d-num-t" x="538" y="103" text-anchor="middle" font-size="13">10:00</text>
+  <text class="d-num-t" x="572" y="138" text-anchor="middle" font-size="12">10:15</text>
+  <text fill="#0a7a3d" font-family="var(--font-display)" font-weight="700" font-size="14" x="538" y="172" text-anchor="middle">10:30</text>
+  <!-- Arrival tick at 10:10 and rounded arrow to 10:30 -->
+  <line stroke="#9eabb7" stroke-width="2.5" stroke-dasharray="3 3" x1="538" y1="134" x2="560" y2="114"/>
+  <line class="d-arrow-g" x1="538" y1="134" x2="538" y2="154" marker-end="url(#time-panel-and-disc-ag)"/>
+  <circle class="d-ink" cx="538" cy="134" r="3.5"/>
+  <text class="d-t" x="424" y="218">Park at <tspan font-weight="700">10:10</tspan> → set <tspan font-weight="700">10:30</tspan></text>
+  <text class="d-ts" x="424" y="242">Always round forward to the</text>
+  <text class="d-ts" x="424" y="260">next half hour (TrF 3 kap. 49 a §).</text>
+</svg>

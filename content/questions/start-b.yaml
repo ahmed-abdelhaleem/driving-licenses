@@ -466,3 +466,172 @@
   explain: Trafikverket allows **only one theory test per day** for the same licence category.
   src: [tv-theory-b]
 
+
+# ---------------------------------------------------------------- additional start-module coverage (>= 10 per lesson)
+- id: st-renew-triggers
+  area: rules
+  lesson: after-the-test
+  q: Besides the regular 10-year renewal cycle for categories A and B, when else must your driving licence card be renewed?
+  options:
+    - When the card is lost or destroyed, or when a personal detail shown on it changes
+    - Every time you move to a different street in Sweden
+    - At the end of the two-year probation period
+    - Whenever you buy a different car or motorcycle
+  answer: 0
+  explain: Under chapter 3, section 14 of the Driving Licence Act, a licence must also be renewed if it has been **lost or destroyed** or if **any detail on it changes** (and it is valid from the day it is issued).
+  src: ["kkl|3:14", "kkl|3:11"]
+
+- id: st-eu-accompanied-17
+  area: rules
+  lesson: after-the-test
+  exam: false
+  q: Under the EU's fourth driving licence directive (planned to apply to accompanied driving from 26 November 2028, not yet in force), what will accompanied B driving from age 17 mean?
+  options:
+    - Getting a B licence at 17, while driving until 18 only with an experienced companion (at least 24, five years' EU licence, no revocation in that period) in the front seat
+    - Driving completely alone across Sweden from age 17
+    - Taking the theory test at 15 without a learner's permit
+    - Driving heavy trucks up to 7,500 kg at age 17
+  answer: 0
+  explain: From **26 November 2028** the directive introduces **accompanied category B driving from 17** with a qualified companion until turning 18 – though learners today must follow the rules currently in force (age 18 for B).
+  src: [ts-future]
+
+- id: st-78-dual-clutch
+  area: rules
+  lesson: code-78
+  paths: [car-automatic]
+  q: A car has an automated or dual-clutch gearbox that shifts gears mechanically, with **no clutch pedal** for the driver. Does it count as automatic or manual for your licence?
+  options:
+    - As automatic – any vehicle without a clutch pedal counts as automatic, so a driving test in it gives code 78
+    - As manual, because there are mechanical gears inside the gearbox
+    - As manual, provided it has steering-wheel paddles
+    - Neither – you need a special dual-clutch code
+  answer: 0
+  explain: Transportstyrelsen counts any vehicle **without a clutch pedal** – including dual-clutch, automated-manual and electric cars – as **automatic** (shown as **78**, or **A.** on older cards).
+  src: [ts-faq, ts-b]
+
+- id: st-dt-no-recording
+  area: rules
+  lesson: driving-test-car
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: May you film or record audio on your phone or a dashcam during the driving test at Trafikverket?
+  options:
+    - No – filming or recording sound during the test is not allowed
+    - Yes, as long as the camera faces only out through the windscreen
+    - Yes, if you upload it only after receiving your result
+    - Audio recording is allowed, though video is not
+  answer: 0
+  explain: Trafikverket does **not allow filming or recording sound** during the licence tests.
+  src: [tv-general]
+
+- id: st-b-tractor-terrang
+  area: rules
+  lesson: journey-car
+  paths: [car-manual, car-automatic]
+  q: Besides passenger cars, light trucks, mopeds and three-/four-wheeled motorcycles, which vehicles does a category B licence also entitle you to drive?
+  options:
+    - Tractors (traktor a and b), class I motor implements and terrain vehicles (*terrängvagn*)
+    - Heavy buses in scheduled city traffic
+    - Two-wheeled heavy motorcycles over 35 kW
+    - Heavy trucks over 3,500 kg
+  answer: 0
+  explain: A category B licence also covers **tractors**, **class I motor implements** (*motorredskap klass I*) and **terrain vehicles** (*terrängvagn*), as well as class I and class II mopeds.
+  src: ["kkl|2:2", "kkl|2:7b", ts-vehicles]
+
+- id: st-a2-restriction-70kw
+  area: rules
+  lesson: journey-mc
+  paths: [motorcycle]
+  q: A two-wheeled motorcycle has been power-restricted to 35 kW for category A2. What is the maximum original (unrestricted) power it may come from?
+  options:
+    - At most 70 kW (no more than double the restricted power)
+    - At most 100 kW
+    - Any original power is allowed once restricted to 35 kW
+    - At most 50 kW
+  answer: 0
+  explain: For category **A2** (max **35 kW** and **0.2 kW/kg**), a restricted motorcycle **may not derive from a vehicle of more than double its power** – so the unrestricted original may not exceed **70 kW**.
+  src: ["kkl|2:5", ts-mc]
+
+- id: st-permit-unlawful-practice
+  area: rules
+  lesson: learner-permit
+  q: What can happen if you drive or practise privately without being entitled to – for example without a valid learner's permit or with someone who is not an approved supervisor?
+  options:
+    - It counts as unlawful driving (*olovlig körning*), punishable by a fine, and your learner's permit can be revoked
+    - Only the car owner receives a small parking charge
+    - Nothing, as long as a green ÖVNINGSKÖR plate is attached to the back
+    - You only have to wait an extra week before booking the theory test
+  answer: 0
+  explain: Driving without entitlement – including private practice without a valid permit or approved supervisor – is the crime **unlawful driving** (*olovlig körning*), and Transportstyrelsen can **revoke your learner's permit**.
+  src: ["tbl|3", ts-supervisor]
+
+- id: st-permit-medicines-adhd
+  area: rules
+  lesson: learner-permit
+  exam: false
+  q: Which statement is true about medical certificates when applying for a group 1 learner's permit today?
+  options:
+    - Common asthma medicines and over-the-counter painkillers need no doctor's certificate, and since 15 January 2026 ADHD or autism no longer requires a routine doctor's certificate
+    - Everyone who wears glasses or contact lenses must send a hospital specialist certificate
+    - Anyone using asthma inhalers is barred from group 1 permits
+    - Every applicant must visit a doctor in addition to an optician
+  answer: 0
+  explain: Transportstyrelsen specifies when a doctor's certificate is required (for example certain diabetes treatments or epilepsy). Common non-prescription painkillers, asthma medicine and contraceptive pills need none, and from **15 January 2026** ADHD or autism no longer requires sending a doctor's certificate.
+  src: [ts-medical]
+
+- id: st-risk-attitudes-passengers
+  area: rules
+  lesson: risk-education
+  q: Besides alcohol, other drugs and tiredness, which everyday risk factors are covered in part 1 of the risk education?
+  options:
+    - How attitudes, passengers, mobile phones and stress affect safety – and how to avoid riding with an impaired driver
+    - Replacing brake pads and changing engine oil
+    - Calculating trailer tax and registration fees
+    - Navigating motorways using paper maps
+  answer: 0
+  explain: Part 1 (*riskettan*) addresses **alcohol, other drugs, tiredness and risky behaviour** – including **attitudes, group/passenger influence, mobile phones and stress**, plus strategies never to drive or ride under the influence.
+  src: [tsfs-2012-40, ts-risk-car, ts-risk-mc]
+
+- id: st-risk-b-duration
+  area: rules
+  lesson: risk-education
+  paths: [car-manual, car-automatic]
+  exam: false
+  q: Under Transportstyrelsen's rules for category B risk education, what is the minimum teaching time for each part and the maximum number of students per course?
+  options:
+    - At least 180 minutes of teaching per part (excluding breaks), with at most 16 students
+    - At least 45 minutes per part, with up to 100 students
+    - Two full eight-hour days per part, one-to-one only
+    - There is no minimum duration or group limit
+  answer: 0
+  explain: For category B, each part of the risk education must comprise **at least 180 minutes** of teaching (not counting breaks) with **at most 16 participants**.
+  src: [tsfs-2012-40]
+
+- id: st-risk-mc-bike-spec
+  area: rules
+  lesson: risk-education
+  paths: [motorcycle]
+  exam: false
+  q: Which minimum motorcycle specification applies when taking part 2 of the risk education for category A or A2?
+  options:
+    - A two-wheeled motorcycle with at least 20 kW net power and at least 245 cm³ (or at least 0.15 kW/kg if electric)
+    - Any class I moped capable of 45 km/h
+    - Only a heavy motorcycle above 70 kW and 1,000 cm³
+    - A three-wheeled scooter under 11 kW
+  answer: 0
+  explain: For category A and A2 risk education part 2, you ride a two-wheeled motorcycle with **at least 20 kW** net power – and **at least 245 cm³** for combustion engines or **at least 0.15 kW/kg** for electric motorcycles – wearing full undamaged protective gear.
+  src: [ts-risk-mc]
+
+- id: st-theory-room-aids
+  area: rules
+  lesson: theory-test
+  exam: false
+  q: What is provided at your seat in Trafikverket's theory-test room, and what must you do with your mobile phone?
+  options:
+    - Headphones (to listen in Swedish) and a calculator are at your seat, and your phone must be switched off completely
+    - You use your own phone calculator in flight mode
+    - Paper dictionaries and notes from your driving school are provided at your desk
+    - No calculator is allowed – all weight questions must be done mentally without aids
+  answer: 0
+  explain: Everything needed – including **headphones** (with Swedish audio) and a **calculator** – is in the test room, and your **mobile phone must be turned off completely**.
+  src: [tv-theory-b]

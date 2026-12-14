@@ -15,10 +15,10 @@ sources: [ts-b, ts-vehicles, tv-theory-b]
 
 A licence with category B (*behörighet B*) is the normal car licence. According to the Driving Licence Act and Transportstyrelsen, it covers [[src:kkl|2:5]] [[src:ts-vehicles]]:
 
-- **Passenger cars and light trucks** with a [[term:totalvikt|total weight]] of at most **[[fact:licence.maxWeightB]]**.
+- **[[term:personbil|Passenger cars]] and [[term:lastbil|light trucks]]** with a [[term:totalvikt|total weight]] of at most **[[fact:licence.maxWeightB]]**.
 - **One light trailer** behind such a car. A trailer counts as light if its total weight is at most 750 kg, *or* if the car and the trailer together have a total weight of at most 3,500 kg.
 - **Three-wheeled and four-wheeled motorcycles.** For a heavy three-wheeled motorcycle (over 15 kW) you must be at least 21 [[src:kkl|2:6]].
-- **Mopeds** of class I and class II. Every licence category includes category AM (class I mopeds), and any driving licence allows class II mopeds [[src:kkl|2:7b]] [[src:kkl|2:3]].
+- **Mopeds** of class I and class II. Every [[term:behorighet|licence category]] includes category AM (class I mopeds), and any driving licence allows class II mopeds [[src:kkl|2:7b]] [[src:kkl|2:3]].
 - Tractors, class I motor implements and terrain vehicles (*terrängvagn*) [[src:kkl|2:2]].
 
 ::: tip Heavier trailers

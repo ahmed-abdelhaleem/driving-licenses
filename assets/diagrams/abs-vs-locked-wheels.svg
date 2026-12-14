@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 306" role="img" aria-labelledby="abs-vs-locked-wheels-t abs-vs-locked-wheels-d">
+  <title id="abs-vs-locked-wheels-t">Emergency braking: locked wheels versus ABS</title>
+  <desc id="abs-vs-locked-wheels-d">Top track: when front wheels lock without ABS, a sliding tyre cannot steer, so the car slides straight ahead into the obstacle even though the driver turns the wheel. Bottom track: with ABS, pressing the brake pedal hard and keeping firm pressure lets ABS pulse individual wheels so they keep rolling and the driver can steer around the obstacle. ABS preserves steering control rather than creating extra road grip.</desc>
+  <defs>
+    <marker id="abs-vs-locked-wheels-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-bad"/></marker>
+    <marker id="abs-vs-locked-wheels-ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-ok"/></marker>
+  </defs>
+  <!-- Top track: Locked wheels -->
+  <rect class="d-asphalt" x="10" y="14" width="660" height="106" rx="10"/>
+  <text class="d-tw-b" x="26" y="38" font-size="15">Locked wheels (no ABS): sliding tyres cannot steer – the car goes straight on</text>
+  <rect class="d-car-a" x="40" y="64" width="68" height="34" rx="7"/>
+  <line class="d-arrow-r" stroke-dasharray="10 6" x1="114" y1="81" x2="496" y2="81" marker-end="url(#abs-vs-locked-wheels-ar)"/>
+  <rect class="d-bad" x="512" y="60" width="44" height="42" rx="6"/>
+  <text class="d-tw-b" x="534" y="86" text-anchor="middle" font-size="14">!</text>
+
+  <!-- Bottom track: With ABS -->
+  <rect class="d-asphalt" x="10" y="132" width="660" height="118" rx="10"/>
+  <text class="d-tw-b" x="26" y="156" font-size="15">With ABS: brake hard &amp; keep firm pressure (pedal pulses) – steer around the danger</text>
+  <rect class="d-car-a" x="40" y="196" width="68" height="34" rx="7"/>
+  <path class="d-arrow-g" d="M 114 213 C 250 213, 300 170, 440 170 L 604 170" marker-end="url(#abs-vs-locked-wheels-ag)"/>
+  <rect class="d-bad" x="512" y="194" width="44" height="42" rx="6"/>
+  <text class="d-tw-b" x="534" y="220" text-anchor="middle" font-size="14">!</text>
+
+  <text class="d-ts" x="14" y="272">Note: ABS lets you steer while braking hard – do not assume it shortens stopping distance,</text>
+  <text class="d-ts" x="14" y="291">especially on ice, snow or loose gravel.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 318" role="img" aria-labelledby="alcohol-limits-and-burn-t alcohol-limits-and-burn-d">
+  <title id="alcohol-limits-and-burn-t">Swedish drink-driving and drug-driving limits and elimination rate</title>
+  <desc id="alcohol-limits-and-burn-d">Comparison of Swedish alcohol and narcotics laws when driving motor vehicles or trams (TBL 4–4 a §§, TrF 3 kap. 1 §). Zero tolerance for narcotics: any trace in blood (unless prescribed as directed) is drug-driving. Alcohol drink-driving (rattfylleri): from 0.2 per mille in blood or 0.10 mg/l in exhaled breath (fines or up to 6 months prison; alcolock threshold is 0.10 mg/l). Aggravated drink-driving (grovt rattfylleri): from 1.0 per mille in blood or 0.50 mg/l in breath (up to 2 years prison). Average elimination rate: ~0.15 per mille per hour – only time lowers blood alcohol (never coffee, cold showers or fresh air), and ability remains reduced the day after.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="294" rx="12"/>
+  <text class="d-tb" x="28" y="38">Alcohol &amp; drug limits (motor vehicles and trams, TBL 4–4 a §§)</text>
+
+  <!-- Card 1: Narcotics -->
+  <rect class="d-chip" x="24" y="54" width="200" height="162" rx="10"/>
+  <rect class="d-bad" x="36" y="66" width="176" height="32" rx="6"/>
+  <text class="d-tw-b" x="124" y="87" text-anchor="middle" style="font-size:14.5px">Drugs: ZERO limit</text>
+  <text class="d-tb" x="38" y="120" style="font-size:14.5px">Nollgräns (narcotics)</text>
+  <text class="d-ts" x="38" y="142">• Any trace in blood =</text>
+  <text class="d-ts" x="38" y="160">  drug-driving crime</text>
+  <text class="d-ts" x="38" y="182">• Prescription exception</text>
+  <text class="d-ts" x="38" y="200">  only if taken as directed</text>
+
+  <!-- Card 2: Drink-driving -->
+  <rect class="d-chip" x="240" y="54" width="200" height="162" rx="10"/>
+  <rect class="d-car-b" x="252" y="66" width="176" height="32" rx="6"/>
+  <text class="d-tw-b" x="340" y="87" text-anchor="middle" style="font-size:14.5px">0.2 ‰ / 0.10 mg/l</text>
+  <text class="d-tb" x="254" y="120" style="font-size:14.5px">Drink-driving (rattfylleri)</text>
+  <text class="d-ts" x="254" y="142">• Fine or max 6 mo prison</text>
+  <text class="d-ts" x="254" y="160">• Almost always revoked</text>
+  <text class="d-ts" x="254" y="182">• Same limit blocks start</text>
+  <text class="d-ts" x="254" y="200">  on an alcolock (0.10 mg/l)</text>
+
+  <!-- Card 3: Aggravated -->
+  <rect class="d-panel-bad" x="456" y="54" width="200" height="162" rx="10"/>
+  <rect class="d-bad" x="468" y="66" width="176" height="32" rx="6"/>
+  <text class="d-tw-b" x="556" y="87" text-anchor="middle" style="font-size:14.5px">1.0 ‰ / 0.50 mg/l</text>
+  <text class="d-tb" x="470" y="120" style="font-size:14.5px">Aggravated (grovt)</text>
+  <text class="d-ts" x="470" y="142">• Prison up to 2 years</text>
+  <text class="d-ts" x="470" y="160">• Min 24 mo waiting time</text>
+  <text class="d-ts" x="470" y="182">• Also below 1.0 ‰ if</text>
+  <text class="d-ts" x="470" y="200">  driving was obvious danger</text>
+
+  <!-- Bottom elimination box -->
+  <rect class="d-chip" x="24" y="228" width="632" height="64" rx="10"/>
+  <text class="d-tb" x="40" y="253" style="font-size:14.5px">Only time removes alcohol: ~0.15 ‰ per hour (e.g. 0.6 ‰ ≈ 4+ hours)</text>
+  <text class="d-ts" x="40" y="275" style="font-size:12.8px">Coffee, showers or fresh air do nothing – and TrF 3:1 forbids unsafe driving even below 0.2 ‰.</text>
+</svg>

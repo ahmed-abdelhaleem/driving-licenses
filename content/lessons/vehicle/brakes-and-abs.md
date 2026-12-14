@@ -15,7 +15,7 @@ sources: [tv-driving-b, tsfs-2011-20, tv-vehicle-safety, uk-hc-general]
 
 The curriculum says you must be able to use **different ways to brake a car** [[src:tsfs-2011-20|2:2]]:
 
-- **The foot brake** (service brake) brakes **all four wheels**. It is hydraulic: the pedal pushes **brake fluid** that presses the brake pads against discs (or shoes against drums). A **brake servo** helps you press – it works when the engine is running, so the pedal feels much heavier if the engine stops.
+- **The foot brake** ([[term:fardbroms|service brake]]) brakes **all four wheels**. It is hydraulic: the pedal pushes **brake fluid** that presses the brake pads against discs (or shoes against drums). A **[[term:bromsservo|brake servo]]** helps you press – it works when the engine is running, so the pedal feels much heavier if the engine stops.
 - **The parking brake** holds the car still when parked. It is too weak for normal braking.
 - **Engine braking** – lifting off the accelerator with a gear engaged lets the engine slow the car. See [[lesson:manual-gearbox]] and [[lesson:automatic-gearbox]].
 - **Regenerative braking** – in electric and hybrid cars the electric motor works as a generator and slows the car while charging the battery. See [[lesson:electric-and-hybrid]].
@@ -32,7 +32,7 @@ After driving through deep water the brakes may be wet and **less effective**. T
 
 If you brake very hard, the wheels can **lock** and slide. A sliding wheel cannot steer the car: the car goes **straight on**, whatever you do with the steering wheel.
 
-**ABS** (*låsningsfria bromsar*) senses when a wheel is about to lock and releases and applies that wheel's brake many times a second. The result:
+**ABS** (*[[term:abs|låsningsfria bromsar]]*) senses when a wheel is about to lock and releases and applies that wheel's brake many times a second. The result:
 
 - you keep the ability to **steer while braking hard**, for example around an obstacle [[src:uk-hc-general|rule 120]],
 - the car stays **stable**.
@@ -42,6 +42,8 @@ ABS does **not** create more grip, and you must **not assume** that a car with A
 :::
 
 When ABS works, you feel the **pedal pulsing** and may hear a grinding or rattling noise. That is **normal** – keep pressing.
+
+[[fig:abs-vs-locked-wheels]]
 
 ## Emergency braking
 

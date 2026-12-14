@@ -25,6 +25,8 @@ sources: [kkl, vtdl, tf, ts-weights, ts-trailer-weights, ts-vehicles]
 Whether your **licence** covers a combination depends on the **total weights** in the registration certificates – not on how much is actually loaded. An empty trailer with a high total weight counts with its total weight.
 :::
 
+[[fig:vehicle-weights]]
+
 See also [[term:tjanstevikt]], [[term:totalvikt]], [[term:maxlast]] and [[term:bruttovikt]] in the dictionary.
 
 ## What a B licence covers
@@ -32,7 +34,7 @@ See also [[term:tjanstevikt]], [[term:totalvikt]], [[term:maxlast]] and [[term:b
 ::: law kkl 2:5
 > B 1. personbil med totalvikt av högst 3,5 ton och lätt lastbil samt enbart ett lätt släpfordon som är kopplat till en sådan bil.
 
-**In English:** "B: 1. a passenger car with a total weight of at most 3.5 tonnes and a light truck, together with only one light trailer connected to such a car."
+**In English:** "B: 1. a passenger car with a total weight of at most 3.5 tonnes and a light truck, together with only one [[term:latt-slapfordon|light trailer]] connected to such a car."
 :::
 
 And a **light trailer** (*lätt släpfordon*) is defined as [[src:vtdl|2]]:
@@ -43,7 +45,7 @@ And a **light trailer** (*lätt släpfordon*) is defined as [[src:vtdl|2]]:
 ::: example Can I tow it with B?
 - Car total weight **1,900 kg** + trailer total weight **750 kg** → yes (trailer is at most 750 kg).
 - Car total weight **2,000 kg** + trailer total weight **1,300 kg** = 3,300 kg → **yes** (together at most 3,500 kg).
-- Car total weight **2,400 kg** + trailer total weight **1,300 kg** = 3,700 kg → **no**, not with plain B. You need B96 or BE.
+- Car total weight **2,400 kg** + trailer total weight **1,300 kg** = 3,700 kg → **no**, not with plain B. You need [[term:b96|B96]] or BE.
 :::
 
 ## B96 and BE
@@ -61,7 +63,7 @@ Your licence is only one part. The **car** must also be allowed to tow the trail
 |---|---|
 | **O.1** | Maximum weight of a **braked** trailer (its actual weight with load) |
 | **O.2** | Maximum weight of an **unbraked** trailer |
-| **F.3** | Maximum **combined** gross weight of car and trailer (*tågvikt*) |
+| **F.3** | Maximum **combined** gross weight of car and trailer ([[term:tagvikt|sv]]) |
 | **(34)** | The highest trailer **total weight** allowed with a **B** licence and with **B96** |
 
 If the trailer fields are empty, the car is not approved for towing [[src:ts-trailer-weights]]. And even if your licence allows a trailer, it may never be loaded so that its actual weight exceeds the car's maximum trailer weight [[src:ts-trailer-weights]].
@@ -75,7 +77,7 @@ If the trailer fields are empty, the car is not approved for towing [[src:ts-tra
 
 | Combination | Max speed |
 |---|---|
-| Car with a trailer with effective brakes worked by the car's service brake, or with a rigid drawbar, total weight at most 3.5 tonnes and an overrun brake (a typical braked caravan or car trailer) | **[[fact:speed.trailer]]** |
+| Car with a trailer with effective brakes worked by the car's service brake, or with a [[term:slapkarra|rigid drawbar]], total weight at most 3.5 tonnes and an [[term:paskjutsbroms|overrun brake]] (a typical braked caravan or car trailer) | **[[fact:speed.trailer]]** |
 | Car with a trailer whose total weight (or empty kerb weight) is at most **half the car's kerb weight, and at most 750 kg** | **80 km/h** |
 | Other trailers whose actual weight is at most the car's actual weight | **40 km/h** |
 | All other cases – including **towing a car** with a rope or bar | **30 km/h** |

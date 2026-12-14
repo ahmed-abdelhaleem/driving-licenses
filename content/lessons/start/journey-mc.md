@@ -19,9 +19,9 @@ There are three licence categories for two-wheeled motorcycles [[src:ts-mc]] [[s
 
 | Category | Swedish name | What it covers | Lowest age for the licence |
 |---|---|---|---|
-| **A1** | lätt motorcykel | At most 125 cm³ and 11 kW, and at most 0.1 kW per kg of kerb weight | 16 |
-| **A2** | mellanstor motorcykel | At most 35 kW and 0.2 kW/kg; a restricted motorcycle may not come from one with more than 70 kW | 18 |
-| **A** | tung motorcykel | **All** two- and three-wheeled motorcycles, whatever the size or power | 24, or 20 after two years with A2 |
+| **[[term:latt-motorcykel|A1]]** | lätt motorcykel | At most 125 cm³ and 11 kW, and at most 0.1 kW per kg of kerb weight | 16 |
+| **[[term:mellanstor-motorcykel|A2]]** | mellanstor motorcykel | At most 35 kW and 0.2 kW/kg; a restricted [[term:motorcykel|motorcycle]] may not come from one with more than 70 kW | 18 |
+| **A** | [[term:tung-motorcykel|sv]] | **All** two- and three-wheeled motorcycles, whatever the size or power | 24, or 20 after two years with A2 |
 
 This course is for **category A**. A heavy three-wheeled motorcycle (over 15 kW) needs you to be at least 21 [[src:ts-vehicles]].
 

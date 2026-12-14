@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" role="img" aria-labelledby="mc-controls-overview-t mc-controls-overview-d">
+  <title id="mc-controls-overview-t">Motorcycle hand and foot controls</title>
+  <desc id="mc-controls-overview-d">Diagram of a manual motorcycle's four limbs of control. Left hand: clutch lever (kopplingshandtag), indicators, horn and headlight beam switch. Right hand: twist-grip throttle (gasreglage), front brake lever (frambroms, providing ~75% of stopping power) and red engine kill switch (nödstoppreglage). Left foot: gear lever (växelpedal, 1 down, N, 2–6 up). Right foot: rear brake pedal (bakbroms, steadies the bike during low-speed crawling).</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="286" rx="12"/>
+  <text class="d-tb" x="340" y="40" text-anchor="middle">Manual motorcycle controls: what each hand and foot operates</text>
+
+  <!-- Left Hand -->
+  <rect class="d-chip" x="26" y="58" width="298" height="106" rx="10"/>
+  <rect class="d-car-a" x="40" y="72" width="112" height="26" rx="6"/>
+  <text class="d-tw-b" x="96" y="90" text-anchor="middle" style="font-size:13.5px">LEFT HAND</text>
+  <text class="d-tb" x="40" y="118" style="font-size:15.5px">Clutch lever (kopplingshandtag)</text>
+  <text class="d-ts" x="40" y="138">• Controls biting point when crawling</text>
+  <text class="d-ts" x="40" y="155">• Indicators (cancel manually!), horn, beam</text>
+
+  <!-- Right Hand -->
+  <rect class="d-chip" x="356" y="58" width="298" height="106" rx="10"/>
+  <rect class="d-ok" x="370" y="72" width="118" height="26" rx="6"/>
+  <text class="d-tw-b" x="429" y="90" text-anchor="middle" style="font-size:13.5px">RIGHT HAND</text>
+  <text class="d-tb" x="370" y="118" style="font-size:15.5px">Throttle &amp; Front brake lever</text>
+  <text class="d-ts" x="370" y="138">• Twist grip (gasreglage) + ~75 % braking</text>
+  <text class="d-ts" x="370" y="155">• Red kill switch (nödstoppreglage)</text>
+
+  <!-- Left Foot -->
+  <rect class="d-chip" x="26" y="178" width="298" height="104" rx="10"/>
+  <rect class="d-car-c" x="40" y="192" width="112" height="26" rx="6"/>
+  <text class="d-tw-b" x="96" y="210" text-anchor="middle" style="font-size:13.5px">LEFT FOOT</text>
+  <text class="d-tb" x="40" y="238" style="font-size:15.5px">Gear lever (växelpedal)</text>
+  <text class="d-ts" x="40" y="258">• Press down for 1st · lift up for 2–6</text>
+  <text class="d-ts" x="40" y="274">• Half-step between 1 and 2 = Neutral (N)</text>
+
+  <!-- Right Foot -->
+  <rect class="d-chip" x="356" y="178" width="298" height="104" rx="10"/>
+  <rect class="d-car-b" x="370" y="192" width="118" height="26" rx="6"/>
+  <text class="d-tw-b" x="429" y="210" text-anchor="middle" style="font-size:13.5px">RIGHT FOOT</text>
+  <text class="d-tb" x="370" y="238" style="font-size:15.5px">Rear brake pedal (bakbroms)</text>
+  <text class="d-ts" x="370" y="258">• Supports emergency stops (~25 % share)</text>
+  <text class="d-ts" x="370" y="274">• Steadies bike during slow turns (crawling)</text>
+</svg>

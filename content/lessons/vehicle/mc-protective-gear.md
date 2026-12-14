@@ -20,7 +20,7 @@ A rider has no car body around them. Trafikverket points out that **even at lega
 ::: law tf 4:9
 > Skyddshjälm ska användas av den som färdas med 1. motorcykel, 2. moped, 3. traktor b utan karosseri, eller 4. terrängskoter utan karosseri.
 
-**In English:** "A protective helmet must be worn by anyone travelling on 1. a motorcycle, 2. a moped, 3. a class b tractor without a body, or 4. a snowmobile or other off-road scooter without a body."
+**In English:** "A [[term:skyddshjalm|protective helmet]] must be worn by anyone travelling on 1. a motorcycle, 2. a moped, 3. a class b tractor without a body, or 4. a snowmobile or other off-road scooter without a body."
 :::
 
 - This applies to the **rider and the passenger** [[src:tf|4:9]].
@@ -70,4 +70,4 @@ Being cold, wet or tired reduces your concentration and reaction speed. Rain gea
 
 ## The passenger
 
-The passenger needs the same protection: an approved helmet, protective clothing, gloves and boots. Make sure the passenger's feet reach the **footrests**.
+The passenger needs the same protection: an approved helmet, [[term:skyddsklader|protective clothing]], gloves and boots. Make sure the passenger's feet reach the **footrests**.

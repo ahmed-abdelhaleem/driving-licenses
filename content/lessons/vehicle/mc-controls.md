@@ -13,12 +13,14 @@ sources: [tsfs-2011-19, tv-mc, eu-168-2013]
 
 ## The controls at a glance
 
+[[fig:mc-controls-overview]]
+
 | Control | Where | Worked by |
 |---|---|---|
-| **Throttle** (twist grip) | Right handlebar | Right hand – twist towards you for more power |
+| **[[term:gasreglage|Throttle]]** (twist grip) | Right handlebar | Right hand – twist towards you for more power |
 | **Front brake lever** | Right handlebar | Right hand (usually two or more fingers) |
-| **Clutch lever** | Left handlebar | Left hand |
-| **Gear lever** | Left side, by the footrest | Left foot |
+| **[[term:kopplingshandtag|Clutch lever]]** | Left handlebar | Left hand |
+| **[[term:vaxelpedal|Gear lever]]** | Left side, by the footrest | Left foot |
 | **Rear brake pedal** | Right side, by the footrest | Right foot |
 
 Most motorcycles use the gear pattern **1 – N – 2 – 3 – 4 – 5 (– 6)**: press the lever **down** for first gear, and lift it **up** for the others. **Neutral** sits between first and second – a half step. A green **N** light shows neutral. Some motorcycles and most scooters are **automatic** – then there is no clutch lever or gear lever.
@@ -31,7 +33,7 @@ The motorcycle must have a **manual gearbox and a clutch lever** – unless the 
 
 ## Switches
 
-- **Kill switch** (engine stop switch), red, on the right handlebar – stops the engine quickly, for example after a fall. It is part of the safety check at the test [[src:tv-mc]].
+- **[[term:nodstoppreglage|Kill switch]]** (engine stop switch), red, on the right handlebar – stops the engine quickly, for example after a fall. It is part of the safety check at the test [[src:tv-mc]].
 - **Starter button.**
 - **Indicators** (left handlebar). On many motorcycles they do **not cancel themselves** – switch them off after the manoeuvre, or you send false signals.
 - **Horn.**
@@ -55,7 +57,7 @@ Mirrors on a motorcycle often vibrate and show less than a car's. **Shoulder che
 
 ## Low speed: clutch, throttle, rear brake
 
-At walking pace, balance is hardest. The manoeuvre test starts with a **low-speed part** where you push the motorcycle with the engine off, then crawl through a course with turns, including **stopping and starting while turning**. The speed is mainly controlled with the **clutch**, supported by throttle and brake [[src:tv-mc]]. The curriculum calls this **good balance when crawling** [[src:tsfs-2011-19|2:2]].
+At walking pace, balance is hardest. The manoeuvre test starts with a **low-speed part** where you push the motorcycle with the engine off, then crawl through a course with turns, including **stopping and starting while turning**. The speed is mainly controlled with the **clutch**, supported by throttle and brake [[src:tv-mc]]. The curriculum calls this **good balance when [[term:krypkorning|crawling]]** [[src:tsfs-2011-19|2:2]].
 
 ::: tip Crawling technique
 Keep a little steady throttle, control the speed by **slipping the clutch** at the biting point, and steady the motorcycle with **light rear brake**. Look **ahead** to where you want to go – not down at the ground. Avoid the front brake when the handlebars are turned at low speed – it can tip the motorcycle over.

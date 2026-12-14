@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-labelledby="special-streets-compare-t special-streets-compare-d">
+  <title id="special-streets-compare-t">Pedestrian street, walking-speed area and cycle street compared</title>
+  <desc id="special-streets-compare-d">Three columns comparing E7 pedestrian street (walking pace, no parking, give way to pedestrians, motor vehicles only to cross or for four delivery/address exceptions), E9 walking-speed area (walking pace, no parking, give way to pedestrians, through driving allowed), and E33 cycle street (max 30 km/h adapted to cyclists, park only in marked spaces, give way when entering). Leaving any of the three requires giving way to all traffic on the road entered.</desc>
+  <!-- Col 1: Gågata -->
+  <rect class="d-panel" x="10" y="12" width="210" height="248" rx="10"/>
+  <rect class="d-blue" x="24" y="26" width="44" height="28" rx="5"/>
+  <text class="d-tw-b" x="46" y="46" text-anchor="middle" font-size="15">E7</text>
+  <text class="d-tb" x="78" y="40">Pedestrian street</text>
+  <text class="d-ts" x="78" y="56">gågata (TrF 8:1)</text>
+  <text class="d-t" x="24" y="90">• Max: <tspan font-weight="700">walking pace</tspan></text>
+  <text class="d-t" x="24" y="116">• <tspan font-weight="700">No parking</tspan></text>
+  <text class="d-t" x="24" y="142">• Give way to pedestrians</text>
+  <text class="d-t" x="24" y="172">• Motor traffic: <tspan font-weight="700">only to</tspan></text>
+  <text class="d-t" x="24" y="192">  <tspan font-weight="700">cross</tspan>, or deliveries /</text>
+  <text class="d-t" x="24" y="212">  address / hotel / sick</text>
+  <text class="d-t" x="24" y="232">  or disabled transport</text>
+
+  <!-- Col 2: Gångfartsområde -->
+  <rect class="d-panel" x="235" y="12" width="210" height="248" rx="10"/>
+  <rect class="d-blue" x="249" y="26" width="44" height="28" rx="5"/>
+  <text class="d-tw-b" x="271" y="46" text-anchor="middle" font-size="15">E9</text>
+  <text class="d-tb" x="303" y="40">Walking-speed area</text>
+  <text class="d-ts" x="303" y="56">gångfartsområde (TrF 8:1)</text>
+  <text class="d-t" x="249" y="90">• Max: <tspan font-weight="700">walking pace</tspan></text>
+  <text class="d-t" x="249" y="116">• <tspan font-weight="700">No parking</tspan></text>
+  <text class="d-t" x="249" y="142">• Give way to pedestrians</text>
+  <text class="d-t" x="249" y="172">• Through driving is</text>
+  <text class="d-t" x="249" y="192">  <tspan font-weight="700">allowed</tspan> (at walking</text>
+  <text class="d-t" x="249" y="212">  pace; pedestrians use</text>
+  <text class="d-t" x="249" y="232">  the whole surface)</text>
+
+  <!-- Col 3: Cykelgata -->
+  <rect class="d-panel" x="460" y="12" width="210" height="248" rx="10"/>
+  <rect class="d-blue" x="474" y="26" width="44" height="28" rx="5"/>
+  <text class="d-tw-b" x="496" y="46" text-anchor="middle" font-size="15">E33</text>
+  <text class="d-tb" x="528" y="40">Cycle street</text>
+  <text class="d-ts" x="528" y="56">cykelgata (TrF 8:1 a)</text>
+  <text class="d-t" x="474" y="90">• Max: <tspan font-weight="700">30 km/h</tspan></text>
+  <text class="d-t" x="474" y="116">• Adapt speed to cyclists</text>
+  <text class="d-t" x="474" y="142">• Park <tspan font-weight="700">only in marked</tspan></text>
+  <text class="d-t" x="474" y="162">  <tspan font-weight="700">parking places</tspan></text>
+  <text class="d-t" x="474" y="192">• Drivers <tspan font-weight="700">entering</tspan> the</text>
+  <text class="d-t" x="474" y="212">  cycle street give way</text>
+  <text class="d-t" x="474" y="232">  to vehicles on it</text>
+
+  <!-- Shared exit rule banner -->
+  <rect class="d-panel" x="10" y="272" width="660" height="36" rx="8"/>
+  <text class="d-tb" x="340" y="295" text-anchor="middle" font-size="15">Leaving any of the three → give way to all traffic on the road you enter (TrF 3 kap. 21 §)</text>
+</svg>

@@ -28,13 +28,15 @@ The same section also says [[src:tf|2:8]]:
 - If a vehicle stands where it is a danger or obstruction to traffic, have it moved at once – **but** if someone has been **killed or seriously injured**, move it only if it is a danger to other traffic, and do not remove traces that can matter for the investigation.
 
 ::: warning Leaving the scene is a crime
-Leaving the scene of an accident you were involved in, and so avoiding helping or giving your name and information, is called **smitning** (hit and run). It is punished with fines or prison for up to six months – up to one year if the offence is serious [[src:tbl|5]].
+[[term:smitning|Leaving the scene of an accident]] you were involved in, and so avoiding helping or giving your name and information, is called **smitning** (hit and run). It is punished with fines or prison for up to six months – up to one year if the offence is serious [[src:tbl|5]].
 :::
 
 ## Protect – alert – help
 
+[[fig:emergency-scene-l-abc]]
+
 ::: steps
-1. **Protect the scene.** Stop where you do not create new danger, turn on the **hazard lights**, put on a **reflective vest** if you have one, and put out the **warning triangle** well before the scene so that others are warned in good time [[src:tf|3:57]]. Turn off the engines of the crashed vehicles if you can.
+1. **Protect the scene.** Stop where you do not create new danger, turn on the **hazard lights**, put on a **reflective vest** if you have one, and put out the **[[term:varningstriangel|warning triangle]]** well before the scene so that others are warned in good time [[src:tf|3:57]]. Turn off the engines of the crashed vehicles if you can.
 2. **Call 112.** Say what has happened, **where** (road number, direction, landmarks – the 112 app shows your position), how many are injured, and if anyone is trapped. Put the phone on **speaker** so you have your hands free [[src:1177-cpr]].
 3. **Help the injured**, starting with those in the most life-threatening condition.
 :::
@@ -43,7 +45,7 @@ Leaving the scene of an accident you were involved in, and so avoiding helping o
 
 ## Unconscious and breathing normally
 
-If a person does not respond but **breathes normally**, place them in the **recovery position** (*stabilt sidoläge*) – on their side, so the tongue cannot block the airway and vomit can run out. Keep them warm and watch their breathing [[src:1177-shock]].
+If a person does not respond but **breathes normally**, place them in the **recovery position** ([[term:stabilt-sidolage|sv]]) – on their side, so the tongue cannot block the airway and vomit can run out. Keep them warm and watch their breathing [[src:1177-shock]].
 
 [[photo:recovery-position]]
 
@@ -51,7 +53,7 @@ If a person does not respond but **breathes normally**, place them in the **reco
 
 ::: steps
 1. **Check consciousness:** speak loudly, shake the shoulders [[src:1177-cpr]].
-2. **Call 112** at once if they do not respond. With two of you, one starts CPR and the other calls and fetches a defibrillator if there is one [[src:1177-cpr]].
+2. **Call 112** at once if they do not respond. With two of you, one starts [[term:hlr|CPR]] and the other calls and fetches a [[term:hjartstartare|defibrillator]] if there is one [[src:1177-cpr]].
 3. **Check breathing:** open the airway – one hand on the forehead, two fingers under the chin, tilt the head back – and look, listen and feel for **normal** breathing. Rare, gasping breaths are **not** normal breathing [[src:1177-cpr]].
 4. **Chest compressions:** heel of one hand in the **middle of the chest**, the other on top. Press **5–6 cm** deep, **100–120 times a minute**. Do **30** compressions, letting the chest rise fully between them [[src:1177-cpr]].
 5. **Two rescue breaths:** tilt the head back, pinch the nose, breathe in for about one second each, until the chest rises [[src:1177-cpr]].

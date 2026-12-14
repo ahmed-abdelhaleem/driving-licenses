@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" role="img" aria-labelledby="child-restraints-stages-t child-restraints-stages-d">
+  <title id="child-restraints-stages-t">Children in the car: Swedish rules and safety stages</title>
+  <desc id="child-restraints-stages-d">Summary of Swedish child passenger rules (TrF 4 kap. 10–10 c §§) and Transportstyrelsen's official advice. Legal requirement: every child shorter than 135 cm must use an approved child seat, booster seat or booster cushion, and the driver is responsible for passengers under 15. Three growth stages: Rear-facing baby/child seat up to ~4 years (5× lower risk of death or serious injury than forward-facing); Booster seat or cushion up to 10–12 years (until at least 135 cm); Critical airbag warning: NEVER place a child seat or child under ~140 cm in front of an active front passenger airbag.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="286" rx="12"/>
+  <text class="d-tb" x="28" y="38">Children in cars: law (&lt; 135 cm) and official safety stages</text>
+
+  <!-- Stage 1 -->
+  <rect class="d-chip" x="26" y="54" width="200" height="148" rx="10"/>
+  <rect class="d-ok" x="38" y="66" width="176" height="28" rx="6"/>
+  <text class="d-tw-b" x="126" y="85" text-anchor="middle" style="font-size:13.5px">Up to ~4 years</text>
+  <text class="d-tb" x="38" y="114" style="font-size:14.5px">Rear-facing seat</text>
+  <text class="d-ts" x="38" y="135">• Baby seat → rear-facing</text>
+  <text class="d-ts" x="38" y="153">  child seat</text>
+  <text class="d-ts" x="38" y="173">• Forward-facing has 5×</text>
+  <text class="d-ts" x="38" y="190">  higher death/injury risk</text>
+
+  <!-- Stage 2 -->
+  <rect class="d-chip" x="240" y="54" width="200" height="148" rx="10"/>
+  <rect class="d-blue" x="252" y="66" width="176" height="28" rx="6"/>
+  <text class="d-tw-b" x="340" y="85" text-anchor="middle" style="font-size:13.5px">~4 to 10–12 years</text>
+  <text class="d-tb" x="252" y="114" style="font-size:14.5px">Booster seat / cushion</text>
+  <text class="d-ts" x="252" y="135">• Law: special restraint</text>
+  <text class="d-ts" x="252" y="153">  required under 135 cm</text>
+  <text class="d-ts" x="252" y="173">• Guides lap belt low over</text>
+  <text class="d-ts" x="252" y="190">  hips, away from stomach</text>
+
+  <!-- Stage 3: Airbag warning -->
+  <rect class="d-panel-bad" x="454" y="54" width="200" height="148" rx="10"/>
+  <rect class="d-bad" x="466" y="66" width="176" height="28" rx="6"/>
+  <text class="d-tw-b" x="554" y="85" text-anchor="middle" style="font-size:13.5px">Airbag warning!</text>
+  <text class="d-tb" x="466" y="114" style="font-size:14.5px">Switch OFF front airbag</text>
+  <text class="d-ts" x="466" y="135">• NEVER put a child seat or</text>
+  <text class="d-ts" x="466" y="153">  booster at an active bag</text>
+  <text class="d-ts" x="466" y="173">• Unsafe until ~140 cm tall</text>
+  <text class="d-ts" x="466" y="190">• Side airbags are OK</text>
+
+  <!-- Responsibility strip -->
+  <rect class="d-chip" x="26" y="216" width="628" height="66" rx="10"/>
+  <text class="d-tb" x="42" y="241" style="font-size:15px">Who is legally responsible for seat belts and child restraints? (TrF 4 kap. 10 c §)</text>
+  <text class="d-t" x="42" y="264" style="font-size:14px">• Driver is responsible for every passenger UNDER 15 · Passengers aged 15+ answer for themselves.</text>
+</svg>

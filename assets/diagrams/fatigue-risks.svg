@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-labelledby="fatigue-risks-t fatigue-risks-d">
+  <title id="fatigue-risks-t">When VTI recommends not driving because of tiredness</title>
+  <desc id="fatigue-risks-d">Three warning boxes showing VTI's thresholds for avoiding driving: awake for 19 hours or more, less than 5 hours of sleep in the last sleep, or late at night between about 03:00 and 06:00 when the body clock is at its lowest. At 90 km/h a vehicle travels 25 metres every second; only sleep and rest remove tiredness.</desc>
+  <rect class="d-panel" x="10" y="12" width="210" height="172" rx="12"/>
+  <text class="d-big" x="28" y="78">19 h</text>
+  <text class="d-tb" x="28" y="112">Awake too long</text>
+  <text class="d-t" x="28" y="138">19 hours or more</text>
+  <text class="d-t" x="28" y="160">without sleep</text>
+
+  <rect class="d-panel" x="235" y="12" width="210" height="172" rx="12"/>
+  <text class="d-big" x="253" y="78">&lt; 5 h</text>
+  <text class="d-tb" x="253" y="112">Slept too little</text>
+  <text class="d-t" x="253" y="138">Fewer than 5 hours</text>
+  <text class="d-t" x="253" y="160">in your last sleep</text>
+
+  <rect class="d-panel" x="460" y="12" width="210" height="172" rx="12"/>
+  <text class="d-big" x="478" y="78" font-size="42">03–06</text>
+  <text class="d-tb" x="478" y="112">Body-clock low</text>
+  <text class="d-t" x="478" y="138">Alertness drops late</text>
+  <text class="d-t" x="478" y="160">at night (03:00–06:00)</text>
+
+  <rect class="d-panel-bad" x="10" y="198" width="660" height="70" rx="10"/>
+  <text class="d-tb" x="28" y="226">At 90 km/h you travel 25 metres every second – nodding off for 2 seconds is 50 m blind.</text>
+  <text class="d-t" x="28" y="250">Cold air or loud music does not cure exhaustion (TrF 3 kap. 1 §). Stop at a safe rest area and sleep.</text>
+</svg>

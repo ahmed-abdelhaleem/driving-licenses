@@ -13,7 +13,7 @@ sources: [ts-eco, em-eco, em-heater, karlskoga-idling, tsfs-2011-20, tsfs-2011-1
 
 ## Why it matters – also on the test
 
-How you drive has a big effect on **emissions and noise**. Transportstyrelsen says that eco-driving (*sparsam körning*) is part of the curriculum for **all licence categories**, is tested in **both the theory test and the driving test**, and that a driving technique giving **lower fuel consumption** is part of the examiner's overall assessment of your driving [[src:ts-eco]]. The curricula for both cars [[src:tsfs-2011-20|3:2]] and motorcycles [[src:tsfs-2011-19|3:2]] require you to use a driving technique that gives **low fuel consumption**.
+How you drive has a big effect on **emissions and noise**. Transportstyrelsen says that eco-driving ([[term:sparsam-korning|sv]]) is part of the curriculum for **all licence categories**, is tested in **both the theory test and the driving test**, and that a driving technique giving **lower fuel consumption** is part of the examiner's overall assessment of your driving [[src:ts-eco]]. The curricula for both cars [[src:tsfs-2011-20|3:2]] and motorcycles [[src:tsfs-2011-19|3:2]] require you to use a driving technique that gives **low fuel consumption**.
 
 According to Trafikverket, eco-driving saves on average **7 percent** of the fuel – typically **4–10 percent**, sometimes more [[src:em-eco]]. Transportstyrelsen says a private driver can save **several thousand kronor a year** [[src:ts-eco]].
 
@@ -28,7 +28,7 @@ These are Trafikverket's nine steps of eco-driving, as published by the Swedish 
 4. Use **engine braking**.
 5. **Do not idle.**
 6. **Roll** downhill, and keep an **even accelerator** uphill.
-7. Use the **engine heater** (*motorvärmare*) in cold weather.
+7. Use the **engine heater** ([[term:motorvarmare|sv]]) in cold weather.
 8. **Service** the vehicle regularly and **check the tyre pressure** at least every other time you fill up.
 9. **Remove the roof box** and anything else that increases resistance.
 :::
@@ -71,7 +71,7 @@ Release the accelerator **early** and let the engine slow the vehicle, instead o
 
 ## 5. Do not idle
 
-An idling engine uses fuel without taking you anywhere, and the exhaust ends up where people are – outside homes, schools and shops.
+An [[term:tomgangskorning|idling]] engine uses fuel without taking you anywhere, and the exhaust ends up where people are – outside homes, schools and shops.
 
 Many municipalities have **local rules** that limit idling. In **Karlskoga**, for example, the engine of a stationary vehicle may run outdoors for **at most one minute**. The exceptions are when **traffic** makes you stop, for example in a queue, and when the engine powers **other equipment** on the vehicle – but **not** heating or cooling the vehicle itself [[src:karlskoga-idling]]. The rules differ between municipalities, so check where you live – and do not warm up the engine by letting it idle.
 

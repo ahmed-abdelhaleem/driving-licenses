@@ -13,7 +13,7 @@ sources: [tf, vmf, vtdf, tsfs-2019-74, tv-level-crossings]
 
 ## What is a level crossing?
 
-A **level crossing** (*plankorsning*) is a crossing **at the same level** between a road and a railway or a tramway that runs on its own embankment [[src:vtdf|2]]. Trafikverket's advice: trains are **quiet, fast** and have a **long braking distance**, and they **cannot swerve or stop suddenly** – so make it a habit to always **stop, look and listen** [[src:tv-level-crossings]]. Trains in principle always have priority over road traffic [[src:tf|2:5]].
+A **level crossing** ([[term:plankorsning|sv]]) is a crossing **at the same level** between a road and a railway or a tramway that runs on its own embankment [[src:vtdf|2]]. Trafikverket's advice: trains are **quiet, fast** and have a **long braking distance**, and they **cannot swerve or stop suddenly** – so make it a habit to always **stop, look and listen** [[src:tv-level-crossings]]. Trains in principle always have priority over road traffic [[src:tf|2:5]].
 
 ## The signs before a crossing
 
@@ -41,6 +41,8 @@ The warning always **starts with flashing red lights and a bell** before the bar
 - **[[sign:Y4|Y4 marker board]]** – makes the crossing easier to see [[src:vmf|6:9]].
 
 ## When you may not drive onto the crossing
+
+[[fig:level-crossing-signals]]
 
 ::: law tf 2:7
 > En trafikant som har för avsikt att korsa en järnväg eller spårväg skall vara särskilt försiktig och vara uppmärksam på om något tåg eller någon spårvagn närmar sig. Förare av fordon skall anpassa hastigheten så att fordonet kan stannas före korsningen. Korsningen skall passeras utan onödigt dröjsmål.

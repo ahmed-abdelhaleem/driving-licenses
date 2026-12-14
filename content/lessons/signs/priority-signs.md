@@ -47,7 +47,7 @@ The same sign is used with panels to give advance warning:
 
 [[signs:B2]]
 
-[[sign:B2|B2 stop]] (*stopplikt*) means you must **stop completely** before you enter the crossing road, track or railway area, and then give way [[src:vmf|2:6]]. You must stop even if you can see that the road is empty.
+[[sign:B2|B2 stop]] ([[term:stopplikt|sv]]) means you must **stop completely** before you enter the crossing road, track or railway area, and then give way [[src:vmf|2:6]]. You must stop even if you can see that the road is empty.
 
 ::: law tf 3:19
 > En förare som har stopplikt eller skall stanna på grund av trafiksignal skall stanna vid stopplinje. Om stopplinje saknas skall föraren stanna omedelbart före signalen eller innan föraren kör in på den korsande vägen, leden eller spårområdet.

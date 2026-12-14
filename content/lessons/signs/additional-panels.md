@@ -13,7 +13,7 @@ sources: [vmf, tf, tsfs-2019-74]
 
 ## What a panel does
 
-An additional panel (*tilläggstavla*) gives extra instructions to the sign above it [[src:vmf|2:29]]. Apart from arrow panels that can mark parking spaces inside a car park, a panel always belongs to a sign [[src:vmf|2:30]]. Remember three rules from [[lesson:signs-basics]]:
+An additional panel ([[term:tillaggstavla|sv]]) gives extra instructions to the sign above it [[src:vmf|2:29]]. Apart from arrow panels that can mark parking spaces inside a car park, a panel always belongs to a sign [[src:vmf|2:30]]. Remember three rules from [[lesson:signs-basics]]:
 
 - **Several panels** under one sign each add their own condition to the sign. If **one panel** holds several instructions, they apply **together** [[src:vmf|2:2]].
 - A panel under **two signs placed directly above each other** applies to both signs [[src:vmf|2:2]].
@@ -113,6 +113,8 @@ If a time panel shows only "8–18" and "(8–15)" – **no red numbers** – th
 :::
 
 So if you park at **10:10**, set the disc to **10:30**. If you park **before** a time limit starts and will stay after it starts, set the disc to the time the limit begins. Put the disc at the front, inside the vehicle, where it can be read from outside. You do not need a disc if you only park while no time limit applies [[src:tf|3:49a]].
+
+[[fig:time-panel-and-disc]]
 
 ## Other panels
 

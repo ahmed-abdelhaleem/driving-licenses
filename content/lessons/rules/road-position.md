@@ -13,26 +13,28 @@ sources: [tf]
 
 ## Drive on the carriageway – and keep right
 
-Vehicles are driven on the **carriageway** (*körbana*). Bicycles and two-wheeled class II mopeds use the **cycle track** if there is one [[src:tf|3:6]]. A path meant for certain traffic – a footpath, a cycle track – may only be **crossed** by other traffic [[src:tf|3:6]].
+Vehicles are driven on the **carriageway** ([[term:korbana|sv]]). Bicycles and two-wheeled class II mopeds use the **cycle track** if there is one [[src:tf|3:6]]. A path meant for certain traffic – a footpath, a cycle track – may only be **crossed** by other traffic [[src:tf|3:6]].
 
 ::: law tf 3:7
 > Vid färd på väg skall fordon föras i det körfält som är längst till höger i färdriktningen och som är avsett för fordonet.
 
-**In English:** "When driving on a road, vehicles must be driven in the lane that is furthest to the right in the direction of travel and that is intended for the vehicle."
+**In English:** "When driving on a [[term:vag|road]], vehicles must be driven in the lane that is furthest to the right in the direction of travel and that is intended for the vehicle."
 :::
 
-So the basic rule is: **use the right-hand lane**. Bicycles, mopeds and vehicles built for – or not allowed to go faster than – **40 km/h** must keep as close as possible to the **right edge** of the shoulder or path they use [[src:tf|3:7]].
+So the basic rule is: **use the right-hand lane**. Bicycles, mopeds and vehicles built for – or not allowed to go faster than – **40 km/h** must keep as close as possible to the **right edge** of the [[term:vagren|shoulder]] or path they use [[src:tf|3:7]].
 
 ## When you may choose your lane
 
 There are two exceptions to the keep-right rule [[src:tf|3:7]]:
 
 1. **Lanes signed for destinations.** Where overhead lane signs (*körfältsvägvisare*, [[sign:F8|F8]]) assign lanes to different destinations, you may use the lane that is **most suitable** for where you are going.
-2. **Roads with a limit of 70 km/h or lower** that have **at least two marked lanes in your direction**. Here you may use the lane that is most suitable for your onward journey – typical in towns.
+2. **Roads with a limit of 70 km/h or lower** that have **at least two [[term:korfalt|marked lanes]] in your direction**. Here you may use the lane that is most suitable for your onward journey – typical in towns.
 
 ::: warning But then you must stay in your lane
 On such a road (exception 2), you may change lanes **only** to stop or park, to overtake, or to get into the right lane before turning at a junction [[src:tf|3:9]]. Weaving between lanes to get ahead is not allowed.
 :::
+
+[[fig:road-parts-and-lanes]]
 
 ## Roads with three or more lanes
 

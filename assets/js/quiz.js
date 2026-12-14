@@ -82,12 +82,17 @@ function feedbackHtml(q, chosen) {
   </div>`;
 }
 
+function saveBtnHtml(qid) {
+  const on = State.saved.has(qid);
+  return `<button type="button" class="btn ghost small save-q" data-save-q="${esc(qid)}" aria-pressed="${on}" title="Save question to review later">${on ? '★ Saved' : '☆ Save'}</button>`;
+}
+
 // A self-checking question card used in lessons and practice sessions.
 function mountPracticeQuestion(container, q, opts = {}) {
   const order = optionOrder(q);
   const area = window.DL_CONTENT.areas[q.area] || '';
   container.innerHTML = `<article class="qcard" data-qid="${esc(q.id)}">
-    <p class="eyebrow">${opts.label ? `${esc(opts.label)} · ` : ''}${esc(area)}</p>
+    <div class="qhead"><p class="eyebrow">${opts.label ? `${esc(opts.label)} · ` : ''}${esc(area)}</p>${saveBtnHtml(q.id)}</div>
     <div class="qtext">${q.q}</div>
     ${q.img || ''}
     <div class="options" role="group" aria-label="Answer options">${renderOptions(q, order, null, false)}</div>
@@ -149,6 +154,9 @@ const Practice = {
     } else if (mode === 'mistakes') {
       list = sample(pool.filter((q) => (State.qstats[q.id] || {}).last === -1), 20);
       title = 'Your mistakes';
+    } else if (mode === 'saved') {
+      list = sample(pool.filter((q) => State.saved.has(q.id)), 20);
+      title = 'Saved questions';
     } else if (mode === 'new') {
       list = sample(pool.filter((q) => !State.qstats[q.id]), 15);
       title = 'Questions you have not seen';
@@ -171,8 +179,13 @@ function viewPracticeRun(mode, arg) {
   const s = Practice.session;
   const main = $('#main');
   if (!s.ids.length) {
+    const emptyMsg = mode === 'mistakes'
+      ? 'No mistakes to repeat yet. Questions you answer wrong will collect here.'
+      : mode === 'saved'
+        ? 'No saved questions yet. Click “☆ Save” (or press S) on any question to bookmark tricky ones here.'
+        : 'There are no questions for this choice yet.';
     main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#practice">Practice</a></p><h1>${esc(s.title)}</h1>
-      <p class="lede">${mode === 'mistakes' ? 'No mistakes to repeat yet. Questions you answer wrong will collect here.' : 'There are no questions for this choice yet.'}</p></div>
+      <p class="lede">${emptyMsg}</p></div>
       <p class="btn-row"><a class="btn" href="#practice">Back to practice</a></p>`;
     return `${s.title}`;
   }
@@ -188,7 +201,8 @@ function viewPracticeRun(mode, arg) {
   }
   const q = QIndex.get(s.ids[s.i]);
   main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#practice">Practice</a></p><h1>${esc(s.title)}</h1>
-    <p class="muted tabular">Question ${s.i + 1} of ${s.ids.length} · ${s.right} correct so far</p></div><div id="qslot"></div>`;
+    <p class="muted tabular">Question ${s.i + 1} of ${s.ids.length} · ${s.right} correct so far</p></div><div id="qslot"></div>
+    <p class="kbd-hint">Keyboard: A–D or 1–4 to answer · Enter or → for next · S to save</p>`;
   const card = mountPracticeQuestion($('#qslot'), q, {
     label: `Question ${s.i + 1}`,
     onAnswer(correct, cardEl) {
@@ -206,19 +220,29 @@ function viewPracticeRun(mode, arg) {
   return s.title;
 }
 
-function reviewItem(q, item) {
+function reviewItem(q, item, index = null) {
   if (!q) return '';
   const chosen = item ? item.choice : null;
+  const isTrial = Boolean(item && item.trial);
+  const isOk = Boolean(item && !item.trial && chosen === q.a);
+  const isWrong = !isTrial && !isOk;
+  const isFlagged = Boolean(item && item.flag);
   const status = item
-    ? item.trial ? '<span class="chip">Trial question – not scored</span>'
-      : chosen === q.a ? '<span class="chip green">Correct</span>'
+    ? isTrial ? '<span class="chip">Trial question – not scored</span>'
+      : isOk ? '<span class="chip green">Correct</span>'
         : chosen == null ? '<span class="chip red">Not answered</span>' : '<span class="chip red">Wrong</span>'
     : '<span class="chip red">Wrong</span>';
+  const flagChip = isFlagged ? '<span class="chip yellow">Flagged</span>' : '';
+  const num = index != null ? `<span class="muted tabular" style="flex:none">#${index + 1}</span>` : '';
+  const attrs = index != null
+    ? `id="exam-q-${index}" data-wrong="${isWrong ? '1' : ''}" data-flagged="${isFlagged ? '1' : ''}" data-trial="${isTrial ? '1' : ''}"`
+    : '';
   const order = item ? item.order : q.opts.map((_, i) => i);
-  return `<details ${item && !item.trial && chosen !== q.a ? 'open' : ''}><summary>${status}<span>${textOf(q.q).slice(0, 140)}</span></summary>
+  return `<details ${attrs} ${item && !isTrial && chosen !== q.a ? 'open' : ''}><summary>${num}${status}${flagChip}<span>${textOf(q.q).slice(0, 140)}</span></summary>
     <div class="qtext">${q.q}</div>${q.img || ''}
     <div class="options">${renderOptions(q, order, chosen, true)}</div>
     ${feedbackHtml(q, chosen == null ? -1 : chosen).replace('Not quite', chosen == null ? 'Not answered' : 'Not quite')}
+    <p class="btn-row">${saveBtnHtml(q.id)}</p>
   </details>`;
 }
 
@@ -317,7 +341,7 @@ function renderExamQuestion(main, p) {
       <span class="timer tabular" id="timer" aria-live="off">${fmtClock(Exam.remaining())}</span>
       <span class="tabular">Question <strong>${live.i + 1}</strong> of ${live.items.length}</span>
       <span class="tabular muted">${answered} answered</span>
-      <span class="btn-row" style="margin-left:auto"><button class="btn ghost small" id="flag" aria-pressed="${it.flag}">${it.flag ? 'Flagged' : 'Flag'}</button><button class="btn small" id="finish">Finish exam</button></span>
+      <span class="btn-row" style="margin-left:auto">${saveBtnHtml(q.id)}<button class="btn ghost small" id="flag" aria-pressed="${it.flag}">${it.flag ? 'Flagged' : 'Flag'}</button><button class="btn small" id="finish">Finish exam</button></span>
     </div>
     <article class="qcard" data-qid="${esc(q.id)}">
       <div class="qtext">${q.q}</div>
@@ -325,6 +349,7 @@ function renderExamQuestion(main, p) {
       <div class="options" role="group" aria-label="Answer options">${renderOptions(q, it.order, it.choice, false)}</div>
       <div class="btn-row"><button class="btn ghost" id="prev" ${live.i === 0 ? 'disabled' : ''}>Previous</button><button class="btn" id="next">${live.i + 1 < live.items.length ? 'Next' : 'Review answers'}</button></div>
     </article>
+    <p class="kbd-hint">Keyboard: A–D or 1–4 to choose · ← / → to move · F to flag · S to save</p>
     <nav class="qnav" aria-label="All questions">${live.items.map((x, i) => `<button type="button" data-go="${i}" class="${x.choice != null ? 'answered' : ''} ${x.flag ? 'flagged' : ''}" aria-current="${i === live.i}" aria-label="Question ${i + 1}${x.choice != null ? ', answered' : ''}${x.flag ? ', flagged' : ''}">${i + 1}</button>`).join('')}</nav>`;
   hydrateSigns(main);
   const go = (i) => { live.i = Math.max(0, Math.min(live.items.length - 1, i)); Exam.save(); App.render({ keepScroll: false }); };
@@ -378,6 +403,15 @@ function renderExamResult(main, p) {
   const areas = window.DL_CONTENT.areas;
   const weak = AREA_ORDER.filter((a) => s.byArea[a] && s.byArea[a].ok < s.byArea[a].n);
   const mins = Math.round(((live.finished || Date.now()) - live.started) / 60000);
+  const nWrong = live.items.filter((it) => !it.trial && it.choice !== QIndex.get(it.id).a).length;
+  const nFlagged = live.items.filter((it) => it.flag).length;
+  const nTrial = live.items.filter((it) => it.trial).length;
+  const navHtml = live.items.map((it, i) => {
+    const q = QIndex.get(it.id);
+    const cls = `${it.trial ? 'r-trial' : (it.choice === q.a ? 'r-ok' : 'r-no')}${it.flag ? ' flagged' : ''}`;
+    const verdict = it.trial ? 'trial question (unscored)' : (it.choice === q.a ? 'correct' : (it.choice == null ? 'not answered' : 'wrong'));
+    return `<button type="button" data-rgo="${i}" class="${cls}" aria-label="Jump to question ${i + 1}: ${verdict}${it.flag ? ', flagged' : ''}">${i + 1}</button>`;
+  }).join('');
   main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#practice">Practice &amp; exam</a></p><h1>Your result</h1></div>
     <section class="result-banner ${s.pass ? 'pass' : 'fail'}" aria-live="polite">
       <p class="eyebrow">${esc(p.title)} · ${fmtDate(live.finished || Date.now())} · ${mins} min</p>
@@ -394,10 +428,44 @@ function renderExamResult(main, p) {
       <p class="btn-row" style="margin-top:.75rem">${weak.map((a) => `<a class="btn ghost small" href="#quiz.area.${a}">Practise ${esc(areas[a].toLowerCase())}</a>`).join('')}</p>` : ''}
     </section>
     <section class="section"><h2>All questions</h2>
-      <p class="muted">Wrong and unanswered questions are open. The ${EXAM_TRIAL} trial questions did not count, just like in the real test.</p>
-      <div class="review" style="margin-top:1rem">${live.items.map((it) => reviewItem(QIndex.get(it.id), it)).join('')}</div>
+      <p class="muted">Wrong and unanswered questions are open. The ${EXAM_TRIAL} trial questions (faded) did not count, just like in the real test. Click any number to jump straight to that question.</p>
+      <nav class="qnav" id="result-qnav" aria-label="Jump to question">${navHtml}</nav>
+      <div class="btn-row" id="review-filter" role="group" aria-label="Filter reviewed questions" style="margin-top:.85rem">
+        <button type="button" class="btn small" data-rf="all">All (${live.items.length})</button>
+        <button type="button" class="btn small ghost" data-rf="wrong">Wrong &amp; unanswered (${nWrong})</button>
+        ${nFlagged ? `<button type="button" class="btn small ghost" data-rf="flagged">Flagged (${nFlagged})</button>` : ''}
+        <button type="button" class="btn small ghost" data-rf="trial">Trial (${nTrial})</button>
+      </div>
+      <div class="review" id="exam-review" style="margin-top:1rem">${live.items.map((it, i) => reviewItem(QIndex.get(it.id), it, i)).join('')}</div>
+      <p class="empty" id="review-empty" hidden>No questions match this filter.</p>
     </section>
     <p class="btn-row section"><button class="btn" id="new-exam">Take a new exam</button><a class="btn ghost" href="#practice">Back to practice</a></p>`;
   hydrateSigns(main);
+  const applyFilter = (rf) => {
+    $$('#review-filter button', main).forEach((b) => b.classList.toggle('ghost', b.dataset.rf !== rf));
+    let shown = 0;
+    $$('#exam-review details', main).forEach((el) => {
+      const ok = rf === 'all'
+        || (rf === 'wrong' && el.dataset.wrong === '1')
+        || (rf === 'flagged' && el.dataset.flagged === '1')
+        || (rf === 'trial' && el.dataset.trial === '1');
+      el.hidden = !ok;
+      if (ok) shown += 1;
+    });
+    $('#review-empty', main).hidden = shown > 0;
+  };
+  $('#review-filter', main).addEventListener('click', (e) => {
+    const b = e.target.closest('[data-rf]');
+    if (b) applyFilter(b.dataset.rf);
+  });
+  $('#result-qnav', main).addEventListener('click', (e) => {
+    const b = e.target.closest('[data-rgo]');
+    if (!b) return;
+    const el = document.getElementById(`exam-q-${b.dataset.rgo}`);
+    if (!el) return;
+    if (el.hidden) applyFilter('all');
+    el.open = true;
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
   $('#new-exam').addEventListener('click', () => { Exam.clear(); Exam.start(p.id); App.render(); });
 }

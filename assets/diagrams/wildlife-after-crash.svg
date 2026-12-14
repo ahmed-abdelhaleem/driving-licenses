@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 318" role="img" aria-labelledby="wildlife-after-crash-t wildlife-after-crash-d">
+  <title id="wildlife-after-crash-t">Wildlife crash risks and mandatory reporting steps</title>
+  <desc id="wildlife-after-crash-d">Top section summarises Swedish wildlife collision patterns: highest risk at dawn and dusk, peak months October and November, 69% of ~70,000 reported collisions in 2025 involved roe deer (with wild boar 13%, fallow deer 9%, elk 8%), and animals often cross in groups. Bottom steps show legal duties after hitting listed species (elk, deer, roe deer, wild boar, bear, wolf, lynx, wolverine, otter, mouflon, eagle) or reindeer: 1. Stop safely with hazard lights and warning triangle. 2. Mark the spot (use ~100 m marking distance for boar, bear, wolf or lynx!) and call 112 even if the animal runs off unharmed. 3. Never track an injured animal yourself.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="294" rx="12"/>
+  <text class="d-tb" x="28" y="38">Wildlife crashes: when risk peaks and what the law requires after impact</text>
+
+  <!-- Top row: 3 stats cards -->
+  <rect class="d-chip" x="24" y="54" width="200" height="84" rx="10"/>
+  <text class="d-tb" x="38" y="79" style="font-size:15px">Dawn &amp; dusk</text>
+  <text class="d-ts" x="38" y="100">Most active hours; peak</text>
+  <text class="d-ts" x="38" y="118">months: Oct &amp; Nov</text>
+
+  <rect class="d-chip" x="240" y="54" width="200" height="84" rx="10"/>
+  <text class="d-tb" x="254" y="79" style="font-size:15px">69 % roe deer</text>
+  <text class="d-ts" x="254" y="100">2025: &gt; 70,000 crashes</text>
+  <text class="d-ts" x="254" y="118">Boar 13 % · Elk 8 %</text>
+
+  <rect class="d-chip" x="456" y="54" width="200" height="84" rx="10"/>
+  <text class="d-tb" x="470" y="79" style="font-size:15px">Move in groups</text>
+  <text class="d-ts" x="470" y="100">One elk or deer crosses →</text>
+  <text class="d-ts" x="470" y="118">slow down for more behind</text>
+
+  <!-- Bottom: 3 mandatory steps -->
+  <rect class="d-chip" x="24" y="150" width="632" height="142" rx="10"/>
+  <text class="d-tb" x="40" y="176" style="font-size:15px">After a collision with elk, deer, roe deer, boar, predator, eagle, otter or reindeer:</text>
+
+  <circle class="d-blue" cx="56" cy="204" r="12"/>
+  <text class="d-tw-b" x="56" y="209" text-anchor="middle" style="font-size:13px">1</text>
+  <text class="d-t" x="78" y="209" style="font-size:14px">Stop safely, turn on hazard lights, and set out the warning triangle.</text>
+
+  <circle class="d-ok" cx="56" cy="236" r="12"/>
+  <text class="d-tw-b" x="56" y="241" text-anchor="middle" style="font-size:13px">2</text>
+  <text class="d-t" x="78" y="241" style="font-size:14px">Mark the side where it fled (~100 m off for boar, bear, wolf, lynx) &amp; call 112 always.</text>
+
+  <circle class="d-bad" cx="56" cy="268" r="12"/>
+  <text class="d-tw-b" x="56" y="273" text-anchor="middle" style="font-size:13px">3</text>
+  <text class="d-t" x="78" y="273" style="font-size:14px">Never track an injured animal yourself – wait off the road for Police trackers.</text>
+</svg>

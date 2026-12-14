@@ -27,10 +27,12 @@ Every traffic rule builds on one basic rule:
 
 This rule applies **even when no specific rule fits**. Having right of way never removes your duty to do what you can to avoid a collision. In the theory test, the safest answer is often the one that shows care for others.
 
+[[fig:basic-duties-core]]
+
 ::: key Who needs extra care?
 - **Children** – they are small, hard to see and can act suddenly.
 - **Older people** – they may see, hear or move more slowly.
-- **School crossing patrols** (*skolpatruller*).
+- **[[term:skolpatrull|School crossing patrols]]** (*skolpatruller*).
 - **People with a disability or illness** – for example a person with a white cane (impaired sight) or in a wheelchair.
 :::
 
@@ -96,7 +98,7 @@ You may not break into or in any other way obstruct a **military column**, a col
 >
 > Tecken skall ges i god tid innan den avsedda manövern genomförs och vara väl synligt och otvetydigt. Teckengivningen skall upphöra så snart manövern är avslutad.
 
-**In English:** "When a driver intends to start from the roadside, turn around, turn, change lanes or otherwise move the vehicle sideways in a way that is not insignificant, the driver must signal the intention with the direction indicator. … The signal must be given in good time before the manoeuvre, be clearly visible and unambiguous, and stop as soon as the manoeuvre is finished."
+**In English:** "When a driver intends to start from the roadside, turn around, turn, change lanes or otherwise move the vehicle sideways in a way that is not insignificant, the driver must signal the intention with the [[term:korriktningsvisare|direction indicator]]. … The signal must be given in good time before the manoeuvre, be clearly visible and unambiguous, and stop as soon as the manoeuvre is finished."
 :::
 
 - When you intend to **stop or slow down quickly**, your brake lights show it [[src:tf|3:65]].

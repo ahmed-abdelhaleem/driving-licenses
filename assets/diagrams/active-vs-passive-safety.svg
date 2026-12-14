@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 296" role="img" aria-labelledby="active-vs-passive-safety-t active-vs-passive-safety-d">
+  <title id="active-vs-passive-safety-t">Active safety versus passive safety in a car</title>
+  <desc id="active-vs-passive-safety-d">Two columns comparing active and passive car safety systems. Left column: Active safety (aktiv säkerhet) works BEFORE a crash to help avoid it – tyres and brakes, ABS, electronic stability control (ESC / antisladdsystem), collision warning and automatic emergency braking (AEB), lane keeping assist (LKA) and speed assistance (ISA). Right column: Passive safety (passiv säkerhet) protects occupants DURING a crash – deformation zones and strong cabin, three-point seat belt and belt reminder, front and side airbags (krockkudde, deactivated for children under ~140 cm), and head restraints against whiplash.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="272" rx="12"/>
+  <text class="d-tb" x="28" y="40">Two layers of car protection: prevent the crash, then soften the impact</text>
+
+  <!-- Left: Active safety -->
+  <rect class="d-chip" x="26" y="56" width="302" height="190" rx="10"/>
+  <rect class="d-blue" x="40" y="70" width="274" height="32" rx="6"/>
+  <text class="d-tw-b" x="177" y="91" text-anchor="middle" style="font-size:15px">1. Active safety (before a crash)</text>
+  <text class="d-tb" x="42" y="124" style="font-size:14.5px">Helps prevent the accident:</text>
+  <text class="d-t" x="42" y="147" style="font-size:14px">• Good tyres, brakes &amp; steering</text>
+  <text class="d-t" x="42" y="169" style="font-size:14px">• ABS (steer while braking hard)</text>
+  <text class="d-t" x="42" y="191" style="font-size:14px">• ESC (antisladdsystem – brakes 1 wheel)</text>
+  <text class="d-t" x="42" y="213" style="font-size:14px">• AEB (automatic emergency braking)</text>
+  <text class="d-t" x="42" y="235" style="font-size:14px">• Lane keeping (LKA) &amp; speed aid (ISA)</text>
+
+  <!-- Right: Passive safety -->
+  <rect class="d-chip" x="352" y="56" width="302" height="190" rx="10"/>
+  <rect class="d-ok" x="366" y="70" width="274" height="32" rx="6"/>
+  <text class="d-tw-b" x="503" y="91" text-anchor="middle" style="font-size:15px">2. Passive safety (in a crash)</text>
+  <text class="d-tb" x="368" y="124" style="font-size:14.5px">Protects people inside &amp; outside:</text>
+  <text class="d-t" x="368" y="147" style="font-size:14px">• Crumple zones &amp; strong safety cage</text>
+  <text class="d-t" x="368" y="169" style="font-size:14px">• Seat belt (~45 % fewer front deaths)</text>
+  <text class="d-t" x="368" y="191" style="font-size:14px">• Airbags (belt + bag: ~61 % frontal)</text>
+  <text class="d-t" x="368" y="213" style="font-size:14px">• Head restraint (stops neck whiplash)</text>
+  <text class="d-t" x="368" y="235" style="font-size:14px">• Child restraint (&lt; 135 cm; airbag OFF)</text>
+
+  <text class="d-ts" x="28" y="270">Sensors can be blocked by snow, dirt or glare – assistance never replaces an attentive driver.</text>
+</svg>

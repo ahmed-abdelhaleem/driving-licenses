@@ -86,9 +86,56 @@ const TermPop = {
   },
 };
 
+function syncThemeBtn() {
+  const btn = $('#theme-btn');
+  if (!btn) return;
+  const t = State.theme;
+  const label = t === 'light' ? 'Light' : t === 'dark' ? 'Dark' : 'Auto';
+  const icon = t === 'light' ? '☀' : t === 'dark' ? '☾' : '◐';
+  $('#theme-label', btn).textContent = label;
+  $('.theme-icon', btn).textContent = icon;
+  btn.setAttribute('aria-label', `Theme: ${label}`);
+}
+
+function openShortcutsModal() {
+  $$('.dialog-back').forEach((el) => el.remove());
+  const back = document.createElement('div');
+  back.className = 'dialog-back';
+  back.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="kbd-t">
+    <h2 id="kbd-t">Keyboard shortcuts</h2>
+    <div class="kbd-grid">
+      <kbd>/</kbd><span>Focus search box</span>
+      <kbd>?</kbd><span>Show this shortcut help</span>
+      <kbd>A–D / 1–4</kbd><span>Choose an answer option (quizzes &amp; exam)</span>
+      <kbd>→ / Enter</kbd><span>Next question in practice quizzes</span>
+      <kbd>← / →</kbd><span>Previous / next question in the exam</span>
+      <kbd>F</kbd><span>Flag question in the exam</span>
+      <kbd>S</kbd><span>Save / bookmark current question</span>
+      <kbd>Space / 1 / 2</kbd><span>Reveal / Ask again / Got it in flashcards</span>
+      <kbd>Esc</kbd><span>Close dialog or word popup</span>
+    </div>
+    <div class="btn-row"><button type="button" class="btn small" id="kbd-close">Close</button></div>
+  </div>`;
+  document.body.appendChild(back);
+  const close = () => back.remove();
+  $('#kbd-close', back).focus();
+  $('#kbd-close', back).addEventListener('click', close);
+  back.addEventListener('click', (e) => { if (e.target === back) close(); });
+  back.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+}
+
 function boot() {
   $('#pathsel').value = State.path || '';
   $('#pathsel').addEventListener('change', (e) => App.setPath(e.target.value));
+  syncThemeBtn();
+  $('#kbd-help')?.addEventListener('click', (e) => { e.preventDefault(); openShortcutsModal(); });
+  $('#theme-btn')?.addEventListener('click', () => {
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const order = prefersDark ? ['', 'light', 'dark'] : ['', 'dark', 'light'];
+    const next = order[(order.indexOf(State.theme || '') + 1) % order.length];
+    State.setTheme(next);
+    syncThemeBtn();
+  });
   $('#checked-on').textContent = C().facts.checkedOn;
   Search.init();
   window.addEventListener('hashchange', () => { TermPop.hide(); App.render(); });
@@ -110,6 +157,17 @@ function boot() {
     }
   });
   main.addEventListener('click', (e) => {
+    const saveBtn = e.target.closest('[data-save-q]');
+    if (saveBtn) {
+      const qid = saveBtn.dataset.saveQ;
+      const on = State.toggleSaved(qid);
+      $$('[data-save-q]').forEach((b) => {
+        if (b.dataset.saveQ !== qid) return;
+        b.setAttribute('aria-pressed', String(on));
+        b.textContent = on ? '★ Saved' : '☆ Save';
+      });
+      return;
+    }
     const link = e.target.closest('a.term');
     if (link && window.matchMedia('(hover: none)').matches && TermPop.current !== link) {
       e.preventDefault();
@@ -118,7 +176,66 @@ function boot() {
     }
     if (!e.target.closest('#term-pop') && !link) TermPop.hide();
   });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') TermPop.hide(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') TermPop.hide();
+    if (e.metaKey || e.ctrlKey || e.altKey || $('.dialog-back')) return;
+    if (e.target && e.target.matches && e.target.matches('input, select, textarea, [contenteditable]')) return;
+    if (e.key === '/') {
+      const q = $('#q');
+      if (q) { e.preventDefault(); q.focus(); q.select(); }
+      return;
+    }
+    if (e.key === '?') {
+      e.preventDefault();
+      openShortcutsModal();
+      return;
+    }
+    const { view, args } = App.parse();
+    if (view === 'quiz') {
+      if (e.key === 's' || e.key === 'S') {
+        const sb = $('#qslot [data-save-q]');
+        if (sb) { e.preventDefault(); sb.click(); return; }
+      }
+      const nextBtn = $('#nextq');
+      if (nextBtn) {
+        if (e.key === 'ArrowRight' || (e.key === 'Enter' && document.activeElement !== nextBtn)) {
+          e.preventDefault();
+          nextBtn.click();
+        }
+        return;
+      }
+      if (!e.target.closest || !e.target.closest('.qcard')) {
+        const k = e.key.toUpperCase();
+        const pos = LETTERS.indexOf(k) >= 0 ? LETTERS.indexOf(k) : ['1', '2', '3', '4', '5', '6'].indexOf(e.key);
+        const opts = $$('#qslot .opt:not([disabled])');
+        if (pos >= 0 && pos < opts.length) { e.preventDefault(); opts[pos].click(); }
+      }
+    } else if (view === 'exam' && Exam.live && !Exam.live.submitted && $('#timer')) {
+      if (e.key === 's' || e.key === 'S') {
+        const sb = $('.exam-bar [data-save-q]');
+        if (sb) { e.preventDefault(); sb.click(); return; }
+      }
+      const k = e.key.toUpperCase();
+      const pos = LETTERS.indexOf(k) >= 0 ? LETTERS.indexOf(k) : ['1', '2', '3', '4', '5', '6'].indexOf(e.key);
+      const opts = $$('.qcard .opt');
+      if (pos >= 0 && pos < opts.length) { e.preventDefault(); opts[pos].click(); return; }
+      if (e.key === 'ArrowLeft') {
+        const prev = $('#prev');
+        if (prev && !prev.disabled) { e.preventDefault(); prev.click(); }
+      } else if (e.key === 'ArrowRight') {
+        const next = $('#next');
+        if (next) { e.preventDefault(); next.click(); }
+      } else if (e.key === 'f' || e.key === 'F') {
+        const flag = $('#flag');
+        if (flag) { e.preventDefault(); flag.click(); }
+      }
+    } else if (view === 'dictionary' && args[0] === 'cards') {
+      const rev = $('#fc-reveal');
+      if (rev && e.key === ' ' && document.activeElement !== rev) { e.preventDefault(); rev.click(); return; }
+      if (e.key === '1' && $('#fc-again')) { e.preventDefault(); $('#fc-again').click(); return; }
+      if ((e.key === '2' || e.key === 'ArrowRight') && $('#fc-got')) { e.preventDefault(); $('#fc-got').click(); }
+    }
+  });
   window.addEventListener('scroll', () => { if (TermPop.current) TermPop.hide(); }, { passive: true });
 
   App.render();

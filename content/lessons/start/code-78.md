@@ -13,7 +13,7 @@ sources: [tv-theory-b, ts-faq, ts-practice]
 
 ## What code 78 means
 
-If you take the driving test in a car with an automatic gearbox, your licence gets the condition **code 78**. The code means you may only drive vehicles with automatic transmission [[src:tv-theory-b]].
+If you take the driving test in a car with an [[term:automatlada|automatic gearbox]], your licence gets the condition **[[term:villkor-78|code 78]]**. The code means you may only drive vehicles with automatic transmission [[src:tv-theory-b]].
 
 ::: law kkl 3:7a
 > Krav på innehav av körkortstillstånd gäller inte vid ett körprov, om sökanden redan har ett körkort med behörighet som utan något medicinskt skäl har villkorats till att avse automatväxlat fordon och körprovet ska ske med ett manuellt växlat fordon för vilket samma behörighet krävs.

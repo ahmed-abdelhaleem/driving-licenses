@@ -13,7 +13,7 @@ sources: [tv-driving-b, tsfs-2011-20, uk-hc-general]
 
 ## Why a car needs gears
 
-An engine only works well within a certain range of speeds (revolutions per minute, **rpm**). The **gearbox** lets the engine run at a good speed whether the car is crawling or doing 110 km/h:
+An engine only works well within a certain range of speeds (revolutions per minute, **rpm**). The **[[term:manuell-vaxellada|gearbox]]** lets the engine run at a good speed whether the car is crawling or doing 110 km/h:
 
 - **Low gears** (1st, 2nd) give **strong pulling power** but a low top speed – for moving off and climbing.
 - **High gears** (5th, 6th) give **low engine speed** at high road speed – quiet and economical.
@@ -24,11 +24,11 @@ The gear pattern is usually drawn on the gear knob. Most cars have five or six f
 
 ## The clutch
 
-The **clutch** (*koppling*) connects and disconnects the engine and the gearbox:
+The **clutch** ([[term:koppling|sv]]) connects and disconnects the engine and the gearbox:
 
 - **Pedal up** – engine and wheels are connected.
 - **Pedal fully down** – they are disconnected, so you can change gear or stand still with the engine running.
-- **Biting point** (*frikopplingspunkten*) – the point as you lift the pedal where the clutch starts to grip and the car wants to move. Learning to find it smoothly is the key to moving off.
+- **Biting point** (*[[term:frikopplingspunkt|frikopplingspunkten]]*) – the point as you lift the pedal where the clutch starts to grip and the car wants to move. Learning to find it smoothly is the key to moving off.
 
 [[photo:pedals-manual]]
 
@@ -70,7 +70,7 @@ Change up **early**, at fairly low engine speed, and drive in the **highest gear
 
 ## Engine braking
 
-When you take your foot off the gas **with a gear engaged**, the engine slows the car down – **engine braking** (*motorbroms*). The lower the gear, the stronger the effect.
+When you take your foot off the gas **with a gear engaged**, the engine slows the car down – **engine braking** ([[term:motorbroms|sv]]). The lower the gear, the stronger the effect.
 
 - On a **long, steep descent**, choose a lower gear so the engine helps you. The brakes then do not overheat. See sign [[sign:A3|A3]].
 - When you slow down for a junction, you can stay in gear with the clutch up until the engine speed gets low, and then press the clutch before the engine stalls.

@@ -15,7 +15,7 @@ sources: [tf, vmf, tsfs-2019-74]
 
 [[signs:E1,E2,E3,E4]]
 
-Both are marked with **green** signs: **[[sign:E1|E1 motorway]]** (*motorväg*) and **[[sign:E3|E3 expressway]]** (*motortrafikled*). A road can only be declared one of them if it has **no level junctions** with other roads and you can only get on and off at its ends or at special slip roads [[src:tf|10:7]].
+Both are marked with **green** signs: **[[sign:E1|E1 motorway]]** ([[term:motorvag|sv]]) and **[[sign:E3|E3 expressway]]** ([[term:motortrafikled|sv]]). A road can only be declared one of them if it has **no level junctions** with other roads and you can only get on and off at its ends or at special slip roads [[src:tf|10:7]].
 
 | | Motorway | Expressway |
 |---|---|---|
@@ -37,7 +37,7 @@ Both are marked with **green** signs: **[[sign:E1|E1 motorway]]** (*motorväg*) 
 > 5. Fordon får inte stannas eller parkeras annat än på platser som utmärkts med ett vägmärke som parkerings- eller rastplats. Bussar i linjetrafik får dock stannas vid särskilt anordnade hållplatser.
 > 6. Fordon får inte föras med högre hastighet än 110 kilometer i timmen.
 
-**In English:** "On a motorway: 1. Only motor vehicles, with or without a connected vehicle, that are built for and allowed to go at least 40 km/h may be used. Class I mopeds may however not be driven on a motorway. 2. Vehicles may only enter at the start of the motorway or on a slip road, and leave only on an exit road or at its end. 3. Vehicles may not be driven on the central reserve or on a crossing link between the carriageways. 4. Vehicles may not be turned round or reversed. 5. Vehicles may not be stopped or parked except at places signed as parking or rest areas; scheduled buses may however stop at special stops. 6. Vehicles may not be driven faster than 110 km/h."
+**In English:** "On a motorway: 1. Only motor vehicles, with or without a connected vehicle, that are built for and allowed to go at least 40 km/h may be used. Class I mopeds may however not be driven on a motorway. 2. Vehicles may only enter at the start of the motorway or on a [[term:pafart|slip road]], and leave only on an exit road or at its end. 3. Vehicles may not be driven on the central reserve or on a crossing link between the carriageways. 4. Vehicles may not be turned round or reversed. 5. Vehicles may not be stopped or parked except at places signed as parking or rest areas; scheduled buses may however stop at special stops. 6. Vehicles may not be driven faster than 110 km/h."
 :::
 
 Rules **1–5 apply on expressways too**, and on the slip roads to and from them [[src:tf|9:2]]. Rule 6 (110 km/h) applies only to motorways.
@@ -50,7 +50,7 @@ Rules **1–5 apply on expressways too**, and on the slip roads to and from them
 
 ::: steps
 1. Follow the slip road and **read the signs** – the speed limit on the slip road may be lower.
-2. On the **acceleration lane**, **look over your shoulder and in the mirror** and match your speed to the traffic in the lane you are joining [[src:tf|3:23]].
+2. On the **[[term:accelerationsfalt|acceleration lane]]**, **look over your shoulder and in the mirror** and match your speed to the traffic in the lane you are joining [[src:tf|3:23]].
 3. **Signal** and move out as soon as you can do it **without danger or unnecessary obstruction** [[src:tf|3:23]].
 4. If there is **no acceleration lane**, you must **give way** to the traffic on the motorway or expressway [[src:tf|3:21]].
 :::
@@ -69,7 +69,7 @@ Drivers already on the road must adjust their speed to make it easier for someon
 
 ## Leaving
 
-Watch for the **advance exit signs** ([[sign:F4|F4]]) – outside built-up areas they stand 300–500 metres before the exit, and on fast roads also at twice that distance [[src:tsfs-2019-74|8:12]]. Move into the **right-hand lane in good time**, signal, and move into the **deceleration lane** as soon as possible. Slow down **in the deceleration lane**, not on the motorway [[src:tf|3:23]].
+Watch for the **advance exit signs** ([[sign:F4|F4]]) – outside built-up areas they stand 300–500 metres before the exit, and on fast roads also at twice that distance [[src:tsfs-2019-74|8:12]]. Move into the **right-hand lane in good time**, signal, and move into the **[[term:avfart|deceleration lane]]** as soon as possible. Slow down **in the deceleration lane**, not on the motorway [[src:tf|3:23]].
 
 ::: warning Missed your exit?
 **Never** stop, reverse or turn round. Drive on to the next exit [[src:tf|9:1]].

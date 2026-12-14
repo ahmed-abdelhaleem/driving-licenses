@@ -16,7 +16,7 @@ sources: [tf, ts-children]
 ::: law tf 4:10
 > Alla som färdas i ett fordon som är utrustat med bilbälten ska använda en plats som är försedd med bilbälte, om en sådan plats är tillgänglig, och använda bältet. Barn som är kortare än 135 centimeter ska använda bilbarnstol, bälteskudde eller annan särskild skyddsanordning för barn i stället för eller tillsammans med bilbältet.
 
-**In English:** "Everyone travelling in a vehicle fitted with seat belts must use a seat with a seat belt, if one is available, and use the belt. Children shorter than 135 centimetres must use a child seat, booster cushion or other special child restraint instead of, or together with, the seat belt."
+**In English:** "Everyone travelling in a vehicle fitted with seat belts must use a seat with a seat belt, if one is available, and use the belt. Children shorter than 135 centimetres must use a child seat, booster cushion or other special [[term:bilbarnstol|child restraint]] instead of, or together with, the seat belt."
 :::
 
 This applies in cars, light and heavy trucks, cars converted to tractors, and three- and four-wheeled motorcycles and mopeds with a body [[src:tf|4:10]]. The belt does **not** have to be used when the vehicle is **not moving**, when **reversing**, or when driving **inside a car park, multi-storey car park, petrol station or workshop area** or similar [[src:tf|4:10d]].
@@ -26,6 +26,8 @@ Every passenger aged 15 or over is responsible for wearing their own belt. The *
 :::
 
 ## Children in the car
+
+[[fig:child-restraints-stages]]
 
 ### What the law says
 

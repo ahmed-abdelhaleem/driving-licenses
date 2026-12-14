@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 338" role="img" aria-labelledby="electrified-cars-t electrified-cars-d">
+  <title id="electrified-cars-t">Battery-electric, plug-in hybrid and ordinary hybrid cars compared</title>
+  <desc id="electrified-cars-d">Three rows comparing electrified cars and the rule for charging places (parking sign E19 with panel T24, TrF 3 kap. 54 §). Battery-electric car (BEV, elbil): electric motor only, plugged into the grid, allowed to park at a charging place. Plug-in hybrid (PHEV, laddhybrid): electric motor plus combustion engine, plugged into the grid, allowed to park at a charging place. Ordinary hybrid (HEV, elhybrid): combustion engine plus small self-charged battery, cannot be plugged in, not allowed to park at a charging place.</desc>
+  <!-- Row 1: BEV -->
+  <rect class="d-panel" x="10" y="12" width="660" height="84" rx="10"/>
+  <rect class="d-ok" x="24" y="26" width="84" height="32" rx="7"/>
+  <text class="d-tw-b" x="66" y="48" text-anchor="middle" font-size="16">BEV</text>
+  <text class="d-ts" x="66" y="76" text-anchor="middle">elbil</text>
+  <text class="d-tb" x="126" y="42">Battery-electric car</text>
+  <text class="d-t" x="126" y="64">Electric motor + large grid-charged battery · Zero exhaust</text>
+  <rect class="d-ok" x="518" y="34" width="138" height="36" rx="8"/>
+  <text class="d-tw-b" x="587" y="57" text-anchor="middle" font-size="14">Laddplats: YES</text>
+
+  <!-- Row 2: PHEV -->
+  <rect class="d-panel" x="10" y="108" width="660" height="84" rx="10"/>
+  <rect class="d-car-a" x="24" y="122" width="84" height="32" rx="7"/>
+  <text class="d-tw-b" x="66" y="144" text-anchor="middle" font-size="16">PHEV</text>
+  <text class="d-ts" x="66" y="172" text-anchor="middle">laddhybrid</text>
+  <text class="d-tb" x="126" y="138">Plug-in hybrid</text>
+  <text class="d-t" x="126" y="160">Electric motor + combustion engine · Charged from the grid</text>
+  <rect class="d-ok" x="518" y="130" width="138" height="36" rx="8"/>
+  <text class="d-tw-b" x="587" y="153" text-anchor="middle" font-size="14">Laddplats: YES</text>
+
+  <!-- Row 3: HEV -->
+  <rect class="d-panel" x="10" y="204" width="660" height="84" rx="10"/>
+  <rect class="d-car-b" x="24" y="218" width="84" height="32" rx="7"/>
+  <text class="d-tw-b" x="66" y="240" text-anchor="middle" font-size="16">HEV</text>
+  <text class="d-ts" x="66" y="268" text-anchor="middle">elhybrid</text>
+  <text class="d-tb" x="126" y="234">Ordinary hybrid (non-plug-in)</text>
+  <text class="d-t" x="126" y="256">Combustion engine + small battery charged only while driving</text>
+  <rect class="d-bad" x="518" y="226" width="138" height="36" rx="8"/>
+  <text class="d-tw-b" x="587" y="249" text-anchor="middle" font-size="14">Laddplats: NO</text>
+
+  <text class="d-ts" x="14" y="308">Charging place (E19 + T24): vehicles that cannot be charged externally may stop only</text>
+  <text class="d-ts" x="14" y="326">to let passengers in or out (TrF 3 kap. 54 §).</text>
+</svg>

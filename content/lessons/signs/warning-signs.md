@@ -18,7 +18,7 @@ sources: [vmf, tsfs-2019-74, tf]
 >
 > Om ett varningsmärke används för att ange en fara som sträcker sig över en längre vägsträcka är sträckans längd angiven på en tilläggstavla. Om det behövs kan märket vara upprepat på lämpliga avstånd.
 
-**In English:** "Warning signs warn of a danger and tell you what kind of danger it is. They are placed at the distance from the danger that makes them most effective both by day and by night. If a warning sign is used for a danger that continues along a longer stretch of road, the length of the stretch is given on an additional panel. If needed, the sign can be repeated at suitable distances."
+**In English:** "Warning signs warn of a danger and tell you what kind of danger it is. They are placed at the distance from the danger that makes them most effective both by day and by night. If a [[term:varningsmarke|warning sign]] is used for a danger that continues along a longer stretch of road, the length of the stretch is given on an additional panel. If needed, the sign can be repeated at suitable distances."
 :::
 
 Almost all warning signs are **yellow triangles with a red border and the point up**. A warning sign does not forbid anything by itself. It tells you that something ahead needs your attention, so you can **slow down, look and get ready in time**.

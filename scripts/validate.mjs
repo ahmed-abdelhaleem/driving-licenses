@@ -76,8 +76,8 @@ for (const q of Q) {
 const appCtx = { window: ctx.window, console, document: undefined, Math, Date, Map, Set, JSON };
 vm.createContext(appCtx);
 const strip = (f) => fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8').replace(/^export\s+/gm, '');
-vm.runInContext(`${strip('util.js')}\n${strip('store.js')}\n${strip('quiz.js')}\nthis.__exam = { assembleExam, Practice, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM };`, appCtx);
-const { assembleExam, Practice, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM } = appCtx.__exam;
+vm.runInContext(`${strip('util.js')}\n${strip('store.js')}\n${strip('quiz.js')}\nthis.__exam = { assembleExam, Practice, State, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM };`, appCtx);
+const { assembleExam, Practice, State, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM } = appCtx.__exam;
 const SCORED = Object.values(EXAM_MIX).reduce((a, b) => a + b, 0);
 const QI = new Map(Q.map((q) => [q.id, q]));
 for (const p of PATHS) {
@@ -105,7 +105,7 @@ for (const p of PATHS) {
   // Pool size per area, so that exams keep varying.
   for (const a of AREAS) {
     const n = Q.filter((q) => q.paths.includes(p) && q.area === a && !q.noExam).length;
-    if (n < (EXAM_MIX[a] || 0) * 2) warn(`exam ${p}: only ${n} ${a} questions for ${EXAM_MIX[a]} places`);
+    check(n >= (EXAM_MIX[a] || 0) * 2, `exam ${p}: only ${n} ${a} questions for ${EXAM_MIX[a]} places`);
   }
 }
 
@@ -115,6 +115,7 @@ for (const t of C.glossary) {
   check(t.sv && t.en && t.def, `${where}: needs sv, en and def`);
   for (const r of t.related) check(C.glossary.some((x) => x.id === r), `${where}: unknown related term ${r}`);
   for (const l of t.lessons) check(lessonIds.has(l), `${where}: unknown lesson ${l}`);
+  check(C.lessons.some((l) => l.terms.includes(t.id)), `${where}: not linked inline in any lesson`);
 }
 const withPictures = C.glossary.filter((t) => t.imageHtml).length;
 
@@ -124,20 +125,38 @@ for (const l of C.lessons) {
   for (const s of l.sources) check(sourceIds.has(s.id), `lesson ${l.id}: unknown source ${s.id}`);
   check(!/\[\[[a-z]+:/.test(l.html), `lesson ${l.id}: an unrendered [[shortcode]] is left in the page`);
   check(l.paths.every((p) => PATHS.includes(p)), `lesson ${l.id}: bad paths`);
+  check(l.photos.length + l.diagrams.length + l.signs.length > 0, `lesson ${l.id}: has no picture or sign`);
+  if (l.module !== 'signs') check(l.photos.length + l.diagrams.length > 0, `lesson ${l.id}: non-sign lesson has no photo or diagram`);
 }
 
 // Every lesson needs enough written questions for its "practise this lesson" round,
 // counted per licence so that, for example, a car-only question does not count for riders.
-const MIN_QUESTIONS_PER_LESSON = 8;
+const MIN_QUESTIONS_PER_LESSON = 12;
 for (const l of C.lessons) {
   for (const p of l.paths) {
-    const n = Q.filter((q) => !q.gen && q.lesson === l.id && q.paths.includes(p)).length;
-    check(n >= MIN_QUESTIONS_PER_LESSON, `lesson ${l.id} (${p}): only ${n} written questions, expected at least ${MIN_QUESTIONS_PER_LESSON}`);
+    const qs = Q.filter((q) => !q.gen && q.lesson === l.id && q.paths.includes(p));
+    check(qs.length >= MIN_QUESTIONS_PER_LESSON, `lesson ${l.id} (${p}): only ${qs.length} written questions, expected at least ${MIN_QUESTIONS_PER_LESSON}`);
+    check(qs.some((q) => Boolean(q.img)), `lesson ${l.id} (${p}): has no visual question`);
     check(Practice.pick('lesson', l.id, p).ids.length >= MIN_QUESTIONS_PER_LESSON, `Practice.pick lesson ${l.id} (${p}) returned too few questions`);
   }
 }
 check(Practice.pick('sign', 'T24', 'car-manual').ids.length > Practice.pick('sign', 'T24', 'motorcycle').ids.length, 'Practice.pick sign T24 did not filter by licence path');
 check(Practice.pick('sign', 't24', 'car-manual').title === 'Questions about T24', 'Practice.pick sign t24 did not resolve canonical sign id');
+
+// Bookmarks, backup export/import, and core sign tip coverage.
+State.toggleSaved(Q[0].id);
+check(Practice.pick('saved', null, '').ids.includes(Q[0].id), 'Practice.pick saved did not return bookmarked question');
+const exported = State.exportData();
+State.resetAll();
+check(State.saved.size === 0, 'State.resetAll did not clear saved bookmarks');
+State.importData(exported);
+check(State.saved.has(Q[0].id), 'State.importData did not restore saved bookmarks');
+State.resetAll();
+
+const CORE_TIP_CATS = new Set(['A', 'B', 'C', 'D', 'E', 'T', 'M', 'SIG', 'P', 'X', 'Y']);
+for (const s of S) {
+  if (CORE_TIP_CATS.has(s.cat)) check(Boolean(s.tip && s.tip.trim().length > 10), `sign ${s.id}: missing practical tip`);
+}
 
 // README counts stay in sync with the built site.
 const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
@@ -145,6 +164,7 @@ check(readme.includes(`**Structured lessons** (${stats.lessons})`), `README less
 check(readme.includes(`(${stats.signs}, with ${stats.signImages} images)`), `README sign count does not match ${stats.signs}/${stats.signImages}`);
 check(readme.includes(`of ${C.glossary.length} Swedish licence and traffic words`) && readme.includes(`for ${withPictures} of them`), `README dictionary counts do not match ${C.glossary.length}/${withPictures}`);
 check(readme.includes(`${stats.questions} written questions plus ${stats.signQuestions} sign-recognition questions`), `README question counts do not match ${stats.questions}/${stats.signQuestions}`);
+check(readme.includes(`${C.photos.length} freely licensed photos`) && readme.includes(`${C.diagrams.length} diagrams drawn for the site`), `README media counts do not match ${C.photos.length}/${C.diagrams.length}`);
 
 // ---------------------------------------------------------------- sources
 for (const s of C.sources) {
@@ -192,6 +212,28 @@ for (const probe of ['B1', 'C31']) check(Object.values(search.docs).some((d) => 
 for (const f of fs.readdirSync(path.join(DOCS, 'assets/data'))) {
   const size = fs.statSync(path.join(DOCS, 'assets/data', f)).size;
   check(size < 8 * 1024 * 1024, `docs/assets/data/${f} is ${(size / 1048576).toFixed(1)} MB`);
+}
+
+// ---------------------------------------------------------------- service worker (offline cache)
+const swPath = path.join(DOCS, 'sw.js');
+check(fs.existsSync(swPath), 'docs/sw.js missing');
+if (fs.existsSync(swPath)) {
+  const swSrc = fs.readFileSync(swPath, 'utf8');
+  const pre = JSON.parse(/const PRECACHE = (\[.*\]);/.exec(swSrc)?.[1] || '[]');
+  check(pre.length > 10, 'docs/sw.js PRECACHE list is empty');
+  for (const rel of pre) {
+    if (rel === './') continue;
+    check(fs.existsSync(path.join(DOCS, rel.replace(/^\.\//, ''))), `docs/sw.js references missing file ${rel}`);
+  }
+}
+check(!fs.readFileSync(path.join(DOCS, 'artifact.html'), 'utf8').includes('serviceWorker'), 'artifact.html must not register a service worker');
+
+// ---------------------------------------------------------------- web app manifest
+const manifestPath = path.join(DOCS, 'manifest.webmanifest');
+check(fs.existsSync(manifestPath), 'docs/manifest.webmanifest missing');
+if (fs.existsSync(manifestPath)) {
+  const mf = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  check(Boolean(mf.name && mf.short_name && mf.start_url && Array.isArray(mf.icons) && mf.icons.length), 'docs/manifest.webmanifest is incomplete');
 }
 
 // ---------------------------------------------------------------- report

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 306" role="img" aria-labelledby="car-safety-check-points-t car-safety-check-points-d">
+  <title id="car-safety-check-points-t">The B-licence driving-test safety check on a car</title>
+  <desc id="car-safety-check-points-d">Four check groups that Trafikverket's examiner can ask you to perform at the start of the category B driving test (säkerhetskontroll). 1. Exterior lights, indicators, reflectors and horn (parking, dipped, main beam, tail, brake, reversing and number-plate lights). 2. Tyres, rims and glass (tread at least 1.6 mm summer / 3 mm winter, cold pressure, cuts/bulges, wipers and antifreeze washer fluid). 3. Driver's seat checks (steering free play and power steering, firm foot-brake pedal well above floor, parking brake holding on a slope, dashboard warning-light self-test). 4. Under the bonnet (engine oil dipstick MIN–MAX, coolant cold MIN–MAX – never open hot cap, brake fluid MIN–MAX, washer fluid).</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="282" rx="12"/>
+  <text class="d-tb" x="28" y="38">Car safety check (säkerhetskontroll): what the examiner can ask</text>
+
+  <!-- Box 1 -->
+  <rect class="d-chip" x="26" y="54" width="302" height="106" rx="10"/>
+  <rect class="d-blue" x="40" y="66" width="184" height="26" rx="6"/>
+  <text class="d-tw-b" x="132" y="84" text-anchor="middle" style="font-size:13.5px">1. Lights, signals &amp; horn</text>
+  <text class="d-ts" x="40" y="110">• Parking, dipped &amp; main beam, tail &amp; plate</text>
+  <text class="d-ts" x="40" y="128">• Indicators, hazards, brake &amp; reverse lights</text>
+  <text class="d-ts" x="40" y="146">• Clean whole reflectors + working horn</text>
+
+  <!-- Box 2 -->
+  <rect class="d-chip" x="352" y="54" width="302" height="106" rx="10"/>
+  <rect class="d-ok" x="366" y="66" width="184" height="26" rx="6"/>
+  <text class="d-tw-b" x="458" y="84" text-anchor="middle" style="font-size:13.5px">2. Tyres, wheels &amp; wipers</text>
+  <text class="d-ts" x="366" y="110">• Tread ≥ 1.6 mm (≥ 3 mm winter required)</text>
+  <text class="d-ts" x="366" y="128">• Cold air pressure, no cuts/bulges, bolts</text>
+  <text class="d-ts" x="366" y="146">• Intact wiper blades + washer spray</text>
+
+  <!-- Box 3 -->
+  <rect class="d-chip" x="26" y="172" width="302" height="106" rx="10"/>
+  <rect class="d-car-c" x="40" y="184" width="184" height="26" rx="6"/>
+  <text class="d-tw-b" x="132" y="202" text-anchor="middle" style="font-size:13.5px">3. Steering, brakes &amp; dash</text>
+  <text class="d-ts" x="40" y="228">• Steering responds at once (no excess play)</text>
+  <text class="d-ts" x="40" y="246">• Foot brake firm &amp; high (does not sink)</text>
+  <text class="d-ts" x="40" y="264">• Parking brake holds · Warning-lamp test</text>
+
+  <!-- Box 4 -->
+  <rect class="d-chip" x="352" y="172" width="302" height="106" rx="10"/>
+  <rect class="d-car-b" x="366" y="184" width="184" height="26" rx="6"/>
+  <text class="d-tw-b" x="458" y="202" text-anchor="middle" style="font-size:13.5px">4. Fluids under the bonnet</text>
+  <text class="d-ts" x="366" y="228">• Engine oil (dipstick MIN–MAX, level car)</text>
+  <text class="d-ts" x="366" y="246">• Coolant MIN–MAX cold (never open hot!)</text>
+  <text class="d-ts" x="366" y="264">• Brake fluid MIN–MAX + washer fluid</text>
+</svg>

@@ -19,7 +19,7 @@ So bends are where a rider's skill, speed choice and planning matter most.
 
 ## How a motorcycle steers
 
-At walking pace you steer by turning the handlebars the way you want to go. Above roughly jogging speed, a motorcycle steers by **leaning**, and you make it lean by **counter-steering**:
+At walking pace you steer by turning the handlebars the way you want to go. Above roughly jogging speed, a motorcycle steers by **leaning**, and you make it lean by **[[term:motstyrning|counter-steering]]**:
 
 ::: key Counter-steering
 To turn **right**, push the **right** handlebar grip **forward** (away from you). The front wheel turns slightly **left** for an instant, the motorcycle leans **right**, and it turns right. To turn **left**, push the **left** grip [[src:sgi-mc|Turning]]. The sharper the turn, the more the motorcycle must lean [[src:sgi-mc|Emergency steering]].
@@ -27,13 +27,13 @@ To turn **right**, push the **right** handlebar grip **forward** (away from you)
 
 [[fig:counter-steering]]
 
-Counter-steering is the fastest way to change direction – it is also what you use in the **evasive manoeuvre** of the riding test, done at about 50 km/h [[src:tv-mc]].
+Counter-steering is the fastest way to change direction – it is also what you use in the **[[term:undanmanover|evasive manoeuvre]]** of the riding test, done at about 50 km/h [[src:tv-mc]].
 
 ## Speed before the bend
 
 ::: steps
 1. **Read the bend early** – signs ([[sign:A1|A1]], [[sign:A2|A2]], [[sign:X1|X1]]), the line of trees, poles and fences, and how the road edge narrows into the distance.
-2. **Slow down before you lean** – finish your braking while the motorcycle is **upright**. Braking hard while leaned over uses grip you need for cornering.
+2. **Slow down before you lean** – finish your braking while the motorcycle is **upright**. Braking hard while leaned over uses grip you need for [[term:kurvtagning|cornering]].
 3. **Choose a gear** that lets you drive through the bend with **light, steady throttle**.
 4. **Look through the bend** – turn your head and look as far ahead as you can see, to where you want to go. The motorcycle tends to go where you look.
 5. **Lean** with a positive push on the grip and keep a **smooth, steady throttle** through the bend.

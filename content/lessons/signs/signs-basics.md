@@ -18,15 +18,15 @@ The Road Signs Ordinance (*vägmärkesförordningen*, VMF) sorts every road sign
 | Group | English | Swedish | How it usually looks | Example |
 |---|---|---|---|---|
 | **A** | Warning signs | *varningsmärken* | Triangle with the point up, yellow with a red border | [[sign:A1-1|A1]] |
-| **B** | Priority signs | *väjningspliktsmärken* | Several shapes – best known are the triangle with the point down, the octagon and the diamond | [[sign:B1|B1]] [[sign:B2|B2]] [[sign:B4|B4]] |
+| **B** | [[term:vajningspliktsmarke|Priority signs]] | *väjningspliktsmärken* | Several shapes – best known are the triangle with the point down, the octagon and the diamond | [[sign:B1|B1]] [[sign:B2|B2]] [[sign:B4|B4]] |
 | **C** | Prohibitory signs | *förbudsmärken* | Round and red-edged – usually yellow inside, blue inside for the no-parking and no-stopping signs | [[sign:C31-5|C31]] [[sign:C35|C35]] |
 | **D** | Mandatory signs | *påbudsmärken* | Round and blue with a white symbol | [[sign:D1|D1]] |
 | **E** | Information signs | *anvisningsmärken* | Rectangle or square, mostly blue | [[sign:E19|E19]] |
-| **F** | Direction signs | *lokaliseringsmärken för vägvisning* | Rectangle; the colour shows the type of road | [[sign:F1|F1]] |
+| **F** | [[term:lokaliseringsmarke|Direction signs]] | *lokaliseringsmärken för vägvisning* | Rectangle; the colour shows the type of road | [[sign:F1|F1]] |
 | **G** | Public facility signs | *lokaliseringsmärken för upplysning om allmänna inrättningar* | Blue with a white square | [[sign:G1|G1]] |
 | **H** | Service signs | *lokaliseringsmärken för upplysning om serviceanläggningar* | Blue with a white square | [[sign:H3|H3]] |
 | **I** | Tourist signs | *lokaliseringsmärken för turistiskt intressanta mål* | Brown | [[sign:I1|I1]] |
-| **J** | Notice signs | *upplysningsmärken* | Usually yellow with black text | [[sign:J2|J2]] |
+| **J** | [[term:upplysningsmarke|Notice signs]] | *upplysningsmärken* | Usually yellow with black text | [[sign:J2|J2]] |
 
 Beside the signs there are **additional panels** (*tilläggstavlor*, code T), **road markings** (code M), **traffic signals**, other devices such as marker boards (X), signs given by a **guard** (V), level crossing devices (Y) and **signals from the police** (P). Each has its own lesson in this module.
 
@@ -55,7 +55,7 @@ This is one of the most tested ideas. The answer depends on the group.
 ::: law vmf 2:7
 > En anvisning om förbud genom ett förbudsmärke gäller, om inte annat anges nedan eller i 8 §, från den plats där märket satts upp antingen till nästa korsning med en annan väg än sådan som avses i 3 kap. 21 § andra stycket trafikförordningen (1998:1276) eller till den plats dessförinnan där ett motsvarande märke med tilläggstavla T11, utsträckning, med nedåtriktad pil eller ett slutmärke har satts upp.
 
-**In English:** "A prohibition shown by a prohibitory sign applies, unless otherwise stated below or in section 8, from the place where the sign stands either to the next junction with another road – other than the kind of exit described in chapter 3, section 21, second paragraph of the Road Traffic Ordinance – or to an earlier place where the same sign with additional panel T11 (extent) with a downward arrow, or an end sign, has been put up."
+**In English:** "A prohibition shown by a [[term:forbudsmarke|prohibitory sign]] applies, unless otherwise stated below or in section 8, from the place where the sign stands either to the next junction with another road – other than the kind of exit described in chapter 3, section 21, second paragraph of the Road Traffic Ordinance – or to an earlier place where the same sign with additional panel T11 (extent) with a downward arrow, or an end sign, has been put up."
 :::
 
 In plain words: **a prohibition starts at the sign and normally ends at the next junction.** If it continues after the junction, the sign is repeated. Exits from car parks, petrol stations, private property, small tracks, cycle tracks and similar places do **not** count as junctions here [[src:tf|3:21]].
@@ -80,7 +80,7 @@ A prohibition aimed at **vehicles** does not apply to people who count as pedest
 **In English:** "Mandatory signs that show that a certain kind of traffic is mandatory also show a prohibition against other traffic, unless otherwise prescribed."
 :::
 
-A mandatory sign also starts at the sign and applies to the **next junction** (or to an end sign or a T11 panel with a downward arrow), exactly like a prohibitory sign [[src:vmf|2:9]]. So [[sign:D4|D4 cycle track]] does not only say that cyclists must use the track – it also says that cars may not.
+A [[term:pabudsmarke|mandatory sign]] also starts at the sign and applies to the **next junction** (or to an end sign or a T11 panel with a downward arrow), exactly like a prohibitory sign [[src:vmf|2:9]]. So [[sign:D4|D4 cycle track]] does not only say that cyclists must use the track – it also says that cars may not.
 
 ### Information signs (E)
 

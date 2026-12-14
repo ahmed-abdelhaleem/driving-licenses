@@ -13,7 +13,7 @@ sources: [tv-theory-b, tv-mc, tv-languages, tv-before, tv-prices, tv-booking, tv
 
 ## Booking and price
 
-You book the theory test in **Trafikverket's booking service**. You cannot book without a valid learner's permit [[src:tv-theory-b]]. A theory test costs **[[fact:prices.theory]]** on weekdays during the day and **[[fact:prices.theoryEvening]]** after 18:00 and at weekends; the photo for your licence costs **[[fact:prices.photo]]** [[src:tv-prices]].
+You book the [[term:kunskapsprov|theory test]] in **[[term:trafikverket|Trafikverket]]'s booking service**. You cannot book without a valid learner's permit [[src:tv-theory-b]]. A theory test costs **[[fact:prices.theory]]** on weekdays during the day and **[[fact:prices.theoryEvening]]** after 18:00 and at weekends; the photo for your licence costs **[[fact:prices.photo]]** [[src:tv-prices]].
 
 - You can cancel or move a test free of charge up to **24 hours** before it starts. Later than that, or if you do not turn up, you still pay [[src:tv-booking]].
 - If you are **under 18** when you book, the test must be paid at least **25 hours** before it starts, or it is cancelled automatically [[src:tv-booking]].
@@ -44,7 +44,7 @@ Trafikverket's advice: book the theory test and the driving test at the same tim
 - **Pass: [[fact:theory.passMark]] points or more.**
 :::
 
-This is the same for the car test and the motorcycle test [[src:tv-theory-b]] [[src:tv-mc]]. At your seat there are **headphones** so you can listen to the questions in Swedish, and a **calculator**. You may raise your hand to ask about a word or a synonym [[src:tv-theory-b]].
+This is the same for the car test and the motorcycle test (together with the driving test they make up the [[term:forarprov|licence test]]) [[src:tv-theory-b]] [[src:tv-mc]]. At your seat there are **headphones** so you can listen to the questions in Swedish, and a **calculator**. You may raise your hand to ask about a word or a synonym [[src:tv-theory-b]].
 
 When you finish you see at once whether you passed. You are told which **areas** you made mistakes in, but not which questions. Trafikverket keeps the questions secret because they are reused [[src:tv-theory-b]].
 

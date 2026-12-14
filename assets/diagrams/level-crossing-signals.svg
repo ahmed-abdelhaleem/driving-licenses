@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-labelledby="level-crossing-signals-t level-crossing-signals-d">
+  <title id="level-crossing-signals-t">Level crossing signals, barriers and emergency steps</title>
+  <desc id="level-crossing-signals-d">Two-row guide to Swedish railway and tramway level crossings. Top left: Flashing white light (Y1) means the signal is operating and no red stop signal is active – still slow down, look and listen both ways, and cross only if there is clear space on the far side. Top right: Flashing red lights, ringing bell (Y2), or barrier moving down, down, OR moving up (Y3) – STOP at a safe distance; never drive on while barriers are still rising. Bottom bar: No parking within 30 m before or after a crossing; if stuck on the tracks, evacuate everyone immediately, call 112 and read the 5-digit crossing ID on the back of the St Andrew's cross (or drive straight through a closed exit barrier).</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="306" rx="12"/>
+  <text class="d-tb" x="28" y="38">Level crossings (plankorsningar): signals, barriers and emergencies</text>
+
+  <!-- Left: White flashing -->
+  <rect class="d-chip" x="26" y="54" width="302" height="148" rx="10"/>
+  <circle fill="#ffffff" stroke="#15202b" stroke-width="2.5" cx="56" cy="84" r="14"/>
+  <text class="d-tb" x="82" y="83" style="font-size:15px">Flashing WHITE light (Y1)</text>
+  <text class="d-ts" x="82" y="101">Makes the crossing easier to spot</text>
+  <text class="d-ts" x="40" y="128">• Does NOT replace looking &amp; listening!</text>
+  <text class="d-ts" x="40" y="148">• Slow down so you could stop before it</text>
+  <text class="d-ts" x="40" y="168">• Enter only if your whole vehicle fits on</text>
+  <text class="d-ts" x="40" y="186">  the far side without stopping on tracks</text>
+
+  <!-- Right: Red flashing / bell / barriers -->
+  <rect class="d-panel-bad" x="352" y="54" width="302" height="148" rx="10"/>
+  <circle class="d-bad" cx="376" cy="84" r="11"/>
+  <circle class="d-bad" cx="402" cy="84" r="11"/>
+  <text class="d-tb" x="424" y="83" style="font-size:15px">Flashing RED / bell / barrier</text>
+  <text class="d-ts" x="424" y="101">Absolute duty to STOP (TrF 2:7)</text>
+  <text class="d-ts" x="366" y="128">• Stop before stop line, signal or barrier</text>
+  <text class="d-ts" x="366" y="148">• Wait while barrier is GOING UP too – a</text>
+  <text class="d-ts" x="366" y="166">  second train can arrive on another track</text>
+  <text class="d-ts" x="366" y="186">• No parking within 30 m before OR after</text>
+
+  <!-- Bottom: Stuck on tracks -->
+  <rect class="d-chip" x="26" y="214" width="628" height="90" rx="10"/>
+  <text class="d-tb" x="42" y="238" style="font-size:15px">Stuck on the tracks? 1. Get everyone OUT at once · 2. Call 112 (5-digit ID on back of A39)</text>
+  <text class="d-ts" x="42" y="262">Trapped between closed barriers? Drive straight through the barrier ("Kör genom bommen",</text>
+  <text class="d-ts" x="42" y="281">VMF 6 kap. 8 §) – never stop on the rails.</text>
+</svg>

@@ -13,7 +13,7 @@ sources: [tv-mc, tsfs-2011-19, eu-168-2013, tv-mc-safety]
 
 ## Two brakes – used together
 
-A motorcycle has a **front brake** (lever, right hand) and a **rear brake** (pedal, right foot). The curriculum requires you to use **different ways to brake a motorcycle** [[src:tsfs-2011-19|2:2]], and the riding test ends with **efficient and controlled braking** to a stop from **[[fact:drivingTest.mcBrakeSpeeds]]**, using **both the front brake and the rear brake**. The examiner looks at your riding position, braking technique and how quickly you stop [[src:tv-mc]].
+A motorcycle has a **[[term:frambroms|front brake]]** (lever, right hand) and a **[[term:bakbroms|rear brake]]** (pedal, right foot). The curriculum requires you to use **different ways to brake a motorcycle** [[src:tsfs-2011-19|2:2]], and the riding test ends with **efficient and controlled braking** to a stop from **[[fact:drivingTest.mcBrakeSpeeds]]**, using **both the front brake and the rear brake**. The examiner looks at your riding position, braking technique and how quickly you stop [[src:tv-mc]].
 
 ## Why the front brake does most of the work
 
@@ -42,7 +42,7 @@ Apply the brakes with a **progressive squeeze** [[src:sgi-mc|Braking]]: a quick 
 
 - With ABS: in an emergency, brake **hard and progressively** with both brakes and **keep the pressure** – the ABS releases a wheel that is about to lock.
 - Without ABS: apply both brakes with a progressive squeeze, as hard as you can **without locking** the wheels. If the **rear** wheel does lock, do **not** release the brake until you have come to a complete stop [[src:sgi-mc|Quick stops]].
-- **Combined brakes** (CBS) link the front and rear brakes, so one lever or pedal also applies the other brake.
+- **[[term:kombinerade-bromsar|Combined brakes]]** (CBS) link the front and rear brakes, so one lever or pedal also applies the other brake.
 - **Cornering ABS** also works when the motorcycle is leaned over, within limits.
 
 ## Braking in a bend

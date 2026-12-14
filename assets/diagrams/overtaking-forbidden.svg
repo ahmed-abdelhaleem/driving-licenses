@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-labelledby="overtaking-forbidden-t overtaking-forbidden-d">
+  <title id="overtaking-forbidden-t">Three places where overtaking is forbidden even without a sign</title>
+  <desc id="overtaking-forbidden-d">Three panels. 1: Just before or on an uncontrolled pedestrian crossing, cycle passage or cycle crossing – strict ban with no exception for two-wheelers. 2: Just before or in an uncontrolled junction, unless traffic on the crossing road must give way, traffic lights or police control it, or you pass on the right of a left-turning vehicle. 3: Before a hill crest or blind bend whenever you must use the oncoming lane.</desc>
+  <defs>
+    <marker id="overtaking-forbidden-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-bad"/></marker>
+  </defs>
+  <!-- Panel 1: Crossing -->
+  <rect class="d-panel" x="10" y="12" width="210" height="276" rx="10"/>
+  <text class="d-tb" x="24" y="38">1. Uncontrolled crossing</text>
+  <rect class="d-asphalt" x="24" y="52" width="182" height="122" rx="6"/>
+  <line class="d-line" x1="115" y1="52" x2="115" y2="174" stroke-width="2" stroke-dasharray="8 6"/>
+  <g class="d-white">
+    <rect x="34" y="66" width="22" height="8"/><rect x="64" y="66" width="22" height="8"/>
+    <rect x="94" y="66" width="22" height="8"/><rect x="124" y="66" width="22" height="8"/>
+    <rect x="154" y="66" width="22" height="8"/>
+  </g>
+  <rect class="d-car-a" x="138" y="88" width="28" height="48" rx="6"/>
+  <rect class="d-bad" x="88" y="114" width="28" height="48" rx="6"/>
+  <path class="d-arrow-r" d="M 102 110 L 102 80" marker-end="url(#overtaking-forbidden-ar)"/>
+  <text class="d-t" x="24" y="200">Never overtake just before</text>
+  <text class="d-t" x="24" y="220">or on it – no exception</text>
+  <text class="d-t" x="24" y="240">even for bicycles or</text>
+  <text class="d-t" x="24" y="260">motorcycles (TrF 3:40).</text>
+
+  <!-- Panel 2: Junction -->
+  <rect class="d-panel" x="235" y="12" width="210" height="276" rx="10"/>
+  <text class="d-tb" x="249" y="38">2. Uncontrolled junction</text>
+  <rect class="d-grass" x="249" y="52" width="182" height="122" rx="6"/>
+  <rect class="d-asphalt" x="296" y="52" width="88" height="122"/>
+  <rect class="d-asphalt" x="249" y="82" width="182" height="46"/>
+  <line class="d-line" x1="340" y1="128" x2="340" y2="174" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect class="d-car-a" x="350" y="126" width="24" height="42" rx="5"/>
+  <rect class="d-bad" x="308" y="128" width="24" height="42" rx="5"/>
+  <path class="d-arrow-r" d="M 320 124 L 320 92" marker-end="url(#overtaking-forbidden-ar)"/>
+  <text class="d-t" x="249" y="200">Forbidden unless you are</text>
+  <text class="d-t" x="249" y="220">on a priority road, lights</text>
+  <text class="d-t" x="249" y="240">or police control it, or you</text>
+  <text class="d-t" x="249" y="260">pass a left-turner on right.</text>
+
+  <!-- Panel 3: Crest / blind bend -->
+  <rect class="d-panel" x="460" y="12" width="210" height="276" rx="10"/>
+  <text class="d-tb" x="474" y="38">3. Hill crest / blind bend</text>
+  <rect class="d-panel-bad" x="474" y="52" width="182" height="122" rx="6"/>
+  <path class="d-asphalt" d="M 474 166 Q 565 86 656 166 L 656 174 L 474 174 Z"/>
+  <rect class="d-car-a" x="504" y="120" width="38" height="18" rx="4" transform="rotate(-22 523 129)"/>
+  <rect class="d-car-b" x="590" y="120" width="38" height="18" rx="4" transform="rotate(22 609 129)"/>
+  <path class="d-arrow-r" d="M 492 114 Q 545 78 575 96" marker-end="url(#overtaking-forbidden-ar)"/>
+  <text class="d-t" x="474" y="200">Forbidden wherever view</text>
+  <text class="d-t" x="474" y="220">is blocked if you need</text>
+  <text class="d-t" x="474" y="240">the oncoming lane</text>
+  <text class="d-t" x="474" y="260">(TrF 3 kap. 39 §).</text>
+</svg>

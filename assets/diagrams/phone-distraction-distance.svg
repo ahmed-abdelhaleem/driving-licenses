@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 306" role="img" aria-labelledby="phone-distraction-distance-t phone-distraction-distance-d">
+  <title id="phone-distraction-distance-t">Distance covered blind during a 2-second glance at a phone</title>
+  <desc id="phone-distraction-distance-d">Illustration of the Swedish mobile phone rule (TrF 4 kap. 10 e §) and how far a vehicle travels blind during a 2-second glance at a screen. At 40 km/h: 22 metres blind. At 70 km/h: 39 metres blind. At 90 km/h: 50 metres blind. At 110 km/h: 61 metres blind. Even hands-free calls only remain lawful if they do not negatively affect driving, and supervisors during practice count as the driver.</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="282" rx="12"/>
+  <text class="d-tb" x="28" y="38">How far a 2-second look away travels completely blind (TrF 4 kap. 10 e §)</text>
+
+  <!-- Bars scaled smoothly -->
+  <rect class="d-chip" x="28" y="54" width="624" height="32" rx="6"/>
+  <rect class="d-car-a" x="28" y="54" width="160" height="32" rx="6"/>
+  <text class="d-tw-b" x="108" y="75" text-anchor="middle" style="font-size:14px">40 km/h → 22 m</text>
+  <text class="d-ts" x="200" y="75">Across an entire urban junction &amp; pedestrian crossing</text>
+
+  <rect class="d-chip" x="28" y="94" width="624" height="32" rx="6"/>
+  <rect class="d-car-b" x="28" y="94" width="278" height="32" rx="6"/>
+  <text class="d-tw-b" x="167" y="115" text-anchor="middle" style="font-size:14px">70 km/h → 39 m blind</text>
+  <text class="d-ts" x="318" y="115">Nearly two semi-trailers end-to-end</text>
+
+  <rect class="d-chip" x="28" y="134" width="624" height="32" rx="6"/>
+  <rect class="d-bad" x="28" y="134" width="358" height="32" rx="6"/>
+  <text class="d-tw-b" x="207" y="155" text-anchor="middle" style="font-size:14px">90 km/h → 50 m blind</text>
+  <text class="d-ts" x="398" y="155">Olympic swimming pool length</text>
+
+  <rect class="d-chip" x="28" y="174" width="624" height="32" rx="6"/>
+  <rect class="d-bad" x="28" y="174" width="438" height="32" rx="6"/>
+  <text class="d-tw-b" x="247" y="195" text-anchor="middle" style="font-size:14px">110 km/h → 61 m blind</text>
+  <text class="d-ts" x="478" y="195">More than 12 car lengths</text>
+
+  <!-- Two statutory rules -->
+  <rect class="d-chip" x="28" y="218" width="624" height="62" rx="10"/>
+  <text class="d-tb" x="42" y="241" style="font-size:14.5px">Two rules (also cover motorcycles, mopeds &amp; private practice supervisors):</text>
+  <text class="d-ts" x="42" y="262">1. Never hold a phone/device while driving · 2. Even hands-free is banned if it impairs your driving.</text>
+</svg>

@@ -1,0 +1,630 @@
+# Visual and scenario questions for Personal, Safety and Vehicle modules so every
+# lesson has at least 12 written questions per licence path and at least 1 visual question.
+
+# ---------------------------------------------------------------- personal (visual coverage)
+- id: vsv-alcolock-photo
+  area: personal
+  lesson: alcohol-and-drugs
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:alcolock"
+  q: "After a drink-driving offence with alcohol, a driver receives a conditional licence with an **alcolock** (*alkolås*, code 69) like the one shown. Which threshold stops the vehicle from starting, and for how long does the condition normally last?"
+  options:
+    - "At least **0.10 mg/l** in exhaled breath (0.2 ‰ in blood); **1 year**, or **2 years** for aggravated or repeated drink-driving within 5 years"
+    - "At least **0.50 mg/l** in breath; **3 months** for every case"
+    - "At least **0.20 mg/l**; valid across the whole EU in any friend's car"
+    - "Zero tolerance for caffeine; **6 months** for both alcohol and narcotics"
+  answer: 0
+  explain: "An alcolock prevents starting at **0.10 mg/l** (0.2 ‰) and demands random breath re-tests during the trip. The condition lasts **1 year** (or **2 years** after aggravated/repeated drink-driving, KKL 5:20), is valid only in Sweden in vehicles with your approved alcolock, and is unavailable for drug-driving."
+  src: ["kkl|5:20", "kkl|5:22", ts-alcolock]
+
+- id: vsv-road-deaths-fig
+  area: personal
+  lesson: attitudes-and-risk
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:road-deaths-2025"
+  q: "Look at the official 2025 Swedish road-death summary (*Trafikanalys*). Where did **73 %** of fatal crashes happen, and which two age groups had the highest fatal crash risk per inhabitant (2016–2025 average)?"
+  options:
+    - "Outside built-up areas (most often on **70 and 80 km/h** roads); people **75 and older** followed by **young adults aged 18–24**"
+    - "Inside 30 km/h built-up streets; drivers aged 45–54 and children under 6"
+    - "Exclusively on 120 km/h motorways; drivers aged 35–44"
+    - "Inside multi-storey car parks; pedestrians aged 25–34"
+  answer: 0
+  explain: "Of the **203** people killed on Swedish roads in 2025, **73 %** died **outside built-up areas** (often 70/80 km/h rural roads) and **71 %** were men. Per inhabitant (2016–2025), risk is highest for **75+** and **18–24**."
+  src: [trafa-2025]
+
+- id: vsv-fatigue-risks-fig
+  area: personal
+  lesson: fatigue
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:fatigue-risks"
+  q: "Look at VTI's three fatigue warning limits illustrated here. If you fall into **two** of these situations on a long late-night return drive, what does VTI recommend instead of opening the window or turning up music?"
+  options:
+    - "Do not drive – stop at a safe rest area or parking place, sleep/rest, or swap to a rested licensed driver; cold air and loud music never cure exhaustion"
+    - "Set cruise control 10 km/h higher so the trip ends 15 minutes earlier"
+    - "Stop on the motorway shoulder with hazard lights on and slap your face with snow"
+    - "Drink an espresso and keep driving between 03:00 and 06:00 as long as you hold the steering wheel firmly"
+  answer: 0
+  explain: "VTI advises avoiding driving if you have been **awake ≥ 19 hours**, slept **< 5 hours**, or during the **03:00–06:00** body-clock low. Opening windows or playing loud music only masks fatigue briefly – only **sleep/rest** removes it."
+  src: [vti-fatigue-law, "tf|3:1"]
+
+# ---------------------------------------------------------------- safety
+- id: vsv-accidents-labc-fig
+  area: safety
+  lesson: accidents-first-aid
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:emergency-scene-l-abc"
+  q: "Follow the L-ABC diagram at a crash scene. You find a driver who is unconscious and **not breathing normally** (only occasional slow gasps). What must you do right after someone calls 112?"
+  options:
+    - "Treat occasional gasps as **not** normal breathing and start **CPR (30 compressions 5–6 cm deep at 100–120/min : 2 rescue breaths)** immediately, using an AED defibrillator if available"
+    - "Leave them alone on their back because occasional gasping counts as normal breathing"
+    - "Give them water to drink and raise their legs without checking breathing"
+    - "Pull off their motorcycle helmet first before checking whether anyone else is hurt"
+  answer: 0
+  explain: "Rare, gasping breaths are **not normal breathing** (1177). Start **CPR (30:2)** immediately – 30 compressions 5–6 cm deep at 100–120/min followed by 2 rescue breaths (or chest compressions alone if you cannot give breaths) – and use an **AED** as soon as one arrives."
+  src: [1177-cpr]
+
+- id: vsv-reflector-aquaplaning-fig
+  area: safety
+  lesson: darkness-and-weather
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:reflector-and-aquaplaning"
+  q: "Look at Panel 2 in the diagram. Heavy rain has filled wheel ruts and your steering suddenly feels **light and unresponsive** (*vattenplaning*). What should you do right away?"
+  options:
+    - "Ease smoothly off the accelerator (and declutch in a manual) so speed drops gradually until the tyres grip again – do **not** brake hard or steer sharply"
+    - "Press the brake pedal hard and saw the steering wheel left and right to cut through the water"
+    - "Accelerate briskly so the tyres push water aside faster"
+    - "Pull on the parking brake to lock the rear wheels straight"
+  answer: 0
+  explain: "In **aquaplaning**, a water wedge lifts the tyres off the asphalt. Keep the wheels pointing straight, **ease off the accelerator** (and declutch) without sudden braking or steering until the tyres regain contact (UK HC rule 227)."
+  src: ["uk-hc-weather|rule 227"]
+
+- id: vsv-side-wind-a24
+  area: safety
+  lesson: darkness-and-weather
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "sign:A24"
+  q: "You pass this warning sign (A24) before crossing an exposed bridge in stormy weather while overtaking a high-sided truck. Why is extra care needed right after you emerge past the truck's cab?"
+  options:
+    - "The truck temporarily shields you from the crosswind, so as you clear the cab a sudden side-wind gust can push your car, trailer or motorcycle sideways across the lane"
+    - "A24 warns exclusively of falling rocks near steep cliffs"
+    - "Tailgating close behind a high truck always cancels all wind turbulence"
+    - "Main beam lights must be switched on automatically whenever A24 appears"
+  answer: 0
+  explain: "Sign **A24** warns of strong **side wind**. Gaps in forests, open bridges and clearing the **lee of a high truck** expose cars (especially with trailers or roof boxes) and motorcycles to sudden lateral gusts and turbulence."
+  src: ["vmf|2:5", "uk-hc-weather|rule 232", "uk-hc-weather|rule 233"]
+
+- id: vsv-mc-rail-hazards-fig
+  area: safety
+  lesson: mc-road-surface
+  paths: [motorcycle]
+  image: "fig:mc-rail-and-lane-hazards"
+  q: "Look at Panel 1 of the motorcycle road-surface diagram. How should you cross tram rails or a longitudinal asphalt seam when riding a two-wheeled motorcycle?"
+  options:
+    - "Swing slightly out to create room, cross upright and smoothly at a clear angle of **45–90°**, and avoid hard braking or leaning on wet steel"
+    - "Edge across slowly at a very shallow 5° angle while leaning heavily into the rail"
+    - "Brake firmly with only the front brake directly on top of the wet rail"
+    - "Look straight down at the front tyre instead of looking ahead"
+  answer: 0
+  explain: "Crossing wet metal rails or asphalt height edges at a narrow shallow angle can trap the front wheel. Create room to turn decisively and cross **upright at 45–90°** without abrupt braking or throttle changes (SGI)."
+  src: ["sgi-mc|Railway tracks"]
+
+- id: vsv-mc-gravel-a11
+  area: safety
+  lesson: mc-road-surface
+  paths: [motorcycle]
+  image: "sign:A11"
+  q: "You see this warning sign (A11) on a sunny spring weekend on a country road. Even where there is no sign, where do you especially expect loose gravel or oil hazards on a motorcycle?"
+  options:
+    - "Winter sand/gravel left in spring at junctions, driveways and outside edges of bends – plus shiny oil/diesel drips in the **centre of the lane** near junctions and petrol stations"
+    - "Only on 110 km/h motorways with cable barriers"
+    - "Only during freezing temperatures below −10 °C"
+    - "Loose gravel improves motorcycle braking grip compared with clean dry tarmac"
+  answer: 0
+  explain: "Sign **A11** warns of loose stones/chippings. In **spring**, un-swept winter grit builds up at **junctions, driveway exits and the outside of bends**, while dripping oil and diesel tend to accumulate in the **centre of the lane** near stops and roundabouts."
+  src: ["vmf|2:5", "sgi-mc|Slippery surfaces"]
+
+- id: vsv-mc-position-fig
+  area: safety
+  lesson: mc-visibility-and-position
+  paths: [motorcycle]
+  image: "fig:mc-lane-positioning"
+  q: "Look at the motorcycle lane-position diagram. Why is riding slightly **left of your lane's centre** often recommended on open straight stretches, yet wrong directly before a blind hill crest or left-hand bend?"
+  options:
+    - "On straights it puts you in the mirrors ahead and leaves a buffer from right-side exits; before blind crests or left-hand bends you move **right** to stay well clear of oncoming traffic cutting the centre line"
+    - "Swedish law forbids motorcycles from ever riding in the right half of a lane"
+    - "The centre stripe of a lane has more grip than either wheel track in wet weather"
+    - "Drivers exiting from a side road always look first at the right-hand ditch, never the middle of the lane"
+  answer: 0
+  explain: "Adjust position continuously for **See · Be seen · Space**: slightly left of centre makes you visible in mirrors and adds margin from right driveways, but **move right** before **hill crests, narrow meetings and left-hand bends** where oncoming vehicles or your lean could meet near the centre line."
+  src: ["tsfs-2011-19|3:2", tv-mc-safety]
+
+- id: vsv-mc-reflective-photo
+  area: safety
+  lesson: mc-visibility-and-position
+  paths: [motorcycle]
+  image: "photo:mc-reflective"
+  q: "You ride with your headlight on by day and wear high-visibility reflective strips like those shown. Does that mean you can rely on cars waiting at side roads having seen you?"
+  options:
+    - "No – motorcycles are narrow so speed and distance are misjudged even when spotted; slow down, cover the brakes, watch the car's **front wheels** and keep an escape plan"
+    - "Yes – once your headlight is on and you wear reflective panels, side-road drivers always judge your speed accurately"
+    - "Only in darkness – high-visibility vests force drivers to give way even where you have B1"
+    - "Yes, provided two motorcycles ride side by side in the same lane through junctions"
+  answer: 0
+  explain: "Bright colours and reflective panels help others notice you earlier, but **junction collisions** remain the #2 fatal motorcycle crash type: a driver may miss a narrow motorcycle or **misjudge its speed** (UK HC rule 86). Watch the car's **front wheels**, slow down, and keep a Plan B."
+  src: ["tv-mc-safety", "uk-hc-mc|rule 86", "tsfs-2011-19|3:2"]
+
+- id: vsv-two-plus-one-fig
+  area: safety
+  lesson: roads-and-environments
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:two-plus-one"
+  q: "Look at the **2+1 road** (*mötesfri väg*) diagram. You are overtaking in the two-lane section when sign **F17** appears showing the left lane is about to end. How should both drivers behave where the two lanes merge into one?"
+  options:
+    - "Both drivers must adapt to each other with **mutual consideration** (zipping smoothly, TrF 3:44), and drivers in the continuing lane must adjust speed if needed to let a merging car in cleanly (TrF 3:43); never start a late overtake"
+    - "Traffic in the right lane has an absolute right to close all gaps and block merging cars"
+    - "Drivers in the left ending lane have strict priority and may accelerate up the central cable barrier"
+    - "Stopping completely at the end of the left lane is compulsory before merging"
+  answer: 0
+  explain: "Where two lanes narrow into one on a **2+1 road** (sign F17), neither lane has blind priority: both drivers owe **mutual consideration** (**TrF 3:44**), and traffic already in the continuing lane must adjust speed to ease merging (**TrF 3:43**)."
+  src: ["tf|3:43", "tf|3:44"]
+
+- id: vsv-road-2plus1-photo
+  area: safety
+  lesson: roads-and-environments
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:road-2plus1"
+  q: "On a 2+1 road separated by a steel cable barrier like the E20 in the photo, why must you **never** squeeze past a slow vehicle inside a **one-lane** section, and what applies if your car breaks down?"
+  options:
+    - "The single lane is far too narrow to pass safely and you are trapped against the cable barrier; if you break down, try to coast to a lay-by and place a warning triangle (> 50 km/h limit)"
+    - "You may overtake slow tractors on the narrow verge inside a single-lane section as long as your wheels stay on asphalt"
+    - "A 2+1 road has no central barrier risk for motorcyclists"
+    - "Motorways and 2+1 roads permit reversing up to 100 metres to reach a lay-by"
+  answer: 0
+  explain: "Never overtake where you have only **one lane** on a 2+1 road. There is minimal roadside space, so in a breakdown try to reach an **emergency lay-by**, get occupants safely behind any barrier if safe, and deploy the **warning triangle** (TrF 3:57)."
+  src: ["tf|3:57", tv-mc-safety]
+
+- id: vsv-truck-blind-spots-fig
+  area: safety
+  lesson: seeing-and-planning
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:truck-blind-spots"
+  q: "Look at the blind-spot diagram of a truck turning right at a junction. What is the safest rule for you – whether you are in a small car, on a motorcycle or on a bicycle?"
+  options:
+    - "Never stay alongside the truck's right side or directly in front of its cab; if you cannot see the driver's face in their mirrors, they cannot see you – hold back until it turns"
+    - "Move right up beside the truck's front right wheel so the driver sees your roof"
+    - "Because cyclists always have priority, ride straight up along the right side of an indicating truck"
+    - "A truck's wide mirrors eliminate every blind spot within 3 metres of the cab"
+  answer: 0
+  explain: "Heavy trucks have massive **blind spots** on their **right side** and close in front. A long truck may also swing left before turning right. **Stay clear behind** until the truck completes its turn."
+  src: ["tf|3:25", "tsfs-2011-20|3:2"]
+
+- id: vsv-seeing-clues-scan
+  area: safety
+  lesson: seeing-and-planning
+  paths: [car-manual, car-automatic, motorcycle]
+  q: "Which of these early roadside clues calls immediately for easing off the accelerator and covering the brake because a situation could develop within seconds?"
+  options:
+    - "All of these: a parked car with exhaust smoke or turning front wheels, a bus stopped ahead, a gap between parked cars, or a ball rolling towards the street"
+    - "Only a red traffic light or an explicit stop sign B2"
+    - "Only when a pedestrian steps fully onto the middle of your lane"
+    - "Only on country roads above 70 km/h"
+  answer: 0
+  explain: "Scanning (*avsökning*) means reading **early clues** – exhaust plumes, angled front wheels, gaps between parked vans, stopped buses or a rolling ball – and **adjusting speed, position and readiness before** a critical situation arises (TSFS 2011:20 3:1–2)."
+  src: ["tsfs-2011-20|3:1", "tsfs-2011-20|3:2"]
+
+- id: vsv-stopping-dist-fig
+  area: safety
+  lesson: speed-and-stopping-distance
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:stopping-distance"
+  q: "Look at the stopping-distance chart (for a 1-second reaction time on dry asphalt). You drive at **90 km/h** instead of **50 km/h**, and look down at the radio for an extra second (total 2-second reaction). How much does the **reaction** distance alone become at 90 km/h?"
+  options:
+    - "About **50 metres** (25 m/s × 2 s) before the brakes even start working – and braking distance on top grows roughly with the square of the speed"
+    - "About **14 metres**"
+    - "About **25 metres** total stopping distance including braking"
+    - "About **180 metres** for reaction time alone"
+  answer: 0
+  explain: "At **90 km/h** (90 ÷ 3.6 = **25 m/s**), a 1-second reaction covers **25 m**, so a distracted **2-second** reaction travels **50 m** before braking even starts – plus roughly 40+ m of dry braking distance."
+  src: [tv-safety-facts, "tf|3:14"]
+
+- id: vsv-time-gap-fig
+  area: safety
+  lesson: speed-and-stopping-distance
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:time-gap"
+  q: "Look at the **time-gap** diagram showing the 3-second rule on a dry road. Why is counting seconds better than guessing metres – and how should the gap change on **wet** vs **icy** roads?"
+  options:
+    - "Counting seconds scales automatically with speed; increase the gap to **at least double (6+ s)** on wet roads and **up to 10×** on snow/ice, and also increase it if a tailgater presses behind you"
+    - "It only works below 50 km/h; on wet roads a 1.5-second gap is safer"
+    - "With ABS you can safely keep a 1-second gap on snow and ice"
+    - "3 seconds is the fixed statutory minimum number written in TrF 3 kap. 2 §"
+  answer: 0
+  explain: "A time gap adapts automatically as speed rises. Although **3 seconds** is a rule of thumb rather than a legal number, **TrF 3 kap. 2 §** requires a safe stopping margin – at least **double** on wet asphalt and up to **10 times** on snow/ice (UK HC rule 126)."
+  src: ["tf|3:2", "uk-hc-general|rule 126"]
+
+- id: vsv-impact-pedestrians-fig
+  area: safety
+  lesson: vulnerable-road-users
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "fig:impact-speed-pedestrians"
+  q: "Look at Trafikverket's impact-speed comparison. Why do many Swedish towns set **30 km/h** where pedestrians and cyclists mix with cars, rather than 50 km/h?"
+  options:
+    - "At **50 km/h**, the injury risk for an unprotected road user over 65 is **three times higher** than at 30 km/h, and pedestrian-protective car fronts stop helping above ~50 km/h"
+    - "Car brakes stop working completely at 50 km/h on dry tarmac"
+    - "Modern pedestrian-friendly bumpers protect equally well up to 90 km/h"
+    - "Cyclists are banned from all 50 km/h roads"
+  answer: 0
+  explain: "According to Trafikverket, raising impact speed from **30 to 50 km/h** multiplies injury risk **3×** for older pedestrians/cyclists over 65, and protective car front designs only mitigate impacts **below about 50 km/h**."
+  src: [tv-safety-facts]
+
+- id: vsv-children-a15
+  area: safety
+  lesson: vulnerable-road-users
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "sign:A15"
+  q: "Passing a school or playground marked with this sign (A15), you see children near parked cars. Which three facts about children explain why TrF 3 kap. 15 § requires a low speed here?"
+  options:
+    - "Children are short (hidden by cars), struggle to judge vehicle speeds/distances, act impulsively, and often assume that if **they** see your car, **you** can see them"
+    - "Children under 10 always look both ways twice and never cross outside zebra crossings"
+    - "Children aged 9 and older have full adult peripheral vision and reaction speed"
+    - "If a child looks straight towards your car, it proves they will wait on the kerb"
+  answer: 0
+  explain: "Young children have limited height, narrower attention and difficulty judging speed/distance, and act on sudden impulses. Always adapt to a **low speed** near children (**TrF 3:15**) and keep wide space from parked cars."
+  src: ["tf|3:15", "tf|2:1"]
+
+- id: vsv-wildlife-moose-photo
+  area: safety
+  lesson: wildlife
+  paths: [car-manual, car-automatic, motorcycle]
+  image: "photo:moose-calf-road"
+  q: "An elk cow crosses the road ahead of you in dusk during November – just like in the photo. Why must you stay slow and keep scanning the verges even after she reaches the far ditch – and what if you hit a deer, boar or reindeer?"
+  options:
+    - "Animals often move in **groups** (such as calves following an elk cow); after any collision with listed wildlife (or reindeer), you **must stop, mark the spot and report to the Police (112)** – even if the animal runs away"
+    - "Only one animal crosses at a time; you only call 112 if the animal dies on the tarmac (never for roe deer or reindeer)"
+    - "You must personally track an injured wild boar into the forest before calling the police"
+    - "Colliding with a badger or hare must always be marked 100 m back and reported to 112"
+  answer: 0
+  explain: "Wildlife crashes peak at **dawn/dusk** and in **October–November**, and animals often travel in **groups** (watch for calves/companions behind). Collisions with elk, deer, roe deer, wild boar, bear, wolf, lynx, wolverine, otter, mouflon, eagle **and reindeer** must **always** be marked and reported to the Police (**112**)."
+  src: [polisen-wildlife, polisen-wildlife-2025]
+
+- id: vsv-winter-dates-fig
+  area: safety
+  lesson: winter-driving
+  paths: [car-manual, car-automatic]
+  image: "fig:winter-tyre-dates"
+  q: "Look at the winter-tyre calendar. It is **5 December** and there is frost and slush on the road (*vinterväglag*). What is the legal minimum **tread depth** for the car's winter tyres, and which tyre marking is NOT enough on its own for a car winter tyre?"
+  options:
+    - "At least **3 mm** tread; a tyre marked only **M+S** (without the 3PMSF alpine snowflake symbol, POR or studs) no longer counts as a car winter tyre"
+    - "At least **1.6 mm** tread; any M+S tyre satisfies the winter tyre rule"
+    - "At least **5 mm** tread; studded tyres are banned from 1 December to 31 March"
+    - "At least **3 mm**, and studded tyres go on the front axle on front-wheel-drive cars"
+  answer: 0
+  explain: "Between **1 Dec and 31 Mar** when **winter road conditions** exist, cars and their trailers require winter tyres with **≥ 3 mm** tread (TSFS 2009:19 5 §). Car winter tyres must carry the **3PMSF alpine symbol**, **POR**, or **studs** – plain **M+S** alone does not qualify."
+  src: ["tf|4:18a", "tsfs-2009-19|3", "tsfs-2009-19|5", ts-winter-tyres]
+
+- id: vsv-studded-tyre-photo
+  area: safety
+  lesson: winter-driving
+  paths: [car-manual, car-automatic]
+  image: "photo:studded-tyre"
+  q: "It is **22 April**, and overnight snow creates winter road conditions on your morning commute. Your car still has studded tyres like the one shown. Are they allowed today, and what if you tow a trailer?"
+  options:
+    - "Yes – outside 1 Oct – 15 Apr studded tyres are still allowed whenever winter road conditions exist or are expected (except on streets signed C44); in winter road conditions, a towed trailer must also have studded tyres"
+    - "No – studded tyres are strictly forbidden after 15 April even during a snowstorm"
+    - "Yes, but you may mount studded tyres on the front axle and non-studded summer tyres on the rear axle"
+    - "Yes, and a trailer behind a studded car may legally use summer tyres in snow"
+  answer: 0
+  explain: "Studded tyres are allowed **1 October – 15 April**, AND outside those dates if **winter road conditions** exist or may be expected (excluding C44 streets). Never mix studded and non-studded tyres on a car, and in winter road conditions a **trailer** towed by a studded car must also have studded tyres (**TSFS 2009:19 8, 10–11 §§**)."
+  src: ["tsfs-2009-19|8", "tsfs-2009-19|10", "tsfs-2009-19|11", ts-winter-tyres]
+
+# ---------------------------------------------------------------- vehicle
+- id: vsv-auto-selector-creep
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  image: "photo:auto-selector"
+  q: "Look at this automatic gear selector. You stop facing steeply uphill and want to park safely. Why should you apply the **parking brake** before selecting **P** and releasing the foot brake?"
+  options:
+    - "P locks the gearbox with a small mechanical pin; applying the parking brake first puts the car's weight onto the brakes instead of straining that locking pin"
+    - "Selecting P without moving the selector through N automatically turns on main beam"
+    - "The parking brake does not work once the selector is in P"
+    - "On slopes an automatic car should always be left parked in **D** with the engine idling"
+  answer: 0
+  explain: "**P is not a brake** – it only engages a small locking pawl in the transmission. Stop with the foot brake, apply the **parking brake**, and select **P** so the car rests securely on the brakes rather than snapping or jamming the parking pin."
+  src: [tv-driving-b]
+
+- id: vsv-auto-engine-braking
+  area: vehicle
+  lesson: automatic-gearbox
+  paths: [car-automatic]
+  q: "Approaching a long, steep downhill gradient (signed A3), why is leaving an automatic car purely in **D** often less effective than selecting **L, B, 2** or manual **M−**?"
+  options:
+    - "In normal D, an automatic gives relatively light engine braking, so choosing a lower range increases engine braking and prevents the wheel brakes from overheating"
+    - "In D the brake pedal disconnects the rear wheels downhill"
+    - "Selecting a lower range in an automatic switches off ABS"
+    - "Downhill you should shift an automatic into **N** to save the brake discs"
+  answer: 0
+  explain: "An automatic in **D** coasts freely with modest engine drag. Selecting a **lower gear/range (L, B, 2 or M−)** boosts engine braking (or regeneration), keeping speed under control without overheating the foot brakes (never coast in N)."
+  src: [tv-driving-b, "uk-hc-general|rule 122"]
+
+- id: vsv-abs-locked-fig
+  area: vehicle
+  lesson: brakes-and-abs
+  paths: [car-manual, car-automatic]
+  image: "fig:abs-vs-locked-wheels"
+  q: "Compare the two tracks in the emergency-braking diagram. What happens in a **manual** car with **ABS** when you press the brake hard in an emergency and feel the pedal pulsing?"
+  options:
+    - "Press both the **brake and clutch** firmly immediately, keep full pressure on the brake even as the pedal pulses/rattles (ABS), and steer around the obstacle if needed"
+    - "Lift your foot off the brake pedal as soon as it starts pulsing, because pulsing means ABS has failed"
+    - "Pump the brake pedal gently on and off once a second instead of holding pressure"
+    - "Keep your foot off the clutch so the engine stalls quickly"
+  answer: 0
+  explain: "In an emergency with **ABS**, brake **hard immediately**, press the **clutch down** (in a manual) so the engine does not stall, and **maintain steady firm pressure** through the normal ABS pulsing so you retain **steering control**."
+  src: ["uk-hc-general|rule 120", tv-driving-b]
+
+- id: vsv-wet-brakes-fade
+  area: vehicle
+  lesson: brakes-and-abs
+  paths: [car-manual, car-automatic]
+  q: "After driving through deep flood water on a street, what can happen to your car's brakes and how should you restore them safely?"
+  options:
+    - "Wet pads/discs grip less effectively – test gently as soon as safe and dry them by **braking lightly while driving slowly**; check that the red brake-warning light stays off"
+    - "Deep water automatically doubles brake clamping force"
+    - "Pump the parking brake at 80 km/h for five seconds"
+    - "Wet brakes dry instantaneously without braking as soon as you drive over a dry stripe"
+  answer: 0
+  explain: "Under **UK Highway Code rule 121**, brakes may be wet and weak after passing through deep water. Test them gently where safe, and if effectiveness is reduced, dry them by applying **light brake pressure while driving slowly**."
+  src: ["uk-hc-general|rule 121", tv-driving-b]
+
+- id: vsv-dash-colours-fig
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  image: "fig:dashboard-warning-colours"
+  q: "While driving, the **red oil-pressure** or **red brake-system** warning light comes on and stays illuminated (unlike the brief ignition self-test). Following the dashboard colour guide, what must you do?"
+  options:
+    - "Stop as soon as safely possible and investigate – driving on with a red brake or oil warning risks brake failure or severe engine damage"
+    - "Wait until the next scheduled annual inspection, because red lights only give reminders"
+    - "Drive at 110 km/h to charge the oil pump faster"
+    - "Yellow/orange warnings require an immediate emergency stop, whereas red warnings mean normal information"
+  answer: 0
+  explain: "**Red** instrument warning lights signal serious faults or danger (brake system, oil pressure, overheating, charging, belt/airbag): **stop as soon as it is safe**. **Yellow/orange** signals reduced function or a fault to get checked soon; **green/blue** is information."
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: vsv-blind-spots-fig
+  area: vehicle
+  lesson: car-controls
+  paths: [car-manual, car-automatic]
+  image: "fig:blind-spots"
+  q: "Look at the car's mirrors and blind-spot zones from above. Why are both a **shoulder check** before changing lanes and **moving your head** around the front windscreen pillars (A-pillars) at junctions essential?"
+  options:
+    - "Rear-quarter blind spots hide cars/cyclists beside you outside mirror view, and thick A-pillars can completely conceal a pedestrian or cyclist approaching a junction"
+    - "Interior mirrors show 360° around the car once correctly adjusted"
+    - "You only need a shoulder check when reversing, never before moving left or right in traffic"
+    - "Windscreen pillars only block your view of overhead motorway gantry signs"
+  answer: 0
+  explain: "Even properly set mirrors leave **blind spots** beside the rear corners, and **A-pillars** create front blind spots at junctions. Always follow **mirror → signal → shoulder check** before any sideways manoeuvre and lean/look past the A-pillars."
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: vsv-electrified-cars-fig
+  area: vehicle
+  lesson: electric-and-hybrid
+  paths: [car-manual, car-automatic]
+  image: "fig:electrified-cars"
+  q: "Look at the three powertrain rows in the diagram. Which of them may **park** at a signed charging place (**E19 + T24**) under TrF 3 kap. 54 §, and what is the ONLY thing the third type may do there?"
+  options:
+    - "Both **BEV** (*elbil*) and **PHEV** (*laddhybrid*) may park because they charge externally from the grid; an ordinary **HEV** (*elhybrid*) may only **stop to let passengers get in or out**"
+    - "All three may park there because every hybrid has an electric motor"
+    - "Only pure BEV cars may park there; plug-in hybrids are banned"
+    - "No car may stop there even to drop off a passenger unless plugged in"
+  answer: 0
+  explain: "**TrF 3 kap. 54 §** restricts parking/stopping at a charging place (**E19 + T24**) exclusively to vehicles that can be **externally charged** with electricity (**BEV** and **PHEV**). Ordinary non-plug-in **HEV** hybrids and petrol/diesel cars may only **stop for boarding/alighting**."
+  src: ["tf|3:54", "vmf|2:30"]
+
+- id: vsv-ev-characteristics
+  area: vehicle
+  lesson: electric-and-hybrid
+  paths: [car-manual, car-automatic]
+  q: "How do battery-electric cars differ in day-to-day driving physics compared with a light petrol car of similar size, especially in car parks and in winter?"
+  options:
+    - "Higher weight (longer collision energy/braking demand), instant torque from zero speed (easy wheelspin on ice), near-silence at low speed around pedestrians, and reduced battery range in winter cold"
+    - "Batteries make electric cars half the weight of petrol cars and give longer range in −15 °C winter weather"
+    - "Electric cars require double-declutching before selecting Drive (D)"
+    - "Regenerative braking replaces the legal need for a working hydraulic foot brake"
+  answer: 0
+  explain: "Heavy battery packs raise weight, electric motors deliver **instant pulling torque** from 0 km/h (use a gentle pedal on ice), silent low-speed running hides them from pedestrians in car parks, and cold + cabin heating shorten winter range."
+  src: [tv-theory-b, ts-faq]
+
+- id: vsv-manual-pedals-photo
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  image: "photo:pedals-manual"
+  q: "Look at the pedals of a manual car. Which foot works each pedal, and why should you never rest your foot lightly on the left pedal or hold the car on an uphill slope by slipping it?"
+  options:
+    - "Left foot works the **clutch**; right foot works both **brake** (middle) and **accelerator** (right). Resting on the clutch or slipping it on hills wears the clutch out prematurely – use the parking brake or foot brake instead"
+    - "Left foot works clutch and brake; right foot works accelerator only"
+    - "Slipping the clutch on a red-light hill saves fuel and extends clutch life"
+    - "Pressing the clutch down on a steep descent improves engine braking"
+  answer: 0
+  explain: "In a manual car, **left foot** = clutch only, **right foot** = brake and accelerator. Do not 'ride' the clutch pedal or hold on a hill by slipping the **biting point** (*frikopplingspunkt*); hold with the **parking brake** or foot brake until moving off."
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: vsv-manual-knob-coasting
+  area: vehicle
+  lesson: manual-gearbox
+  paths: [car-manual]
+  image: "photo:manual-gear-knob"
+  q: "Why does the driving technique advise against **coasting** in **Neutral (N)** or with the **clutch pedal held down** on a downhill gradient?"
+  options:
+    - "It removes **engine braking**, lets downhill speed build faster, overheats/overworks the foot brake, reduces cornering stability and delays immediate power if you must react"
+    - "Coasting in N stops the hydraulic steering wheel from turning completely"
+    - "Changing down into 1st at 90 km/h is required if you feel speed rising"
+    - "Leaving a parked manual car in Neutral without the parking brake is recommended on hills"
+  answer: 0
+  explain: "Under **UK HC rule 122**, coasting in neutral or with the clutch pressed disconnects **engine braking**, increases foot-brake burden and worsens steering control on bends. Keep an appropriate gear engaged – and when parked, leave the car in **1st or Reverse** plus parking brake (**TrF 3:50**)."
+  src: ["uk-hc-general|rule 122", "tf|3:50"]
+
+- id: vsv-mc-brake-share-fig
+  area: vehicle
+  lesson: mc-braking
+  paths: [motorcycle]
+  image: "fig:mc-brake-share"
+  q: "Look at the motorcycle braking-share diagram. Why does the **front brake** supply about **three-quarters** of your stopping power during hard straight braking, and how do you use both controls?"
+  options:
+    - "Weight transfers **forward** onto the front tyre (giving it far more grip while unloading the rear tyre); apply **both** brakes together, squeezing the front lever progressively and firming pressure cleanly"
+    - "Because the rear brake disc is always disconnected above 50 km/h"
+    - "Grab the front brake lever violently at 100 % on the very first millisecond before weight shifts forward"
+    - "Use only the rear brake on dry tarmac so the motorcycle stays level"
+  answer: 0
+  explain: "Braking throws weight **forward** onto the front suspension and tyre (~**75 %** front braking power, ~**25 %** rear). Use **both brakes together**, starting with a smooth **progressive squeeze** on the front lever so weight loads the tyre before maximum braking."
+  src: ["sgi-mc|Braking", tv-mc]
+
+- id: vsv-mc-countersteer-fig
+  area: vehicle
+  lesson: mc-cornering
+  paths: [motorcycle]
+  image: "fig:counter-steering"
+  q: "Look at the counter-steering diagram. You are riding at 60 km/h and spot a boulder in your path, needing an urgent **leftward** swerve around it. Which handlebar input makes the motorcycle lean left and turn left fastest?"
+  options:
+    - "Push the **left** handlebar grip forward (away from you) – the front wheel flicks slightly right for an instant and the motorcycle leans sharply left"
+    - "Push the **right** handlebar grip forward so the motorcycle leans left"
+    - "Hold both grips rigid and simply lean your shoulders to the right"
+    - "Pull the clutch in and stamp hard on the rear brake while turning the bars left"
+  answer: 0
+  explain: "Above jogging speed, **counter-steering** (*motstyrning*) steers by leaning: **push left grip forward → lean left → turn left**; **push right grip forward → lean right → turn right** (SGI). It is the technique tested in the 50 km/h **evasive manoeuvre**."
+  src: ["sgi-mc|Turning", "sgi-mc|Emergency steering", tv-mc]
+
+- id: vsv-mc-gear-photo
+  area: vehicle
+  lesson: mc-protective-gear
+  paths: [motorcycle]
+  image: "photo:mc-gear-set"
+  q: "Swedish law mandates an ECE 22.05/22.06 **helmet**, while clothing and boots like the set shown are strongly recommended rather than legally mandatory. Why does Trafikverket still list personal protective gear among key motorcycle safety measures?"
+  options:
+    - "A rider has no protective car body – abrasion-resistant jacket/trousers with joint & back armour, wrist-covering gloves and ankle-protecting boots drastically cut injury severity even at legal speeds, and bright/reflective panels improve visibility"
+    - "Because ECE 22.05 helmets only work if worn with matching brand jackets"
+    - "Full leather gear doubles braking grip in heavy rain"
+    - "Loose, open sandals are safer in summer because they keep riders cooler"
+  answer: 0
+  explain: "Even at **legal road speeds**, a fall without a car shell brings heavy sliding forces. Snug **abrasion-resistant gear** keeps shoulder/elbow/hip/knee/back armour in place, **motorcycle gloves** shield hands, **boots** stay on to protect ankles, and high-visibility strips aid conspicuity."
+  src: [tv-mc-safety, "tsfs-2011-19|2:2", "tsfs-2017-94|3"]
+
+- id: vsv-mc-check-fig
+  area: vehicle
+  lesson: mc-safety-check
+  paths: [motorcycle]
+  image: "fig:mc-check-points"
+  q: "Look at the 10-point motorcycle inspection diagram. When you test the motorcycle's **suspension and shock absorbers** during the safety check, what movement should you see when pushing down and releasing?"
+  options:
+    - "Smooth travel down and a single smooth rebound back **once** without repeated bouncing, with **no oil leaks** on fork tubes or shock absorber"
+    - "At least three bouncy rebounds so you know the springs are soft"
+    - "Zero suspension travel when pushing down hard"
+    - "A slight oil film covering the front brake disc shows fork seals are lubricated"
+  answer: 0
+  explain: "Healthy forks and rear shock compress smoothly and return **once** without wallowing or bouncing, and show **no leaking fork oil** (which would spoil damping and risk dripping onto the front tyre/brake)."
+  src: [tv-mc, "tsfs-2011-19|2:2"]
+
+- id: vsv-car-check-fig
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  image: "fig:car-safety-check-points"
+  q: "Look at Group 4 in the car safety-check diagram (*under the bonnet*). Why is it dangerous to unscrew the **coolant expansion tank cap** right after stopping a hot engine?"
+  options:
+    - "Hot coolant is under **high pressure** and can spray out violently as scalding steam/liquid – check between MIN and MAX only when the engine is **cold**"
+    - "Coolant freezes immediately when exposed to warm outside air"
+    - "Opening the coolant tank drains the engine oil sump"
+    - "Because coolant level must always be filled completely to the very top of the cap"
+  answer: 0
+  explain: "The engine cooling system operates under pressure when hot. **Never open the coolant cap on a hot engine**; check that the level stands between **MIN and MAX** while the engine is **cold**."
+  src: [tv-driving-b, "tsfs-2011-20|2:2"]
+
+- id: vsv-car-oil-dipstick-photo
+  area: vehicle
+  lesson: safety-check-car
+  paths: [car-manual, car-automatic]
+  image: "photo:oil-dipstick"
+  q: "During the safety check you are asked to check the **engine oil** using the dipstick (*oljesticka*), and if the car had a serious brake or steering fault at inspection. What is the right procedure to read the dipstick, and what can a roadside check impose for dangerous defects?"
+  options:
+    - "Park level with the engine off (preferably cool), pull out and **wipe** the dipstick, push it all the way back in, pull out again and check between **MIN and MAX**; serious faults can bring a **driving ban** (*körförbud*)"
+    - "Read the dipstick immediately while the engine is idling on a steep hill"
+    - "Only replace missing brake fluid with tap water until reaching a workshop"
+    - "A soft sinking brake pedal is harmless if you pump it twice before traffic lights"
+  answer: 0
+  explain: "Check oil on **level ground** with the engine off: pull, **wipe**, fully re-insert, pull again and read between MIN and MAX. Do **not** drive with serious brake, steering, tyre or dark-lighting faults; dangerous vehicles risk an immediate **driving ban** (*körförbud*)."
+  src: [tv-driving-b, "tf|3:14"]
+
+- id: vsv-active-passive-fig
+  area: vehicle
+  lesson: safety-systems-car
+  paths: [car-manual, car-automatic]
+  image: "fig:active-vs-passive-safety"
+  q: "Look at the comparison of active and passive safety systems. Which combination correctly pairs two **active** (crash-avoidance) systems – and roughly how much do seat belt + frontal airbag together cut frontal-crash deaths according to Trafikverket?"
+  options:
+    - "**ESC** and **AEB** (automatic emergency braking) are active safety systems; seat belt + airbag together reduce deaths in **frontal crashes** by about **61 %**"
+    - "**Head restraints** and **crumple zones** are active safety systems; belt + airbag reduce deaths by about **12 %**"
+    - "**LDW** works even at 10 km/h in every car park; airbags work safely without wearing the seat belt"
+    - "**ISA** takes full legal responsibility away from the driver whenever speed signs are snow-covered"
+  answer: 0
+  explain: "**Active safety** (ESC, ABS, AEB, LDW/LKA, ISA) acts **before** a crash to help avoid it; **passive safety** (belt, airbags, head restraints, crumple body) protects **in** a crash. Belt alone cuts front deaths ~45 %, driver airbag alone ~29 % in frontal crashes, and **both together ~61 %** (TV)."
+  src: [tv-vehicle-safety, "tsfs-2011-20|2:2"]
+
+- id: vsv-seatbelt-fig
+  area: vehicle
+  lesson: safety-systems-car
+  paths: [car-manual, car-automatic]
+  image: "fig:seat-belt-position"
+  q: "Look at the seat, head restraint and belt setup diagram. How should the **head restraint** and **three-point belt** be positioned to protect against **whiplash** and internal injuries?"
+  options:
+    - "Head restraint top aligned near the top of your head and **close** behind it; belt tight (avoid puffy winter coats underneath), lap strap **low over the hips**, shoulder strap across the **mid-shoulder** (never under the arm)"
+    - "Head restraint pushed fully down to neck level so your head tilts backwards in a rear hit"
+    - "Lap strap across the soft stomach and shoulder strap tucked under your arm for comfort"
+    - "Seat backrest reclined sharply back to 45° with straight locked elbows on the wheel"
+  answer: 0
+  explain: "Proper setup stops **whiplash** and internal belt injury: **head restraint** close behind and level with the top of your head; **tight** belt with **lap strap low across the hips/pelvis** and **shoulder strap over the collarbone/mid-shoulder**."
+  src: [tv-vehicle-safety, "tf|4:10"]
+
+- id: vsv-understeer-oversteer-fig
+  area: vehicle
+  lesson: skids-and-traction
+  paths: [car-manual, car-automatic]
+  image: "fig:understeer-oversteer"
+  q: "Look at the skid diagram. On an icy bend in a **rear-wheel-drive** car, the back wheels lose grip and the rear swings out to the **right** (**oversteer**). How should you react immediately (UK HC rule 119)?"
+  options:
+    - "Release brake / ease off throttle smoothly and **steer into the skid (to the right)** while looking where you want the car to go"
+    - "Steer sharply to the **left** (away from the skid) and slam the foot brake down"
+    - "Floor the accelerator to straighten the rear axle"
+    - "Pull the handbrake up until the car stops spinning"
+  answer: 0
+  explain: "In **oversteer**, ease off brake/accelerator and **steer in the direction the rear is sliding** (rear slides right → steer right, avoiding over-correction). In **understeer** (front slides wide), ease off throttle and slightly **open/reduce the steering angle** so front tyres bite again."
+  src: ["uk-hc-general|rule 119", "tsfs-2011-20|2:2"]
+
+- id: vsv-four-wheel-drive-esc
+  area: vehicle
+  lesson: skids-and-traction
+  paths: [car-manual, car-automatic]
+  q: "Drivers of **four-wheel-drive** (4WD) cars equipped with **ESC** (*antisladdsystem*) sometimes overestimate safety on snow and ice. What is the critical limitation of 4WD, and what does a flashing ESC lamp warn you?"
+  options:
+    - "4WD improves acceleration traction on slippery roads, **NOT braking or cornering grip** (every car brakes with 4 wheels already); a flashing ESC light means **you are near the grip limit – slow down**"
+    - "4WD cuts icy braking distances in half compared with front-wheel drive"
+    - "ESC lets you corner twice as fast on black ice without risking leaving the road"
+    - "Front-wheel-drive cars are immune to skidding when entering a bend too fast"
+  answer: 0
+  explain: "**4WD** helps you get moving on snow/gravel, **not** stop or turn faster – giving a dangerous false sense of security. And while **ESC** cuts fatal/serious single-vehicle & head-on crashes by ~**41 %** (49 % on snow/ice), it cannot beat physics: a flashing ESC lamp means **slow down**."
+  src: [tv-vehicle-safety, "tsfs-2011-20|2:2", "tf|3:14"]
+
+- id: vsv-tread-depth-fig
+  area: vehicle
+  lesson: tyres
+  paths: [car-manual, car-automatic]
+  image: "fig:tread-depth"
+  q: "Look at the tread-depth diagram. You fit two brand-new winter tyres (8 mm tread) and two older used winter tyres (4 mm tread) onto a **front-wheel-drive** car. Which axle should receive the **two best (8 mm)** tyres under Transportstyrelsen's advice?"
+  options:
+    - "Always the **rear axle** (even on a front-wheel-drive car), so the rear keeps lateral grip and resists a dangerous **oversteer skid** under braking or in bends"
+    - "Always the front axle on a front-wheel-drive car, regardless of tread"
+    - "Put one 8 mm tyre on the front-left and one on the rear-right diagonally"
+    - "It makes no difference once tread exceeds 3 mm"
+  answer: 0
+  explain: "Transportstyrelsen advises putting the tyres with the **deepest tread / best grip (and most stud protrusion)** on the **rear axle** – **including on front-wheel-drive cars**. Front understeer is easier to handle than a sudden rear-axle **oversteer** spin."
+  src: [ts-tyres, "tsfs-2009-19|10"]

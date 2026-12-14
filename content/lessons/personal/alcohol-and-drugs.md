@@ -56,6 +56,8 @@ Your ability can be **clearly reduced the day after**, even when the alcohol lev
 
 ## The legal limits
 
+[[fig:alcohol-limits-and-burn]]
+
 ::: law tbl 4
 > Den som för ett motordrivet fordon eller en spårvagn efter att ha intagit alkohol i så stor mängd att alkoholkoncentrationen under eller efter färden uppgår till minst 0,2 promille i blodet eller 0,10 milligram per liter i utandningsluften döms för rattfylleri till böter eller fängelse i högst sex månader.
 

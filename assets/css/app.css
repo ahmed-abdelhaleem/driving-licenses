@@ -209,6 +209,25 @@ p { margin: 0; }
   border-radius: 8px;
   padding: 0.3rem 0.5rem;
 }
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font: inherit;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--ink-2);
+  background: var(--paper);
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  padding: 0.28rem 0.6rem;
+  margin-left: 0.4rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.theme-btn:hover { color: var(--ink); border-color: var(--blue); }
+.theme-icon { font-size: 1rem; line-height: 1; }
 
 /* ---------------------------------------------------------------- page layout */
 .layout {
@@ -348,17 +367,23 @@ main { min-width: 0; outline: none; }
 
 /* ---------------------------------------------------------------- path overview */
 .module { margin-top: 2rem; max-width: 52rem; }
-.module-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; margin-bottom: 0.6rem; }
+.module-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; margin-bottom: 0.6rem; }
 .module-head h2 { font-size: 1.7rem; }
+.mod-prog { margin-left: auto; display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.mod-prog .progressbar { width: 5.5rem; }
 .module-intro { color: var(--ink-2); margin-bottom: 0.75rem; max-width: var(--measure); }
 .lesson-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
 .lesson-list a { display: grid; grid-template-columns: auto 1fr auto; gap: 0.75rem; align-items: center; padding: 0.75rem 0.9rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
 .lesson-list a:hover { border-color: var(--blue); }
 .lesson-list .ltitle { font-weight: 700; line-height: 1.3; }
 .lesson-list .lsum { display: block; color: var(--ink-2); font-size: 0.93rem; line-height: 1.4; font-weight: 400; }
-.lesson-list .lmin { font-size: 0.85rem; color: var(--ink-2); white-space: nowrap; }
+.lesson-list .lmin { font-size: 0.85rem; color: var(--ink-2); white-space: nowrap; text-align: right; display: grid; gap: 0.25rem; justify-items: end; }
+.lscore { font-size: 0.78rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--surface-2); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.lscore.ok { background: var(--green-soft); color: var(--green); }
 .progressbar { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; max-width: 24rem; }
 .progressbar span { display: block; height: 100%; background: var(--green); }
+.kbd-grid { display: grid; grid-template-columns: auto 1fr; gap: 0.4rem 0.9rem; align-items: baseline; font-size: 0.94rem; }
+.kbd-grid kbd { font-family: ui-monospace, monospace; font-size: 0.82rem; font-weight: 700; padding: 0.12rem 0.42rem; border-radius: 6px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); justify-self: start; }
 
 /* ---------------------------------------------------------------- lesson */
 .lesson { max-width: var(--measure); }
@@ -366,6 +391,17 @@ main { min-width: 0; outline: none; }
 .goals { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1.1rem; }
 .goals h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-2); margin-bottom: 0.35rem; }
 .goals ul { margin: 0; padding-left: 1.2rem; }
+.toc { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; align-items: center; margin-top: 0.9rem; font-size: var(--step--1); }
+.toc-label { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.78rem; color: var(--ink-2); margin-right: 0.2rem; }
+.toc a { text-decoration: none; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-weight: 600; }
+.toc a:hover { border-color: var(--blue); color: var(--blue); }
+.mobile-course { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.6rem 0.9rem; margin-bottom: 1.1rem; }
+.mobile-course summary { cursor: pointer; font-family: var(--font-display); font-weight: 700; font-size: 1rem; }
+.mobile-course-body { margin-top: 0.75rem; max-height: 55vh; overflow-y: auto; }
+.mobile-course-body ol { list-style: none; margin: 0; padding: 0; }
+.mobile-course-body li a { display: flex; gap: 0.5rem; align-items: baseline; padding: 0.28rem 0.45rem; border-radius: 6px; text-decoration: none; color: var(--ink); font-size: 0.95rem; }
+.mobile-course-body li a[aria-current="page"] { background: var(--blue-soft); font-weight: 700; }
+@media (min-width: 1000px) { .mobile-course { display: none; } }
 .prose > * + * { margin-top: 1rem; }
 .prose h2 { margin-top: 2.5rem; font-size: 1.85rem; }
 .prose h3 { margin-top: 1.75rem; font-size: 1.35rem; }
@@ -541,6 +577,12 @@ figure.diagram svg { display: block; width: 100%; min-width: 480px; height: auto
 .term-card .def { grid-column: 1 / -1; color: var(--ink-2); font-size: 0.95rem; line-height: 1.45; }
 .term-card .thumb { width: 3.2rem; height: 3.2rem; }
 .term-card .thumb img { width: 3.2rem; height: 3.2rem; object-fit: contain; }
+.term-card .thumb-fig { display: grid; place-items: center; border-radius: 8px; background: var(--surface-2); color: var(--ink-2); }
+.term-card .thumb-fig svg { width: 1.8rem; height: 1.8rem; }
+.flashcard { background: var(--surface); border: 2px solid var(--line); border-radius: 16px; padding: 1.5rem; max-width: 42rem; display: grid; gap: 1rem; }
+.flashcard-word { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; }
+.flashcard-answer { border-top: 1px solid var(--line); padding-top: 1rem; display: grid; gap: 0.65rem; }
+.kbd-hint { font-size: 0.82rem; color: var(--ink-2); margin-top: 0.6rem; }
 .term-detail { max-width: var(--measure); }
 .term-detail .sign-grid { max-width: 30rem; }
 .term-pop {
@@ -567,6 +609,8 @@ figure.diagram svg { display: block; width: 100%; min-width: 480px; height: auto
 .mode.featured { border: 2px solid var(--ink); }
 .qcard { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.25rem; max-width: 46rem; }
 .qcard > * + * { margin-top: 1rem; }
+.qhead { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.save-q[aria-pressed="true"] { background: var(--yellow-soft); border-color: color-mix(in srgb, var(--yellow) 75%, var(--line)); color: var(--ink); }
 .qtext { font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
 .q-sign { display: grid; place-items: center; padding: 0.5rem; }
 .qcard figure.photo img { max-height: 20rem; object-fit: cover; }
@@ -664,4 +708,37 @@ figure.diagram svg { display: block; width: 100%; min-width: 480px; height: auto
   h1 { font-size: 2.1rem; }
   .exam-bar { top: 9.6rem; }
   html { scroll-padding-top: 10rem; }
+}
+
+/* ---------------------------------------------------------------- print */
+@media print {
+  :root, :root[data-theme="dark"] {
+    --paper: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f2f4f7;
+    --ink: #111820;
+    --ink-2: #3b4652;
+    --line: #cfd6de;
+    --blue: #00447c;
+    --blue-soft: #eef4fa;
+    --green: #0a6b34;
+    --green-soft: #edf7f0;
+    --red: #b51d24;
+    --red-soft: #fdf0f0;
+    --yellow-soft: #fff9db;
+  }
+  .skip-link, .topbar, .rail, .mobile-course, .toc, .exam-bar, .qnav, #review-filter,
+  .lesson-nav, .check-yourself, #mark-done, .kbd-hint, .save-q, .sitefoot, #term-pop {
+    display: none !important;
+  }
+  body { background: #fff; color: #111820; font-size: 11pt; }
+  .layout, .layout.has-rail { display: block; max-width: 100%; padding: 0; margin: 0; }
+  .lesson, .prose, .review, .result-banner, .bars { max-width: 100%; }
+  a { color: inherit; text-decoration: underline; }
+  .law, .callout, .panel, figure, .sign-card, .term-card, .review details {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none;
+  }
+  figure.diagram svg { min-width: 0; max-height: 22rem; }
 }

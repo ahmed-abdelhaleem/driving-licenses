@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 288" role="img" aria-labelledby="scanning-routine-t scanning-routine-d">
+  <title id="scanning-routine-t">Systematic scanning routine (avsökning) and early hazard clues</title>
+  <desc id="scanning-routine-d">Five-step scanning loop (avsökning) from the car and motorcycle curricula (TSFS 2011:20 3:2; TSFS 2011:19 3:2): 1. Look far ahead for signals, brake lights and bends. 2. Scan near (the lane surface and car in front). 3. Scan sides (side roads, pavements, cycle tracks, gaps between parked cars). 4. Check mirrors before any braking or lane shift. 5. Keep eyes moving continuously – never stare at a single point. Early clues below: rolling ball (child may follow), exhaust puff or turning wheels (car pulling out), stopped bus (crossing passengers), tailgater behind (increase your own forward gap).</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="264" rx="12"/>
+  <text class="d-tb" x="28" y="38">Scanning routine (avsökning): keep eyes moving to spot hazards early</text>
+
+  <!-- 5-step horizontal loop -->
+  <rect class="d-blue" x="24" y="58" width="114" height="58" rx="8"/>
+  <text class="d-tw-b" x="81" y="81" text-anchor="middle" style="font-size:14px">1. Far ahead</text>
+  <text class="d-tw" x="81" y="100" text-anchor="middle" style="font-size:12px">Lights, queues</text>
+
+  <rect class="d-car-a" x="148" y="58" width="114" height="58" rx="8"/>
+  <text class="d-tw-b" x="205" y="81" text-anchor="middle" style="font-size:14px">2. Near</text>
+  <text class="d-tw" x="205" y="100" text-anchor="middle" style="font-size:12px">Surface, gap</text>
+
+  <rect class="d-car-b" x="272" y="58" width="114" height="58" rx="8"/>
+  <text class="d-tw-b" x="329" y="81" text-anchor="middle" style="font-size:14px">3. Sides</text>
+  <text class="d-tw" x="329" y="100" text-anchor="middle" style="font-size:12px">Paths, exits</text>
+
+  <rect class="d-car-c" x="396" y="58" width="114" height="58" rx="8"/>
+  <text class="d-tw-b" x="453" y="81" text-anchor="middle" style="font-size:14px">4. Mirrors</text>
+  <text class="d-tw" x="453" y="100" text-anchor="middle" style="font-size:12px">Before braking</text>
+
+  <rect class="d-ok" x="520" y="58" width="136" height="58" rx="8"/>
+  <text class="d-tw-b" x="588" y="81" text-anchor="middle" style="font-size:14px">5. Look again!</text>
+  <text class="d-tw" x="588" y="100" text-anchor="middle" style="font-size:12px">Never stare fixed</text>
+
+  <!-- Early clues box -->
+  <rect class="d-chip" x="24" y="132" width="632" height="128" rx="10"/>
+  <text class="d-tb" x="40" y="158" style="font-size:15px">Read early clues and act BEFORE it becomes critical:</text>
+  <text class="d-ts" x="40" y="182">• Ball rolling into road → child may follow · Turning front wheels / exhaust → parked car pulling out</text>
+  <text class="d-ts" x="40" y="203">• Stopped bus → people crossing in front/behind · Gap between vans → someone stepping out</text>
+  <text class="d-ts" x="40" y="224">• Driver tailgating behind → INCREASE your own forward gap so you can brake gently</text>
+  <text class="d-ts" x="40" y="245">• Eye contact is NOT a guarantee – someone looking towards you may still have missed seeing you.</text>
+</svg>

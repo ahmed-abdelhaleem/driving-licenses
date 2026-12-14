@@ -13,7 +13,7 @@ sources: [ts-risk-car, ts-risk-mc, ts-faq, tsfs-2012-40]
 
 ## Why it exists
 
-Before you may take the tests for a car or motorcycle licence, you must complete a **risk education** (*riskutbildning*) [[src:kkl|3:4b]]. It is about the situations where new drivers are most often hurt: alcohol and drugs, tiredness, speed and slippery roads.
+Before you may take the tests for a car or motorcycle licence, you must complete a **risk education** ([[term:riskutbildning|sv]]) [[src:kkl|3:4b]]. It is about the situations where new drivers are most often hurt: alcohol and drugs, tiredness, speed and slippery roads.
 
 ::: law kkl 3:4b
 > Förarprov för att få behörigheten A1, A2, A eller B får avläggas endast om sökanden har genomgått en utbildning om sådan körning som är förenad med risker (riskutbildning).
@@ -34,7 +34,7 @@ Part 1 (often called *riskettan*) is a classroom course about alcohol and other 
 Part 2 (often called *risktvåan*) is practical and covers speed, safety and driving in different road and weather conditions [[src:ts-risk-car]] [[src:ts-risk-mc]].
 
 ::: only car
-**For cars, part 2 includes a skid track (*halkbana*).** On a slippery surface you feel how much longer it takes to stop and how quickly a car can slide. The rules for the course say the surface should be so slippery that full braking from 45–70 km/h takes about 80 metres [[src:tsfs-2012-40]]. Part 2 should be taken near the end of your training [[src:tsfs-2012-40]].
+**For cars, part 2 includes a skid track ([[term:halkbana|sv]]).** On a slippery surface you feel how much longer it takes to stop and how quickly a car can slide. The rules for the course say the surface should be so slippery that full braking from 45–70 km/h takes about 80 metres [[src:tsfs-2012-40]]. Part 2 should be taken near the end of your training [[src:tsfs-2012-40]].
 :::
 
 ::: only motorcycle

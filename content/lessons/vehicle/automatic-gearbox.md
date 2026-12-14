@@ -32,7 +32,7 @@ Many cars also have **M** (manual gear choice, often with + and –), **S** (spo
 
 [[photo:auto-selector]]
 
-Usually you must **press the brake pedal** to move the selector out of P, and some cars have a button on the lever. Many newer cars use buttons or a dial instead of a lever.
+Usually you must **press the brake pedal** to move the [[term:vaxelvaljare|selector]] out of P, and some cars have a button on the lever. Many newer cars use buttons or a dial instead of a lever.
 
 ## Moving off and stopping
 
@@ -52,7 +52,7 @@ Most automatics **creep** forwards in D or backwards in R without gas. This is u
 
 ## Overtaking: kick-down
 
-If you press the accelerator **fully down**, the gearbox changes down quickly to give maximum power – called **kick-down**. Useful when you need to overtake or join fast traffic, but plan ahead so you do not depend on it.
+If you press the accelerator **fully down**, the gearbox changes down quickly to give maximum power – called **[[term:kickdown|kick-down]]**. Useful when you need to overtake or join fast traffic, but plan ahead so you do not depend on it.
 
 ## Engine braking in an automatic
 

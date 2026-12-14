@@ -48,6 +48,8 @@ Sign [[sign:A10|A10]] warns that the road **may be slippery**, and [[sign:A11|A1
 
 The signs do not cover every hazard – most gravel, diesel and wet markings have no sign. **You** must read the road.
 
+[[fig:mc-rail-and-lane-hazards]]
+
 ## How to ride over a slippery patch
 
 ::: steps

@@ -15,10 +15,10 @@ sources: [tbl, tf, kkl, ts-revocation, ts-police-seize, ts-warning, ts-revoked]
 
 When you break a traffic rule, two different things can happen:
 
-1. **A penalty** – a fine or prison. Decided by the police, a prosecutor or a court.
+1. **A penalty** – a fine or prison. Decided by the [[term:polisen|police]], a prosecutor or a court.
 2. **A licence decision** (*körkortsingripande*) – your licence is **revoked**, you get a **warning**, or (after drink-driving) an **alcolock condition**. Decided by **Transportstyrelsen** [[src:kkl|5:1]].
 
-The licence decision is based on the final judgment, an accepted fine or an accepted on-the-spot fine [[src:kkl|5:1]]. Both can follow from the same offence – Sweden's Supreme Administrative Court has found that this is **not** a second punishment for the same act [[src:ts-police-seize]].
+The licence decision is based on the final judgment, an accepted fine or an accepted [[term:ordningsbot|on-the-spot fine]] [[src:kkl|5:1]]. Both can follow from the same offence – Sweden's Supreme Administrative Court has found that this is **not** a second punishment for the same act [[src:ts-police-seize]].
 
 ## Fines for breaking the traffic rules
 
@@ -28,8 +28,8 @@ A driver of a motor vehicle who breaks many of the rules in the Road Traffic Ord
 
 | Crime | What it is | Penalty |
 |---|---|---|
-| **Careless driving** (*vårdslöshet i trafik*) | Seriously failing to take the care and caution that the situation requires to avoid an accident | Day-fines [[src:tbl|1]] |
-| **Gross careless driving** (*grov vårdslöshet i trafik*) | **Gross** negligence or **obvious indifference** to other people's lives or property, when driving a motor vehicle | Prison up to **2 years** [[src:tbl|1]] |
+| **Careless driving** ([[term:vardsloshet-i-trafik|sv]]) | Seriously failing to take the care and caution that the situation requires to avoid an accident | Day-fines [[src:tbl|1]] |
+| **Gross careless driving** ([[term:grov-vardsloshet|sv]]) | **Gross** negligence or **obvious indifference** to other people's lives or property, when driving a motor vehicle | Prison up to **2 years** [[src:tbl|1]] |
 | **Unlawful driving** ([[term:olovlig-korning|olovlig körning]]) | Knowingly driving a vehicle that needs a licence **without the right to drive it** – for example without a licence, during a ban, or without the right category | Fines – up to **6 months** in prison if your licence had been revoked, it is a habit, or the offence is otherwise grave [[src:tbl|3]] |
 | **Letting someone drive unlawfully** | Allowing a person who has no right to drive a vehicle to drive it | Fines [[src:tbl|3]] |
 | **Drink- and drug-driving** | See [[lesson:alcohol-and-drugs]] | Fines or prison up to 6 months; aggravated: up to 2 years [[src:tbl|4]] [[src:tbl|4a]] |
@@ -41,7 +41,7 @@ A vehicle used in a traffic crime can be **confiscated** if it is needed to prev
 
 [[fig:licence-seized]]
 
-The police **must** take your licence on the spot if, for example [[src:kkl|5:7]] [[src:ts-police-seize]]:
+The police **must** [[term:omhandertagande|take your licence on the spot]] if, for example [[src:kkl|5:7]] [[src:ts-police-seize]]:
 
 - you show **clear signs** of being affected by alcohol or another substance while driving,
 - it is likely that the licence will be **revoked** – for example for **drink-driving**, **gross careless driving**, **speeding**, **running a red light**, not stopping at a **stop sign** or keeping **too short a distance**.

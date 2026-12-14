@@ -20,7 +20,7 @@ The riding test starts with a check of a selection of these [[src:tv-mc]]:
 - lights, direction indicators, reflectors and the horn,
 - brakes,
 - tyres and wheel rims,
-- power transmission (chain, belt or shaft),
+- power transmission ([[term:drivkedja|chain]], belt or shaft),
 - the stand,
 - mirrors,
 - bearings (steering head, swingarm and wheel bearings),

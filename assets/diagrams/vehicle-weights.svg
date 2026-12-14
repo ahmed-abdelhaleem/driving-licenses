@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 326" role="img" aria-labelledby="vehicle-weights-t vehicle-weights-d">
+  <title id="vehicle-weights-t">Kerb weight, maximum load, total weight, gross weight and train weight</title>
+  <desc id="vehicle-weights-d">Comparison of Swedish vehicle weight terms. Top bar: kerb weight (tjänstevikt: ready-to-drive car including fuel, tools and driver) plus maximum load (maxlast: max passengers and luggage) equals total weight (totalvikt: fixed ceiling on the registration certificate, used for licence category rules). Middle bar: gross weight (bruttovikt: what the vehicle actually weighs right now, used for C20/C21 weight-limit signs and car towing capacity O.1/O.2). Bottom bar: maximum train weight (tågvikt, field F.3: maximum combined gross weight of car and trailer together).</desc>
+  <rect class="d-panel" x="10" y="12" width="660" height="302" rx="12"/>
+  <text class="d-tb" x="28" y="40">Vehicle weights: certificate limits vs actual weight on the road</text>
+
+  <!-- Row 1: Tjänstevikt + Maxlast = Totalvikt -->
+  <text class="d-ts" x="28" y="66">1. Fixed design numbers in the registration certificate (used for licence rules B / B96 / BE):</text>
+  <rect class="d-car-a" x="28" y="76" width="268" height="44" rx="7"/>
+  <text class="d-tw-b" x="162" y="96" text-anchor="middle" style="font-size:15px">Kerb weight (tjänstevikt)</text>
+  <text class="d-tw" x="162" y="113" text-anchor="middle" style="font-size:12.5px">Car ready to drive + fuel + driver</text>
+
+  <text class="d-tb" x="308" y="104" text-anchor="middle">+</text>
+
+  <rect class="d-car-b" x="320" y="76" width="144" height="44" rx="7"/>
+  <text class="d-tw-b" x="392" y="96" text-anchor="middle" style="font-size:15px">Max load</text>
+  <text class="d-tw" x="392" y="113" text-anchor="middle" style="font-size:12.5px">maxlast</text>
+
+  <text class="d-tb" x="478" y="104" text-anchor="middle">=</text>
+
+  <rect class="d-car-c" x="492" y="76" width="160" height="44" rx="7"/>
+  <text class="d-tw-b" x="572" y="96" text-anchor="middle" style="font-size:15px">Total weight</text>
+  <text class="d-tw" x="572" y="113" text-anchor="middle" style="font-size:12.5px">totalvikt (ceiling)</text>
+
+  <!-- Row 2: Bruttovikt -->
+  <text class="d-ts" x="28" y="150">2. Actual weight at this moment (used for C20/C21 weight signs and car towing limits O.1 / O.2):</text>
+  <rect class="d-chip" x="28" y="160" width="408" height="42" rx="7"/>
+  <rect class="d-ok" x="28" y="160" width="340" height="42" rx="7"/>
+  <text class="d-tw-b" x="198" y="180" text-anchor="middle" style="font-size:15px">Gross weight right now (bruttovikt)</text>
+  <text class="d-tw" x="198" y="196" text-anchor="middle" style="font-size:12.5px">Must never exceed totalvikt</text>
+  <text class="d-ts" x="450" y="186">Varies with load &amp; passengers</text>
+
+  <!-- Row 3: Tågvikt -->
+  <text class="d-ts" x="28" y="232">3. Car + trailer combined actual weight ceiling (field F.3 on the car's certificate):</text>
+  <rect class="d-blue" x="28" y="242" width="368" height="42" rx="7"/>
+  <text class="d-tw-b" x="212" y="262" text-anchor="middle" style="font-size:15px">Max train weight (tågvikt, F.3)</text>
+  <text class="d-tw" x="212" y="278" text-anchor="middle" style="font-size:12.5px">Car bruttovikt + trailer bruttovikt</text>
+  <text class="d-ts" x="412" y="268">Combined gross weight ceiling</text>
+</svg>

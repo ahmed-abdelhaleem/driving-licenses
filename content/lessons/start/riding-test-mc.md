@@ -18,7 +18,7 @@ The riding test for category A costs **[[fact:prices.drivingA]]** on weekdays du
 The test has three parts [[src:tv-mc]]:
 
 1. a **safety check**,
-2. **special manoeuvres** (the manoeuvre test), and
+2. **special manoeuvres** (the [[term:manoverprov|manoeuvre test]]), and
 3. **riding in traffic**.
 
 ## 1. The safety check

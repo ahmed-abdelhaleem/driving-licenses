@@ -13,7 +13,7 @@ sources: [tv-driving-b, tsfs-2011-20, tf]
 
 ## Before you drive: set up your position
 
-At the driving test you must adjust the **seat, head restraint, steering wheel, mirrors and seat belt** when you get in [[src:tv-driving-b]]. Do it in this order every time:
+At the driving test you must adjust the **seat, [[term:nackstod|head restraint]], steering wheel, mirrors and seat belt** when you get in [[src:tv-driving-b]]. Do it in this order every time:
 
 ::: steps
 1. **Seat distance** – you can press the pedals fully down with a slight bend left in the knee.
@@ -43,10 +43,12 @@ In an automatic car there are only two pedals: **brake and accelerator, both wit
 - **Wipers and washers** (usually right of the wheel). At the test you may be asked to use them yourself, for example when it starts to rain [[src:tv-driving-b]].
 - **Horn** – only to prevent danger [[src:tf|3:64]].
 - **Hazard warning lights** – the red triangle button.
-- **Parking brake** – a lever or an electric button. It holds the car still when parked and helps when you start on a hill.
+- **[[term:parkeringsbroms|Parking brake]]** – a lever or an electric button. It holds the car still when parked and helps when you start on a hill.
 - **Climate controls and demister** – clear windows are a safety matter. Use the **defroster** for the windscreen and the **rear window heating** when the windows mist up or freeze.
 
 ## Warning lights
+
+[[fig:dashboard-warning-colours]]
 
 The dashboard lights tell you about the car's condition. At the test you may be asked to check the car's **warning systems** [[src:tv-driving-b]]. Most cars use the same colour logic:
 

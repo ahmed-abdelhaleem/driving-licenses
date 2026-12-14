@@ -21,6 +21,8 @@ The law requires every road user to show **special consideration** for **childre
 
 Trafikverket reports that the risk of injury for an unprotected road user over **65** is **three times higher** at **50 km/h** than at **30 km/h**, and that car fronts designed to protect pedestrians only help at impact speeds **below about 50 km/h** [[src:tv-safety-facts]]. This is why many towns use **30 km/h** where people walk and cycle.
 
+[[fig:impact-speed-pedestrians]]
+
 ## Children
 
 Children are not small adults in traffic:

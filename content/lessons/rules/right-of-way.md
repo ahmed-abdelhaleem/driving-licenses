@@ -13,13 +13,13 @@ sources: [tf, vmf]
 
 ## Work through it in order
 
-When you come to a junction, ask these questions **in this order** – the first one that gives an answer decides [[src:tf|2:2]] [[src:tf|2:3]]:
+When you come to a [[term:vagkorsning|junction]], ask these questions **in this order** – the first one that gives an answer decides [[src:tf|2:2]] [[src:tf|2:3]]:
 
 ::: steps
 1. **Is there a police officer** directing traffic? Follow the officer.
 2. **Are there working traffic lights?** Follow the lights.
-3. **Are there signs or markings** – give way, stop, main road? Follow them. See [[lesson:priority-signs]].
-4. **Am I coming from a place where I always give way** – a car park, a property, a path, the shoulder? Then give way to everyone (see below).
+3. **Are there signs or markings** – give way, stop, [[term:huvudled|main road]]? Follow them. See [[lesson:priority-signs]].
+4. **Am I coming from a place where I always give way** – a car park, a [[term:utfart|property]], a path, the shoulder? Then give way to everyone (see below).
 5. **None of the above?** Then the **right-hand rule** applies.
 :::
 
@@ -93,7 +93,7 @@ So when you **turn left**, you let **oncoming** traffic – going straight or tu
 
 ## Trains, trams and emergency vehicles
 
-You must **give free way** to **trains**, to **trams** (unless a sign gives the tram driver a duty to give way), and to **emergency vehicles** using siren and blue lights – stopping if necessary [[src:tf|2:5]]. See [[lesson:basic-duties]] and [[lesson:railway-crossings]].
+You must **give free way** to **trains**, to **trams** (unless a sign gives the tram driver a [[term:vajningsplikt|duty to give way]]), and to **emergency vehicles** using siren and blue lights – stopping if necessary [[src:tf|2:5]]. See [[lesson:basic-duties]] and [[lesson:railway-crossings]].
 
 ## Buses leaving a bus stop
 

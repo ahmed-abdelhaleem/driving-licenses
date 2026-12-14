@@ -13,9 +13,11 @@ sources: [tsfs-2011-20, tsfs-2011-19, tf, tv-driving-b]
 
 ## Why this matters
 
-The curricula for both car and motorcycle say you must show **good scanning routines** (*avsökningsrutiner*), drive with **sufficient safety margins**, **identify risks**, **foresee** how traffic situations can develop and **judge the consequences** [[src:tsfs-2011-20|3:2]] [[src:tsfs-2011-19|3:2]]. The aim is to drive with such margins that you **do not end up in critical situations** at all [[src:tsfs-2011-20|3:1]]. At the driving test the examiner looks at your **attention and risk awareness** [[src:tv-driving-b]].
+The curricula for both car and motorcycle say you must show **good scanning routines** (*[[term:avsokning|avsökningsrutiner]]*), drive with **sufficient [[term:sakerhetsmarginal|safety margins]]**, **identify risks**, **foresee** how traffic situations can develop and **judge the consequences** [[src:tsfs-2011-20|3:2]] [[src:tsfs-2011-19|3:2]]. The aim is to drive with such margins that you **do not end up in critical situations** at all [[src:tsfs-2011-20|3:1]]. At the driving test the examiner looks at your **attention and risk awareness** [[src:tv-driving-b]].
 
 ## Look far, look wide, look again
+
+[[fig:scanning-routine]]
 
 ::: steps
 1. **Far ahead** – as far as you can see: traffic lights changing, brake lights several cars ahead, a junction, a bus at a stop, people near the road. The further ahead you look, the more time you have.

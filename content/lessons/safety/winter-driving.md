@@ -15,10 +15,12 @@ Winter in Sweden means darkness, snow, ice and quickly changing grip. The curric
 
 ## Before you drive
 
+[[fig:winter-tyre-dates]]
+
 [[photo:studded-tyre]]
 
 ::: steps
-1. **Winter tyres** when they are required – 1 December to 31 March when there are winter road conditions – with at least **3 mm** tread [[src:tf|4:18a]] [[src:tsfs-2009-19|5]]. See [[lesson:tyres]].
+1. **Winter tyres** when they are required – 1 December to 31 March when there are [[term:vintervaglag|winter road conditions]] – with at least **3 mm** tread [[src:tf|4:18a]] [[src:tsfs-2009-19|5]]. See [[lesson:tyres]].
 2. **Clear all windows completely** – not just a peephole. You must be able to see, and the mirrors must be clear [[src:uk-hc-weather|rule 229]].
 3. **Clear snow from the roof, bonnet and lights.** Remove all snow that might fall off into the path of others [[src:uk-hc-weather|rule 229]] – snow from the roof can also slide down over your windscreen when you brake.
 4. **Clean the lights and number plates** [[src:uk-hc-weather|rule 229]].
@@ -30,7 +32,7 @@ Winter in Sweden means darkness, snow, ice and quickly changing grip. The curric
 [[signs:A10]]
 
 - When the temperature is **around 0 °C** – ice with a thin film of water on it is extremely slippery.
-- **Black ice** (*svartis, blank is*) – thin, transparent ice that looks like a wet road.
+- **Black ice** (*[[term:svartis|svartis, blank is]]*) – thin, transparent ice that looks like a wet road.
 - **Bridges** and **viaducts** – they cool from below and freeze earlier than the road around them.
 - **Shaded places** – forests, north-facing slopes, under bridges – stay icy after the sun has thawed the rest.
 - **Wet patches** in the evening, when the temperature falls.

@@ -95,3 +95,127 @@
 - id: air-resistance
   caption: "Air resistance grows with the **square** of the speed – the main reason higher speed costs so much fuel."
   alt: "Bar chart of air resistance at 50, 70, 90 and 110 km/h."
+
+- id: parking-rules-10m
+  caption: "The **10-metre rule**: never stop or park on, or within 10 metres before, a pedestrian crossing, cycle passage or cycle crossing – or in a junction or within 10 metres of the crossing carriageway's nearest outer edge."
+  alt: "Top view of a street showing red 10-metre no-stopping zones before a pedestrian crossing and around a T-junction."
+
+- id: time-panel-and-disc
+  caption: "**Left:** reading a time panel (T6) – normal weekdays without brackets, day before Sunday/holiday in brackets, Sundays and holidays in red. **Right:** setting a parking disc (*P-skiva*) forward to the **next half hour**."
+  alt: "Time panel T6 explained alongside a parking disc set from 10:10 to 10:30."
+
+- id: road-parts-and-lanes
+  caption: "**Top:** road (*väg*), carriageway (*körbana*), lanes (*körfält*) and shoulders (*vägrenar*). **Bottom:** when you may choose the lane that suits your onward journey (70 km/h or lower) versus keeping right (above 70 km/h)."
+  alt: "Diagram of road parts and two cards comparing multi-lane rules at 70 km/h or lower versus above 70 km/h."
+
+- id: overtaking-forbidden
+  caption: "Three places where overtaking is forbidden even without a no-overtaking sign: before an uncontrolled crossing (strict ban), at an uncontrolled junction, and at a hill crest or blind bend when using the oncoming lane."
+  alt: "Three panels illustrating overtaking bans at an uncontrolled crossing, an uncontrolled junction and a hill crest."
+
+- id: speed-limits-sweden
+  caption: "Key Swedish default and vehicle speed limits when no lower limit is signed – always subject to adapting speed so you can stop within the clear distance ahead."
+  alt: "Chart comparing Swedish speed limits from walking pace and 30 km/h up to 110 km/h."
+
+- id: special-streets-compare
+  caption: "Pedestrian street (E7), walking-speed area (E9) and cycle street (E33) side by side – and the shared exit rule when leaving any of them."
+  alt: "Three-column comparison of pedestrian street, walking-speed area and cycle street rules."
+
+- id: vehicle-emissions
+  caption: "The four main environmental and health impacts of road traffic: carbon dioxide (climate), exhaust gases (NO₂ and ground-level ozone), particles (exhaust plus tyre, brake and road wear), and noise."
+  alt: "Four cards summarizing CO2, NO2/HC exhaust gases, PM10 particles and traffic noise."
+
+- id: fatigue-risks
+  caption: "VTI's three warning thresholds where you should avoid driving – and why nodding off at 90 km/h covers 25 metres every second."
+  alt: "Infographic showing 19 hours awake, under 5 hours sleep, and 03:00–06:00 body-clock low."
+
+- id: reflector-and-aquaplaning
+  caption: "**1.** At night on dipped beam, a reflector (*reflex*) makes a pedestrian visible much earlier. **2.** In heavy rain, a wedge of water can lift a fast or worn tyre off the asphalt (*vattenplaning*)."
+  alt: "Two panels showing pedestrian visibility with a reflector at night and a tyre lifted by a water wedge during aquaplaning."
+
+- id: impact-speed-pedestrians
+  caption: "Why towns set **30 km/h** where people walk and cycle: at 50 km/h the risk of injury for an unprotected road user over 65 is **three times higher**, and pedestrian-friendly car fronts stop helping above about 50 km/h."
+  alt: "Comparison of 30 km/h and 50 km/h impact risk for unprotected road users."
+
+- id: mc-rail-and-lane-hazards
+  caption: "**1.** Swing out so you cross wet rails or asphalt seams upright at **45–90°**. **2.** Watch for oil drips in the centre of the lane near junctions and loose winter gravel along the edge."
+  alt: "Two motorcycle panels showing crossing rails at 45 to 90 degrees and lane zones where oil and gravel collect."
+
+- id: abs-vs-locked-wheels
+  caption: "Locked front wheels slide straight ahead regardless of steering. With **ABS**, brake hard and keep firm pressure so you can steer around the obstacle."
+  alt: "Top view comparing a car with locked wheels sliding straight into an obstacle versus a car with ABS steering around it."
+
+- id: electrified-cars
+  caption: "Battery-electric (BEV), plug-in hybrid (PHEV) and ordinary hybrid (HEV) cars – only vehicles that can be **charged externally** may park at a charging place (E19 + T24)."
+  alt: "Three rows comparing BEV, PHEV and HEV powertrains and whether they may use a charging place."
+
+- id: vehicle-weights
+  caption: "**Certificate design weights** (*tjänstevikt + maxlast = totalvikt*, used for licence rules) versus **actual weight right now** (*bruttovikt* and combined *tågvikt*, used for weight-limit signs and the car's towing limits)."
+  alt: "Three bars comparing kerb weight plus max load equalling total weight, gross weight right now, and maximum train weight."
+
+- id: car-lights-guide
+  caption: "Which vehicle lights to use in daylight, darkness/rain, dense fog or snow, and when parked on an unlit road at night."
+  alt: "Four rows showing legal vehicle light combinations in daylight, darkness, fog and night parking."
+
+- id: dashboard-warning-colours
+  caption: "The three colour levels on the dashboard: **red** means stop as soon as it is safe, **yellow/orange** means drive carefully and check soon, and **green/blue** shows a light or system is on."
+  alt: "Three horizontal bands showing red, yellow/orange and green/blue dashboard indicator meanings."
+
+- id: mc-controls-overview
+  caption: "What each hand and foot controls on a manual motorcycle – clutch and switches on the left hand, throttle, front brake and kill switch on the right hand, gear lever on the left foot and rear brake on the right foot."
+  alt: "Four-quadrant diagram showing left hand, right hand, left foot and right foot motorcycle controls."
+
+- id: active-vs-passive-safety
+  caption: "**Active safety** helps you avoid the crash; **passive safety** protects everyone inside and outside the car if a crash still happens."
+  alt: "Two columns comparing active safety systems before a crash with passive protection systems during a crash."
+
+- id: emergency-scene-l-abc
+  caption: "At an accident: stay at the scene, protect and warn, call **112**, and help the injured in **L-ABC** order."
+  alt: "Diagram showing accident scene protection and the L-ABC first-aid priority order."
+
+- id: direction-sign-colours
+  caption: "The background colour of a Swedish direction sign tells you what kind of road or destination it leads to."
+  alt: "Six Swedish direction-sign swatches: green motorway, blue public road, yellow/red-bordered private road, white local destination, brown tourist site and orange diversion."
+
+- id: pedestrian-vs-cycle-crossings
+  caption: "**Pedestrian crossing** (*övergångsställe*, B3), **cycle crossing** (*cykelöverfart*, B8) and **cycle passage** (*cykelpassage*, M16 only) – and the shared ban on overtaking and stopping within 10 metres before them."
+  alt: "Three columns comparing give-way duties at pedestrian crossings, cycle crossings and cycle passages."
+
+- id: child-restraints-stages
+  caption: "Children under **135 cm** must use a child restraint (rear-facing to ~4 years, booster to 10–12 years) – **never** in front of an active passenger airbag, and the driver is responsible for passengers **under 15**."
+  alt: "Three cards showing rear-facing seats, booster seats, front airbag deactivation and driver responsibility under age 15."
+
+- id: level-crossing-signals
+  caption: "**Flashing white** helps you spot the crossing (still look and listen); **flashing red, bell or moving/closed barriers** mean an absolute stop – including while barriers are still rising."
+  alt: "Comparison of white and red level-crossing signals plus emergency evacuation steps if stuck on the tracks."
+
+- id: car-safety-check-points
+  caption: "The four areas Trafikverket's examiner can ask you to check at the start of the B driving test (*säkerhetskontroll*)."
+  alt: "Four-box summary of exterior lights, tyres and wipers, steering and brakes, and under-bonnet fluids."
+
+- id: mc-lane-positioning
+  caption: "Choose and adjust your lane position for **See · Be seen · Space** – stay visible in mirrors, watch waiting cars' front wheels at side roads, and move right before blind crests or left-hand bends."
+  alt: "Top view of a motorcycle adjusting lane position behind a car and past a waiting side-road vehicle."
+
+- id: winter-tyre-dates
+  caption: "Winter tyres (min **3 mm** tread) are required **1 Dec – 31 Mar** in winter road conditions; studded tyres are allowed **1 Oct – 15 Apr** (and outside those dates if winter road conditions exist or are expected)."
+  alt: "Timeline from October to April comparing compulsory winter-tyre dates and permitted studded-tyre dates."
+
+- id: alcohol-limits-and-burn
+  caption: "Zero tolerance for narcotics, **0.2 ‰ / 0.10 mg/l** for drink-driving (*rattfylleri*), **1.0 ‰ / 0.50 mg/l** for aggravated drink-driving, and an average burn rate of only **~0.15 ‰ per hour**."
+  alt: "Three cards comparing zero drug limit, 0.2 per mille drink-driving and 1.0 per mille aggravated drink-driving, plus the 0.15 per mille per hour elimination bar."
+
+- id: phone-distraction-distance
+  caption: "Under **TrF 4 kap. 10 e §**, you may never hold a phone while driving – a 2-second look away covers **22 m at 40 km/h**, **50 m at 90 km/h** and **61 m at 110 km/h** completely blind."
+  alt: "Bar chart showing distances travelled blind in 2 seconds at 40, 70, 90 and 110 km/h."
+
+- id: wildlife-after-crash
+  caption: "Wildlife crashes peak at **dawn, dusk** and in **October–November** (69 % roe deer). After hitting listed wildlife or reindeer: stop, mark (100 m off for boar/bear/wolf/lynx) and call **112**."
+  alt: "Three stat cards on wildlife collision peaks followed by three numbered post-crash steps."
+
+- id: basic-duties-core
+  caption: "Every rule rests on **care for others** (especially children, older people and school crossing patrols), **yielding free way** to emergency vehicles and trains, **clear signalling** that grants no right of way, and respecting columns."
+  alt: "Four cards summarising duty of care, emergency vehicle yielding, signalling rules and columns plus carrying your driving licence."
+
+- id: scanning-routine
+  caption: "**Scanning (*avsökning*)**: look **far → near → sides → mirrors → again**, and read early roadside clues before a situation turns critical."
+  alt: "Five-step horizontal scanning loop followed by early hazard clues."

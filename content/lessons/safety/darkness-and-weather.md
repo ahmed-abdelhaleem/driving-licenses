@@ -11,7 +11,7 @@ goals:
 sources: [tf, ts-lighting, tsfs-2011-20, vmf, uk-hc-weather]
 ---
 
-The curriculum asks you to explain how **different road conditions and times of day** affect driver behaviour and safety [[src:tsfs-2011-20|4:2]]. The basic rule is always the same: keep a speed at which you can stop within the distance you can see [[src:tf|3:14]], and the law specifically demands a low enough speed when **visibility is reduced** by light or weather, and where there is a risk of **dazzle** [[src:tf|3:15]].
+The curriculum asks you to explain how **different road conditions and times of day** affect driver behaviour and safety [[src:tsfs-2011-20|4:2]]. The basic rule is always the same: keep a speed at which you can stop within the distance you can see [[src:tf|3:14]], and the law specifically demands a low enough speed when **visibility is reduced** by light or weather, and where there is a risk of **[[term:blandning|dazzle]]** [[src:tf|3:15]].
 
 ## Darkness
 
@@ -21,7 +21,7 @@ In darkness you see **much less** than in daylight – especially what is **not 
 Dipped beam only lights a limited stretch of road. At higher speeds your **stopping distance can be longer than the distance your lights show** – then you are driving "blind". Use **main beam** whenever it is allowed and needed [[src:tf|3:70]], and slow down when you must use dipped beam.
 :::
 
-- **Pedestrians and cyclists** are often seen too late. A **reflector** makes a person visible from much further away in your headlights. Expect people on country roads without pavements.
+- **Pedestrians and cyclists** are often seen too late. A **[[term:reflex|reflector]]** makes a person visible from much further away in your headlights. Expect people on country roads without pavements.
 - **Animals** are most active at dusk and dawn – see [[lesson:wildlife]].
 - **Keep the windscreen, lights and mirrors clean** – dirt and scratches scatter light and increase dazzle.
 - **Tiredness** comes more easily at night – see [[lesson:fatigue]].
@@ -42,7 +42,9 @@ If you are **dazzled**, slow down at once and, if needed, stop [[src:tf|3:15]] [
 - Grip is lower on wet roads: stopping distances are **at least double** those on a dry road [[src:uk-hc-weather|rule 227]]. Rain after a **dry spell** can make the road extra slippery [[src:uk-hc-weather|rule 237]].
 - Rain and **spray** from other vehicles make it hard to see and be seen [[src:uk-hc-weather|rule 227]].
 - Use **dipped beam** – daytime running lights are not enough when the weather makes dipped beam necessary [[src:tf|3:71]].
-- **Aquaplaning**: water in ruts or puddles can stop the tyres gripping the road – the steering feels **unresponsive**. Ease off the accelerator and slow down gradually [[src:uk-hc-weather|rule 227]] – see [[lesson:skids-and-traction]].
+- **[[term:vattenplaning|Aquaplaning]]**: water in ruts or puddles can stop the tyres gripping the road – the steering feels **unresponsive**. Ease off the accelerator and slow down gradually [[src:uk-hc-weather|rule 227]] – see [[lesson:skids-and-traction]].
+
+[[fig:reflector-and-aquaplaning]]
 
 ## Fog
 

@@ -1,0 +1,19 @@
+{
+  "name": "Övningskör – Swedish driving licence theory in plain English",
+  "short_name": "Övningskör",
+  "description": "Study guide, official road signs, dictionary and theory-exam simulator for the Swedish B and A driving licences.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#005596",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230a7a3d'/%3E%3Crect x='16' y='44' width='160' height='104' rx='18' fill='%23ffffff'/%3E%3Ctext x='96' y='122' font-family='system-ui,sans-serif' font-weight='800' font-size='76' text-anchor='middle' fill='%230a7a3d'%3E%C3%96%3C/text%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
