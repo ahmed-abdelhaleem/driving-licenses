@@ -152,8 +152,16 @@ const Practice = {
       list = shuffle(pool.filter((q) => q.signs.includes(signId) && !q.gen));
       title = `Questions about ${signId}`;
     } else if (mode === 'mistakes') {
-      list = sample(pool.filter((q) => (State.qstats[q.id] || {}).last === -1), 20);
+      list = sample(Course.reviewList(path), 20);
       title = 'Your mistakes';
+    } else if (mode === 'review') {
+      list = shuffle(Course.reviewDue(path).slice(0, 20));
+      title = 'Repeat your mistakes';
+    } else if (mode === 'check') {
+      const p = Course.path(path);
+      const m = p && Course.stages(p).find((x) => x.id === arg);
+      list = m ? Course.checkpointQuestions(path, m) : [];
+      title = m ? `Checkpoint ${Course.stages(p).indexOf(m) + 1}: ${m.title}` : 'Checkpoint';
     } else if (mode === 'saved') {
       list = sample(pool.filter((q) => State.saved.has(q.id)), 20);
       title = 'Saved questions';
@@ -180,7 +188,11 @@ function viewPracticeRun(mode, arg) {
   const main = $('#main');
   if (!s.ids.length) {
     const emptyMsg = mode === 'mistakes'
-      ? 'No mistakes to repeat yet. Questions you answer wrong will collect here.'
+      ? 'No mistakes to repeat. Questions you answer wrong will collect here.'
+      : mode === 'review'
+        ? 'Nothing to repeat today. Questions you answer wrong come back here until you know them.'
+        : mode === 'check'
+          ? 'Choose your licence at the top first. Checkpoints belong to a licence course.'
       : mode === 'saved'
         ? 'No saved questions yet. Click “☆ Save” (or press S) on any question to bookmark tricky ones here.'
         : 'There are no questions for this choice yet.';
@@ -189,6 +201,7 @@ function viewPracticeRun(mode, arg) {
       <p class="btn-row"><a class="btn" href="#practice">Back to practice</a></p>`;
     return `${s.title}`;
   }
+  if (s.i >= s.ids.length && mode === 'check') return checkpointResult(main, s);
   if (s.i >= s.ids.length) {
     const pct = Math.round((s.right / s.ids.length) * 100);
     main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#practice">Practice</a></p><h1>${esc(s.title)}: done</h1>
@@ -200,7 +213,9 @@ function viewPracticeRun(mode, arg) {
     return `${s.title} results`;
   }
   const q = QIndex.get(s.ids[s.i]);
-  main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#practice">Practice</a></p><h1>${esc(s.title)}</h1>
+  const crumb = mode === 'check' ? `<a href="#learn.${s.path}">Course</a>` : '<a href="#practice">Practice</a>';
+  main.innerHTML = `<div class="page-head"><p class="crumbs">${crumb}</p><h1>${esc(s.title)}</h1>
+    <div class="progressbar" aria-hidden="true"><span style="width:${Math.round((s.i / s.ids.length) * 100)}%"></span></div>
     <p class="muted tabular">Question ${s.i + 1} of ${s.ids.length} · ${s.right} correct so far</p></div><div id="qslot"></div>
     <p class="kbd-hint">Keyboard: A–D or 1–4 to answer · Enter or → for next · S to save</p>`;
   const card = mountPracticeQuestion($('#qslot'), q, {
@@ -213,11 +228,77 @@ function viewPracticeRun(mode, arg) {
       row.hidden = false;
       row.innerHTML = `<button class="btn" id="nextq">${s.i + 1 < s.ids.length ? 'Next question' : 'See results'}</button>`;
       $('#nextq').focus();
-      $('#nextq').addEventListener('click', () => { s.i += 1; App.render(); });
+      $('#nextq').addEventListener('click', () => {
+        s.i += 1;
+        if (s.i === s.ids.length && mode === 'check') State.recordCheck(`${s.path}.${s.arg}`, s.right, s.ids.length, s.right >= CHECK_PASS);
+        App.render();
+      });
     },
   });
   $('.opt', card).focus({ preventScroll: true });
   return s.title;
+}
+
+// The end of a stage checkpoint: passed or not, what to read again, and where to go next.
+function checkpointResult(main, s) {
+  const p = Course.path(s.path);
+  const stages = Course.stages(p);
+  const m = stages.find((x) => x.id === s.arg);
+  const pass = s.right >= CHECK_PASS;
+  const nextStage = stages[stages.indexOf(m) + 1];
+  const lessons = [...new Set(s.wrong.map((id) => QIndex.get(id).lesson))].map((id) => lessonMap.get(id)).filter(Boolean);
+  main.innerHTML = `<div class="page-head"><p class="crumbs"><a href="#learn.${p.id}">Course</a></p><h1>${esc(s.title)}</h1></div>
+    <section class="result-banner ${pass ? 'pass' : 'fail'}">
+      <p class="big">${s.right} / ${s.ids.length}</p>
+      <p><strong>${pass ? 'Checkpoint passed.' : 'Not passed yet.'}</strong> ${pass ? `You needed ${CHECK_PASS}.` : `You need ${CHECK_PASS}. Read the lessons below again, then try new questions.`}</p>
+      <p class="btn-row" style="margin-top:.4rem">${pass
+        ? (nextStage ? `<a class="btn" href="#lesson.${nextStage.lessons[0]}">Next stage: ${esc(nextStage.title)}</a>` : `<a class="btn" href="#exam.${p.id}">Take a full practice exam</a>`)
+        : '<button class="btn" id="again">Try again</button>'}<a class="btn ghost" href="#learn.${p.id}">Back to the course</a></p>
+    </section>
+    ${lessons.length ? `<section class="section"><h2>${pass ? 'Worth another look' : 'Read these again'}</h2><div class="quick">${lessons.map((l) => `<a href="#lesson.${esc(l.id)}"><strong>${esc(l.title)}</strong><span>${plural(s.wrong.filter((id) => QIndex.get(id).lesson === l.id).length, 'wrong answer')}</span></a>`).join('')}</div></section>
+    <section class="section"><h2>The questions you got wrong</h2><p class="muted" style="margin:-.5rem 0 1rem">They will also come back under “Repeat your mistakes”.</p><div class="review">${s.wrong.map((id) => reviewItem(QIndex.get(id), null)).join('')}</div></section>` : ''}`;
+  hydrateSigns(main);
+  const again = $('#again');
+  if (again) again.addEventListener('click', () => { Practice.start('check', s.arg); App.render(); });
+  return `${s.title} result`;
+}
+
+// The check at the end of a lesson: five questions, one at a time. Four right marks the lesson as learned.
+function mountLessonCheck(box, lessonId, nextHtml, onPass) {
+  let list = Course.lessonCheckQuestions(State.path, lessonId);
+  let i = 0;
+  let right = 0;
+  const show = (focus) => {
+    if (i >= list.length) {
+      const need = Math.min(LESSON_CHECK_PASS, list.length);
+      const pass = right >= need;
+      if (pass) onPass();
+      box.innerHTML = `<div class="result-banner ${pass ? 'pass' : 'fail'}" role="status"><p class="big">${right} / ${list.length}</p>
+        <p><strong>${pass ? 'Lesson learned.' : 'Nearly there.'}</strong> ${pass ? 'It is ticked off in your course.' : `You need ${need} right. Look through the lesson again and try new questions.`}</p>
+        <p class="btn-row" style="margin-top:.4rem">${pass ? nextHtml : ''}<button type="button" class="btn ${pass ? 'ghost' : ''}" id="lc-again">${pass ? 'More questions' : 'Try again'}</button></p></div>`;
+      const target = $('.btn', box);
+      if (target) target.focus({ preventScroll: true });
+      $('#lc-again', box).addEventListener('click', () => { list = Course.lessonCheckQuestions(State.path, lessonId); i = 0; right = 0; show(true); });
+      return;
+    }
+    const card = mountPracticeQuestion(box, QIndex.get(list[i].id), {
+      label: `Question ${i + 1} of ${list.length}`,
+      onAnswer(correct, cardEl) {
+        if (correct) right += 1;
+        const row = $('.next-row', cardEl);
+        row.hidden = false;
+        row.innerHTML = `<button type="button" class="btn">${i + 1 < list.length ? 'Next question' : 'See result'}</button>`;
+        const b = $('.btn', row);
+        b.focus({ preventScroll: true });
+        b.addEventListener('click', () => { i += 1; show(true); });
+      },
+    });
+    if (focus) {
+      $('.opt', card).focus({ preventScroll: true });
+      box.scrollIntoView({ block: 'start' });
+    }
+  };
+  show(false);
 }
 
 function reviewItem(q, item, index = null) {

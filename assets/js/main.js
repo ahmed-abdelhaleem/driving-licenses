@@ -26,7 +26,7 @@ const App = {
     let title;
     switch (view) {
       case 'home': title = viewHome(); break;
-      case 'learn': title = viewLearn(args[0]); break;
+      case 'learn': title = viewLearn(args[0], args[1]); break;
       case 'lesson': title = viewLesson(args[0], args[1]); break;
       case 'signs': title = viewSigns(args[0]); break;
       case 'sign': title = viewSign(args.join('.')); break;
@@ -56,7 +56,7 @@ const App = {
       if (target) { target.scrollIntoView(); return; }
     }
     if (!opts.keepScroll) window.scrollTo(0, 0);
-    if (!this.first && !opts.keepScroll) main.focus({ preventScroll: true });
+    if (!this.first && !opts.keepScroll && !main.contains(document.activeElement)) main.focus({ preventScroll: true });
     this.first = false;
   },
 };

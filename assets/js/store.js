@@ -26,6 +26,9 @@ const Store = {
   },
 };
 
+// Days until a question you got wrong comes back, after each right answer.
+const REVIEW_DAYS = [1, 4];
+
 const State = {
   path: Store.get('path', ''),
   theme: Store.get('theme', ''),
@@ -34,6 +37,7 @@ const State = {
   termsDone: new Set(Store.get('terms-done', [])),
   qstats: Store.get('qstats', {}),
   exams: Store.get('exams', []),
+  checks: Store.get('checks', {}), // passed and tried checkpoints, by "path.stage"
 
   setPath(p) {
     this.path = p;
@@ -72,8 +76,34 @@ const State = {
     else s.w += 1;
     s.last = correct ? 1 : -1;
     s.t = Date.now();
+    // Repetition: a wrong answer puts the question in box 0. Each right answer on or after
+    // its due time moves it on; after three it leaves the pile.
+    if (!correct) { s.b = 0; s.due = s.t; }
+    else if (s.b != null && s.t >= (s.due || 0)) {
+      s.b += 1;
+      if (s.b > REVIEW_DAYS.length) { delete s.b; delete s.due; }
+      else s.due = s.t + REVIEW_DAYS[s.b - 1] * 86400000;
+    }
     this.qstats[qid] = s;
     Store.set('qstats', this.qstats);
+  },
+  // Questions answered wrong before repetition existed have no box yet: treat them as due now.
+  inReview(qid) {
+    const s = this.qstats[qid];
+    return Boolean(s && (s.b != null || s.last === -1));
+  },
+  dueAt(qid) {
+    const s = this.qstats[qid];
+    return s && s.b != null ? (s.due || 0) : 0;
+  },
+  markDone(lessonId) {
+    this.done.add(lessonId);
+    Store.set('done', Array.from(this.done));
+  },
+  recordCheck(key, right, total, pass) {
+    const old = this.checks[key];
+    this.checks[key] = { right, total, pass: pass || Boolean(old && old.pass), best: Math.max(right, old ? old.best : 0), t: Date.now() };
+    Store.set('checks', this.checks);
   },
   recordExam(entry) {
     this.exams.unshift(entry);
@@ -91,6 +121,7 @@ const State = {
       termsDone: Array.from(this.termsDone),
       qstats: this.qstats,
       exams: this.exams,
+      checks: this.checks,
     };
   },
   importData(raw) {
@@ -111,12 +142,20 @@ const State = {
           last: s.last === 1 ? 1 : (s.last === -1 ? -1 : 0),
           t: Number(s.t) || 0,
         };
+        if (Number.isFinite(s.b)) Object.assign(cleanStats[qid], { b: s.b, due: Number(s.due) || 0 });
       }
     }
     this.qstats = cleanStats;
     this.exams = Array.isArray(raw.exams)
       ? raw.exams.filter((e) => e && typeof e.path === 'string' && Number.isFinite(e.right) && Number.isFinite(e.total)).slice(0, 50)
       : [];
+    this.checks = {};
+    if (raw.checks && typeof raw.checks === 'object') {
+      for (const [k, c] of Object.entries(raw.checks)) {
+        if (!c || !Number.isFinite(c.right) || !Number.isFinite(c.total)) continue;
+        this.checks[k] = { right: c.right, total: c.total, pass: c.pass === true, best: Number(c.best) || c.right, t: Number(c.t) || 0 };
+      }
+    }
     Store.set('path', this.path);
     if (this.theme) Store.set('theme', this.theme); else Store.remove('theme');
     Store.set('done', Array.from(this.done));
@@ -124,6 +163,7 @@ const State = {
     Store.set('terms-done', Array.from(this.termsDone));
     Store.set('qstats', this.qstats);
     Store.set('exams', this.exams);
+    Store.set('checks', this.checks);
     this.applyTheme();
   },
   resetAll() {
@@ -132,7 +172,8 @@ const State = {
     this.termsDone = new Set();
     this.qstats = {};
     this.exams = [];
-    ['done', 'saved', 'terms-done', 'qstats', 'exams', 'exam-live'].forEach((k) => Store.remove(k));
+    this.checks = {};
+    ['done', 'saved', 'terms-done', 'qstats', 'exams', 'checks', 'exam-live'].forEach((k) => Store.remove(k));
   },
 };
 State.applyTheme();

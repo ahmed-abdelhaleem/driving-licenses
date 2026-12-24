@@ -4,8 +4,12 @@
 - id: env-tested
   area: environment
   lesson: eco-driving
-  q: Where is eco-driving (*sparsam körning*) tested?
-  options: ["In both the theory test and the driving test", "Only in the theory test", "Only in the driving test", "It is not tested"]
+  q: "Is eco-driving (*sparsam körning*) tested?"
+  options:
+    - "Yes – in both tests"
+    - "Only in the theory test"
+    - "Only in the driving test"
+    - "No – it is only advice"
   answer: 0
   explain: Transportstyrelsen says eco-driving is a competence area for all categories, tested in **both** the theory test and the driving test – the examiner assesses whether your driving gives low fuel consumption.
   src: [ts-eco]

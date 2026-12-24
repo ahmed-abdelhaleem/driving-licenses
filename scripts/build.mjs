@@ -307,7 +307,7 @@ const paths = (pathsDef.paths || []).map((p) => {
       if (!l) problem(`paths.yaml ${p.id}/${mod.id}`, `unknown lesson "${id}"`);
       else if (!l.paths.includes(p.id)) problem(`paths.yaml ${p.id}/${mod.id}`, `lesson "${id}" does not list path ${p.id}`);
     }
-    return { id: mod.id, title: mod.title, intro: mod.intro || '', area: mod.area || '', lessons: ids };
+    return { id: mod.id, title: mod.title, intro: mod.intro || '', area: mod.area || '', outcome: mod.outcome || '', guide: Boolean(mod.guide), lessons: ids };
   });
   return { ...p, modules };
 });
@@ -552,7 +552,7 @@ for (const p of photos) {
 }
 
 // App code: concatenated classic scripts so the site also works when opened from disk.
-const jsOrder = ['search-options.js', 'util.js', 'store.js', 'signs.js', 'search.js', 'quiz.js', 'views.js', 'main.js'];
+const jsOrder = ['search-options.js', 'util.js', 'store.js', 'signs.js', 'search.js', 'quiz.js', 'course.js', 'views.js', 'main.js'];
 const appJs = jsOrder.map((f) => `// ---- ${f}\n${read(`assets/js/${f}`).replace(/^export\s+/gm, '')}`).join('\n');
 fs.writeFileSync(path.join(OUT, 'assets/app.js'), `(function(){'use strict';\n${appJs}\n})();\n`);
 fs.copyFileSync(path.join(ROOT, 'node_modules/minisearch/dist/umd/index.js'), path.join(OUT, 'assets/minisearch.js'));

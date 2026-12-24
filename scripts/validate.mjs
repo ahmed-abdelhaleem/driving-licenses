@@ -90,7 +90,7 @@ for (const q of Q) {
 const appCtx = { window: ctx.window, console, document: undefined, Math, Date, Map, Set, JSON };
 vm.createContext(appCtx);
 const strip = (f) => fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8').replace(/^export\s+/gm, '');
-vm.runInContext(`${strip('util.js')}\n${strip('store.js')}\n${strip('quiz.js')}\nthis.__exam = { assembleExam, Practice, State, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM };`, appCtx);
+vm.runInContext(`${strip('util.js')}\n${strip('store.js')}\n${strip('quiz.js')}\n${strip('course.js')}\nthis.__exam = { Course, CHECK_SIZE, CHECK_PASS, assembleExam, Practice, State, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM };`, appCtx);
 const { assembleExam, Practice, State, EXAM_MIX, EXAM_TRIAL, MAX_SIGN_QUESTIONS_IN_EXAM } = appCtx.__exam;
 const SCORED = Object.values(EXAM_MIX).reduce((a, b) => a + b, 0);
 const QI = new Map(Q.map((q) => [q.id, q]));
@@ -121,6 +121,48 @@ for (const p of PATHS) {
     const n = Q.filter((q) => q.paths.includes(p) && q.area === a && !q.noExam).length;
     check(n >= (EXAM_MIX[a] || 0) * 2, `exam ${p}: only ${n} ${a} questions for ${EXAM_MIX[a]} places`);
   }
+}
+
+// ---------------------------------------------------------------- stages, checkpoints and repetition
+{
+  const { Course, CHECK_SIZE, CHECK_PASS } = appCtx.__exam;
+  check(CHECK_PASS / CHECK_SIZE >= 52 / 65, 'a checkpoint must not be easier to pass than the real test');
+  for (const p of C.paths) {
+    const stages = Course.stages(p);
+    check(stages.length === 6 && Course.guide(p), `${p.id}: needs six stages and a licence guide`);
+    const all = p.modules.flatMap((m) => m.lessons);
+    check(new Set(all).size === all.length, `${p.id}: a lesson appears twice in the course`);
+    for (const m of stages) {
+      check(m.intro && m.outcome, `${p.id}/${m.id}: needs an intro and an outcome`);
+      for (let run = 0; run < 20; run++) {
+        const qs = Course.checkpointQuestions(p.id, m);
+        check(qs.length === CHECK_SIZE && new Set(qs.map((q) => q.id)).size === CHECK_SIZE, `${p.id}/${m.id}: the checkpoint needs ${CHECK_SIZE} different questions`);
+        check(qs.every((q) => q.paths.includes(p.id) && m.lessons.includes(q.lesson)), `${p.id}/${m.id}: a checkpoint question from outside the stage`);
+        check(new Set(qs.map((q) => q.lesson)).size === m.lessons.length, `${p.id}/${m.id}: the checkpoint leaves out a lesson`);
+      }
+    }
+    // The next step always leads through lessons, then the checkpoint, stage by stage, to the exam.
+    State.resetAll();
+    let steps = 0;
+    for (let s = Course.next(p); s.kind !== 'exam' && steps < 100; s = Course.next(p), steps++) {
+      const target = s.href.split('.').pop();
+      if (s.kind === 'lesson') State.markDone(target);
+      else State.recordCheck(`${p.id}.${target}`, CHECK_PASS, CHECK_SIZE, true);
+    }
+    check(steps === Course.lessons(p).length + stages.length, `${p.id}: the course takes ${steps} steps, expected ${Course.lessons(p).length + stages.length}`);
+  }
+  // A wrong answer stays in the repetition pile until it was right three times, on the days it was due.
+  State.resetAll();
+  const id = Q[0].id;
+  State.recordAnswer(id, false);
+  check(State.inReview(id) && State.dueAt(id) <= Date.now(), 'repetition: a wrong answer is due at once');
+  State.recordAnswer(id, true);
+  const firstDue = State.dueAt(id);
+  State.recordAnswer(id, true);
+  check(firstDue > Date.now() && State.dueAt(id) === firstDue, 'repetition: answering early does not move a question on');
+  for (let i = 0; i < 2; i++) { State.qstats[id].due = 0; State.recordAnswer(id, true); }
+  check(!State.inReview(id), 'repetition: after three right answers the question leaves the pile');
+  State.resetAll();
 }
 
 // ---------------------------------------------------------------- dictionary

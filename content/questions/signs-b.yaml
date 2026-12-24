@@ -618,10 +618,10 @@
   lesson: signals-and-police
   q: In which order do the lights of an ordinary Swedish traffic light change?
   options:
-    - Red → red + yellow → green → yellow → red
-    - Red → green → yellow → red
-    - Red → yellow → green → red
-    - Green → red + yellow → red
+    - "Red → red + yellow → green → yellow → red"
+    - "Red → green → yellow → red"
+    - "Red → yellow → green → red"
+    - "Green → red + yellow → red → yellow → green"
   answer: 0
   explain: The order is **red → red + yellow → green → yellow → red**.
   src: ["vmf|3:5"]

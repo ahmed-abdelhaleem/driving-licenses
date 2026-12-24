@@ -20,7 +20,36 @@ function lessonsInPath(p) {
   return p.modules.flatMap((m) => m.lessons);
 }
 
-// ---------------------------------------------------------------- rail (curriculum sidebar)
+// ---------------------------------------------------------------- course navigation (sidebar and phone menu)
+const TICK = { done: 'Learned', started: 'Started', todo: 'Not started' };
+function tick(status) {
+  return `<span class="tick ${status}"><span class="visually-hidden">${TICK[status]}: </span></span>`;
+}
+function lessonStatus(id, pool) {
+  if (State.done.has(id)) return 'done';
+  return pool.some((q) => q.lesson === id && !q.gen && State.qstats[q.id]) ? 'started' : 'todo';
+}
+function stageBadge(n, st) {
+  return `<span class="stage-n ${st.complete ? 'done' : ''}" aria-hidden="true">${st.complete ? '✓' : n}</span>`;
+}
+
+function courseNavHtml(p, currentLessonId) {
+  const pool = questionsFor(p.id);
+  const stages = Course.stages(p);
+  const open = Course.stageOf(p, currentLessonId) || Course.current(p) || stages[stages.length - 1];
+  const group = (m, badge, tail) => `<details class="rail-mod" ${m === open ? 'open' : ''}><summary>${badge}<span>${esc(m.title)}</span></summary><ol>${m.lessons.map((id) => {
+    const l = lessonMap.get(id);
+    return l ? `<li><a href="#lesson.${id}" ${id === currentLessonId ? 'aria-current="page"' : ''}>${tick(lessonStatus(id, pool))}<span>${esc(l.title)}</span></a></li>` : '';
+  }).join('')}${tail}</ol></details>`;
+  const guide = Course.guide(p);
+  return stages.map((m, i) => {
+    const st = Course.stageState(p, m);
+    return group(m, stageBadge(i + 1, st), `<li><a class="rail-check" href="#quiz.check.${m.id}">${tick(st.passed ? 'done' : 'todo')}<span>Checkpoint ${i + 1}</span></a></li>`);
+  }).join('')
+    + `<p class="rail-exam"><a class="btn small" href="#exam.${p.id}">Practice exam</a></p>`
+    + (guide ? group(guide, '<span class="stage-n guide" aria-hidden="true">i</span>', '') : '');
+}
+
 function renderRail(currentLessonId) {
   const rail = $('#rail');
   const layout = $('#layout');
@@ -28,15 +57,9 @@ function renderRail(currentLessonId) {
   if (!p) { rail.hidden = true; layout.classList.remove('has-rail'); return; }
   rail.hidden = false;
   layout.classList.add('has-rail');
-  rail.innerHTML = `<div class="rail-path">${PATH_PICT[p.id] ? PATH_PICT[p.id].replace('lane-pict', 'rail-pict" width="34" height="24') : ''}<a href="#learn.${p.id}">${esc(p.title)}</a></div>
-    ${p.modules.map((m) => `<div class="rail-mod"><p class="rail-mod-title">${esc(m.title)}</p><ol>${m.lessons.map((id) => {
-      const l = lessonMap.get(id);
-      if (!l) return '';
-      return `<li><a href="#lesson.${id}" ${id === currentLessonId ? 'aria-current="page"' : ''}><span class="tick ${State.done.has(id) ? 'done' : ''}" aria-hidden="true"></span><span>${esc(l.title)}</span></a></li>`;
-    }).join('')}</ol></div>`).join('')}
-    <div class="rail-mod"><a class="btn small" href="#exam.${p.id}">Take the exam</a></div>`;
+  rail.innerHTML = `<div class="rail-path">${PATH_PICT[p.id] ? PATH_PICT[p.id].replace('lane-pict', 'rail-pict" width="34" height="24') : ''}<a href="#learn.${p.id}">${esc(p.title)}</a></div>${courseNavHtml(p, currentLessonId)}`;
   const cur = $('[aria-current="page"]', rail);
-  if (cur) cur.scrollIntoView({ block: 'nearest' });
+  rail.scrollTop = cur ? Math.max(0, cur.offsetTop - rail.clientHeight / 2) : 0;
 }
 
 function hideRail() {
@@ -45,58 +68,89 @@ function hideRail() {
 }
 
 // ---------------------------------------------------------------- home
-function viewHome() {
-  hideRail();
-  const c = C();
-  const nLessons = c.lessons.length;
-  const nQuestions = (window.DL_QUESTIONS || []).length;
-  const F = c.facts;
-  const stepLink = (id, text) => (lessonMap.has(id) ? `<a href="#lesson.${id}">${text}</a>` : text);
-  const testLesson = State.path === 'motorcycle' ? 'riding-test-mc' : 'driving-test-car';
-  $('#main').innerHTML = `
-  <section class="hero">
-    <p class="eyebrow">Körkort · theory test · in English</p>
-    <h1>Learn Swedish driving theory in plain English</h1>
-    <p class="lede">Pick the licence you are studying for. The lessons follow Transportstyrelsen's official course plans. The road signs are the official images, and every rule links to the Swedish law or official page it comes from.</p>
-  </section>
-  <div class="lanes" role="list">
-    ${c.paths.map((p) => `<a class="lane" role="listitem" href="#learn.${p.id}" data-pick="${p.id}" ${State.path === p.id ? 'aria-current="true"' : ''}>
+function stageDots(p) {
+  return `<ol class="stage-dots">${Course.stages(p).map((m, i) => {
+    const st = Course.stageState(p, m);
+    const cur = Course.current(p) === m;
+    return `<li class="${cur ? 'now' : ''}"><a href="#learn.${p.id}.${m.id}">${stageBadge(i + 1, st)}<span>${esc(m.title)}</span><span class="small muted">${st.passed ? 'Passed' : `${st.done}/${st.total} lessons`}</span></a></li>`;
+  }).join('')}</ol>`;
+}
+
+function dashboardHtml(p) {
+  const next = Course.next(p);
+  const started = next.kind !== 'lesson' || Course.lessons(p).some((id) => State.done.has(id));
+  const due = Course.reviewDue(p.id).length;
+  const ready = Course.readiness(p.id);
+  const nReady = ready.filter((a) => a.level === 'ready').length;
+  const lastExam = State.exams.find((e) => e.path === p.id);
+  return `<section class="dash" aria-labelledby="dash-h">
+    <div class="dash-main">
+      <p class="eyebrow">${esc(p.title)}</p>
+      <h1 id="dash-h">${started ? 'Continue your course' : 'Start your course'}</h1>
+      <a class="next-card" href="${next.href}"><span><strong>${esc(next.label)}</strong><span>${esc(next.why)}</span></span><span class="go" aria-hidden="true">→</span></a>
+    </div>
+    <div class="dash-side">
+      <a href="#quiz.review"><strong>${due}</strong><span>${due === 1 ? 'mistake' : 'mistakes'} to repeat today</span></a>
+      <a href="#progress"><strong>${nReady} of ${ready.length}</strong><span>test areas ready</span></a>
+      <a href="#exam.${p.id}"><strong>${lastExam ? `${lastExam.right}/${lastExam.total}` : '–'}</strong><span>${lastExam ? 'your last practice exam' : 'no practice exam yet'}</span></a>
+    </div>
+    ${stageDots(p)}
+  </section>`;
+}
+
+function lanesHtml(cta) {
+  return `<div class="lanes">${C().paths.map((p) => `<a class="lane" href="#learn.${p.id}" data-pick="${p.id}" ${State.path === p.id ? 'aria-current="true"' : ''}>
       ${PATH_PICT[p.id] || ''}
       <span class="cat">${esc(p.badge || '')}</span>
       <h2>${esc(p.title)}</h2>
       <p>${esc(p.blurb || '')}</p>
-      <span class="go">${State.path === p.id ? 'Continue studying →' : 'Start this path →'}</span>
-    </a>`).join('')}
-  </div>
-  <div class="stats" aria-label="What the site contains">
-    <span><strong>${nLessons}</strong>lessons</span>
-    <span><strong>${SIGNS().length}</strong>official signs, markings and signals</span>
-    <span><strong>${nQuestions}</strong>practice questions</span>
-    <span><strong>${c.glossary.length}</strong>dictionary words</span>
-    <span><strong>${c.sources.length}</strong>official sources</span>
-  </div>
+      <span class="go">${State.path === p.id ? 'Your course →' : cta}</span>
+    </a>`).join('')}</div>`;
+}
 
-  <section class="section">
-    <h2>The road to your licence</h2>
-    <p class="muted" style="margin:-.5rem 0 1.25rem;max-width:var(--measure)">The same order applies to the car and the motorcycle licence. Each step links to the lesson that explains it.</p>
-    <ol class="journey">
-      <li><div><h3>${stepLink('learner-permit', 'Get a learner’s permit')}</h3><p>Apply to Transportstyrelsen with a health declaration and an eyesight certificate. Applying is ${esc(F.prices.permit.value)}; it takes ${esc(F.permit.processing.value)} and is valid for ${esc(F.permit.validity.value)}.</p></div></li>
-      <li><div><h3>${stepLink('practice-driving', 'Practise')}</h3><p>At a driving school, privately with an approved supervisor, or both. Cars: from ${esc(F.ages.practiceCar.value)}.</p></div></li>
-      <li><div><h3>${stepLink('risk-education', 'Do the risk education')}</h3><p>Two compulsory parts, done before the tests. The car course and the motorcycle course are separate.</p></div></li>
-      <li><div><h3>${stepLink('theory-test', 'Pass the theory test')}</h3><p>${esc(F.theory.questions.value)} questions in ${esc(F.theory.minutes.value)} minutes; ${esc(F.theory.passMark.value)} of ${esc(F.theory.scored.value)} points to pass. Available in English.</p></div></li>
-      <li><div><h3>${stepLink(testLesson, 'Pass the driving test')}</h3><p>A safety check, special manoeuvres and driving in traffic. The motorcycle test also has a closed-area manoeuvre test.</p></div></li>
-      <li><div><h3>${stepLink('after-the-test', 'Drive on probation')}</h3><p>For the first ${esc(F.probation.length.value)}. If your licence is revoked in that time, you must take both tests again.</p></div></li>
-    </ol>
+function viewHome() {
+  hideRail();
+  const c = C();
+  const F = c.facts;
+  const p = pathById(State.path);
+  const mc = State.path === 'motorcycle';
+  const nQuestions = (window.DL_QUESTIONS || []).length;
+  const stepLink = (id, text) => (lessonMap.has(id) ? `<a href="#lesson.${id}">${text}</a>` : text);
+  const intro = `<section class="hero">
+    <h1>Learn Swedish driving theory in plain English</h1>
+    <p class="lede">Choose the licence you are studying for. You get a course in six stages, from the first words to a full practice exam.</p>
   </section>
-
+  ${lanesHtml('Start this course →')}
+  <section class="section">
+    <h2>How the course works</h2>
+    <ol class="how">
+      <li><strong>Read a lesson</strong><span>Short, with pictures, and in an order that builds up step by step. Every rule links to the Swedish law or official page.</span></li>
+      <li><strong>Check yourself</strong><span>Five questions after each lesson. Four right, and the lesson is ticked off.</span></li>
+      <li><strong>Pass the checkpoint</strong><span>${CHECK_SIZE} questions at the end of each stage. You need ${CHECK_PASS} right, the same level as the real test.</span></li>
+      <li><strong>Take practice exams</strong><span>${esc(F.theory.questions.value)} questions in ${esc(F.theory.minutes.value)} minutes, like Trafikverket's test. Your mistakes come back until you know them.</span></li>
+    </ol>
+  </section>`;
+  $('#main').innerHTML = `${p ? dashboardHtml(p) : intro}
   <section class="section">
     <h2>Look things up</h2>
     <div class="quick">
-      <a href="#signs"><strong>Road signs</strong><span>All ${SIGNS().length} signs, markings and signals with official images, the Swedish name and an English explanation.</span></a>
-      <a href="#dictionary"><strong>Dictionary</strong><span>Swedish traffic words explained in simple English, with pictures.</span></a>
-      <a href="#practice"><strong>Practice and exam</strong><span>Quick quizzes, sign drills and a full ${esc(F.theory.questions.value)}-question exam simulator.</span></a>
-      <a href="#sources"><strong>Sources</strong><span>Every law, regulation and official page this site is based on.</span></a>
+      <a href="#signs"><strong>Road signs</strong><span>All ${SIGNS().length} official signs, markings and signals, with the Swedish name and an English explanation.</span></a>
+      <a href="#dictionary"><strong>Dictionary</strong><span>${c.glossary.length} Swedish traffic words in simple English, with pictures.</span></a>
+      <a href="#practice"><strong>Practice and exam</strong><span>${nQuestions} questions: by topic, by sign, or as a full exam.</span></a>
+      <a href="#sources"><strong>Sources</strong><span>The ${c.sources.length} laws, regulations and official pages behind this site.</span></a>
     </div>
+  </section>
+
+  <section class="section">
+    <h2>The road to your licence</h2>
+    <ol class="journey">
+      <li><div><h3>${stepLink('learner-permit', 'Get a learner’s permit')}</h3><p>Apply to Transportstyrelsen with a health declaration and an eyesight certificate. It costs ${esc(F.prices.permit.value)}, takes ${esc(F.permit.processing.value)} and is valid for ${esc(F.permit.validity.value)}.</p></div></li>
+      <li><div><h3>${stepLink('practice-driving', 'Practise')}</h3><p>At a driving school, privately with an approved supervisor, or both.${mc ? '' : ` Cars: from ${esc(F.ages.practiceCar.value)}.`}</p></div></li>
+      <li><div><h3>${stepLink('risk-education', 'Do the risk education')}</h3><p>Two compulsory parts, done before the tests. The car course and the motorcycle course are separate.</p></div></li>
+      <li><div><h3>${stepLink('theory-test', 'Pass the theory test')}</h3><p>${esc(F.theory.questions.value)} questions in ${esc(F.theory.minutes.value)} minutes; ${esc(F.theory.passMark.value)} of ${esc(F.theory.scored.value)} points to pass. ${mc ? 'Trafikverket lists translated tests for category B only, so check the language before you book.' : `The category B test can be taken in English.${p ? '' : ' For motorcycles, check the language before you book.'}`}</p></div></li>
+      <li><div><h3>${stepLink(mc ? 'riding-test-mc' : 'driving-test-car', mc ? 'Pass the riding test' : 'Pass the driving test')}</h3><p>${mc ? 'A safety check, manoeuvres in a closed area, and riding in traffic.' : 'A safety check, special manoeuvres and driving in traffic.'}</p></div></li>
+      <li><div><h3>${stepLink('after-the-test', 'Drive on probation')}</h3><p>For the first ${esc(F.probation.length.value)}. If your licence is revoked in that time, you must take both tests again.</p></div></li>
+    </ol>
   </section>
 
   <section class="section">
@@ -107,57 +161,67 @@ function viewHome() {
         <li>A theory test passed on or after ${esc(F.theory.validityChangeDate.value)} is valid for ${esc(F.theory.validity.value)} (before: four months). ${stepLink('theory-test', 'Read more')}</li>
       </ul>
     </div>
-  </section>`;
-  $$('.lane', $('#main')).forEach((a) => a.addEventListener('click', () => App.setPath(a.dataset.pick)));
+  </section>
+  ${p ? `<section class="section"><h2>Your licence</h2>${lanesHtml('Switch to this course →')}</section>` : ''}`;
+  $$('.lane', $('#main')).forEach((a) => a.addEventListener('click', () => App.setPath(a.dataset.pick, { silent: true })));
   return 'Swedish driving theory in English';
 }
 
 // ---------------------------------------------------------------- learn: choose a path / path overview
-function viewLearn(pathId) {
+function viewLearn(pathId, stageId) {
   if (!pathId && State.path) pathId = State.path;
   if (!pathId) {
     hideRail();
-    $('#main').innerHTML = `<div class="page-head"><h1>Choose your licence</h1><p class="lede">Each path has its own lessons. Rules and signs are shared; vehicle knowledge, the tests and some rules differ.</p></div>
-      <div class="lanes">${C().paths.map((p) => `<a class="lane" href="#learn.${p.id}" data-pick="${p.id}">${PATH_PICT[p.id] || ''}<span class="cat">${esc(p.badge || '')}</span><h2>${esc(p.title)}</h2><p>${esc(p.blurb || '')}</p><span class="go">Open →</span></a>`).join('')}</div>`;
-    $$('.lane', $('#main')).forEach((a) => a.addEventListener('click', () => App.setPath(a.dataset.pick)));
+    $('#main').innerHTML = `<div class="page-head"><h1>Choose your licence</h1><p class="lede">Each licence has its own course. Rules and signs are shared; the vehicle, the tests and some rules differ.</p></div>${lanesHtml('Start this course →')}`;
+    $$('.lane', $('#main')).forEach((a) => a.addEventListener('click', () => App.setPath(a.dataset.pick, { silent: true })));
     return 'Choose your licence';
   }
   const p = pathById(pathId);
   if (!p) return viewNotFound();
   if (State.path !== p.id) App.setPath(p.id, { silent: true });
-  renderRail(null);
-  const all = lessonsInPath(p);
+  hideRail();
+  const pool = questionsFor(p.id);
+  const stages = Course.stages(p);
+  const all = Course.lessons(p);
   const done = all.filter((id) => State.done.has(id)).length;
-  const next = all.find((id) => !State.done.has(id)) || all[0];
-  const pct = all.length ? Math.round((done / all.length) * 100) : 0;
-  const pathPool = questionsFor(p.id);
+  const current = Course.current(p);
+  const next = Course.next(p);
+  const openStage = p.modules.find((m) => m.id === stageId) || current;
+  const guide = Course.guide(p);
+  const lessonRows = (m) => m.lessons.map((id) => {
+    const l = lessonMap.get(id);
+    if (!l) return '';
+    const isNext = next.href === `#lesson.${id}`;
+    return `<li><a href="#lesson.${id}" class="${isNext ? 'is-next' : ''}">${tick(lessonStatus(id, pool))}<span><span class="ltitle">${esc(l.title)}</span><span class="lsum">${esc(l.summary)}</span></span><span class="lmin">${isNext ? '<span class="chip blue">Next</span>' : `${l.minutes} min`}</span></a></li>`;
+  }).join('');
+  const mins = (m) => m.lessons.reduce((n, id) => n + ((lessonMap.get(id) || {}).minutes || 0), 0);
+  const exams = State.exams.filter((e) => e.path === p.id);
   $('#main').innerHTML = `<div class="page-head">
       <p class="eyebrow">${esc(p.badge || '')}</p>
       <h1>${esc(p.title)}</h1>
       <p class="lede">${esc(p.intro || p.blurb || '')}</p>
-      <div class="progressbar" role="img" aria-label="${done} of ${all.length} lessons done"><span style="width:${pct}%"></span></div>
-      <p class="muted small">${done} of ${all.length} lessons marked as done</p>
-      <div class="btn-row">${next ? `<a class="btn" href="#lesson.${next}">${done ? 'Continue' : 'Start'}: ${esc(lessonMap.get(next).title)}</a>` : ''}<a class="btn ghost" href="#exam.${p.id}">Exam simulator</a></div>
+      <div class="progressbar" role="img" aria-label="${done} of ${all.length} lessons learned"><span style="width:${all.length ? Math.round((done / all.length) * 100) : 0}%"></span></div>
+      <p class="muted small">${done} of ${all.length} lessons learned · ${Course.passedStages(p)} of ${stages.length} checkpoints passed</p>
     </div>
-    ${p.modules.map((m, mi) => {
-      const mDone = m.lessons.filter((lid) => State.done.has(lid)).length;
-      const mPct = m.lessons.length ? Math.round((mDone / m.lessons.length) * 100) : 0;
-      return `<section class="module" id="m-${m.id}">
-      <div class="module-head"><p class="eyebrow">Part ${mi + 1}</p><h2>${esc(m.title)}</h2>${m.area ? `<span class="chip">${esc(C().areas[m.area] || '')}</span>` : ''}
-        <span class="mod-prog"><span class="progressbar" role="img" aria-label="${mDone} of ${m.lessons.length} done"><span style="width:${mPct}%"></span></span><span>${mDone}/${m.lessons.length}</span></span></div>
-      ${m.intro ? `<p class="module-intro">${esc(m.intro)}</p>` : ''}
-      <ol class="lesson-list">${m.lessons.map((id) => {
-        const l = lessonMap.get(id);
-        if (!l) return '';
-        const lqs = pathPool.filter((q) => q.lesson === id);
-        const lSeen = lqs.filter((q) => State.qstats[q.id]).length;
-        const lOk = lqs.filter((q) => (State.qstats[q.id] || {}).last === 1).length;
-        const scoreTag = lSeen ? `<span class="lscore ${lOk === lqs.length ? 'ok' : ''}">${lOk}/${lqs.length} Q</span>` : '';
-        return `<li><a href="#lesson.${id}"><span class="tick ${State.done.has(id) ? 'done' : ''}" aria-hidden="true"></span><span><span class="ltitle">${esc(l.title)}</span><span class="lsum">${esc(l.summary)}</span></span><span class="lmin"><span>${l.minutes} min</span>${scoreTag}</span></a></li>`;
-      }).join('')}</ol>
-      <p class="btn-row" style="margin-top:.6rem"><a class="btn ghost small" href="#quiz.module.${m.id}">Practise this part</a></p>
-    </section>`;
-    }).join('')}`;
+    <a class="next-card" href="${next.href}"><span><span class="eyebrow">Next step</span><strong>${esc(next.label)}</strong><span>${esc(next.why)}</span></span><span class="go" aria-hidden="true">→</span></a>
+    <ol class="roadmap">${stages.map((m, i) => {
+      const st = Course.stageState(p, m);
+      const checkText = st.passed ? `Passed with ${st.check.best} of ${st.check.total}` : st.check ? `Best so far ${st.check.best} of ${st.check.total} – you need ${CHECK_PASS}` : `${CHECK_SIZE} questions, ${CHECK_PASS} right to pass`;
+      return `<li class="stage ${st.complete ? 'is-done' : ''} ${m === current ? 'is-now' : ''}" id="stage-${m.id}">${stageBadge(i + 1, st)}
+        <details ${m === openStage ? 'open' : ''}><summary><span class="stage-title"><h2>${esc(m.title)}</h2><span class="muted small">${st.done} of ${st.total} lessons · about ${mins(m)} min${st.passed ? ' · <strong class="ok-text">checkpoint passed</strong>' : ''}</span></span></summary>
+          <p class="module-intro">${esc(m.intro)}</p>
+          <p class="outcome"><strong>After this stage:</strong> ${esc(m.outcome)}</p>
+          <ol class="lesson-list">${lessonRows(m)}</ol>
+          <a class="checkpoint ${st.passed ? 'passed' : ''} ${next.href === `#quiz.check.${m.id}` ? 'is-next' : ''}" href="#quiz.check.${m.id}"><span><strong>Checkpoint ${i + 1}</strong><span>${checkText}</span></span><span class="go">${st.passed ? 'Take it again' : 'Start'} →</span></a>
+          ${!st.passed && st.done === 0 ? '<p class="small muted" style="margin-top:.5rem">Know this already? Go straight to the checkpoint.</p>' : ''}
+        </details></li>`;
+    }).join('')}
+      <li class="stage ${Course.examPassed(p) ? 'is-done' : ''} ${current ? '' : 'is-now'}">${stageBadge(stages.length + 1, { complete: Course.examPassed(p) })}
+        <div class="stage-final"><span class="stage-title"><h2>Practice exams</h2><span class="muted small">${exams.length ? `${plural(exams.length, 'exam')} taken · best ${Math.max(...exams.map((e) => e.right))} of ${exams[0].total}` : 'The real format, against the clock'}</span></span>
+        <a class="btn ${current ? 'ghost' : ''}" href="#exam.${p.id}">Open the exam</a></div></li>
+    </ol>
+    ${guide ? `<section class="section guide-box" id="stage-${guide.id}"><h2>${esc(guide.title)}</h2><p class="module-intro">${esc(guide.intro)}</p><ol class="lesson-list">${lessonRows(guide)}</ol></section>` : ''}`;
+  if (stageId && p.modules.some((m) => m.id === stageId)) App.pendingAnchor = `stage-${stageId}`;
   return p.title;
 }
 
@@ -170,7 +234,9 @@ function viewLesson(id, sectionId) {
   if (!inPath) p = C().paths.find((x) => lessonsInPath(x).includes(id)) || null;
   renderRail(id);
   const mod = p ? p.modules.find((m) => m.lessons.includes(id)) : null;
-  const order = p ? lessonsInPath(p) : [];
+  const isGuide = Boolean(mod && mod.guide);
+  const stages = p ? Course.stages(p) : [];
+  const order = !p ? [] : (isGuide ? mod.lessons : Course.lessons(p));
   const pos = order.indexOf(id);
   const prev = pos > 0 ? lessonMap.get(order[pos - 1]) : null;
   const next = pos >= 0 && pos < order.length - 1 ? lessonMap.get(order[pos + 1]) : null;
@@ -182,12 +248,14 @@ function viewLesson(id, sectionId) {
     return `<li><strong>${esc(src.title)}</strong>${src.titleEn && src.titleEn !== src.title ? ` (${esc(src.titleEn)})` : ''} — ${esc(src.publisher)}${src.consolidated ? `, ${esc(src.consolidated)}` : ''}. <a href="${esc(src.url)}" target="_blank" rel="noopener">Open the official source</a>.${sections}</li>`;
   }).join('');
   const qs = questionsFor(State.path).filter((q) => q.lesson === id);
-  const doneCount = order.filter((lid) => State.done.has(lid)).length;
-  const mobileCourse = p ? `<details class="mobile-course"><summary>${esc(p.title)} · ${doneCount} of ${order.length} lessons done</summary><div class="mobile-course-body">${p.modules.map((m) => `<div class="rail-mod"><p class="rail-mod-title">${esc(m.title)}</p><ol>${m.lessons.map((lid) => {
-    const ml = lessonMap.get(lid);
-    if (!ml) return '';
-    return `<li><a href="#lesson.${lid}" ${lid === id ? 'aria-current="page"' : ''}><span class="tick ${State.done.has(lid) ? 'done' : ''}" aria-hidden="true"></span><span>${esc(ml.title)}</span></a></li>`;
-  }).join('')}</ol></div>`).join('')}</div></details>` : '';
+  const stageN = mod && !isGuide ? stages.indexOf(mod) + 1 : 0;
+  const lastInStage = Boolean(stageN && mod.lessons[mod.lessons.length - 1] === id);
+  // After the last lesson of a stage comes its checkpoint.
+  const onward = lastInStage ? { href: `#quiz.check.${mod.id}`, dir: 'Next', label: `Checkpoint ${stageN}: ${mod.title}` }
+    : (next ? { href: `#lesson.${next.id}`, dir: 'Next', label: next.title }
+      : (p ? { href: `#learn.${p.id}`, dir: 'Back to', label: 'Your course' } : null));
+  const courseP = pathById(State.path);
+  const mobileCourse = courseP ? `<details class="mobile-course"><summary>${stageN ? `Stage ${stageN} of ${stages.length} · lesson ${mod.lessons.indexOf(id) + 1} of ${mod.lessons.length}` : esc(courseP.title)}</summary><div class="mobile-course-body rail-body">${courseNavHtml(courseP, id)}</div></details>` : '';
   const h2s = (l.headings || []).filter((h) => h.level === 'h2' && h.text && h.text.trim());
   const tocHtml = h2s.length >= 3
     ? `<nav class="toc" id="lesson-toc" aria-label="On this page"><span class="toc-label">On this page</span>${h2s.map((h) => `<a href="#lesson.${esc(l.id)}.${esc(h.id)}" data-h="${esc(h.id)}">${esc(h.text)}</a>`).join('')}</nav>`
@@ -195,7 +263,7 @@ function viewLesson(id, sectionId) {
   $('#main').innerHTML = `<article class="lesson">
     ${mobileCourse}
     <div class="page-head">
-      <p class="crumbs">${p ? `<a href="#learn.${p.id}">${esc(p.title)}</a><span aria-hidden="true">›</span>` : ''}${mod ? `<span>${esc(mod.title)}</span>` : ''}</p>
+      <p class="crumbs">${p ? `<a href="#learn.${p.id}">${esc(p.title)}</a><span aria-hidden="true">›</span>` : ''}${mod ? `<a href="#learn.${p.id}.${mod.id}">${stageN ? `Stage ${stageN}: ` : ''}${esc(mod.title)}</a>` : ''}${stageN ? `<span aria-hidden="true">›</span><span>Lesson ${mod.lessons.indexOf(id) + 1} of ${mod.lessons.length}</span>` : ''}</p>
       <h1>${esc(l.title)}</h1>
       ${l.summary ? `<p class="lede">${esc(l.summary)}</p>` : ''}
       <div class="lesson-meta"><span>${l.minutes} min read</span><span>Checked ${esc(l.updated)}</span><span class="chips">${pathChips}</span></div>
@@ -205,12 +273,12 @@ function viewLesson(id, sectionId) {
     ${tocHtml}
     <div class="prose" id="lesson-body">${l.html}</div>
     ${l.recap.length ? `<section class="recap"><h2>Remember this</h2><ul>${l.recap.map((r) => `<li>${r}</li>`).join('')}</ul></section>` : ''}
-    ${qs.length ? `<section class="check-yourself"><h2>Check yourself</h2><p class="muted">${plural(Math.min(3, qs.length), 'question')} from this lesson. Answer to see the explanation.</p><div id="cy"></div><p class="btn-row" style="margin-top:1rem"><a class="btn ghost small" href="#quiz.lesson.${id}">All ${qs.length} questions for this lesson</a></p></section>` : ''}
-    <p class="btn-row section"><button class="btn ${State.done.has(id) ? 'ghost' : ''}" id="mark-done">${State.done.has(id) ? 'Marked as done ✓ (undo)' : 'Mark lesson as done'}</button></p>
+    ${qs.length ? `<section class="check-yourself"><h2>Check yourself</h2><p class="muted">${LESSON_CHECK_SIZE} questions. Get ${LESSON_CHECK_PASS} right to tick off this lesson.</p><div id="cy"></div></section>` : ''}
+    <p class="btn-row lesson-actions"><button type="button" class="btn ghost small" id="mark-done">${State.done.has(id) ? '✓ Learned (undo)' : 'Tick off without the questions'}</button><a class="btn ghost small" href="#quiz.lesson.${id}">Practise more on this lesson</a></p>
     <section class="lesson-sources"><h2>Sources for this lesson</h2><ol>${sources}</ol></section>
     <nav class="lesson-nav" aria-label="Lesson navigation">
       ${prev ? `<a href="#lesson.${prev.id}"><span class="dir">Previous</span><span>${esc(prev.title)}</span></a>` : '<span></span>'}
-      ${next ? `<a href="#lesson.${next.id}" style="text-align:right"><span class="dir">Next</span><span>${esc(next.title)}</span></a>` : (p ? `<a href="#exam.${p.id}" style="text-align:right"><span class="dir">Finished?</span><span>Try the exam simulator</span></a>` : '')}
+      ${onward ? `<a class="onward" href="${onward.href}"><span class="dir">${onward.dir}</span><span>${esc(onward.label)}</span></a>` : ''}
     </nav>
   </article>`;
   applyPathFilter($('#lesson-body'));
@@ -241,15 +309,14 @@ function viewLesson(id, sectionId) {
     t.replaceWith(w);
     w.appendChild(t);
   });
+  const syncDone = () => {
+    $('#mark-done').textContent = State.done.has(id) ? '✓ Learned (undo)' : 'Tick off without the questions';
+    renderRail(id);
+  };
   if (qs.length) {
-    const box = $('#cy');
-    sample(qs, 3).forEach((q, i) => {
-      const slot = document.createElement('div');
-      box.appendChild(slot);
-      mountPracticeQuestion(slot, q, { label: `Question ${i + 1}` });
-    });
+    mountLessonCheck($('#cy'), id, onward ? `<a class="btn" href="${onward.href}">${onward.dir}: ${esc(onward.label)}</a>` : '', () => { State.markDone(id); syncDone(); });
   }
-  $('#mark-done').addEventListener('click', () => { State.toggleDone(id); App.render({ keepScroll: true }); });
+  $('#mark-done').addEventListener('click', () => { State.toggleDone(id); syncDone(); });
   if (sectionId) App.pendingAnchor = sectionId;
   return l.title;
 }
@@ -586,6 +653,19 @@ function weakLessonsFor(path, limit = 6) {
     .map(([id, wrong]) => ({ lesson: lessonMap.get(id), wrong }));
 }
 
+const READY_LABEL = { unknown: ['Not enough answers', ''], weak: ['Needs work', 'red'], close: ['Nearly there', 'yellow'], ready: ['Ready', 'green'] };
+function readinessHtml(path) {
+  const areas = C().areas;
+  return `<div class="ready-list">${Course.readiness(path).map((a) => {
+    const [label, cls] = READY_LABEL[a.level];
+    const left = Math.max(0, READY_MIN_ANSWERS - a.answered);
+    return `<a href="#quiz.area.${a.area}"><strong>${esc(areas[a.area])}</strong><span class="chip ${cls}">${label}</span>
+      <span class="progressbar" aria-hidden="true"><span class="${a.level}" style="width:${a.answered ? a.pct : 0}%"></span></span>
+      <span class="small muted">${a.answered ? `${a.right} of ${a.answered} right (${a.pct}%)` : 'No answers yet'}${left ? ` · answer ${left} more to get a verdict` : ''}</span></a>`;
+  }).join('')}</div>
+  <p class="small muted" style="margin-top:.6rem">“Ready” means at least ${READY_MIN_ANSWERS} questions answered and ${READY_PCT}% right the last time you saw them. The real test needs 80%. This is the site's own yardstick, not Trafikverket's.</p>`;
+}
+
 function viewPractice() {
   hideRail();
   // A finished round is not resumed: choosing it again from here starts a new one.
@@ -593,7 +673,8 @@ function viewPractice() {
   const path = State.path;
   const p = pathById(path);
   const pool = questionsFor(path);
-  const mistakes = pool.filter((q) => (State.qstats[q.id] || {}).last === -1).length;
+  const mistakes = Course.reviewList(path).length;
+  const due = Course.reviewDue(path).length;
   const savedCount = pool.filter((q) => State.saved.has(q.id)).length;
   const unseen = pool.filter((q) => !State.qstats[q.id]).length;
   const weakLessons = weakLessonsFor(path, 4);
@@ -605,20 +686,18 @@ function viewPractice() {
       <section class="mode featured"><p class="eyebrow">Exam simulator</p><h3>Full theory exam</h3>
         <p>${esc(C().facts.theory.questions.value)} questions, ${esc(C().facts.theory.minutes.value)} minutes, pass mark ${esc(C().facts.theory.passMark.value)}/${esc(C().facts.theory.scored.value)} – the same format as Trafikverket's test.</p>
         <div class="btn-row">${p ? `<a class="btn" href="#exam.${p.id}">${Exam.live && Exam.live.path === p.id && !Exam.live.submitted ? 'Resume exam' : 'Start exam'}</a>` : C().paths.map((x) => `<a class="btn small" href="#exam.${x.id}" data-pick="${x.id}">${esc(x.short || x.title)}</a>`).join('')}</div></section>
+      <section class="mode ${due ? 'due' : ''}"><p class="eyebrow">Repeat</p><h3>Your mistakes</h3><p>${due ? `<strong>${plural(due, 'question')} to repeat today.</strong> ` : ''}${mistakes ? 'A question you got wrong comes back until you have had it right three times, a few days apart.' : 'Questions you answer wrong collect here and come back until you know them.'}</p><div class="btn-row"><a class="btn ${due ? '' : 'ghost'}" href="#quiz.review">Repeat today's</a>${mistakes > due ? `<a class="btn ghost small" href="#quiz.mistakes">All ${mistakes}</a>` : ''}</div></section>
       <section class="mode"><p class="eyebrow">Warm-up</p><h3>Quick 10</h3><p>Ten random questions with instant feedback.</p><div class="btn-row"><a class="btn" href="#quiz.quick">Start</a></div></section>
       <section class="mode"><p class="eyebrow">Signs</p><h3>Sign drill</h3><p>See a sign, choose what it means. Twenty signs per round.</p><div class="btn-row"><a class="btn" href="#quiz.signs">All signs</a><a class="btn ghost small" href="#quiz.signs.A">Warning</a><a class="btn ghost small" href="#quiz.signs.C">Prohibitory</a><a class="btn ghost small" href="#quiz.signs.M">Markings</a></div></section>
-      <section class="mode"><p class="eyebrow">Repeat</p><h3>Your mistakes</h3><p>${mistakes ? `${plural(mistakes, 'question')} you last answered wrong.` : 'Questions you answer wrong collect here.'}</p><div class="btn-row"><a class="btn ${mistakes ? '' : 'ghost'}" href="#quiz.mistakes">Practise mistakes</a></div></section>
       <section class="mode"><p class="eyebrow">Bookmarks</p><h3>Saved questions</h3><p>${savedCount ? `${plural(savedCount, 'question')} you saved to review.` : 'Click “☆ Save” on any question to collect tricky ones here.'}</p><div class="btn-row"><a class="btn ${savedCount ? '' : 'ghost'}" href="#quiz.saved">Practise saved</a></div></section>
       <section class="mode"><p class="eyebrow">Something new</p><h3>Unseen questions</h3><p>${plural(unseen, 'question')} you have not answered yet.</p><div class="btn-row"><a class="btn ghost" href="#quiz.new">Start</a></div></section>
       <section class="mode"><p class="eyebrow">Swedish words</p><h3>Word flashcards</h3><p>Practise Swedish traffic and licence terms in either direction (${State.termsDone.size}/${C().glossary.length} mastered).</p><div class="btn-row"><a class="btn ghost" href="#dictionary.cards">Open flashcards</a></div></section>
     </div>
     ${weakLessons.length ? `<section class="section"><h2>Lessons to revisit</h2><p class="muted" style="margin:-.5rem 0 1rem">Lessons behind questions you last answered wrong.</p><div class="quick">${weakLessons.map(({ lesson, wrong }) => `<a href="#lesson.${esc(lesson.id)}"><strong>${esc(lesson.title)}</strong><span>${plural(wrong, 'question')} to review →</span></a>`).join('')}</div></section>` : ''}
-    <section class="section"><h2>By test area</h2><p class="muted" style="margin:-.5rem 0 1rem">The five areas of Trafikverket's theory test ${citeHtml('tv-theory-b')}.</p>
-      <div class="quick">${AREA_ORDER.map((a) => `<a href="#quiz.area.${a}"><strong>${esc(areas[a])}</strong><span>${plural(pool.filter((q) => q.area === a).length, 'question')}</span></a>`).join('')}</div></section>
-    ${p ? `<section class="section"><h2>By part of the course</h2><div class="quick">${p.modules.map((m) => {
+    <section class="section"><h2>By test area</h2><p class="muted" style="margin:-.5rem 0 1rem">The five areas of Trafikverket's theory test ${citeHtml('tv-theory-b')}, and how ready your answers say you are.</p>${readinessHtml(path)}</section>
+    ${p ? `<section class="section"><h2>By stage of the course</h2><div class="quick">${Course.stages(p).map((m, i) => {
       const ids = new Set(m.lessons);
-      const n = pool.filter((q) => ids.has(q.lesson)).length;
-      return n ? `<a href="#quiz.module.${m.id}"><strong>${esc(m.title)}</strong><span>${plural(n, 'question')}</span></a>` : '';
+      return `<a href="#quiz.module.${m.id}"><strong>${i + 1}. ${esc(m.title)}</strong><span>${plural(pool.filter((q) => ids.has(q.lesson)).length, 'question')}</span></a>`;
     }).join('')}</div></section>` : ''}
     <section class="section"><h2>Your recent exams</h2>${recent.length ? `<div class="review">${recent.map((e) => `<div class="panel"><p><strong>${e.right}/${e.total}</strong> ${e.pass ? '<span class="chip green">Pass</span>' : '<span class="chip red">Fail</span>'} <span class="muted">${esc(C().pathLabels[e.path] || e.path)} · ${fmtDate(e.date)} · ${Math.round(e.secs / 60)} min</span></p></div>`).join('')}</div>` : '<p class="muted">No exams yet. Results are saved in this browser only.</p>'}</section>`;
   $$('[data-pick]', $('#main')).forEach((a) => a.addEventListener('click', () => App.setPath(a.dataset.pick, { silent: true })));
@@ -709,14 +788,15 @@ function viewAbout() {
   hideRail();
   $('#main').innerHTML = `<div class="page-head"><h1>About this site</h1><p class="lede">An English study guide for the Swedish driving licence theory test, for car (manual or automatic) and motorcycle category A.</p></div>
   <div class="prose lesson">
-    <h2>How the lessons are organised</h2>
+    <h2>How the course is organised</h2>
+    <p>Each licence has a course in six stages: foundations, signs, traffic rules, your vehicle, risk and conditions, and you as a driver. The order is chosen so that each stage builds on the ones before. Every lesson ends with a summary and five questions, and every stage ends with a checkpoint. The licence guide – permit, tests, probation – stands beside the course.</p>
     <p>Transportstyrelsen's course plans for the car licence (TSFS 2011:20) and the motorcycle licence (TSFS 2011:19) list what you must learn. Trafikverket's theory test checks five areas: vehicle knowledge and handling, environment, traffic safety, traffic rules, and personal factors. Each path on this site covers all five.</p>
     <p>Rules and signs are the same for everyone, so those lessons are shared. Boxes marked <strong>“Only for …”</strong> hold details that apply to one licence. When you choose a licence at the top, the boxes for the other licences are hidden.</p>
     <h2>Accuracy</h2>
     <p>Every rule is taken from the current Swedish law text or from Swedish authorities such as Transportstyrelsen, Trafikverket and the Police, and each lesson lists its sources. For general driving and riding technique – not rules – some lessons also cite the UK Highway Code and the motorcycle handbook of SGI, the licensing authority in Saskatchewan, Canada; those citations are named as such, and those countries' traffic laws do not apply in Sweden. Swedish legal wording is translated as literally as plain English allows, and the original is shown next to it. Content was checked on ${esc(C().facts.checkedOn)}.</p>
     <p>This is not an official site. If anything here differs from Transportstyrelsen, Trafikverket or the law, the official source is right. The practice questions are written for this site; Trafikverket does not publish its test questions.</p>
     <h2>Your data</h2>
-    <p>Your chosen licence, finished lessons, answers and exam results are saved only in this browser (local storage). Nothing is sent anywhere. You can clear it on the <a href="#progress">progress page</a>.</p>
+    <p>Your chosen licence, learned lessons, checkpoints, answers and exam results are saved only in this browser (local storage). Nothing is sent anywhere. You can clear it on the <a href="#progress">progress page</a>.</p>
   </div>`;
   return 'About';
 }
@@ -728,38 +808,24 @@ function viewProgress() {
   const seen = stats.length;
   const right = stats.filter((s) => s.last === 1).length;
   const weakLessons = weakLessonsFor(State.path, 6);
-  const areas = C().areas;
-  const areaBars = seen ? `<div class="bars" style="margin-top:1rem">${AREA_ORDER.map((a) => {
-    const qs = pool.filter((q) => q.area === a);
-    const ok = qs.filter((q) => (State.qstats[q.id] || {}).last === 1).length;
-    const pct = qs.length ? Math.round((ok / qs.length) * 100) : 0;
-    return `<div class="bar-row"><span><a href="#quiz.area.${a}">${esc(areas[a])}</a></span><span class="bar" role="img" aria-label="${ok} of ${qs.length} answered right (${pct}%)"><span style="width:${pct}%"></span></span><span class="pct">${ok}/${qs.length}</span></div>`;
-  }).join('')}</div>` : '';
-  const weakArea = seen
-    ? AREA_ORDER.map((a) => {
-      const qs = pool.filter((q) => q.area === a);
-      const ans = qs.filter((q) => State.qstats[q.id]);
-      const ok = ans.filter((q) => State.qstats[q.id].last === 1).length;
-      return { area: a, pct: ans.length ? ok / ans.length : 1, wrong: ans.length - ok };
-    }).filter((x) => x.wrong > 0).sort((a, b) => a.pct - b.pct)[0] || null
-    : null;
+  const p = pathById(State.path);
   const savedCount = pool.filter((q) => State.saved.has(q.id)).length;
   $('#main').innerHTML = `<div class="page-head"><h1>Your progress</h1><p class="lede">Saved in this browser only.</p></div>
     <div class="quick">${C().paths.map((p) => {
-      const all = lessonsInPath(p);
+      const all = Course.lessons(p);
       const done = all.filter((id) => State.done.has(id)).length;
-      return `<a href="#learn.${p.id}"><strong>${esc(p.title)}</strong><span>${done} of ${all.length} lessons done</span><span class="progressbar"><span style="width:${all.length ? Math.round((done / all.length) * 100) : 0}%"></span></span></a>`;
+      return `<a href="#learn.${p.id}"><strong>${esc(p.title)}</strong><span>${done} of ${all.length} lessons learned · ${Course.passedStages(p)} of ${Course.stages(p).length} checkpoints passed</span><span class="progressbar"><span style="width:${all.length ? Math.round((done / all.length) * 100) : 0}%"></span></span></a>`;
     }).join('')}</div>
     <section class="section"><h2>Questions &amp; vocabulary</h2><p>${seen ? `You have answered ${plural(seen, 'question')}. Your latest answer was right for ${right} of them (${Math.round((right / seen) * 100)}%).` : 'You have not answered any questions yet.'}</p>
       <p style="margin-top:.45rem">Saved questions: ${savedCount ? `<a href="#quiz.saved"><strong>${plural(savedCount, 'question')}</strong></a>` : '<span class="muted">none saved yet</span>'} · Swedish word flashcards mastered: <a href="#dictionary.cards"><strong>${State.termsDone.size} of ${C().glossary.length}</strong></a>.</p>
-      ${seen ? `<p class="small muted" style="margin-top:.7rem">Questions answered right so far${State.path ? ` for <strong>${esc(C().pathLabels[State.path])}</strong>` : ''} across Trafikverket's five test areas:</p>${areaBars}` : ''}
-      ${weakArea ? `<p class="btn-row" style="margin-top:.9rem"><a class="btn small" href="#quiz.area.${weakArea.area}">Practise weakest area: ${esc(areas[weakArea.area])}</a></p>` : ''}</section>
+</section>
+    <section class="section"><h2>Are you ready for the test?</h2>${p ? `<p style="margin-bottom:1rem">${Course.readyToBook(p) ? '<strong class="ok-text">Yes, by this site\'s yardstick.</strong> Every area is ready and you passed your last two practice exams.' : 'Aim for “Ready” in all five areas and a pass in your last two practice exams before you book.'}</p>` : ''}${readinessHtml(State.path)}</section>
     ${weakLessons.length ? `<section class="section"><h2>Lessons to revisit</h2><p class="muted" style="margin:-.5rem 0 1rem">Lessons where you have questions currently marked wrong.</p><div class="quick">${weakLessons.map(({ lesson, wrong }) => `<a href="#lesson.${esc(lesson.id)}"><strong>${esc(lesson.title)}</strong><span>${plural(wrong, 'question')} to review · open lesson →</span></a>`).join('')}</div></section>` : ''}
     <section class="section"><h2>Exams</h2>${State.exams.length ? `<ul>${State.exams.map((e) => `<li>${fmtDate(e.date)} · ${esc(C().pathLabels[e.path] || e.path)} · <strong>${e.right}/${e.total}</strong> ${e.pass ? '(pass)' : '(fail)'}</li>`).join('')}</ul>` : '<p class="muted">No exams yet.</p>'}</section>
     <section class="section"><h2>Back up or move devices</h2><p class="muted">Export your progress to a JSON file, or restore a saved backup on another browser or device.</p>
       <p class="btn-row" style="margin-top:.6rem"><button type="button" class="btn ghost small" id="export-prog">Download backup (.json)</button><label class="btn ghost small" for="import-prog" style="cursor:pointer">Restore from file</label><input id="import-prog" type="file" accept=".json,application/json" hidden></p>
       <p class="small" id="backup-msg" aria-live="polite" style="margin-top:.45rem"></p></section>
-    <section class="section"><h2>Start over</h2><p class="muted">Removes finished lessons, answer history and exam results from this browser.</p><p class="btn-row" style="margin-top:.6rem"><button class="btn ghost" id="reset">Clear my progress</button></p><p id="reset-confirm" hidden class="btn-row" style="margin-top:.6rem"><span>Clear everything?</span><button class="btn small" id="reset-yes">Yes, clear</button><button class="btn small ghost" id="reset-no">Cancel</button></p></section>`;
+    <section class="section"><h2>Start over</h2><p class="muted">Removes learned lessons, checkpoints, answer history and exam results from this browser.</p><p class="btn-row" style="margin-top:.6rem"><button class="btn ghost" id="reset">Clear my progress</button></p><p id="reset-confirm" hidden class="btn-row" style="margin-top:.6rem"><span>Clear everything?</span><button class="btn small" id="reset-yes">Yes, clear</button><button class="btn small ghost" id="reset-no">Cancel</button></p></section>`;
   $('#export-prog').addEventListener('click', () => {
     const data = JSON.stringify(State.exportData(), null, 2);
     const blob = new Blob([data], { type: 'application/json' });
