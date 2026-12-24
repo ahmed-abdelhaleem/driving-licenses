@@ -8,6 +8,14 @@ goals:
   - Tell a centre line, a warning line and a solid line apart, and know what each allows
   - Know when you may cross a solid line and when you may use the hard shoulder
   - Know the transverse markings and the yellow stopping and parking lines
+recap:
+  - "Short lines, long gaps = **centre line**. Long lines, short gaps = **warning line**. **Solid** = do not cross."
+  - "Not **one wheel** over a solid line or on a restricted area, apart from a few exceptions with special care."
+  - "Two lines side by side: the line **nearest to you** decides."
+  - "Lane arrows are an **order** when the lanes are separated by **solid** lines."
+  - "Yellow at the kerb: **solid** = no stopping or parking, **broken** = no parking."
+  - "**Temporary yellow lines** at road works replace the white ones."
+updated: 24 December 2026
 sources: [vmf, tf, vtdf]
 ---
 

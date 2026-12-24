@@ -8,6 +8,13 @@ goals:
   - Know what D1, D2 and D3 order you to do
   - Know that a mandatory path or lane sign also forbids all other traffic
   - Know who may use a bus lane
+recap:
+  - "Round and blue = you **must**. It applies to the **next junction** or to an end sign."
+  - "A sign for one kind of traffic **bans all other traffic** – you may only cross."
+  - "**D1** = drive in the direction of the arrow. **D2** = pass on the side the arrow shows."
+  - "**D3** = roundabout: give way on the way in, drive anticlockwise."
+  - "**D10** bus lane: other drivers may not drive, stop or park in it."
+updated: 24 December 2026
 sources: [vmf, tf, tsfs-2019-74]
 ---
 

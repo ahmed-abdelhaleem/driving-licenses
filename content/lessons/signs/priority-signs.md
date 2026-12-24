@@ -8,6 +8,13 @@ goals:
   - Explain exactly what "give way" and "stop" require of you
   - Know how a main road works and where it ends
   - Know your duties at pedestrian crossings and cycle crossings
+recap:
+  - "**Give way** = show it early, and drive on only when you neither endanger **nor hinder** anyone."
+  - "**Stop** = the wheels stand still at the stop line, every time, even on an empty road."
+  - "On a **main road** the side roads give way to you – and you may **not park** there."
+  - "**B6** (red arrow is yours): wait for oncoming traffic. **B7**: they wait for you."
+  - "**B3** pedestrian crossing and **B8** cycle crossing: give way to anyone on it or about to enter it."
+updated: 24 December 2026
 sources: [vmf, tf, vtdf, tsfs-2019-74]
 ---
 

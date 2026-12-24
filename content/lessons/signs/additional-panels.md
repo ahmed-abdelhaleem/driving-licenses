@@ -8,6 +8,13 @@ goals:
   - Read a time panel correctly for weekdays, Saturdays and Sundays
   - Know what the arrow panels and the vehicle symbol panel mean
   - Combine a parking sign with its panels into one clear rule
+recap:
+  - "Numbers **without brackets** = normal weekdays. **(In brackets)** = the day before a Sunday or holiday. **Red** = Sundays and holidays."
+  - "No red numbers means the rule does **not** apply on Sundays and public holidays."
+  - "**T1** = how long the stretch is. **T2** = how far ahead it starts."
+  - "One panel with several instructions: they apply **together**. Several panels: each adds its own condition."
+  - "Parking disc: set it to the **next half hour**. 10:10 becomes 10:30."
+updated: 24 December 2026
 sources: [vmf, tf, tsfs-2019-74]
 ---
 
@@ -99,7 +106,7 @@ If a time panel shows only "8–18" and "(8–15)" – **no red numbers** – th
 [[signs:T16,T17,T18,T19,T20,T21-1,T24]]
 
 - **[[sign:T16|T16 fee]]** (*Avgift*) – you must pay as shown on the parking meter or ticket machine, and follow its other conditions [[src:vmf|2:30]].
-- **[[sign:T17|T17 parking disc]]** (*P-skiva*) – show the time you parked with a parking disc [[src:vmf|2:30]].
+- **[[sign:T17|T17 parking disc]]** (*P-skiva*) – use a parking disc, set to the **next half hour** after you parked [[src:vmf|2:30]].
 - **[[sign:T18|T18 time limit]]** – the longest time you may park, for example "2 tim" (2 hours) [[src:vmf|2:30]].
 - **[[sign:T19|T19 residents]]** (*Boende*) – residents with a special permit may park on special conditions [[src:vmf|2:30]].
 - **[[sign:T20|T20 parking ticket]]** – parking is free, but you must use a parking ticket [[src:vmf|2:30]].

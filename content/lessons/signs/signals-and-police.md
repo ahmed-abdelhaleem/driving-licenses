@@ -8,6 +8,14 @@ goals:
   - Know the order of the traffic light and what each light allows
   - Know when you must stop at yellow and what a green arrow means
   - Understand the police and guard signals and obey them before anything else
+recap:
+  - "**Red** and **red + yellow** = stay. **Yellow** = stop, unless stopping would be dangerous."
+  - "**Green** = you may go, but you still give way when you turn."
+  - "**Flashing yellow** = take special care; signs and general rules apply."
+  - "A **police officer** overrides lights, signs and rules. Front or back towards you = stop. Side towards you = drive."
+  - "**Two red lights flashing in turn** = stop. **Red cross** over a lane = do not use it."
+  - "**Blue and red flashing in turn** behind you = pull over and stop."
+updated: 24 December 2026
 sources: [vmf, tf]
 ---
 

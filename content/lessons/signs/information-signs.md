@@ -8,6 +8,14 @@ goals:
   - Know which information signs change the rules you must follow
   - Know the rules on pedestrian streets, walking-speed areas and cycle streets
   - Know the difference between a speed limit and a recommended speed
+recap:
+  - "**E1** motorway: 110 km/h. **E5** built-up area: 50 km/h – unless other limits are signed."
+  - "**E7** and **E9**: walking pace, no parking, give way to pedestrians. **E33** cycle street: at most 30 km/h."
+  - "A **red ring** (C31) is a limit; a **blue or black square** (E11, E13) is a recommendation."
+  - "**E15** merging lanes: nobody has priority – both sides show consideration."
+  - "**E18** passing place: never park there."
+  - "A zone sign (**E20**) applies until the end-of-zone sign (**E21**)."
+updated: 24 December 2026
 sources: [vmf, tf, tsfs-2019-74]
 ---
 

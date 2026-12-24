@@ -8,6 +8,13 @@ goals:
   - Recognise a sign's group from its shape and colour
   - Know where prohibitory, mandatory and information signs start and stop applying
   - Know the order of priority between police, signals, signs and the general rules
+recap:
+  - "**Triangle** warns, **red ring** forbids, **blue circle** orders, **blue rectangle** informs."
+  - "A prohibitory or mandatory sign normally applies from the sign **to the next junction**."
+  - "Exceptions: a **speed limit** applies until a new limit, and a **no-overtaking** sign until its end sign."
+  - "A prohibition put up together with the **built-up area sign** applies in the whole built-up area."
+  - "Who wins? **Police officer → steady traffic light → signs, markings and other signals → general rules**."
+updated: 24 December 2026
 sources: [vmf, tf, tsfs-2019-74]
 ---
 

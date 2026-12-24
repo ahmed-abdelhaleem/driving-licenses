@@ -8,7 +8,14 @@ goals:
   - Know how far before a danger a warning sign stands at different speeds
   - Recognise every warning sign and know what to do when you see it
   - Understand that a missing warning sign does not mean there is no danger
-sources: [vmf, tsfs-2019-74, tf]
+recap:
+  - "A warning sign forbids nothing. It gives you time to **slow down, look and get ready**."
+  - "The faster the road, the earlier the sign: up to **75 m** before the danger at 50 km/h, **150–250 m** at 80–90 km/h."
+  - "**No sign does not mean no danger** – ordinary bends, junctions and winter ice are often not signed."
+  - "**A28** (X) = right-hand rule. **A29** (wide line) = the side roads give way to you."
+  - "**A39**, the St Andrew's cross, stands right at a level crossing."
+updated: 24 December 2026
+sources: [vmf, tsfs-2019-74, tf, ts-new-signs-2027]
 ---
 
 ## What a warning sign does
@@ -108,9 +115,9 @@ Both show a junction. **A28** has an **X**: nobody has priority by signs, so the
 
 ## Railways and tramways
 
-[[signs:A35,A36,A37,A38-1,A38-2,A38-3,A39-1,A39-3]]
+[[signs:A35,A35-2,A36,A37,A38-1,A38-2,A38-3,A39-1,A39-3]]
 
-- **[[sign:A35|A35 level crossing with barriers]]**, **[[sign:A36|A36 level crossing without barriers]]** and **[[sign:A37|A37 tramway crossing without barriers]]** warn of a crossing ahead [[src:vmf|2:5]].
+- **[[sign:A35|A35 level crossing with barriers]]**, **[[sign:A36|A36 level crossing without barriers]]** and **[[sign:A37|A37 tramway crossing without barriers]]** warn of a crossing ahead [[src:vmf|2:5]]. From 5 January 2027 A35 shows a modern barrier instead of the old gate; you will meet both designs until 2041 [[src:ts-new-signs-2027]].
 - **[[sign:A38|A38 distance markers]]** count down to the crossing in **thirds**: three stripes, then two, then one [[src:vmf|2:5]]. Three stripes are used with A35–A37 when those stand at least 150 m before the crossing [[src:tsfs-2019-74|2:17]].
 - **[[sign:A39|A39 St Andrew's cross]]** marks a crossing with **one or more tracks** and stands **immediately before** it – normally at least five metres before the nearest rail [[src:vmf|2:5]] [[src:tsfs-2019-74|2:20]]. Where there is more than one track, another train can come as soon as one has passed.
 

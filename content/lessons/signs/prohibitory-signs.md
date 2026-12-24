@@ -8,6 +8,13 @@ goals:
   - Know the difference between C1 and C2 and the other traffic bans
   - Know which vehicles you may still overtake under a no-overtaking sign
   - Know the difference between stopping and parking and the signs for each
+recap:
+  - "**C1** = no entry from your side. **C2** = closed to vehicles in both directions."
+  - "Under **C27** you may still overtake bicycles, two-wheeled mopeds and two-wheeled motorcycles. It ends at **C28**, not at a junction."
+  - "**C31** speed limit is not ended by a junction; it applies until another limit is signed."
+  - "**C35** (one slash) = no parking, brief stopping allowed. **C39** (cross) = no stopping at all."
+  - "**Weight signs** C20 and C21 are about what the vehicle weighs **right now**."
+updated: 24 December 2026
 sources: [vmf, tf, vtdl, vtdf, tsfs-2019-74]
 ---
 

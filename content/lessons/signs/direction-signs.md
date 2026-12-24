@@ -8,6 +8,13 @@ goals:
   - Know what a direction sign's background colour tells you
   - Know the order of signs before a junction or exit and how to use lane signs
   - Recognise the facility, tourist and notice signs
+recap:
+  - "**Green** = motorway or expressway, **blue** = public road, **yellow with red border** = private road."
+  - "**White** = local destination, **brown** = tourist destination, **orange** = temporary diversion."
+  - "Order before a junction: **advance sign (F1)** → lane signs → **direction sign (F5)** at the junction."
+  - "A **dashed border** round a road number means the road **leads to** that road."
+  - "A **place name sign (F10)** does not start the 50 km/h rule – only **E5** does."
+updated: 24 December 2026
 sources: [vmf, tf, tsfs-2019-74]
 ---
 
