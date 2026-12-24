@@ -8,6 +8,14 @@ goals:
   - Adapt speed to what you can actually see in darkness and bad weather
   - Use the right lights and handle dazzle when meeting traffic
   - Know the risks of rain, aquaplaning, fog, wind and low sun
+recap:
+  - "You must always be able to stop within the distance you can **see**."
+  - "Dip in good time and look towards the **right edge** of the road. Dazzled? Slow down, and stop if needed."
+  - "Rain: at least **double** the stopping distance. Steering suddenly light? Ease off – you may be **aquaplaning**."
+  - "Fog: dipped beam **or** front fog lights, never main beam, and more distance."
+  - "**Side wind** hits hardest on bridges, at gaps in the forest and beside trucks."
+  - "Low sun behind you? The oncoming driver may not see you."
+updated: 24 December 2026
 sources: [tf, ts-lighting, tsfs-2011-20, vmf, uk-hc-weather]
 ---
 

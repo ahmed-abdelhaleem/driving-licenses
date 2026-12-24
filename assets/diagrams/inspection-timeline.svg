@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" role="img" aria-labelledby="inspection-timeline-t inspection-timeline-d">
+  <title id="inspection-timeline-t">Inspection intervals for cars and motorcycles</title>
+  <desc id="inspection-timeline-d">Car up to 3,500 kg: first inspection at the latest 3 years after first use, the second 2 years later, then every 14 months. Motorcycle: first inspection at the latest 4 years after first use, then every 2 years.</desc>
+  <rect class="d-panel" x="10" y="10" width="660" height="230" rx="12"/>
+  <text class="d-tb" x="30" y="40">Car up to 3,500 kg</text>
+  <rect class="d-blue" x="30" y="54" width="219" height="34" rx="6"/>
+  <rect class="d-ok" x="253" y="54" width="142" height="34" rx="6"/>
+  <rect class="d-chip" x="399" y="54" width="82" height="34" rx="6"/>
+  <rect class="d-chip" x="485" y="54" width="82" height="34" rx="6"/>
+  <rect class="d-chip" x="571" y="54" width="82" height="34" rx="6"/>
+  <g text-anchor="middle">
+    <text class="d-tw-b" x="139" y="76" style="font-size:15px">3 years</text>
+    <text class="d-tw-b" x="324" y="76" style="font-size:15px">2 years</text>
+    <text class="d-ts" x="440" y="76">14 months</text>
+    <text class="d-ts" x="526" y="76">14 months</text>
+    <text class="d-ts" x="612" y="76">14 months</text>
+  </g>
+  <text class="d-ts" x="30" y="108">first used</text>
+  <text class="d-ts" x="251" y="108" text-anchor="middle">1st</text>
+  <text class="d-ts" x="397" y="108" text-anchor="middle">2nd</text>
+  <text class="d-ts" x="483" y="108" text-anchor="middle">3rd</text>
+  <text class="d-ts" x="569" y="108" text-anchor="middle">4th</text>
+  <text class="d-tb" x="30" y="150">Motorcycle</text>
+  <rect class="d-blue" x="30" y="164" width="292" height="34" rx="6"/>
+  <rect class="d-ok" x="326" y="164" width="142" height="34" rx="6"/>
+  <rect class="d-ok" x="472" y="164" width="142" height="34" rx="6"/>
+  <g text-anchor="middle">
+    <text class="d-tw-b" x="176" y="186" style="font-size:15px">4 years</text>
+    <text class="d-tw-b" x="397" y="186" style="font-size:15px">2 years</text>
+    <text class="d-tw-b" x="543" y="186" style="font-size:15px">2 years</text>
+  </g>
+  <text class="d-ts" x="30" y="218">first used</text>
+  <text class="d-ts" x="324" y="218" text-anchor="middle">1st</text>
+  <text class="d-ts" x="470" y="218" text-anchor="middle">2nd</text>
+  <text class="d-ts" x="616" y="218" text-anchor="middle">3rd</text>
+</svg>

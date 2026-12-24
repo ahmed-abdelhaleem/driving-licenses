@@ -8,6 +8,12 @@ goals:
   - Know what the two-year probation means
   - Know what you must carry when you drive
   - Know when the licence must be renewed
+recap:
+  - "The first **two years** are a probation period."
+  - "Licence revoked during probation = start again: permit, risk education, both tests."
+  - "Always **carry your licence** when you drive."
+  - "Renew the licence within **10 years**."
+updated: 24 December 2026
 sources: [ts-delivery, ts-future, ts-card, ts-revoked]
 ---
 

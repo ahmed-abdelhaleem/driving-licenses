@@ -1,0 +1,630 @@
+# Questions for the lessons roads-and-road-users, breakdowns and owning-a-vehicle.
+
+- id: road-pushing-bike
+  area: rules
+  lesson: roads-and-road-users
+  image: sign:B3-1
+  q: "A person gets off their bicycle and pushes it onto an uncontrolled pedestrian crossing. What applies?"
+  options:
+    - "You give way – the person counts as a pedestrian"
+    - "You have priority – the person counts as a cyclist"
+    - "The person gives way – a bicycle is a vehicle"
+    - "Whoever reaches the crossing first goes first"
+  answer: 0
+  explain: "Somebody who **pushes** a bicycle counts as a **pedestrian**. At an uncontrolled crossing you give way to pedestrians who are on it or about to step onto it."
+  src: ["tf|1:4", "tf|3:61"]
+
+- id: road-who-is-user
+  area: rules
+  lesson: roads-and-road-users
+  q: "Who is a road user (*trafikant*) in the eyes of the law?"
+  options:
+    - "Everyone who is on a road or in a vehicle on it"
+    - "Only drivers of motor vehicles that need a licence"
+    - "Drivers and cyclists, but not pedestrians"
+    - "Drivers and pedestrians, but not passengers"
+  answer: 0
+  explain: "A **road user** is everybody who travels on or is on a road, or is in a vehicle on a road – **passengers and pedestrians** included."
+  src: ["vtdf|2"]
+
+- id: road-carriageway
+  area: rules
+  lesson: roads-and-road-users
+  image: fig:road-parts-and-lanes
+  q: "What does the word **carriageway** (*körbana*) mean?"
+  options:
+    - "The part of the road for vehicles, without shoulder or cycle track"
+    - "The whole road from ditch to ditch, including the shoulder"
+    - "The part of the road that lies outside the edge line"
+    - "Only the lane that is furthest to the right"
+  answer: 0
+  explain: "The **carriageway** is the part of the road meant for vehicles – but **not** the cycle track and **not** the shoulder."
+  src: ["vtdf|2"]
+
+- id: road-shoulder
+  area: rules
+  lesson: roads-and-road-users
+  q: "Which part of the road is the **shoulder** (*vägren*)?"
+  options:
+    - "The strip beside the carriageway, outside the edge line"
+    - "The lane closest to the centre line"
+    - "The grass area between two carriageways"
+    - "The path beside the road for pedestrians and cyclists"
+  answer: 0
+  explain: "The **shoulder** is meant for vehicles too, but is neither carriageway nor cycle track. It lies **outside the edge line**."
+  src: ["vtdf|2"]
+
+- id: road-cycle-lane-track
+  area: rules
+  lesson: roads-and-road-users
+  q: "What is the difference between a cycle **lane** (*cykelfält*) and a cycle **track** (*cykelbana*)?"
+  options:
+    - "The lane is painted on the carriageway; the track is separate"
+    - "The lane is only for children; the track is for everyone"
+    - "The track is painted on the carriageway; the lane is separate"
+    - "There is no difference – the two words mean the same"
+  answer: 0
+  explain: "A **cycle lane** is a lane **on the carriageway**, shown by road markings. A **cycle track** is a road, or part of a road, of its own."
+  src: ["vtdf|2"]
+
+- id: road-lane-no-lines
+  area: rules
+  lesson: roads-and-road-users
+  q: "A street has no painted lines. When does it still have more than one lane in your direction?"
+  options:
+    - "When it is wide enough for more than one row of cars"
+    - "Never – lanes only exist where there are lines"
+    - "When the speed limit is 50 km/h or higher"
+    - "When the street is signed as a main road"
+  answer: 0
+  explain: "Without markings, a lane is any part of the carriageway that is **wide enough for a row of four-wheeled vehicles**."
+  src: ["vtdf|2"]
+
+- id: road-moped-1
+  area: rules
+  lesson: roads-and-road-users
+  q: "What is the highest speed a **class I** moped is built for?"
+  options:
+    - "45 km/h"
+    - "25 km/h"
+    - "30 km/h"
+    - "60 km/h"
+  answer: 0
+  explain: "A **moped** may be built for at most **45 km/h**. If it is built for at most 25 km/h (and at most 1 kW), it is a **class II** moped."
+  src: ["vtdl|2"]
+
+- id: road-moped-2
+  area: rules
+  lesson: roads-and-road-users
+  q: "Which of these is meant to use a cycle track, just like a bicycle?"
+  options:
+    - "A class II moped"
+    - "A class I moped"
+    - "A light motorcycle"
+    - "A light truck"
+  answer: 0
+  explain: "A **cycle track** is meant for bicycles and **class II mopeds**. Class I mopeds and motorcycles belong on the road."
+  src: ["vtdf|2", "tf|3:6"]
+
+- id: road-light-truck
+  area: rules
+  lesson: roads-and-road-users
+  q: "Up to what total weight is a truck a **light** truck?"
+  options:
+    - "3,500 kg"
+    - "2,000 kg"
+    - "4,250 kg"
+    - "7,500 kg"
+  answer: 0
+  explain: "A **light truck** (*lätt lastbil*) has a total weight of **at most 3.5 tonnes**. Anything above that is a heavy truck and needs another licence category."
+  src: ["vtdl|2"]
+
+- id: road-passenger-car
+  area: rules
+  lesson: roads-and-road-users
+  q: "How many seats may a **passenger car** have besides the driver's seat?"
+  options:
+    - "At most eight"
+    - "At most four"
+    - "At most six"
+    - "At most ten"
+  answer: 0
+  explain: "A passenger car has **at most eight seats besides the driver's**. With more seats it is a bus."
+  src: ["vtdl|2"]
+
+- id: road-ebike
+  area: rules
+  lesson: roads-and-road-users
+  q: "When does an electric bike count as an ordinary **bicycle**?"
+  options:
+    - "When the motor only helps while you pedal, up to 25 km/h"
+    - "When the motor can drive the bike without pedalling to 45 km/h"
+    - "When the rider is over 15 and wears a helmet"
+    - "When the battery can be taken off the bike"
+  answer: 0
+  explain: "The motor may only **strengthen your pedalling** and must stop helping above **25 km/h**. Otherwise it may count as a moped."
+  src: ["vtdl|2"]
+
+- id: road-built-up
+  area: rules
+  lesson: roads-and-road-users
+  image: sign:E5
+  q: "How do you know that you have entered a **built-up area**?"
+  options:
+    - "By the built-up area sign (E5)"
+    - "By the first house beside the road"
+    - "By the first street light"
+    - "By the yellow place name sign"
+  answer: 0
+  explain: "A built-up area is decided in a **local traffic regulation** and shown by sign **E5**. Houses, lights and place names do not decide it."
+  src: ["tf|3:17", "vtdf|2"]
+
+- id: road-total-weight
+  area: rules
+  lesson: roads-and-road-users
+  image: fig:vehicle-weights
+  q: "What is a vehicle's **total weight** (*totalvikt*)?"
+  options:
+    - "The highest weight it is registered for, fully loaded"
+    - "What it weighs at this moment, with people and load"
+    - "What it weighs empty, with fuel and driver"
+    - "What it weighs together with its trailer"
+  answer: 0
+  explain: "**Total weight** = kerb weight + the most people and goods it is built for. What it weighs right now is the **gross weight**."
+  src: ["vtdl|2"]
+
+- id: road-electric-wheelchair
+  area: rules
+  lesson: roads-and-road-users
+  q: "Which rules apply to a person driving an electric wheelchair at **walking pace**?"
+  options:
+    - "The rules for pedestrians"
+    - "The rules for cyclists"
+    - "The rules for class II mopeds"
+    - "The rules for motor vehicles"
+  answer: 0
+  explain: "Somebody driving a wheelchair themselves **at walking pace** follows the rules for **pedestrians**."
+  src: ["tf|1:4"]
+
+- id: brk-triangle-when
+  area: safety
+  lesson: breakdowns
+  image: photo:warning-triangle
+  q: "Your engine stops and the car is standing on the shoulder of a motorway. Must you put out the warning triangle?"
+  options:
+    - "Yes – the limit is above 50 km/h and stopping is forbidden there"
+    - "No – hazard lights are enough when you stand on the shoulder"
+    - "Only if it is dark or the visibility is poor"
+    - "Only if you leave the car to go and get help"
+  answer: 0
+  explain: "After a **fault or accident** the triangle is compulsory where the limit is **above 50 km/h** and the vehicle may not stop there – for example on a motorway."
+  src: ["tf|3:57"]
+
+- id: brk-triangle-distance
+  area: safety
+  lesson: breakdowns
+  q: "How far behind the vehicle does Swedish law say the warning triangle must stand?"
+  options:
+    - "Far enough that others are warned in good time"
+    - "Exactly 50 metres on all roads"
+    - "At least 100 metres outside built-up areas"
+    - "As close to the vehicle as possible"
+  answer: 0
+  explain: "The law gives **no figure in metres**. The triangle must stand so that others are warned **in good time** – further back the faster the traffic and the worse the view."
+  src: ["tf|3:57"]
+
+- id: brk-triangle-crest
+  area: safety
+  lesson: breakdowns
+  q: "You break down just **after** a hill crest. Where should the warning triangle stand?"
+  options:
+    - "Before the crest, so drivers see it before they see you"
+    - "Right behind your vehicle, so they see both at once"
+    - "In front of your vehicle, for the oncoming traffic"
+    - "On the roof of your vehicle, so it is high enough"
+  answer: 0
+  explain: "Others must be warned **in good time**. A triangle hidden behind the same crest as your vehicle warns nobody."
+  src: ["tf|3:57"]
+
+- id: brk-first
+  area: safety
+  lesson: breakdowns
+  q: "Your car loses power on a country road. What should you do **first**?"
+  options:
+    - "Try to roll off the road to a safe place"
+    - "Stop at once in the lane and open the bonnet"
+    - "Call roadside assistance while still rolling"
+    - "Get out and wave to the traffic behind"
+  answer: 0
+  explain: "The danger is the **traffic around you**. Use the speed you have left to get **off the road**, with the hazard lights on."
+  src: ["uk-hc-incidents|rule 276"]
+
+- id: brk-where-wait
+  area: safety
+  lesson: breakdowns
+  q: "You have broken down on a motorway. Where should you and your passengers wait?"
+  options:
+    - "Behind the crash barrier, well away from the car"
+    - "In the car with the seat belts on"
+    - "Just behind the car, to warn the traffic"
+    - "In front of the car, where you are protected"
+  answer: 0
+  explain: "Get everybody out on the side **away from the traffic** and wait **behind the barrier**. A car standing on the shoulder can be hit at high speed."
+  src: ["uk-hc-incidents|rule 277"]
+
+- id: brk-burst
+  area: safety
+  lesson: breakdowns
+  q: "A tyre bursts at 90 km/h. What should you do?"
+  options:
+    - "Hold the steering firmly and let the vehicle roll to a stop"
+    - "Brake as hard as you can to stop quickly"
+    - "Steer sharply onto the verge at once"
+    - "Accelerate gently so the vehicle becomes stable"
+  answer: 0
+  explain: "Hold the steering **firmly**, take your foot off the accelerator and let the vehicle **roll** to the side of the road. Hard braking can make you lose control."
+  src: ["uk-hc-maintenance|Annex 6"]
+
+- id: brk-puncture-change
+  area: safety
+  lesson: breakdowns
+  paths: [car-manual, car-automatic]
+  q: "You have a flat tyre on a narrow road with fast traffic. When should you change the wheel yourself?"
+  options:
+    - "Only if you can do it without danger to anyone"
+    - "Always – driving on or waiting is forbidden"
+    - "Always, if you have a warning triangle out"
+    - "Only if the flat tyre is on the driver's side"
+  answer: 0
+  explain: "Change the wheel **only if it is safe**. Otherwise wait in a safe place and call for **help**."
+  src: ["uk-hc-maintenance|Annex 6"]
+
+- id: brk-overheat
+  area: safety
+  lesson: breakdowns
+  paths: [car-manual, car-automatic]
+  q: "The red engine-temperature light comes on while you drive. What is right?"
+  options:
+    - "Stop, switch off, and let the engine cool by itself"
+    - "Drive on slowly so the wind cools the engine"
+    - "Stop and open the coolant cap to let out the heat"
+    - "Stop and pour cold water over the engine"
+  answer: 0
+  explain: "Stop as soon as it is safe and **wait until the engine has cooled**. The coolant is **hot and under pressure** – never open the cap while it is hot."
+  src: ["uk-hc-maintenance|Annex 6"]
+
+- id: brk-fire-bonnet
+  area: safety
+  lesson: breakdowns
+  q: "Smoke and flames come from under the bonnet. Why should you **not** open it?"
+  options:
+    - "The air makes the fire flare up"
+    - "The alarm would lock the doors"
+    - "The insurance stops applying"
+    - "The battery would lose its charge"
+  answer: 0
+  explain: "Opening the bonnet lets in **air**, and the fire flares up. Get everybody **out and away** and call **112**."
+  src: ["uk-hc-maintenance|Annex 6"]
+
+- id: brk-fire-first
+  area: safety
+  lesson: breakdowns
+  q: "Your vehicle catches fire. What comes first?"
+  options:
+    - "Get everyone out and to a safe place"
+    - "Take your valuables out of the vehicle"
+    - "Look for the fire extinguisher"
+    - "Move the vehicle away from other vehicles"
+  answer: 0
+  explain: "**People first.** Get everyone out quickly and to a safe place, then call **112**."
+  src: ["uk-hc-maintenance|Annex 6"]
+
+- id: brk-other-parked
+  area: safety
+  lesson: breakdowns
+  q: "You have parked legally on the carriageway of a country road. Thick fog comes in. What does the law say?"
+  options:
+    - "Put out the warning triangle if the vehicle is hard to see in time"
+    - "Nothing – a legally parked vehicle needs no warning"
+    - "Leave the main beam on so that the vehicle is seen"
+    - "Use the horn every time another vehicle comes near"
+  answer: 0
+  explain: "The triangle is also compulsory when a vehicle is **parked on the carriageway** and the weather or something else makes it **hard to see in time**."
+  src: ["tf|3:57"]
+
+- id: brk-number
+  area: safety
+  lesson: breakdowns
+  q: "Which number do you call when there is danger to life – for example a vehicle fire with people nearby?"
+  options:
+    - "112"
+    - "911"
+    - "1177"
+    - "114 14"
+  answer: 0
+  explain: "**112** is the emergency number. 114 14 is the police when it is not urgent, and 1177 gives health advice."
+  src: ["1177-cpr"]
+
+- id: brk-stand-between
+  area: safety
+  lesson: breakdowns
+  image: fig:emergency-scene-l-abc
+  q: "Why should nobody stand between a broken-down vehicle and the oncoming traffic?"
+  options:
+    - "They can be hit, and they can hide the vehicle's lights"
+    - "They may be fined for walking on the road"
+    - "They make the hazard lights use more power"
+    - "They must be free to talk to the police"
+  answer: 0
+  explain: "A person there is **unprotected** and can also **block the lights** that are supposed to warn others."
+  src: ["uk-hc-incidents|rule 276"]
+
+- id: brk-emergency-bay
+  area: safety
+  lesson: breakdowns
+  image: sign:E27
+  q: "What is the place shown by this sign for?"
+  options:
+    - "Stopping if your vehicle breaks down"
+    - "Resting for up to 24 hours"
+    - "Overtaking slower vehicles"
+    - "Letting passengers get in and out"
+  answer: 0
+  explain: "**E27 emergency lay-by** is a place to stop at a breakdown. The sign can show that there is an emergency phone or a fire extinguisher."
+  src: ["vmf|2:12"]
+
+- id: brk-mc-tyre
+  area: safety
+  lesson: breakdowns
+  paths: [motorcycle]
+  q: "Your rear tyre loses its air while you ride. What is the best reaction?"
+  options:
+    - "Close the throttle gently, stay upright and roll to a stop"
+    - "Brake hard with both brakes at once"
+    - "Lean towards the side of the road and turn sharply"
+    - "Speed up so that the tyre keeps its shape"
+  answer: 0
+  explain: "Keep a **firm grip**, stay **upright** and let the motorcycle slow down **by itself**. Hard braking or leaning can make the flat tyre slide."
+  src: ["uk-hc-maintenance|Annex 6"]
+
+- id: brk-mc-warn
+  area: safety
+  lesson: breakdowns
+  paths: [motorcycle]
+  q: "Your motorcycle has stopped on the carriageway and you have no warning triangle with you. What must you do?"
+  options:
+    - "Warn other road users in another suitable way"
+    - "Nothing – the duty only applies to cars"
+    - "Leave the scene and come back with a triangle"
+    - "Lay the motorcycle down so it is seen better"
+  answer: 0
+  explain: "Every driver must take the steps needed to **warn others**. The best is to get the motorcycle **off the carriageway** straight away."
+  src: ["tf|3:57"]
+
+- id: own-insurance-parked
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "Your vehicle is broken and has stood in a garage for three months. It has not been taken off the road (*avställt*). Is traffic insurance required?"
+  options:
+    - "Yes, as long as it is registered as in use"
+    - "No, because it is not being driven"
+    - "No, because it stands on private land"
+    - "Only if somebody else can get to it"
+  answer: 0
+  explain: "Traffic insurance is required for every registered motor vehicle that is **not taken off the road** – even if it cannot be driven."
+  src: ["ts-insurance", "tsl|2"]
+
+- id: own-insurance-covers
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "You cause a collision and have **only** the compulsory traffic insurance. What does it **not** pay for?"
+  options:
+    - "Damage to your own vehicle"
+    - "Injuries to your passengers"
+    - "Damage to the other vehicle"
+    - "Injuries to the other driver"
+  answer: 0
+  explain: "Traffic insurance pays for **injured people** and **damage to others**. For your own vehicle you need extra, voluntary insurance."
+  src: ["ts-insurance"]
+
+- id: own-insurance-who
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "Who must make sure that a vehicle has traffic insurance?"
+  options:
+    - "The owner"
+    - "The person who is driving"
+    - "The company that sold it"
+    - "Transportstyrelsen"
+  answer: 0
+  explain: "The registered **owner** must take out the insurance – from the day the vehicle is put in use or changes owner."
+  src: ["ts-insurance", "tsl|2"]
+
+- id: own-tax-unpaid
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "The vehicle tax was not paid in time. What applies?"
+  options:
+    - "The vehicle may not be used until the tax is paid"
+    - "The vehicle may be used, but the fee doubles"
+    - "The vehicle may be used for another 30 days"
+    - "The owner loses the driving licence"
+  answer: 0
+  explain: "Unpaid tax gives a **usage ban** (*användningsförbud*). It applies until the tax has been **paid**."
+  src: ["fsl|6:1"]
+
+- id: own-tax-month
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "What decides in which month you pay the vehicle tax?"
+  options:
+    - "The last digit of the registration number"
+    - "The month you were born"
+    - "The month you got your licence"
+    - "The month of the last inspection"
+  answer: 0
+  explain: "The **last digit** of the registration number decides the month."
+  src: ["ts-tax"]
+
+- id: own-inspect-first-car
+  area: vehicle
+  lesson: owning-a-vehicle
+  paths: [car-manual, car-automatic]
+  q: "A new car (up to 3,500 kg) is used for the first time in June 2026. When must it be inspected at the latest?"
+  options:
+    - "June 2029"
+    - "June 2027"
+    - "June 2028"
+    - "June 2031"
+  answer: 0
+  explain: "The **first** inspection is due at the latest **3 years** after the month the car was first used."
+  src: ["fof|6:5"]
+
+- id: own-inspect-third-car
+  area: vehicle
+  lesson: owning-a-vehicle
+  paths: [car-manual, car-automatic]
+  image: fig:inspection-timeline
+  q: "An older car was last inspected in March 2026 – its fourth inspection. When is the next one due at the latest?"
+  options:
+    - "May 2027"
+    - "March 2027"
+    - "September 2026"
+    - "March 2028"
+  answer: 0
+  explain: "After the second inspection the interval is **14 months**: March 2026 + 14 months = **May 2027**."
+  src: ["fof|6:5"]
+
+- id: own-inspect-first-mc
+  area: vehicle
+  lesson: owning-a-vehicle
+  paths: [motorcycle]
+  image: fig:inspection-timeline
+  q: "A new motorcycle is used for the first time in May 2026. When must it be inspected at the latest?"
+  options:
+    - "May 2030"
+    - "May 2027"
+    - "May 2028"
+    - "May 2029"
+  answer: 0
+  explain: "A motorcycle is inspected the first time at the latest **4 years** after the month it was first used."
+  src: ["fof|6:7"]
+
+- id: own-inspect-next-mc
+  area: vehicle
+  lesson: owning-a-vehicle
+  paths: [motorcycle]
+  q: "How often must a motorcycle be inspected **after** the first inspection?"
+  options:
+    - "At the latest every 2 years"
+    - "At the latest every 14 months"
+    - "At the latest every 3 years"
+    - "At the latest every 4 years"
+  answer: 0
+  explain: "After the first inspection (4 years) a motorcycle is inspected at the latest every **2 years**."
+  src: ["fof|6:7"]
+
+- id: own-inspect-missed
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "The vehicle should have been inspected in **May** at the latest, but you forgot. From when does it have a driving ban?"
+  options:
+    - "From 1 June"
+    - "From 1 July"
+    - "From the day the police stop you"
+    - "From the day you get a letter"
+  answer: 0
+  explain: "The driving ban starts by itself in the **month after** the last month you had."
+  src: ["fof|6:15"]
+
+- id: own-ban-may-drive
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "You missed the inspection and the vehicle has a driving ban. Which trip is allowed?"
+  options:
+    - "The shortest suitable way to the inspection"
+    - "To work, if you go straight home afterwards"
+    - "Any trip in daylight below 50 km/h"
+    - "Any trip within your own municipality"
+  answer: 0
+  explain: "You may only drive the **shortest suitable way** to an inspection station – or to a workshop to have it repaired."
+  src: ["fof|6:21"]
+
+- id: own-who-books
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "How do you find out that it is time for inspection?"
+  options:
+    - "You keep track yourself – nobody calls you in"
+    - "Transportstyrelsen books a time for you"
+    - "The police send a letter the month before"
+    - "The insurance company books it every year"
+  answer: 0
+  explain: "Transportstyrelsen sends **no notice**. You are responsible for inspecting in time; the date is shown in their e-service."
+  src: ["ts-inspection"]
+
+- id: own-buy-report
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "You buy a used vehicle from a private person. Who reports the change of owner?"
+  options:
+    - "Both the seller and the buyer"
+    - "Only the buyer"
+    - "Only the seller"
+    - "The insurance company"
+  answer: 0
+  explain: "**Both** the registered owner and the buyer must report it to Transportstyrelsen."
+  src: ["vtrf|5:1", "ts-ownership"]
+
+- id: own-buy-ten-days
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "Within how many days must Transportstyrelsen have the report for the sale date to count as the date of the new owner?"
+  options:
+    - "10 days"
+    - "3 days"
+    - "14 days"
+    - "30 days"
+  answer: 0
+  explain: "If the report comes later than **ten days**, the new owner is registered only from the day it **arrives**."
+  src: ["vtrf|5:2"]
+
+- id: own-off-road
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "You will not use the vehicle all winter and take it off the road (*ställer av*). What is the effect?"
+  options:
+    - "You pay no vehicle tax and need no traffic insurance"
+    - "You pay half the tax but keep the insurance"
+    - "The next inspection is always moved forward a year"
+    - "The vehicle may be driven at weekends"
+  answer: 0
+  explain: "A vehicle taken **off the road** is free from **tax** and compulsory **insurance** – but it may not be driven either."
+  src: ["ts-insurance", "fsl|2:1"]
+
+- id: own-dangerous-ban
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "At a roadside check the police find that a car is so faulty that it is a danger to traffic. What happens?"
+  options:
+    - "It gets a driving ban at once and must be towed"
+    - "It may be driven home at low speed"
+    - "It gets two months to be repaired"
+    - "It must be inspected at the next ordinary date"
+  answer: 0
+  explain: "A **dangerous** vehicle gets a driving ban **immediately** and has to be **towed** from the place."
+  src: ["fof|6:16", "ts-inspection"]
+
+- id: own-lend-no-licence
+  area: vehicle
+  lesson: owning-a-vehicle
+  q: "You let a friend without a driving licence drive your vehicle. Who breaks the law?"
+  options:
+    - "Both of you"
+    - "Only your friend"
+    - "Only you"
+    - "Nobody, if you sit beside"
+  answer: 0
+  explain: "The friend is guilty of **unlawful driving** – and **letting** someone drive without the right to do so is also a crime."
+  src: ["tbl|3"]
+

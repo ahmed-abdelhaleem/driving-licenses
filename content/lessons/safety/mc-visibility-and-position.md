@@ -8,6 +8,13 @@ goals:
   - Explain why other road users often do not see motorcycles
   - Recognise the most dangerous situations at junctions
   - Use lane position, lights and clothing to be seen and keep a way out
+recap:
+  - "Assume the driver has **not** seen you, or has misjudged your speed."
+  - "The classic danger: a car **turning left** across your path or **pulling out** from a side road."
+  - "Near junctions: slow down, cover the brakes, watch the car's **wheels**."
+  - "Choose the position where you **see**, are **seen** and have **space**."
+  - "Always keep an **escape route**."
+updated: 24 December 2026
 sources: [tsfs-2011-19, tv-mc-safety, tf, eu-168-2013]
 ---
 

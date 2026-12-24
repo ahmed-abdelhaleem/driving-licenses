@@ -8,6 +8,13 @@ goals:
   - Explain why grip matters even more on two wheels
   - Spot the surface hazards that reduce grip, and where they are found
   - Ride over a slippery patch without losing control
+recap:
+  - "If the **front wheel** slides, the motorcycle usually falls – so read the surface far ahead."
+  - "Watch for gravel in spring, wet road markings, metal covers, tar strips, diesel and leaves."
+  - "Slow down **before** the patch, then ride over it **upright and smooth**."
+  - "Cross rails at **45–90 degrees**."
+  - "The first rain after a dry spell is extra slippery."
+updated: 24 December 2026
 sources: [tsfs-2011-19, tv-mc-safety, vmf, tf, uk-hc-weather, sgi-mc]
 ---
 

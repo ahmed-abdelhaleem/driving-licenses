@@ -8,6 +8,12 @@ goals:
   - Know what the manoeuvre test contains and the speeds used
   - Know which checks can come up in the safety check
   - Know the requirements for the motorcycle you use in the test
+recap:
+  - "Three parts: **safety check, manoeuvre test, riding in traffic**."
+  - "Manoeuvre test: crawling course, evasive manoeuvre and slalom at about **50 km/h**, then hard braking."
+  - "Brake with **both** brakes."
+  - "You bring the motorcycle: insured, taxed, roadworthy and strong enough for category A."
+updated: 24 December 2026
 sources: [tv-mc, tv-prices]
 ---
 

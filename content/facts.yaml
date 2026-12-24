@@ -1,8 +1,8 @@
 # Key numbers used across the site. Lessons insert them with [[fact:key]],
 # so a change here updates every page. Each fact names its source.
-# Checked against the sources on: 2026-10-25
+# Checked against the sources on: 2026-12-24
 
-checkedOn: "25 October 2026"
+checkedOn: "24 December 2026"
 
 theory:
   questions: { value: "70", src: tv-theory-b }

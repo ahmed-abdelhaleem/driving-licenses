@@ -8,6 +8,13 @@ goals:
   - Know which groups are most at risk in traffic, and why
   - Recognise how attitudes, group pressure, emotions and passengers affect your driving
   - Understand Vision Zero and your own part in it
+recap:
+  - "**Vision Zero**: no one should be killed or seriously injured in traffic."
+  - "Most people killed in Swedish traffic are **men**, and most die **outside built-up areas**."
+  - "New drivers are at risk because of **little experience**, **over-confidence** and **group pressure**."
+  - "**You** decide the speed – not your passengers."
+  - "Angry, stressed or late? Notice it, slow down, and leave earlier next time."
+updated: 24 December 2026
 sources: [trafa-2025, tv-vision-zero, tsfs-2011-20, tsfs-2011-19, tsfs-2012-40, vti-fatigue, tv-mc-safety]
 ---
 

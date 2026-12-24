@@ -8,6 +8,13 @@ goals:
   - Explain how tiredness affects a driver and how common tired driving is
   - Recognise the warning signs of tiredness
   - Plan trips so you do not drive tired, and stop when you get tired
+recap:
+  - "It is illegal to drive when you are too **tired** to drive safely."
+  - "Do not drive after less than **5 hours** of sleep, after **19 hours** awake, or around **03–06** at night if you can avoid it."
+  - "Warning signs: yawning, heavy eyes, drifting in the lane, forgetting the last few kilometres."
+  - "Only **sleep and rest** help – not music, cold air or an open window."
+  - "Tiredness and **alcohol** make each other worse."
+updated: 24 December 2026
 sources: [tf, tbl, vti-fatigue, vti-fatigue-law, tv-alcohol-effects, tsfs-2012-40]
 ---
 

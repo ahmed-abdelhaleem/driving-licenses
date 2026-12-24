@@ -8,6 +8,14 @@ goals:
   - Know your legal duties if you are involved in a traffic accident
   - Protect the scene and call for help correctly
   - Give basic first aid until the ambulance arrives
+recap:
+  - "Everyone involved must **stop, help** and **give their details** – guilty or not."
+  - "Order: **protect the scene → call 112 → help the injured**."
+  - "Unconscious but breathing normally: **recovery position**."
+  - "Not breathing normally: **30 compressions, 2 breaths**, 5–6 cm deep, 100–120 a minute."
+  - "Heavy bleeding: **press hard** and keep pressing. Shock: lie down, legs up, keep warm."
+  - "Damaged someone's property and nobody is there? Inform the **owner or the police**."
+updated: 24 December 2026
 sources: [tf, tbl, 1177-cpr, 1177-bleeding, 1177-shock, tsfs-2011-20, uk-hc-incidents]
 ---
 

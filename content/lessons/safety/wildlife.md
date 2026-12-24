@@ -8,6 +8,13 @@ goals:
   - Know when and where the risk of hitting animals is highest
   - React correctly when an animal appears in front of you
   - Know which animals must be reported and how to mark the place
+recap:
+  - "Highest risk: **dawn and dusk**, and **October–November**."
+  - "One animal has crossed? Expect **more** to follow."
+  - "Animal in front of you: **brake hard**; do not swerve into the oncoming lane."
+  - "After hitting an elk, deer, roe deer, wild boar and some other species: **mark the place and call 112** – even if the animal ran off."
+  - "Hares, foxes and badgers do not have to be reported. **Reindeer** do."
+updated: 24 December 2026
 sources: [polisen-wildlife, polisen-wildlife-2025, viltolycka-krock, viltolycka-faq, trafa-2025, vmf, tsfs-2019-74, tf, uk-hc-general]
 ---
 

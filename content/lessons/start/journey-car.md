@@ -8,6 +8,12 @@ goals:
   - Know exactly which vehicles a B licence covers, including trailers
   - Know the five requirements for getting a B licence
   - Know the order of the steps from learner's permit to probation
+recap:
+  - "**B** = cars and light trucks up to **3,500 kg** total weight, plus a light trailer."
+  - "Order: learner's permit → practice → risk education 1 and 2 → theory test → driving test → probation."
+  - "You may practise from **16** and get the licence at **18**."
+  - "Book the theory test and the driving test **together**, a few weeks apart."
+updated: 24 December 2026
 sources: [ts-b, ts-vehicles, tv-theory-b]
 ---
 

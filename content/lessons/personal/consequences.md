@@ -8,6 +8,13 @@ goals:
   - Know the main traffic crimes and their penalties
   - Know which offences lead to revocation, and the usual waiting periods
   - Understand warnings, the probation period and how to get a licence back
+recap:
+  - "Two separate consequences: a **penalty** (fine or prison) and a **licence decision** by Transportstyrelsen."
+  - "**31 km/h** over the limit – or **21 km/h** over where the limit is 30 – usually costs you the licence for **2 months**."
+  - "A **red light** also usually means 2 months."
+  - "Revoked during the two-year **probation**? New permit, new risk education and both tests again."
+  - "Driving **without the right to drive**, or letting someone else do so, is a crime."
+updated: 24 December 2026
 sources: [tbl, tf, kkl, ts-revocation, ts-police-seize, ts-warning, ts-revoked]
 ---
 

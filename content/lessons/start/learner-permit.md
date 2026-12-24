@@ -8,6 +8,12 @@ goals:
   - Know why you need a learner's permit before you practise or book a test
   - Know which papers to send, and how long it takes
   - Know how long the permit is valid and what happens when it runs out
+recap:
+  - "You need the permit to **practise** and to **book** tests."
+  - "Apply online with a **health declaration** and an **eyesight certificate**."
+  - "It is valid for **five years** and cannot be extended."
+  - "You see well enough with **0.5** using both eyes; glasses are allowed."
+updated: 24 December 2026
 sources: [ts-permit, ts-medical]
 ---
 

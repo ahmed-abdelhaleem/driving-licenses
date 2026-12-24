@@ -8,6 +8,12 @@ goals:
   - Know the difference between A1, A2 and A
   - Know the age rules for category A
   - Know the order of the steps from learner's permit to probation
+recap:
+  - "**A1**: up to 125 cm³ and 11 kW. **A2**: up to 35 kW. **A**: all motorcycles."
+  - "Category A: from **24**, or from **20** after two years with A2."
+  - "With A1 or A2 already, you take only a new **riding test**."
+  - "The risk education must be the **motorcycle** version."
+updated: 24 December 2026
 sources: [ts-mc, ts-a, ts-vehicles]
 ---
 

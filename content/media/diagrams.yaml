@@ -219,3 +219,7 @@
 - id: scanning-routine
   caption: "**Scanning (*avsökning*)**: look **far → near → sides → mirrors → again**, and read early roadside clues before a situation turns critical."
   alt: "Five-step horizontal scanning loop followed by early hazard clues."
+
+- id: inspection-timeline
+  caption: "Inspection at the latest – **car**: 3 years, then 2 years, then every 14 months. **Motorcycle**: 4 years, then every 2 years. Each period is counted from the month of the last inspection."
+  alt: "Two timelines comparing the inspection intervals for cars up to 3,500 kg and for motorcycles."

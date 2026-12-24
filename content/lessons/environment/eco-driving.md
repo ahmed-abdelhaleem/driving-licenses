@@ -8,6 +8,13 @@ goals:
   - Explain how the way you drive affects fuel use, emissions and noise
   - Use the nine steps of eco-driving
   - Know how to use an engine heater and why idling should be avoided
+recap:
+  - "Look far ahead and **avoid stopping** – every stop wastes energy as heat in the brakes."
+  - "Change up **early**, keep an **even** speed and release the accelerator in good time."
+  - "Air resistance grows with the **square** of the speed."
+  - "**Do not idle.** Use an **engine heater** up to +10 °C instead."
+  - "Check the **tyre pressure** at least every other time you fill up, and take off the empty roof box."
+updated: 24 December 2026
 sources: [ts-eco, em-eco, em-heater, karlskoga-idling, tsfs-2011-20, tsfs-2011-19]
 ---
 

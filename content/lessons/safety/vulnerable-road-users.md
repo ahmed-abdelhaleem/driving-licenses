@@ -8,6 +8,13 @@ goals:
   - Explain why unprotected road users are at such high risk
   - Predict how children, older people and cyclists may act
   - Adapt speed, distance and position to protect them
+recap:
+  - "**Children** act on impulse and cannot judge speed. **Older people** need more time."
+  - "The risk of injury for an older pedestrian is **three times higher** at 50 than at 30 km/h."
+  - "Before turning **right**: check the mirror and blind spot for a cyclist going straight on."
+  - "Look **twice** for motorcycles and mopeds before you turn or pull out."
+  - "Not enough room to pass a cyclist? **Wait.**"
+updated: 24 December 2026
 sources: [tf, tv-safety-facts, tsfs-2011-20, tsfs-2011-19]
 ---
 

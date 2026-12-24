@@ -8,6 +8,13 @@ goals:
   - Calculate reaction distance and estimate braking distance
   - Explain why a little more speed gives a much longer stop and a much harder crash
   - Choose a following distance that matches the speed and conditions
+recap:
+  - "**Stopping distance = reaction distance + braking distance.**"
+  - "Reaction distance for one second: speed in tens × **3** metres. 50 km/h ≈ 15 m."
+  - "**Double** the speed = double the reaction distance but **four times** the braking distance."
+  - "Keep about **3 seconds** in good conditions, at least double on wet roads, far more on ice."
+  - "On a narrow road you must be able to stop within **half** the distance you can see."
+updated: 24 December 2026
 sources: [tf, tv-safety-facts, tv-driving-b, tv-mc, tsfs-2011-20, uk-hc-general]
 ---
 

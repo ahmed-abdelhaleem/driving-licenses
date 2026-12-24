@@ -8,6 +8,14 @@ goals:
   - Know the legal limits and the penalties for drink- and drug-driving
   - Explain how alcohol and drugs affect a driver, also the day after
   - Know your own responsibility when you take medicines
+recap:
+  - "**0.2 ‰** in the blood = drink-driving. **1.0 ‰** = aggravated drink-driving."
+  - "Narcotics: **zero tolerance**, unless taken as prescribed – and never if you cannot drive safely."
+  - "The body burns about **0.15 ‰ per hour**. Only **time** helps, and the day after also counts."
+  - "Alcohol makes you see worse, react later and judge distances worse – already at low levels."
+  - "**You** are responsible for how a medicine affects your driving."
+  - "Drink-driving almost always costs you your licence, normally for at least **12 months**."
+updated: 24 December 2026
 sources: [tf, tbl, kkl, tv-alcohol, tv-alcohol-effects, tv-dui-law, ts-revocation, ts-alcolock, tsfs-2012-40]
 ---
 

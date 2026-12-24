@@ -13,7 +13,8 @@ import os, re, subprocess, sys, glob
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 CACHE = os.path.join(ROOT, '.cache', 'laws')
 LAWS = {'tf': '1998:1276', 'vmf': '2007:90', 'kkl': '1998:488', 'kkf': '1998:980',
-        'tbl': '1951:649', 'vtdl': '2001:559', 'vtdf': '2001:651'}
+        'tbl': '1951:649', 'vtdl': '2001:559', 'vtdf': '2001:651',
+        'tsl': '1975:1410', 'fof': '2009:211', 'fsl': '2006:227', 'vtrf': '2019:383'}
 
 def fetch():
     """The Riksdag's open data copy of the consolidated texts (source: Regeringskansliet / Lagrummet)."""
@@ -30,7 +31,7 @@ def fetch():
 def sections(k):
     """{'3:17': [text, ...]} – a list, because a future version of a section can be printed too."""
     out, chap, cur, prev = {}, None, None, ''
-    chaptered = k not in ('tbl', 'vtdl', 'vtdf')
+    chaptered = k not in ('tbl', 'vtdl', 'vtdf', 'tsl')
     for line in open(os.path.join(CACHE, k + '.txt')):
         s = line.rstrip('\n')
         m = re.match(r'^(\d+)(?: ?([a-z]))? kap\. +[A-ZÅÄÖ]', s)

@@ -8,6 +8,13 @@ goals:
   - Recognise the typical risks of different road environments
   - Adapt speed and position to the environment
   - Drive safely on roads with a central barrier and on gravel roads
+recap:
+  - "**Towns**: many things happen at once – expect children, doors, buses and cyclists."
+  - "**Country roads**: high speed, head-on and run-off crashes, animals and slow vehicles."
+  - "**2+1 roads**: overtake only where you have two lanes, and never just before they end."
+  - "**Gravel**: less grip, longer braking, loose gravel at the edges and in bends."
+  - "Before a **hill crest or blind bend**: slow down and keep right."
+updated: 24 December 2026
 sources: [tf, tsfs-2011-20, tv-mc-safety, vmf, uk-hc-general]
 ---
 

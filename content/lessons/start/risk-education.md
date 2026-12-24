@@ -8,6 +8,12 @@ goals:
   - Know what parts 1 and 2 of the risk education cover
   - Know when the risk education must be done and how long it is valid
   - Know that the car course and the motorcycle course are different
+recap:
+  - "**Part 1**: alcohol, drugs, tiredness and attitudes. **Part 2**: speed, safety and slippery roads."
+  - "Both parts must be done **before the theory test**."
+  - "Car and motorcycle courses are **different** and do not replace each other."
+  - "Valid until you get your licence, at most **five years**."
+updated: 24 December 2026
 sources: [ts-risk-car, ts-risk-mc, ts-faq, tsfs-2012-40]
 ---
 

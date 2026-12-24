@@ -12,12 +12,12 @@ The theory test itself is the same for manual and automatic cars; the paths diff
 
 ## What is on the site
 
-- **Structured lessons** (65) in modules that follow the official course plans: your road to the licence, signs and markings, traffic rules, the vehicle, driving safely, environment and personal factors. Every lesson starts with goals, explains in simple words, and quotes the Swedish law text next to an English translation where the law matters.
+- **Structured lessons** (68) in six stages that build on each other: foundations, signs and markings, traffic rules, your vehicle, risk and conditions, you and the environment – plus a licence guide for the practical steps. Every lesson starts with goals, explains in simple words, quotes the Swedish law text next to an English translation where the law matters, and ends with a short recap.
 - **Every official road sign, marking and signal** (345, with 613 images) with an English name, the meaning translated from the official description, and practical advice.
-- **A dictionary** of 201 Swedish licence and traffic words with plain-English definitions, law references, related words, two-way flashcards, and – for 182 of them – a sign, photo or diagram.
+- **A dictionary** of 209 Swedish licence and traffic words with plain-English definitions, law references, related words, two-way flashcards, and – for 184 of them – a sign, photo or diagram.
 - **Search** across lessons, signs and dictionary words, in English or Swedish (e.g. `B1`, `väjningsplikt`, `roundabout`).
-- **Practice and an exam simulator**: 927 written questions plus 230 sign-recognition questions. The simulator builds a theory test like Trafikverket's: 70 questions (65 scored + 5 unscored trial questions), 50 minutes, pass mark 52, with a colour-coded review map, question filters and question bookmarking. Trafikverket does not publish how many questions each area gets, so the split between the five areas is this site's own choice.
-- **Photos and diagrams**: every lesson has at least one picture – 23 freely licensed photos from Wikimedia Commons (author, licence and source under each picture), 55 diagrams drawn for the site that follow the light and dark themes, and the official sign images.
+- **Practice and an exam simulator**: 974 written questions plus 230 sign-recognition questions. The simulator builds a theory test like Trafikverket's: 70 questions (65 scored + 5 unscored trial questions), 50 minutes, pass mark 52, with a colour-coded review map, question filters and question bookmarking. Trafikverket does not publish how many questions each area gets, so the split between the five areas is this site's own choice.
+- **Photos and diagrams**: every lesson has at least one picture – 23 freely licensed photos from Wikimedia Commons (author, licence and source under each picture), 56 diagrams drawn for the site that follow the light and dark themes, and the official sign images.
 - **Offline support**: once opened over HTTPS (or `localhost`), a service worker and web app manifest cache the lessons, signs, diagrams, photos, search index and question bank so you can keep studying without a connection.
 - **Sources**: a page listing every source with its publisher, link and the date it was checked. Citations in the lessons link to the exact chapter and section of the law.
 
@@ -25,7 +25,7 @@ Progress (finished lessons, wrong answers, saved questions, flashcards, exam res
 
 ## Accuracy and sources
 
-The rules were checked against official Swedish sources – the Road Traffic Ordinance (*trafikförordningen*), the Driving Licence Act and Ordinance, the Road Signs Ordinance, Transportstyrelsen's regulations (TSFS) and guides, Trafikverket's test information, the Police, 1177 and others – on 25–26 October 2026. For general driving and riding technique only, the site also cites the UK Highway Code and the Saskatchewan (SGI) motorcycle handbook; they are always labelled as such, and their traffic laws do not apply in Sweden.
+The rules were checked against official Swedish sources – the Road Traffic Ordinance (*trafikförordningen*), the Driving Licence Act and Ordinance, the Road Signs Ordinance, Transportstyrelsen's regulations (TSFS) and guides, Trafikverket's test information, the Police, 1177 and others – on 25–26 October 2026 and again on 24 December 2026. For general driving and riding technique only, the site also cites the UK Highway Code and the Saskatchewan (SGI) motorcycle handbook; they are always labelled as such, and their traffic laws do not apply in Sweden.
 
 Laws change. Before your test, confirm anything important with [Transportstyrelsen](https://www.transportstyrelsen.se/sv/vagtrafik/korkort/) and [Trafikverket](https://www.trafikverket.se/korkort/).
 

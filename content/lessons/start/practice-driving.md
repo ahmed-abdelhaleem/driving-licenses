@@ -8,6 +8,12 @@ goals:
   - Know the age limits for practising
   - Know what an approved supervisor (handledare) is and who can become one
   - Know the rules that apply on every practice drive
+recap:
+  - "You need a valid **permit**, the right **age**, **ID** and an approved **supervisor** or a driving school."
+  - "A supervisor must be at least **24** and have held the licence for **five** years."
+  - "The supervisor counts as the **driver** and must be sober and rested."
+  - "Show the green **ÖVNINGSKÖR** sign so it can be seen from behind."
+updated: 24 December 2026
 sources: [ts-practice, ts-supervisor, ts-intro-removed]
 ---
 

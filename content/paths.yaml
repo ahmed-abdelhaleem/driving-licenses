@@ -1,129 +1,153 @@
-# The three study paths. Lessons are shared where the rules are the same;
-# each path lists its own order. `area` links a part to one of the five
-# areas of Trafikverket's theory test.
+# The three study paths. Lessons are shared where the rules are the same.
+# Each path is a course in stages: every stage builds on the ones before it and
+# ends with a checkpoint quiz. `outcome` says what you can do after the stage.
+# `guide: true` marks the licence guide (permit, tests, probation). It is
+# practical information, not theory, so it stands beside the course.
 paths:
   - id: car-manual
-    title: Car – manual gearbox
-    short: Manual car
-    badge: Category B
-    blurb: Cars and light trucks up to 3,500 kg. Pass the driving test in a manual car and your licence lets you drive both manual and automatic cars.
-    intro: Everything you need for the car theory test, with the manual gearbox explained step by step. The theory test is the same for manual and automatic; only the car you use in the driving test differs.
+    title: "Car – manual gearbox"
+    short: "Manual car"
+    badge: "Category B"
+    blurb: "Cars and light trucks up to 3,500 kg. Pass the driving test in a manual car and your licence lets you drive both manual and automatic cars."
+    intro: "Everything you need for the car theory test, with the manual gearbox explained step by step. The theory test is the same for manual and automatic; only the car you use in the driving test differs."
     modules:
-      - id: start
-        title: Your road to the licence
-        intro: What a B licence allows, and every step from learner's permit to probation.
-        lessons: [journey-car, learner-permit, practice-driving, risk-education, theory-test, driving-test-car, after-the-test]
+      - id: foundations
+        title: "Foundations"
+        area: rules
+        intro: "Start here. The words, the duties and the basic rules that everything else builds on."
+        outcome: "You can describe a road, know your basic duties, and know where on the road to drive and how fast."
+        lessons: [roads-and-road-users, basic-duties, signs-basics, road-position, speed-limits, speed-and-stopping-distance]
       - id: signs
-        title: Signs, markings and signals
+        title: "Signs, markings and signals"
         area: rules
-        intro: How Swedish signs work, group by group, plus road markings, traffic lights and police signals.
-        lessons: [signs-basics, warning-signs, priority-signs, prohibitory-signs, mandatory-signs, information-signs, direction-signs, additional-panels, road-markings, signals-and-police]
+        intro: "Every group of signs, from the ones that decide who goes first to the ones that show the way."
+        outcome: "You recognise a sign group at a glance and know what it asks of you."
+        lessons: [priority-signs, warning-signs, prohibitory-signs, mandatory-signs, information-signs, additional-panels, road-markings, signals-and-police, direction-signs]
       - id: rules
-        title: Traffic rules
+        title: "Traffic rules"
         area: rules
-        intro: The rules from the Road Traffic Ordinance, explained in plain English with the Swedish text beside them.
-        lessons: [basic-duties, road-position, speed-limits, right-of-way, turning-and-lanes, meeting-and-overtaking, pedestrians-and-cyclists, stopping-and-parking, vehicle-lights, motorways, special-areas, railway-crossings, passengers-and-loads, towing-trailers, phones-and-distraction]
+        intro: "Who gives way, how to turn, overtake, meet, park, and the special places with their own rules."
+        outcome: "You can work out who goes first, and what is allowed, in any situation."
+        lessons: [right-of-way, turning-and-lanes, pedestrians-and-cyclists, meeting-and-overtaking, stopping-and-parking, motorways, special-areas, railway-crossings, vehicle-lights, passengers-and-loads, towing-trailers]
       - id: vehicle
-        title: Your car
+        title: "Your car"
         area: vehicle
-        intro: How the car works, the manual gearbox, checks before driving, tyres, brakes and safety systems.
-        lessons: [car-controls, manual-gearbox, safety-check-car, tyres, brakes-and-abs, skids-and-traction, safety-systems-car, electric-and-hybrid]
+        intro: "How the car works, the manual gearbox, checks, tyres, brakes and safety systems – and the paperwork."
+        outcome: "You can check your car and explain how it behaves when you brake, steer and skid."
+        lessons: [car-controls, manual-gearbox, safety-check-car, tyres, brakes-and-abs, skids-and-traction, safety-systems-car, electric-and-hybrid, owning-a-vehicle]
       - id: safety
-        title: Driving safely
+        title: "Risk and conditions"
         area: safety
-        intro: Seeing risks early, speed and stopping distance, different roads, darkness, winter, wildlife and what to do at an accident.
-        lessons: [seeing-and-planning, speed-and-stopping-distance, roads-and-environments, darkness-and-weather, winter-driving, wildlife, vulnerable-road-users, accidents-first-aid]
-      - id: environment
-        title: Environment
-        area: environment
-        intro: How driving affects the environment and how to drive with less fuel and fewer emissions.
-        lessons: [eco-driving, environment-and-vehicles]
-      - id: personal
-        title: You as a driver
+        intro: "Now the rules meet real life: other people, darkness, weather, animals, breakdowns and accidents."
+        outcome: "You see risks early, adapt in time, and know what to do when something goes wrong."
+        lessons: [seeing-and-planning, vulnerable-road-users, roads-and-environments, darkness-and-weather, winter-driving, wildlife, breakdowns, accidents-first-aid]
+      - id: you
+        title: "You and the environment"
         area: personal
-        intro: Alcohol, drugs, tiredness, attitudes and the consequences of breaking the rules.
-        lessons: [alcohol-and-drugs, fatigue, attitudes-and-risk, consequences]
+        intro: "You as a driver: alcohol, tiredness, phones and attitudes – and how to drive with less fuel and noise."
+        outcome: "You know when not to drive, what it costs to break the rules, and how to drive economically."
+        lessons: [alcohol-and-drugs, fatigue, phones-and-distraction, attitudes-and-risk, consequences, eco-driving, environment-and-vehicles]
+      - id: start
+        guide: true
+        title: "Licence guide"
+        intro: "Every practical step from learner's permit to probation. Read it when you need it – not much of it is asked in the theory test."
+        lessons: [journey-car, learner-permit, practice-driving, risk-education, theory-test, driving-test-car, after-the-test]
 
   - id: car-automatic
-    title: Car – automatic
-    short: Automatic car
-    badge: Category B, code 78
-    blurb: The same B licence, but pass the driving test in an automatic car and your licence gets code 78 – automatic cars only.
-    intro: The theory test is exactly the same as for a manual car. This path replaces the manual gearbox lesson with the automatic gearbox and explains code 78 and how to remove it later.
+    title: "Car – automatic"
+    short: "Automatic car"
+    badge: "Category B, code 78"
+    blurb: "The same B licence, but pass the driving test in an automatic car and your licence gets code 78 – automatic cars only."
+    intro: "The theory test is exactly the same as for a manual car. This path replaces the manual gearbox lesson with the automatic gearbox and explains code 78 and how to remove it later."
     modules:
-      - id: start
-        title: Your road to the licence
-        intro: What a B licence with code 78 allows, and every step from learner's permit to probation.
-        lessons: [journey-car, code-78, learner-permit, practice-driving, risk-education, theory-test, driving-test-car, after-the-test]
+      - id: foundations
+        title: "Foundations"
+        area: rules
+        intro: "Start here. The words, the duties and the basic rules that everything else builds on."
+        outcome: "You can describe a road, know your basic duties, and know where on the road to drive and how fast."
+        lessons: [roads-and-road-users, basic-duties, signs-basics, road-position, speed-limits, speed-and-stopping-distance]
       - id: signs
-        title: Signs, markings and signals
+        title: "Signs, markings and signals"
         area: rules
-        intro: How Swedish signs work, group by group, plus road markings, traffic lights and police signals.
-        lessons: [signs-basics, warning-signs, priority-signs, prohibitory-signs, mandatory-signs, information-signs, direction-signs, additional-panels, road-markings, signals-and-police]
+        intro: "Every group of signs, from the ones that decide who goes first to the ones that show the way."
+        outcome: "You recognise a sign group at a glance and know what it asks of you."
+        lessons: [priority-signs, warning-signs, prohibitory-signs, mandatory-signs, information-signs, additional-panels, road-markings, signals-and-police, direction-signs]
       - id: rules
-        title: Traffic rules
+        title: "Traffic rules"
         area: rules
-        intro: The rules from the Road Traffic Ordinance, explained in plain English with the Swedish text beside them.
-        lessons: [basic-duties, road-position, speed-limits, right-of-way, turning-and-lanes, meeting-and-overtaking, pedestrians-and-cyclists, stopping-and-parking, vehicle-lights, motorways, special-areas, railway-crossings, passengers-and-loads, towing-trailers, phones-and-distraction]
+        intro: "Who gives way, how to turn, overtake, meet, park, and the special places with their own rules."
+        outcome: "You can work out who goes first, and what is allowed, in any situation."
+        lessons: [right-of-way, turning-and-lanes, pedestrians-and-cyclists, meeting-and-overtaking, stopping-and-parking, motorways, special-areas, railway-crossings, vehicle-lights, passengers-and-loads, towing-trailers]
       - id: vehicle
-        title: Your car
+        title: "Your car"
         area: vehicle
-        intro: How the car works, the automatic gearbox, checks before driving, tyres, brakes and safety systems.
-        lessons: [car-controls, automatic-gearbox, safety-check-car, tyres, brakes-and-abs, skids-and-traction, safety-systems-car, electric-and-hybrid]
+        intro: "How the car works, the automatic gearbox, checks, tyres, brakes and safety systems – and the paperwork."
+        outcome: "You can check your car and explain how it behaves when you brake, steer and skid."
+        lessons: [car-controls, automatic-gearbox, safety-check-car, tyres, brakes-and-abs, skids-and-traction, safety-systems-car, electric-and-hybrid, owning-a-vehicle]
       - id: safety
-        title: Driving safely
+        title: "Risk and conditions"
         area: safety
-        intro: Seeing risks early, speed and stopping distance, different roads, darkness, winter, wildlife and what to do at an accident.
-        lessons: [seeing-and-planning, speed-and-stopping-distance, roads-and-environments, darkness-and-weather, winter-driving, wildlife, vulnerable-road-users, accidents-first-aid]
-      - id: environment
-        title: Environment
-        area: environment
-        intro: How driving affects the environment and how to drive with less fuel and fewer emissions.
-        lessons: [eco-driving, environment-and-vehicles]
-      - id: personal
-        title: You as a driver
+        intro: "Now the rules meet real life: other people, darkness, weather, animals, breakdowns and accidents."
+        outcome: "You see risks early, adapt in time, and know what to do when something goes wrong."
+        lessons: [seeing-and-planning, vulnerable-road-users, roads-and-environments, darkness-and-weather, winter-driving, wildlife, breakdowns, accidents-first-aid]
+      - id: you
+        title: "You and the environment"
         area: personal
-        intro: Alcohol, drugs, tiredness, attitudes and the consequences of breaking the rules.
-        lessons: [alcohol-and-drugs, fatigue, attitudes-and-risk, consequences]
+        intro: "You as a driver: alcohol, tiredness, phones and attitudes – and how to drive with less fuel and noise."
+        outcome: "You know when not to drive, what it costs to break the rules, and how to drive economically."
+        lessons: [alcohol-and-drugs, fatigue, phones-and-distraction, attitudes-and-risk, consequences, eco-driving, environment-and-vehicles]
+      - id: start
+        guide: true
+        title: "Licence guide"
+        intro: "Every practical step from learner's permit to probation. Read it when you need it – not much of it is asked in the theory test."
+        lessons: [journey-car, code-78, learner-permit, practice-driving, risk-education, theory-test, driving-test-car, after-the-test]
 
   - id: motorcycle
-    title: Motorcycle – category A
-    short: Motorcycle A
-    badge: Category A
-    blurb: All two- and three-wheeled motorcycles. Direct access from 24, or from 20 if you have had an A2 licence for two years.
-    intro: Everything for the motorcycle theory test, plus the riding test with its manoeuvre track. Rules and signs are shared with car drivers; the vehicle and safety lessons are written for riders.
+    title: "Motorcycle – category A"
+    short: "Motorcycle A"
+    badge: "Category A"
+    blurb: "All two- and three-wheeled motorcycles. Direct access from 24, or from 20 if you have had an A2 licence for two years."
+    intro: "Everything for the motorcycle theory test, plus the riding test with its manoeuvre track. Rules and signs are shared with car drivers; the vehicle and safety lessons are written for riders."
     modules:
-      - id: start
-        title: Your road to the licence
-        intro: Ages, learner's permit, practice, risk education and the two-part riding test.
-        lessons: [journey-mc, learner-permit, practice-driving, risk-education, theory-test, riding-test-mc, after-the-test]
+      - id: foundations
+        title: "Foundations"
+        area: rules
+        intro: "Start here. The words, the duties and the basic rules that everything else builds on."
+        outcome: "You can describe a road, know your basic duties, and know where on the road to ride and how fast."
+        lessons: [roads-and-road-users, basic-duties, signs-basics, road-position, speed-limits, speed-and-stopping-distance]
       - id: signs
-        title: Signs, markings and signals
+        title: "Signs, markings and signals"
         area: rules
-        intro: How Swedish signs work, group by group, plus road markings, traffic lights and police signals.
-        lessons: [signs-basics, warning-signs, priority-signs, prohibitory-signs, mandatory-signs, information-signs, direction-signs, additional-panels, road-markings, signals-and-police]
+        intro: "Every group of signs, from the ones that decide who goes first to the ones that show the way."
+        outcome: "You recognise a sign group at a glance and know what it asks of you."
+        lessons: [priority-signs, warning-signs, prohibitory-signs, mandatory-signs, information-signs, additional-panels, road-markings, signals-and-police, direction-signs]
       - id: rules
-        title: Traffic rules
+        title: "Traffic rules"
         area: rules
-        intro: The rules from the Road Traffic Ordinance, explained in plain English with the Swedish text beside them.
-        lessons: [basic-duties, road-position, speed-limits, right-of-way, turning-and-lanes, meeting-and-overtaking, pedestrians-and-cyclists, stopping-and-parking, vehicle-lights, motorways, special-areas, railway-crossings, passengers-and-loads, phones-and-distraction]
+        intro: "Who gives way, how to turn, overtake, meet, park, and the special places with their own rules."
+        outcome: "You can work out who goes first, and what is allowed, in any situation."
+        lessons: [right-of-way, turning-and-lanes, pedestrians-and-cyclists, meeting-and-overtaking, stopping-and-parking, motorways, special-areas, railway-crossings, vehicle-lights, passengers-and-loads]
       - id: vehicle
-        title: Your motorcycle
+        title: "Your motorcycle"
         area: vehicle
-        intro: Controls, the safety check, protective gear, cornering and braking technique.
-        lessons: [mc-controls, mc-safety-check, mc-protective-gear, mc-cornering, mc-braking]
+        intro: "Controls, gear, checks, braking and cornering – and the paperwork."
+        outcome: "You can check your motorcycle and explain how it behaves when you brake and lean."
+        lessons: [mc-controls, mc-protective-gear, mc-safety-check, mc-braking, mc-cornering, owning-a-vehicle]
       - id: safety
-        title: Riding safely
+        title: "Risk and conditions"
         area: safety
-        intro: Being seen, lane position, road surfaces, speed, darkness, wildlife and what to do at an accident.
-        lessons: [seeing-and-planning, mc-visibility-and-position, mc-road-surface, speed-and-stopping-distance, roads-and-environments, darkness-and-weather, wildlife, vulnerable-road-users, accidents-first-aid]
-      - id: environment
-        title: Environment
-        area: environment
-        intro: How riding affects the environment and how to ride with less fuel, noise and emissions.
-        lessons: [eco-driving, environment-and-vehicles]
-      - id: personal
-        title: You as a rider
+        intro: "Now the rules meet real life: other people, darkness, weather, animals, breakdowns and accidents."
+        outcome: "You see risks early, adapt in time, and know what to do when something goes wrong."
+        lessons: [seeing-and-planning, mc-visibility-and-position, mc-road-surface, vulnerable-road-users, roads-and-environments, darkness-and-weather, wildlife, breakdowns, accidents-first-aid]
+      - id: you
+        title: "You and the environment"
         area: personal
-        intro: Alcohol, drugs, tiredness, attitudes and the consequences of breaking the rules.
-        lessons: [alcohol-and-drugs, fatigue, attitudes-and-risk, consequences]
+        intro: "You as a rider: alcohol, tiredness, phones and attitudes – and how to ride with less fuel and noise."
+        outcome: "You know when not to ride, what it costs to break the rules, and how to ride economically."
+        lessons: [alcohol-and-drugs, fatigue, phones-and-distraction, attitudes-and-risk, consequences, eco-driving, environment-and-vehicles]
+      - id: start
+        guide: true
+        title: "Licence guide"
+        intro: "Every practical step from learner's permit to probation. Read it when you need it – not much of it is asked in the theory test."
+        lessons: [journey-mc, learner-permit, practice-driving, risk-education, theory-test, riding-test-mc, after-the-test]
+

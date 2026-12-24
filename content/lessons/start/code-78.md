@@ -8,6 +8,12 @@ goals:
   - Know what code 78 on a licence means
   - Know which cars count as automatic (including electric cars)
   - Know the steps to remove code 78 later
+recap:
+  - "**Code 78** = you may only drive cars **without a clutch pedal**."
+  - "Most **electric cars** count as automatic."
+  - "The **theory test** is the same for manual and automatic."
+  - "To remove the code: pass a new **driving test** in a manual car. No new permit, risk education or theory test."
+updated: 24 December 2026
 sources: [tv-theory-b, ts-faq, ts-practice]
 ---
 

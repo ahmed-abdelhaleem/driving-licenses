@@ -8,6 +8,13 @@ goals:
   - Know the three parts of the driving test
   - Know what can be checked in the safety check
   - Know what the examiner assesses and which mistakes are tolerated
+recap:
+  - "Three parts: **safety check, special manoeuvres, driving in traffic**."
+  - "The examiner looks at your **speed, position and attention to risks**."
+  - "Efficient braking: stop in the shortest possible distance."
+  - "Small mistakes are allowed if they are not repeated and nobody is put in danger."
+  - "Bring a **valid ID document**."
+updated: 24 December 2026
 sources: [tv-driving-b, tv-prices]
 ---
 

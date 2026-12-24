@@ -1571,8 +1571,9 @@
   sv: körförbud
   en: driving ban (on a vehicle)
   def: "A ban on using a particular vehicle – for example when serious faults are found at a roadside check or an inspection."
+  law: ["fof|6:15", "fof|6:16"]
   related: [sakerhetskontroll]
-  lessons: [safety-check-car]
+  lessons: [safety-check-car, owning-a-vehicle]
 
 - id: sakerhetskontroll
   sv: säkerhetskontroll
@@ -1741,3 +1742,75 @@
   image: "fig:speed-limits-sweden"
   related: [slapkarra, tagvikt]
   lessons: [towing-trailers]
+
+# ------------------------------------------------------------------ owning a vehicle
+- id: trafikant
+  sv: trafikant
+  en: road user
+  def: "Everybody who travels on or is on a road, or is in a vehicle on a road – drivers, passengers, cyclists and pedestrians alike."
+  image: "fig:road-parts-and-lanes"
+  law: ["vtdf|2"]
+  related: [vag]
+  lessons: [roads-and-road-users]
+
+- id: besiktning
+  sv: kontrollbesiktning
+  en: vehicle inspection
+  also: [periodic inspection, besiktning, bilprovning]
+  def: "The regular technical check that every vehicle must pass. A car up to 3,500 kg: at the latest after three years, then two years, then every 14 months. A motorcycle: after four years, then every two years."
+  image: "fig:inspection-timeline"
+  law: ["fof|6:5", "fof|6:7"]
+  related: [korforbud]
+  lessons: [owning-a-vehicle]
+
+- id: trafikforsakring
+  sv: trafikförsäkring
+  en: traffic insurance
+  also: [third-party insurance, compulsory insurance]
+  def: "The insurance that every motor vehicle in use must have. It pays for injured people and for damage to others – not for damage to your own vehicle."
+  law: ["tsl|2"]
+  related: [avstallning]
+  lessons: [owning-a-vehicle]
+
+- id: fordonsskatt
+  sv: fordonsskatt
+  en: vehicle tax
+  also: [road tax]
+  def: "The yearly tax the owner pays for a vehicle in use. If it is not paid in time, the vehicle may not be used."
+  law: ["fsl|6:1"]
+  related: [anvandningsforbud, avstallning]
+  lessons: [owning-a-vehicle]
+
+- id: anvandningsforbud
+  sv: användningsförbud
+  en: usage ban
+  def: "A ban on using a vehicle because, for example, the vehicle tax has not been paid. It ends when the debt is paid."
+  law: ["fsl|6:1"]
+  related: [korforbud, fordonsskatt]
+  lessons: [owning-a-vehicle]
+
+- id: avstallning
+  sv: avställning
+  en: taking a vehicle off the road
+  also: [avställt, avställd, deregistered temporarily]
+  def: "Telling Transportstyrelsen that a vehicle will not be used for a while. You then pay no vehicle tax and need no traffic insurance. The opposite – putting it back in use – is called *påställning*."
+  law: ["vtrf|4:2"]
+  related: [trafikforsakring, fordonsskatt]
+  lessons: [owning-a-vehicle]
+
+- id: registreringsbevis
+  sv: registreringsbevis
+  en: registration certificate
+  also: [vehicle registration document, regbevis]
+  def: "The document that shows a vehicle's registered details, for example its total weight and what it may tow. Part 2 is used to report a change of owner."
+  law: ["vtrf|3:1"]
+  related: [totalvikt, avstallning]
+  lessons: [owning-a-vehicle, towing-trailers]
+
+- id: punktering
+  sv: punktering
+  en: puncture
+  also: [flat tyre, burst tyre, blow-out]
+  def: "A tyre that has lost its air. Hold the steering firmly, do not brake hard, and let the vehicle roll to a stop at the side of the road."
+  related: [lufttryck, varningstriangel]
+  lessons: [breakdowns]

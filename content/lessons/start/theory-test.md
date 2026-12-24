@@ -8,6 +8,13 @@ goals:
   - Know the format – questions, time and pass mark
   - Know what to bring and what happens on the day
   - Know the five areas the test covers
+recap:
+  - "**70 questions** in **50 minutes**; 65 of them count."
+  - "You pass with **52 points**."
+  - "Five areas: **vehicle, environment, traffic safety, traffic rules, personal factors**."
+  - "One correct answer per question, and the **category B** test can be taken in **English**."
+  - "A pass is valid for **one year**, and the driving test must be passed within it."
+updated: 24 December 2026
 sources: [tv-theory-b, tv-mc, tv-languages, tv-before, tv-prices, tv-booking, tv-general, tsfs-2026-47]
 ---
 
@@ -69,6 +76,10 @@ The questions you practise on the internet or get from a driving school are **no
 ## Languages and support
 
 When you book, you choose the language. The category B test is translated into **[[fact:theory.languages]] languages**, including **English (British English)**. You can also switch to Swedish during the test [[src:tv-languages]]. The other languages are Albanian, Arabic, Bosnian/Croatian/Serbian, Finnish, French, Persian, Russian, Somali, Sorani, Spanish, Thai, Tigrinya, Turkish and German [[src:tv-languages]].
+
+::: only motorcycle
+**Category A: check the language before you book.** Trafikverket lists the translations above for **category B only** [[src:tv-languages]]. It says nothing about a translated test for category A, so expect the questions in **Swedish**. The alternative Trafikverket offers is a test with an **interpreter**. Choose in the booking service or ask Trafikverket in good time – and learn the Swedish words in the [dictionary](#dictionary).
+:::
 
 If you cannot read and understand any of these, you can apply to take the test **with an interpreter**. Then you sit with the examiner and the interpreter in a separate room, and the test time for car and motorcycle is [[fact:theory.interpreterMinutes]] minutes [[src:tv-languages]].
 

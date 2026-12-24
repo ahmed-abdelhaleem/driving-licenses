@@ -8,6 +8,13 @@ goals:
   - Use a systematic way of looking – far, near, mirrors, sides
   - Predict how a situation can develop and act before it becomes critical
   - Keep safety margins and communicate clearly with other road users
+recap:
+  - "Look **far ahead**, near, to the sides, in the mirrors – and again."
+  - "Ask all the time: **what could happen, and what would I do?**"
+  - "Look for clues: a ball, wheels turning, brake lights far ahead, a bus at a stop."
+  - "Someone too close behind you? **Increase** the gap to the vehicle in front."
+  - "If you cannot see the truck driver's face in the mirror, the driver **cannot see you**."
+updated: 24 December 2026
 sources: [tsfs-2011-20, tsfs-2011-19, tf, tv-driving-b]
 ---
 

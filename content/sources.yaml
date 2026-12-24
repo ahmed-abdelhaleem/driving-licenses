@@ -14,7 +14,7 @@
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/
   alt: https://rkrattsbaser.gov.se/sfst?bet=1998:1276
   section: https://lagen.nu/1998:1276#K{k}P{p}
-  accessed: 2026-10-25
+  accessed: 2026-12-24
   note: The main Swedish traffic rules (speed, right of way, overtaking, parking, lights, loads, seat belts, helmets, motorways).
 
 - id: vmf
@@ -27,7 +27,7 @@
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vagmarkesforordning-200790_sfs-2007-90/
   alt: https://rkrattsbaser.gov.se/sfst?bet=2007:90
   section: https://lagen.nu/2007:90#K{k}P{p}
-  accessed: 2026-10-25
+  accessed: 2026-12-24
   note: Defines every road sign, additional panel, traffic signal, road marking, police signal and level-crossing signal, and what each one means.
 
 - id: kkl
@@ -40,7 +40,7 @@
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/korkortslag-1998488_sfs-1998-488/
   alt: https://rkrattsbaser.gov.se/sfst?bet=1998:488
   section: https://lagen.nu/1998:488#K{k}P{p}
-  accessed: 2026-10-25
+  accessed: 2026-12-24
   note: Licence categories, ages, learner permit, practice driving, supervisors, risk education, probation, revocation.
 
 - id: kkf
@@ -53,7 +53,7 @@
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/korkortsforordning-1998980_sfs-1998-980/
   alt: https://rkrattsbaser.gov.se/sfst?bet=1998:980
   section: https://lagen.nu/1998:980#K{k}P{p}
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: tbl
   short: Trafikbrottslagen
@@ -65,7 +65,7 @@
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1951649-om-straff-for-vissa-trafikbrott_sfs-1951-649/
   alt: https://rkrattsbaser.gov.se/sfst?bet=1951:649
   section: https://lagen.nu/1951:649#P{p}
-  accessed: 2026-10-25
+  accessed: 2026-12-24
   note: Careless driving, unlicensed driving, drink and drug driving limits, leaving the scene of an accident.
 
 - id: vtdl
@@ -78,7 +78,7 @@
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2001559-om-vagtrafikdefinitioner_sfs-2001-559/
   alt: https://rkrattsbaser.gov.se/sfst?bet=2001:559
   section: https://lagen.nu/2001:559#P{p}
-  accessed: 2026-10-25
+  accessed: 2026-12-24
   note: Legal definitions of vehicle types and weights (car, passenger car, light truck, motorcycle, moped, trailer, total weight, kerb weight).
 
 - id: vtdf
@@ -91,7 +91,7 @@
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2001651-om-vagtrafikdefinitioner_sfs-2001-651/
   alt: https://rkrattsbaser.gov.se/sfst?bet=2001:651
   section: https://lagen.nu/2001:651#P{p}
-  accessed: 2026-10-25
+  accessed: 2026-12-24
   note: Legal definitions of road parts and places (road, carriageway, lane, shoulder, main road, motorway, built-up area, pedestrian crossing, parking, stopping).
 
 # ---------- Transportstyrelsen regulations (TSFS) ----------
@@ -190,7 +190,7 @@
   publisher: Transportstyrelsen
   kind: official-web
   url: https://www.transportstyrelsen.se/sv/vagtrafik/korkort/ta-korkort/korkortstillstand/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: ts-practice
   short: Transportstyrelsen – övningsköra
@@ -208,7 +208,7 @@
   publisher: Transportstyrelsen
   kind: official-web
   url: https://www.transportstyrelsen.se/sv/vagtrafik/korkort/ta-korkort/handledarskap-och-ovningskorning/handledare/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: ts-intro-removed
   short: Transportstyrelsen news 2026
@@ -271,7 +271,7 @@
   publisher: Transportstyrelsen
   kind: official-web
   url: https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/lagar-och-regler/regler-for-vag/kommande-korkortsregler/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: ts-signs
   short: Transportstyrelsen – vägmärken
@@ -312,7 +312,7 @@
   publisher: Trafikverket
   kind: official-web
   url: https://www.trafikverket.se/korkort/korkortsprov/personbil-och-latt-lastbil/kunskapsprov-b/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: tv-driving-b
   short: Trafikverket – körprov B
@@ -321,7 +321,7 @@
   publisher: Trafikverket
   kind: official-web
   url: https://www.trafikverket.se/korkort/ta-korkort/personbil-och-latt-lastbil/sa-gar-korprovet-till/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: tv-languages
   short: Trafikverket – språk
@@ -330,7 +330,7 @@
   publisher: Trafikverket
   kind: official-web
   url: https://www.trafikverket.se/korkort/ta-korkort/personbil-och-latt-lastbil/teoriprovet-pa-annat-sprak/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: tv-mc
   short: Trafikverket – motorcykel
@@ -339,7 +339,7 @@
   publisher: Trafikverket
   kind: official-web
   url: https://www.trafikverket.se/korkort/ta-korkort/motorcykel/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: tv-prices
   short: Trafikverket – priser
@@ -348,7 +348,7 @@
   publisher: Trafikverket
   kind: official-web
   url: https://www.trafikverket.se/korkort/boka-betala-och-avboka-prov/priser/
-  accessed: 2026-10-25
+  accessed: 2026-12-24
 
 - id: tv-booking
   short: Trafikverket – boka och betala
@@ -908,7 +908,7 @@
   publisher: UK Government, Department for Transport (GOV.UK)
   kind: official-web
   url: https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
-  accessed: 2026-10-25
+  accessed: 2026-12-24
   note: Used only for general first-aid advice at a crash, such as not removing a motorcyclist's helmet unless it is essential. In Sweden the emergency number is 112.
 
 - id: polisen-wildlife-2025
@@ -940,3 +940,107 @@
   url: https://www.viltolycka.se/fragor-svar/
   accessed: 2026-10-25
   note: Which animals must be reported, which need not (for example hare, badger and fox), and passing a wildlife crash site.
+
+# ---------- Owning a vehicle, breakdowns ----------
+- id: tsl
+  short: Trafikskadelagen
+  title: Trafikskadelag (1975:1410)
+  titleEn: Traffic Damage Act (1975:1410)
+  publisher: Sveriges riksdag / Regeringskansliet
+  kind: law
+  consolidated: amended up to and including SFS 2026:1970
+  url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikskadelag-19751410_sfs-1975-1410/
+  alt: https://rkrattsbaser.gov.se/sfst?bet=1975:1410
+  section: https://lagen.nu/1975:1410#P{p}
+  accessed: 2026-12-24
+
+- id: fof
+  short: Fordonsförordningen
+  title: Fordonsförordning (2009:211)
+  titleEn: Vehicle Ordinance (2009:211)
+  publisher: Sveriges riksdag / Regeringskansliet
+  kind: law
+  consolidated: amended up to and including SFS 2026:2014
+  url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/fordonsforordning-2009211_sfs-2009-211/
+  alt: https://rkrattsbaser.gov.se/sfst?bet=2009:211
+  section: https://lagen.nu/2009:211#K{k}P{p}
+  accessed: 2026-12-24
+
+- id: fsl
+  short: Vägtrafikskattelagen
+  title: Vägtrafikskattelag (2006:227)
+  titleEn: Road Traffic Tax Act (2006:227)
+  publisher: Sveriges riksdag / Regeringskansliet
+  kind: law
+  consolidated: amended up to and including SFS 2025:1369
+  url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vagtrafikskattelag-2006227_sfs-2006-227/
+  alt: https://rkrattsbaser.gov.se/sfst?bet=2006:227
+  section: https://lagen.nu/2006:227#K{k}P{p}
+  accessed: 2026-12-24
+
+- id: vtrf
+  short: Registreringsförordningen
+  title: Förordning om fordons registrering och användning (2019:383)
+  titleEn: Ordinance on the registration and use of vehicles (2019:383)
+  publisher: Sveriges riksdag / Regeringskansliet
+  kind: law
+  consolidated: amended up to and including SFS 2026:1037
+  url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2019383-om-fordons-registrering-och_sfs-2019-383/
+  alt: https://rkrattsbaser.gov.se/sfst?bet=2019:383
+  section: https://lagen.nu/2019:383#K{k}P{p}
+  accessed: 2026-12-24
+
+- id: ts-insurance
+  short: Transportstyrelsen – trafikförsäkring
+  title: Trafikförsäkring
+  titleEn: Traffic insurance
+  publisher: Transportstyrelsen
+  kind: official-web
+  url: https://www.transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/trafikforsakring/
+  accessed: 2026-12-24
+
+- id: ts-inspection
+  short: Transportstyrelsen – besiktning
+  title: Besiktning av fordon
+  titleEn: Vehicle inspection
+  publisher: Transportstyrelsen
+  kind: official-web
+  url: https://www.transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/fordonsbesiktning/
+  accessed: 2026-12-24
+
+- id: ts-tax
+  short: Transportstyrelsen – fordonsskatt
+  title: Fordonsskatt
+  titleEn: Vehicle tax
+  publisher: Transportstyrelsen
+  kind: official-web
+  url: https://www.transportstyrelsen.se/sv/vagtrafik/fordon/skatter-och-avgifter/fordonsskatt/
+  accessed: 2026-12-24
+
+- id: ts-ownership
+  short: Transportstyrelsen – ägarbyte
+  title: Ägarbyte av fordon
+  titleEn: Change of vehicle owner
+  publisher: Transportstyrelsen
+  kind: official-web
+  url: https://www.transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/agarbyte/
+  accessed: 2026-12-24
+
+- id: uk-hc-maintenance
+  short: UK Highway Code
+  title: The Highway Code – Annex 6, vehicle maintenance, safety and security
+  titleEn: The Highway Code (UK) – Annex 6, vehicle maintenance, safety and security
+  publisher: UK Government, Department for Transport (GOV.UK)
+  kind: official-web
+  url: https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security
+  accessed: 2026-12-24
+  note: Used only for practical advice that Swedish law does not regulate – burst tyres, overheated engines and vehicle fires.
+
+- id: mcf-ev
+  short: Myndigheten för civilt försvar
+  title: Elbilar – säker användning och laddning
+  titleEn: Electric cars – safe use and charging
+  publisher: Myndigheten för civilt försvar (Swedish Civil Defence Agency)
+  kind: official-web
+  url: https://www.mcf.se/sv/rad-till-privatpersoner/brandsakerhet/brandsakerhet-i-hemmet/ladda-och-hantera-dina-batterier-sakert/elbilar---saker-anvandning-och-laddning/
+  accessed: 2026-12-24

@@ -8,6 +8,13 @@ goals:
   - Name the main ways road traffic affects health, climate and the environment
   - Understand emission standards (Euro classes) and where they matter
   - Know what you can do – choice of vehicle and tyres, washing and maintenance
+recap:
+  - "Burning petrol and diesel releases **carbon dioxide** (climate) and **nitrogen dioxide and particles** (health)."
+  - "Brakes, tyres and the road wear also release particles – even from **electric** cars."
+  - "Low speed: the **engine** makes most noise. Higher speed: the **tyres** do."
+  - "Environmental zone **class 2** and **class 3** apply to cars; class 3 is the strictest."
+  - "Wash the car in a **car wash**, never in the street."
+updated: 24 December 2026
 sources: [ts-air, ts-climate, ts-noise, ts-zones, tf, eu-168-2013, hbg-wash, ts-eco, tsfs-2011-20, tsfs-2011-19]
 ---
 

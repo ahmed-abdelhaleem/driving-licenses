@@ -8,6 +8,13 @@ goals:
   - Prepare the car and yourself for winter conditions
   - Recognise where and when the road is most slippery
   - Drive smoothly with large margins on snow and ice
+recap:
+  - "Most slippery: around **0 °C**, on **bridges**, in **shade** and where others brake and start."
+  - "Stopping distance on ice can be **ten times** longer."
+  - "Everything smoothly: gentle gas, gentle brake, gentle steering, high gear."
+  - "Clear **all** windows, the roof, the lights and the number plates before you leave."
+  - "Test the grip by braking gently where nobody is behind you."
+updated: 24 December 2026
 sources: [tf, tsfs-2009-19, ts-winter-tyres, ts-lighting, tsfs-2011-20, uk-hc-weather]
 ---
 
