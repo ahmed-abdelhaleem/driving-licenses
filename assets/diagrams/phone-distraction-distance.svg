@@ -13,7 +13,7 @@
   <rect class="d-chip" x="28" y="94" width="624" height="32" rx="6"/>
   <rect class="d-car-b" x="28" y="94" width="278" height="32" rx="6"/>
   <text class="d-tw-b" x="167" y="115" text-anchor="middle" style="font-size:14px">70 km/h → 39 m blind</text>
-  <text class="d-ts" x="318" y="115">Nearly two semi-trailers end-to-end</text>
+  <text class="d-ts" x="318" y="115">More than 8 car lengths</text>
 
   <rect class="d-chip" x="28" y="134" width="624" height="32" rx="6"/>
   <rect class="d-bad" x="28" y="134" width="358" height="32" rx="6"/>

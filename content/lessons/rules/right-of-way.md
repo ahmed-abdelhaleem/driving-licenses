@@ -102,7 +102,7 @@ So when you **turn left**, you let **oncoming** traffic – going straight or tu
 
 ## Trains, trams and emergency vehicles
 
-You must **give free way** to **trains**, to **trams** (unless a sign gives the tram driver a [[term:vajningsplikt|duty to give way]]), and to **emergency vehicles** using siren and blue lights – stopping if necessary [[src:tf|2:5]]. See [[lesson:basic-duties]] and [[lesson:railway-crossings]].
+You must **give free passage** to **trains**, to **trams** (unless a sign gives the tram driver a [[term:vajningsplikt|duty to give way]]), and to **emergency vehicles** using siren and blue lights – stopping if necessary [[src:tf|2:5]]. See [[lesson:basic-duties]] and [[lesson:railway-crossings]].
 
 ## Buses leaving a bus stop
 

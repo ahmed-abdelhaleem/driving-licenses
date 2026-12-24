@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" role="img" aria-labelledby="basic-duties-core-t basic-duties-core-d">
   <title id="basic-duties-core-t">Core legal duties of every road user in Sweden</title>
-  <desc id="basic-duties-core-d">Four core pillars from chapter 2 and 3 of the Road Traffic Ordinance (Trafikförordningen). 1. Duty of care (TrF 2:1): avoid crashes and show special consideration for children, older people, school crossing patrols (skolpatruller) and people with disabilities. 2. Give free way (TrF 2:5): make way and stop if needed for emergency vehicles with siren/blue lights, and trains/trams. 3. Signal clearly in good time (TrF 3:65–66): signal sideways moves with indicators, stop cancelling once finished – signalling never gives priority. 4. Processions and licence (TrF 2:6; KKL 3:15): never cut through military columns, rescue columns, led groups of children or funeral processions, and always carry your licence.</desc>
+  <desc id="basic-duties-core-d">Four core pillars from chapter 2 and 3 of the Road Traffic Ordinance (Trafikförordningen). 1. Duty of care (TrF 2:1): avoid crashes and show special consideration for children, older people, school crossing patrols (skolpatruller) and people with disabilities. 2. Leave a free passage (TrF 2:5): make way and stop if needed for emergency vehicles with siren/blue lights, and trains/trams. 3. Signal clearly in good time (TrF 3:65–66): signal sideways moves with indicators, stop cancelling once finished – signalling never gives priority. 4. Processions and licence (TrF 2:6; KKL 3:15): never cut through military columns, rescue columns, led groups of children or funeral processions, and always carry your licence.</desc>
   <rect class="d-panel" x="10" y="12" width="660" height="286" rx="12"/>
   <text class="d-tb" x="28" y="38">Fundamental rules for every road user (TrF kap. 2–3 &amp; KKL 3 kap. 15 §)</text>
 
@@ -15,7 +15,7 @@
   <!-- Box 2 -->
   <rect class="d-chip" x="352" y="54" width="302" height="108" rx="10"/>
   <rect class="d-bad" x="366" y="66" width="196" height="26" rx="6"/>
-  <text class="d-tw-b" x="464" y="84" text-anchor="middle" style="font-size:13.5px">2. Yield free way (TrF 2:5)</text>
+  <text class="d-tw-b" x="464" y="84" text-anchor="middle" style="font-size:13.5px">2. Leave a free passage (TrF 2:5)</text>
   <text class="d-ts" x="366" y="110">Pull aside smoothly and stop if needed for</text>
   <text class="d-ts" x="366" y="128">emergency vehicles with blue lights/siren,</text>
   <text class="d-ts" x="366" y="146">and give way to trains and trams.</text>

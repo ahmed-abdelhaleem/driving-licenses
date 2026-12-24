@@ -12,7 +12,8 @@ The theory test itself is the same for manual and automatic cars; the paths diff
 
 ## What is on the site
 
-- **Structured lessons** (68) in six stages that build on each other: foundations, signs and markings, traffic rules, your vehicle, risk and conditions, you and the environment – plus a licence guide for the practical steps. Every lesson starts with goals, explains in simple words, quotes the Swedish law text next to an English translation where the law matters, and ends with a short recap.
+- **A course** of 68 lessons in six stages that build on each other: foundations, signs and markings, traffic rules, your vehicle, risk and conditions, you and the environment. Every lesson starts with goals, ends with a recap and five questions, and is ticked off with four right. Every stage ends with a **checkpoint** (15 questions, 12 to pass). A licence guide with the practical steps stands beside the course.
+- **One clear next step**: the start page and the course roadmap always show what to do next, how many mistakes are due for repetition (a wrong answer comes back until it has been right three times, over about five days), and how ready you are in each of the five test areas.
 - **Every official road sign, marking and signal** (345, with 613 images) with an English name, the meaning translated from the official description, and practical advice.
 - **A dictionary** of 209 Swedish licence and traffic words with plain-English definitions, law references, related words, two-way flashcards, and – for 184 of them – a sign, photo or diagram.
 - **Search** across lessons, signs and dictionary words, in English or Swedish (e.g. `B1`, `väjningsplikt`, `roundabout`).
@@ -21,7 +22,7 @@ The theory test itself is the same for manual and automatic cars; the paths diff
 - **Offline support**: once opened over HTTPS (or `localhost`), a service worker and web app manifest cache the lessons, signs, diagrams, photos, search index and question bank so you can keep studying without a connection.
 - **Sources**: a page listing every source with its publisher, link and the date it was checked. Citations in the lessons link to the exact chapter and section of the law.
 
-Progress (finished lessons, wrong answers, saved questions, flashcards, exam results) is stored only in your own browser and can be exported/imported as JSON.
+Progress (learned lessons, checkpoints, wrong answers, saved questions, flashcards, exam results) is stored only in your own browser and can be copied out and restored as text or a JSON file.
 
 ## Accuracy and sources
 
@@ -48,7 +49,7 @@ The site is fully static. `docs/index.html` is the standalone page (GitHub Pages
 
 ```
 content/
-  paths.yaml            the three study paths and their modules
+  paths.yaml            the three courses: stages, their goals and lessons
   lessons/<module>/*.md lessons (Markdown with shortcodes, see below)
   questions/*.yaml      practice and exam questions
   glossary.yaml         the dictionary
@@ -78,6 +79,8 @@ docs/                   the built site (generated – do not edit)
 Containers: `::: law tf 3:14` (Swedish law text + translation), `::: tip`, `::: warning`, `::: note`, `::: key`, `::: example`, `::: steps`, and `::: only car-manual motorcycle` for text that only belongs to some paths (`car` = both car paths).
 
 ### Question fields
+
+The right answer must not be the longest one: `npm test` fails when it stands out. `node scripts/tools/qopts.mjs stat` shows the balance, and `node scripts/tools/qnumbers.mjs` lists questions with a number that their lesson does not contain. `python3 scripts/tools/laws.py fetch`, `cites` and `quotes` compare every law citation and quote with the current law texts.
 
 `id`, `area` (rules, safety, vehicle, environment, personal), `paths` (default: all), `lesson`, `q`, `options`, `answer` (0-based; options are shuffled when shown), `explain`, `src` (list of `source|location`), optional `image` (`sign:`, `photo:`, `fig:`), `fix: true` to keep the written option order, and `exam: false` for practice-only questions.
 

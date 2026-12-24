@@ -125,7 +125,7 @@ const State = {
     };
   },
   importData(raw) {
-    if (!raw || typeof raw !== 'object') throw new Error('Invalid backup file');
+    if (!raw || typeof raw !== 'object' || !raw.v) throw new Error('Invalid backup file');
     const arr = (k) => (Array.isArray(raw[k]) ? raw[k].filter((x) => typeof x === 'string') : []);
     this.path = typeof raw.path === 'string' ? raw.path : '';
     this.theme = raw.theme === 'light' || raw.theme === 'dark' ? raw.theme : '';

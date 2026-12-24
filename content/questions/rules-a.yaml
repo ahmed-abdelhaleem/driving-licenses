@@ -500,9 +500,9 @@
   area: rules
   lesson: right-of-way
   q: A tram approaches a junction where no sign gives the tram driver a duty to give way. What do you do?
-  options: ["Give the tram free way", "The tram must give way to you if you come from the right", "Sound the horn", "Drive first if you are faster"]
+  options: ["Let the tram pass", "The tram must give way to you if you come from the right", "Sound the horn", "Drive first if you are faster"]
   answer: 0
-  explain: You must give **free way** to trains and trams – unless a road sign gives the tram driver a duty to give way.
+  explain: You must let trains and trams pass – unless a road sign gives the tram driver a duty to give way.
   src: ["tf|2:5"]
 
 - id: rw-block-junction

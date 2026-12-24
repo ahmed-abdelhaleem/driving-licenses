@@ -66,7 +66,7 @@ The law gives **no number** – your distance must be long enough for the **spee
 
 When you drive behind a slow vehicle on a road where others want to overtake, leave a **gap** so that an overtaking car can pull in between you.
 
-## Give free way to emergency vehicles and trains
+## Give free passage to emergency vehicles and trains
 
 ::: law tf 2:5
 > En trafikant skall lämna fri väg för

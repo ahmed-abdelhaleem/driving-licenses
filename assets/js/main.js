@@ -46,7 +46,7 @@ const App = {
         title = viewNotFound();
     }
     document.title = title ? `${title} · Övningskör` : 'Övningskör';
-    const navKey = { lesson: 'learn', sign: 'signs', term: 'dictionary', quiz: 'practice', exam: 'practice' }[view] || view;
+    const navKey = view === 'quiz' && args[0] === 'check' ? 'learn' : { lesson: 'learn', sign: 'signs', term: 'dictionary', quiz: 'practice', exam: 'practice' }[view] || view;
     $$('#mainnav a').forEach((a) => (a.dataset.nav === navKey ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
     const main = $('#main');
     hydrateSigns(main);
@@ -91,9 +91,11 @@ function syncThemeBtn() {
   if (!btn) return;
   const t = State.theme;
   const label = t === 'light' ? 'Light' : t === 'dark' ? 'Dark' : 'Auto';
-  const icon = t === 'light' ? '☀' : t === 'dark' ? '☾' : '◐';
+  const icon = t === 'light' ? '<circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>'
+    : t === 'dark' ? '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/>'
+      : '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>';
   $('#theme-label', btn).textContent = label;
-  $('.theme-icon', btn).textContent = icon;
+  $('.theme-icon', btn).innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">${icon}</svg>`;
   btn.setAttribute('aria-label', `Theme: ${label}`);
 }
 

@@ -212,7 +212,7 @@ const State = {
     };
   },
   importData(raw) {
-    if (!raw || typeof raw !== 'object') throw new Error('Invalid backup file');
+    if (!raw || typeof raw !== 'object' || !raw.v) throw new Error('Invalid backup file');
     const arr = (k) => (Array.isArray(raw[k]) ? raw[k].filter((x) => typeof x === 'string') : []);
     this.path = typeof raw.path === 'string' ? raw.path : '';
     this.theme = raw.theme === 'light' || raw.theme === 'dark' ? raw.theme : '';
@@ -1235,7 +1235,7 @@ function viewHome() {
   <section class="section">
     <h2>The road to your licence</h2>
     <ol class="journey">
-      <li><div><h3>${stepLink('learner-permit', 'Get a learner’s permit')}</h3><p>Apply to Transportstyrelsen with a health declaration and an eyesight certificate. It costs ${esc(F.prices.permit.value)}, takes ${esc(F.permit.processing.value)} and is valid for ${esc(F.permit.validity.value)}.</p></div></li>
+      <li><div><h3>${stepLink('learner-permit', 'Get a learner’s permit')}</h3><p>Apply to Transportstyrelsen with a health declaration and an eyesight certificate. Applying is ${esc(F.prices.permit.value)}. It takes ${esc(F.permit.processing.value)}, and the permit is valid for ${esc(F.permit.validity.value)}.</p></div></li>
       <li><div><h3>${stepLink('practice-driving', 'Practise')}</h3><p>At a driving school, privately with an approved supervisor, or both.${mc ? '' : ` Cars: from ${esc(F.ages.practiceCar.value)}.`}</p></div></li>
       <li><div><h3>${stepLink('risk-education', 'Do the risk education')}</h3><p>Two compulsory parts, done before the tests. The car course and the motorcycle course are separate.</p></div></li>
       <li><div><h3>${stepLink('theory-test', 'Pass the theory test')}</h3><p>${esc(F.theory.questions.value)} questions in ${esc(F.theory.minutes.value)} minutes; ${esc(F.theory.passMark.value)} of ${esc(F.theory.scored.value)} points to pass. ${mc ? 'Trafikverket lists translated tests for category B only, so check the language before you book.' : `The category B test can be taken in English.${p ? '' : ' For motorcycles, check the language before you book.'}`}</p></div></li>
@@ -1346,7 +1346,7 @@ function viewLesson(id, sectionId) {
     : (next ? { href: `#lesson.${next.id}`, dir: 'Next', label: next.title }
       : (p ? { href: `#learn.${p.id}`, dir: 'Back to', label: 'Your course' } : null));
   const courseP = pathById(State.path);
-  const mobileCourse = courseP ? `<details class="mobile-course"><summary>${stageN ? `Stage ${stageN} of ${stages.length} · lesson ${mod.lessons.indexOf(id) + 1} of ${mod.lessons.length}` : esc(courseP.title)}</summary><div class="mobile-course-body rail-body">${courseNavHtml(courseP, id)}</div></details>` : '';
+  const mobileCourse = courseP ? `<details class="mobile-course"><summary>${stageN ? `Stage ${stageN}: ${esc(mod.title)} · ${mod.lessons.indexOf(id) + 1} of ${mod.lessons.length}` : esc(courseP.title)}</summary><div class="mobile-course-body rail-body">${courseNavHtml(courseP, id)}</div></details>` : '';
   const h2s = (l.headings || []).filter((h) => h.level === 'h2' && h.text && h.text.trim());
   const tocHtml = h2s.length >= 3
     ? `<nav class="toc" id="lesson-toc" aria-label="On this page"><span class="toc-label">On this page</span>${h2s.map((h) => `<a href="#lesson.${esc(l.id)}.${esc(h.id)}" data-h="${esc(h.id)}">${esc(h.text)}</a>`).join('')}</nav>`
@@ -1913,8 +1913,10 @@ function viewProgress() {
     <section class="section"><h2>Are you ready for the test?</h2>${p ? `<p style="margin-bottom:1rem">${Course.readyToBook(p) ? '<strong class="ok-text">Yes, by this site\'s yardstick.</strong> Every area is ready and you passed your last two practice exams.' : 'Aim for “Ready” in all five areas and a pass in your last two practice exams before you book.'}</p>` : ''}${readinessHtml(State.path)}</section>
     ${weakLessons.length ? `<section class="section"><h2>Lessons to revisit</h2><p class="muted" style="margin:-.5rem 0 1rem">Lessons where you have questions currently marked wrong.</p><div class="quick">${weakLessons.map(({ lesson, wrong }) => `<a href="#lesson.${esc(lesson.id)}"><strong>${esc(lesson.title)}</strong><span>${plural(wrong, 'question')} to review · open lesson →</span></a>`).join('')}</div></section>` : ''}
     <section class="section"><h2>Exams</h2>${State.exams.length ? `<ul>${State.exams.map((e) => `<li>${fmtDate(e.date)} · ${esc(C().pathLabels[e.path] || e.path)} · <strong>${e.right}/${e.total}</strong> ${e.pass ? '(pass)' : '(fail)'}</li>`).join('')}</ul>` : '<p class="muted">No exams yet.</p>'}</section>
-    <section class="section"><h2>Back up or move devices</h2><p class="muted">Export your progress to a JSON file, or restore a saved backup on another browser or device.</p>
-      <p class="btn-row" style="margin-top:.6rem"><button type="button" class="btn ghost small" id="export-prog">Download backup (.json)</button><label class="btn ghost small" for="import-prog" style="cursor:pointer">Restore from file</label><input id="import-prog" type="file" accept=".json,application/json" hidden></p>
+    <section class="section"><h2>Back up or move devices</h2><p class="muted">Copy your progress as text, keep it somewhere safe, and paste it here in another browser or on another device. You can also use a file, where your browser allows downloads.</p>
+      <p class="btn-row" style="margin-top:.6rem"><button type="button" class="btn small" id="copy-prog">Copy backup</button><button type="button" class="btn ghost small" id="export-prog">Download file</button><label class="btn ghost small" for="import-prog" style="cursor:pointer">Restore from file</label><input id="import-prog" type="file" accept=".json,application/json" hidden></p>
+      <p style="margin-top:.8rem"><label class="small" for="backup-text">Backup text</label><textarea class="field backup-text" id="backup-text" rows="3" spellcheck="false" placeholder="Paste a backup here to restore it"></textarea></p>
+      <p class="btn-row" style="margin-top:.4rem"><button type="button" class="btn ghost small" id="paste-prog">Restore from text</button></p>
       <p class="small" id="backup-msg" aria-live="polite" style="margin-top:.45rem"></p></section>
     <section class="section"><h2>Start over</h2><p class="muted">Removes learned lessons, checkpoints, answer history and exam results from this browser.</p><p class="btn-row" style="margin-top:.6rem"><button class="btn ghost" id="reset">Clear my progress</button></p><p id="reset-confirm" hidden class="btn-row" style="margin-top:.6rem"><span>Clear everything?</span><button class="btn small" id="reset-yes">Yes, clear</button><button class="btn small ghost" id="reset-no">Cancel</button></p></section>`;
   $('#export-prog').addEventListener('click', () => {
@@ -1926,22 +1928,37 @@ function viewProgress() {
     a.download = `ovningskor-progress-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    $('#backup-msg').textContent = 'Backup downloaded.';
+    $('#backup-msg').textContent = 'Your browser should now save the file. If nothing happens, use “Copy backup”.';
   });
+  $('#copy-prog').addEventListener('click', async () => {
+    const box = $('#backup-text');
+    box.value = JSON.stringify(State.exportData());
+    box.select();
+    try {
+      await navigator.clipboard.writeText(box.value);
+      $('#backup-msg').textContent = 'Backup copied. Paste it somewhere safe.';
+    } catch (err) {
+      $('#backup-msg').textContent = 'Copy the marked text and keep it somewhere safe.';
+    }
+  });
+  const restore = (text) => {
+    try {
+      State.importData(JSON.parse(text));
+    } catch (err) {
+      $('#backup-msg').textContent = 'That is not a backup from Övningskör. Nothing was changed.';
+      return;
+    }
+    $('#pathsel').value = State.path || '';
+    syncThemeBtn();
+    Practice.session = null;
+    App.render();
+    $('#backup-msg').textContent = 'Backup restored.';
+  };
+  $('#paste-prog').addEventListener('click', () => restore($('#backup-text').value));
   $('#import-prog').addEventListener('change', async (e) => {
     const f = e.target.files && e.target.files[0];
     if (!f) return;
-    try {
-      const parsed = JSON.parse(await f.text());
-      State.importData(parsed);
-      $('#pathsel').value = State.path || '';
-      if (typeof syncThemeBtn === 'function') syncThemeBtn();
-      Practice.session = null;
-      App.render();
-      $('#backup-msg').textContent = 'Backup restored.';
-    } catch (err) {
-      $('#backup-msg').textContent = 'Could not read backup file. Choose a JSON file exported from Övningskör.';
-    }
+    restore(await f.text());
   });
   $('#reset').addEventListener('click', () => { $('#reset-confirm').hidden = false; });
   $('#reset-no').addEventListener('click', () => { $('#reset-confirm').hidden = true; });
@@ -2004,7 +2021,7 @@ const App = {
         title = viewNotFound();
     }
     document.title = title ? `${title} · Övningskör` : 'Övningskör';
-    const navKey = { lesson: 'learn', sign: 'signs', term: 'dictionary', quiz: 'practice', exam: 'practice' }[view] || view;
+    const navKey = view === 'quiz' && args[0] === 'check' ? 'learn' : { lesson: 'learn', sign: 'signs', term: 'dictionary', quiz: 'practice', exam: 'practice' }[view] || view;
     $$('#mainnav a').forEach((a) => (a.dataset.nav === navKey ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
     const main = $('#main');
     hydrateSigns(main);
@@ -2049,9 +2066,11 @@ function syncThemeBtn() {
   if (!btn) return;
   const t = State.theme;
   const label = t === 'light' ? 'Light' : t === 'dark' ? 'Dark' : 'Auto';
-  const icon = t === 'light' ? '☀' : t === 'dark' ? '☾' : '◐';
+  const icon = t === 'light' ? '<circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>'
+    : t === 'dark' ? '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/>'
+      : '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>';
   $('#theme-label', btn).textContent = label;
-  $('.theme-icon', btn).textContent = icon;
+  $('.theme-icon', btn).innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">${icon}</svg>`;
   btn.setAttribute('aria-label', `Theme: ${label}`);
 }
 
