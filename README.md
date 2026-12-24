@@ -13,7 +13,7 @@ The theory test itself is the same for manual and automatic cars; the paths diff
 ## What is on the site
 
 - **Structured lessons** (65) in modules that follow the official course plans: your road to the licence, signs and markings, traffic rules, the vehicle, driving safely, environment and personal factors. Every lesson starts with goals, explains in simple words, and quotes the Swedish law text next to an English translation where the law matters.
-- **Every official road sign, marking and signal** (344, with 611 images) with an English name, the meaning translated from the official description, and practical advice.
+- **Every official road sign, marking and signal** (345, with 613 images) with an English name, the meaning translated from the official description, and practical advice.
 - **A dictionary** of 201 Swedish licence and traffic words with plain-English definitions, law references, related words, two-way flashcards, and – for 182 of them – a sign, photo or diagram.
 - **Search** across lessons, signs and dictionary words, in English or Swedish (e.g. `B1`, `väjningsplikt`, `roundabout`).
 - **Practice and an exam simulator**: 927 written questions plus 229 sign-recognition questions. The simulator builds a theory test like Trafikverket's: 70 questions (65 scored + 5 unscored trial questions), 50 minutes, pass mark 52, with a colour-coded review map, question filters and question bookmarking. Trafikverket does not publish how many questions each area gets, so the split between the five areas is this site's own choice.

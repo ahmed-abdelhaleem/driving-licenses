@@ -770,7 +770,12 @@
   "desc": [
    "Märket anger en korsning med järnväg eller spårväg där det finns bommar."
   ],
-  "alts": []
+  "alts": [
+   {
+    "code": "A35-2",
+    "img": "a35-2.png"
+   }
+  ]
  },
  {
   "cat": "A",
@@ -3252,6 +3257,19 @@
   },
   "desc": [
    "Märket anger att en cykelgata upphör. <b>Kommentar:</b> Det förekommer för närvarande inga närmare föreskrifter om vägmärkets storlekar. Andra vägmärken som E7 Gågata och E11 Rekommenderad lägre hastighet som kan förekomma i likande trafikmiljöer har storlekarna Liten 0,4 x 0,4 m, Normal 0,6 x 0,6 m och Stor 0,8 x 0,8 m."
+  ],
+  "alts": []
+ },
+ {
+  "cat": "E",
+  "catTitle": "Anvisningsmärken",
+  "label": "E35. Kör genom bommen",
+  "name": "Kör genom bommen",
+  "href": "/sv/om-oss/pressrum/nyhetsarkiv/2026/har-ar-de-nya-vagmarkena/",
+  "img": "e35-kor-genom-bommen.png",
+  "files": {},
+  "desc": [
+   "Märket anger att fordon som befinner sig mellan nedfällda bommar ska fortsätta färden genom bommen. Märket används på baksidan av anordningen Y3, bom."
   ],
   "alts": []
  },

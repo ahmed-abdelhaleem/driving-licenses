@@ -23,7 +23,7 @@
   titleEn: Road Signs Ordinance (2007:90)
   publisher: Sveriges riksdag / Regeringskansliet
   kind: law
-  consolidated: amended up to and including SFS 2025:268
+  consolidated: amended up to and including SFS 2026:2156 (new sign A35 and E35 from 5 January 2027)
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vagmarkesforordning-200790_sfs-2007-90/
   alt: https://rkrattsbaser.gov.se/sfst?bet=2007:90
   section: https://lagen.nu/2007:90#K{k}P{p}
@@ -49,7 +49,7 @@
   titleEn: Driving Licence Ordinance (1998:980)
   publisher: Sveriges riksdag / Regeringskansliet
   kind: law
-  consolidated: amended up to and including SFS 2026:470
+  consolidated: amended up to and including SFS 2026:2052
   url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/korkortsforordning-1998980_sfs-1998-980/
   alt: https://rkrattsbaser.gov.se/sfst?bet=1998:980
   section: https://lagen.nu/1998:980#K{k}P{p}
@@ -433,6 +433,14 @@
   accessed: 2026-10-25
 
 # ---------- Transportstyrelsen brochures (with official English versions) ----------
+- id: ts-new-signs-2027
+  short: Transportstyrelsen – nya vägmärken 2027
+  title: Här är de nya vägmärkena (14 December 2026)
+  titleEn: Here are the new road signs
+  publisher: Transportstyrelsen
+  kind: official-web
+  url: https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/har-ar-de-nya-vagmarkena/
+  accessed: 2026-12-24
 - id: ts-roundabout
   short: Transportstyrelsen – Att köra i cirkulationsplats
   title: Att köra i cirkulationsplats (publication TS 201509)
@@ -865,6 +873,22 @@
   accessed: 2026-10-25
   note: Used only for general advice on being seen, visors and clothing. UK traffic law itself does not apply in Sweden.
 
+- id: uk-hc-using
+  short: Highway Code – using the road
+  title: The Highway Code – Using the road (rules 159 to 203)
+  publisher: UK Government, Department for Transport (GOV.UK)
+  kind: official-web
+  url: https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203
+  accessed: 2026-11-12
+  note: Used only for driving technique. UK law does not apply in Sweden.
+- id: uk-hc-care
+  short: Highway Code – extra care
+  title: The Highway Code – Road users requiring extra care (rules 204 to 225)
+  publisher: UK Government, Department for Transport (GOV.UK)
+  kind: official-web
+  url: https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225
+  accessed: 2026-11-12
+  note: Used only for driving technique. UK law does not apply in Sweden.
 - id: sgi-mc
   short: SGI Motorcycle Handbook
   title: Motorcycle Driver's Handbook

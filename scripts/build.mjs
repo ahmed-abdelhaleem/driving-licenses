@@ -284,6 +284,7 @@ const lessons = lessonsRaw.map((l) => {
     module: l.module,
     paths: l.paths || ['car-manual', 'car-automatic', 'motorcycle'],
     goals: l.goals || [],
+    recap: (l.recap || []).map((r) => md.renderInline(String(r), env)),
     minutes: Math.max(2, Math.round(words / MIN_WPM)),
     html,
     headings: env.headings || [],

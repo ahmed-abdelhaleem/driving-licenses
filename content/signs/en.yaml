@@ -267,7 +267,9 @@ A34:
   lesson: warning-signs
 A35:
   en: Level crossing with barriers
-  text: Warns of a crossing with a railway or tramway where there are barriers.
+  text: Warns of a crossing with a railway or tramway where there are barriers. From 5 January 2027 the sign has a new picture – a modern barrier over the tracks instead of the old gate. The old signs may stay up until 12 November 2041, so you will meet both.
+  variants:
+    A35-2: Level crossing with barriers – new design from 5 January 2027
   tip: "Never rely on open barriers alone – always look and listen for trains, and never drive onto the tracks unless you can clear the other side without stopping."
   kw: [railway crossing, train, gates, bommar]
   related: [A36, A37, A39]
@@ -1139,6 +1141,13 @@ E34:
   kw: [end of bicycle street]
   related: [E33]
   lesson: special-areas
+E35:
+  en: Drive through the barrier
+  text: Vehicles that are between closed barriers must carry on through the barrier. The sign is placed on the back of level crossing barriers. It is new from 5 January 2027.
+  tip: "Barriers are made to swing away or break without seriously damaging the vehicle. Trafikverket and the municipalities decide where the sign is put up, so the same rule applies even if you see only the text *Kör genom bommen*, or nothing at all."
+  kw: [trapped, stuck on the tracks, barriers down, bommar, railway]
+  related: [A35, Y3]
+  lesson: railway-crossings
 
 # ---------------------------------------------------------------- F: direction signs
 # Colour rule (VMF 2:14): blue = public roads, green = motorways and expressways,
@@ -2278,10 +2287,10 @@ Y2:
   quiz: false
 Y3:
   en: Level crossing barrier
-  text: A full or half barrier. It has at least one lamp showing flashing red light towards approaching traffic from when it starts to lower until it is fully raised. The back of the barrier may have the text "Kör genom bommen" (drive through the barrier).
-  tip: If you get trapped between the barriers, drive straight out through the barrier – that is what the text on its back tells you to do.
+  text: A full or half barrier. It has at least one lamp showing flashing red light towards approaching traffic from when it starts to lower until it is fully raised. The back of the barrier may show sign E35 (from 5 January 2027) or the text "Kör genom bommen" (drive through the barrier).
+  tip: If you get trapped between the barriers, drive straight out through the barrier – that is what the sign or text on its back tells you to do.
   kw: [railway barrier, boom gate, bom]
-  related: [Y1, A35]
+  related: [Y1, A35, E35]
   lesson: railway-crossings
 Y4:
   en: Level crossing marker board

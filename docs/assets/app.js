@@ -1073,6 +1073,7 @@ function viewLesson(id, sectionId) {
     ${l.goals.length ? `<div class="goals"><h2>In this lesson</h2><ul>${l.goals.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></div>` : ''}
     ${tocHtml}
     <div class="prose" id="lesson-body">${l.html}</div>
+    ${l.recap.length ? `<section class="recap"><h2>Remember this</h2><ul>${l.recap.map((r) => `<li>${r}</li>`).join('')}</ul></section>` : ''}
     ${qs.length ? `<section class="check-yourself"><h2>Check yourself</h2><p class="muted">${plural(Math.min(3, qs.length), 'question')} from this lesson. Answer to see the explanation.</p><div id="cy"></div><p class="btn-row" style="margin-top:1rem"><a class="btn ghost small" href="#quiz.lesson.${id}">All ${qs.length} questions for this lesson</a></p></section>` : ''}
     <p class="btn-row section"><button class="btn ${State.done.has(id) ? 'ghost' : ''}" id="mark-done">${State.done.has(id) ? 'Marked as done ✓ (undo)' : 'Mark lesson as done'}</button></p>
     <section class="lesson-sources"><h2>Sources for this lesson</h2><ol>${sources}</ol></section>

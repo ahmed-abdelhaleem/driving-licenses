@@ -391,6 +391,9 @@ main { min-width: 0; outline: none; }
 .goals { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1.1rem; }
 .goals h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-2); margin-bottom: 0.35rem; }
 .goals ul { margin: 0; padding-left: 1.2rem; }
+.recap { margin-top: 2.5rem; max-width: var(--measure); background: var(--yellow-soft); border: 1px solid var(--line); border-left: 6px solid var(--yellow); border-radius: var(--radius); padding: 1rem 1.2rem; }
+.recap h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+.recap ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; }
 .toc { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; align-items: center; margin-top: 0.9rem; font-size: var(--step--1); }
 .toc-label { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.78rem; color: var(--ink-2); margin-right: 0.2rem; }
 .toc a { text-decoration: none; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-weight: 600; }

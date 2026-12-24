@@ -8,7 +8,15 @@ goals:
   - Recognise the signs and safety devices at a level crossing
   - Know exactly when you may not drive onto a level crossing
   - Know what to do if your vehicle stops on the tracks
-sources: [tf, vmf, vtdf, tsfs-2019-74, tv-level-crossings]
+recap:
+  - "Slow down so that you **can stop** before every level crossing, and look and listen both ways."
+  - "Red light, bell or a barrier that is **going down, down or going up**: stop and wait."
+  - "Never drive onto the crossing unless there is **room for your whole vehicle** on the other side."
+  - "**No parking within 30 metres** before or after the crossing, and no stopping on it."
+  - "No overtaking just before or on the crossing, unless it has barriers or road traffic lights."
+  - "Stuck on the tracks: **everyone out**, then call **112**. Trapped between barriers: **drive through the barrier**."
+updated: 24 December 2026
+sources: [tf, vmf, vtdf, tsfs-2019-74, tv-level-crossings, ts-new-signs-2027]
 ---
 
 ## What is a level crossing?
@@ -17,9 +25,9 @@ A **level crossing** ([[term:plankorsning|sv]]) is a crossing **at the same leve
 
 ## The signs before a crossing
 
-[[signs:A35,A36,A37,A38-1,A38-2,A38-3,A39-1,A39-3]]
+[[signs:A35,A35-2,A36,A37,A38-1,A38-2,A38-3,A39-1,A39-3]]
 
-- [[sign:A35|A35]] – a railway crossing **with barriers** ahead.
+- [[sign:A35|A35]] – a railway crossing **with barriers** ahead. From **5 January 2027** the sign gets a new picture: a modern **barrier** instead of the old gate. Old signs may stay up until **2041**, so learn both [[src:vmf|2:5]] [[src:ts-new-signs-2027]].
 - [[sign:A36|A36]] – a railway crossing **without barriers** ahead.
 - [[sign:A37|A37]] – a **tramway** crossing without barriers ahead.
 - [[sign:A38|A38]] – count-down markers: three stripes, two stripes, one stripe – each marks a third of the distance left [[src:vmf|2:5]].
@@ -35,10 +43,11 @@ The warning signs A35–A37 are used outside built-up areas, and in built-up are
 - **[[sign:Y2|Y2 bell]]** – a ringing sound: **stop** [[src:vmf|6:6]].
 - **[[sign:Y3|Y3 barrier]]** – **full barriers** close the whole road; **half barriers** close only the right-hand lane for traffic approaching the crossing [[src:tv-level-crossings]]. A lamp on the barrier flashes red from when it starts to go down until it is fully up again [[src:vmf|6:7]]. The back of the barrier may say *Kör genom bommen* – "drive through the barrier" [[src:vmf|6:8]].
 
+- **[[sign:Y4|Y4 marker board]]** – makes the crossing easier to see [[src:vmf|6:9]].
+
 The warning always **starts with flashing red lights and a bell** before the barriers come down [[src:tv-level-crossings]].
 
 [[photo:level-crossing-tram]]
-- **[[sign:Y4|Y4 marker board]]** – makes the crossing easier to see [[src:vmf|6:9]].
 
 ## When you may not drive onto the crossing
 
@@ -95,4 +104,8 @@ Trafikverket's answer: **stop before the barriers if you can. If you cannot – 
 4. Only if there is time and it is clearly safe: try to move the vehicle off the tracks.
 :::
 
-If you are trapped **between closed barriers**, remember the text that may be on the back of the barrier: *Kör genom bommen* – drive through the barrier [[src:vmf|6:8]].
+### Trapped between closed barriers
+
+[[signs:E35]]
+
+**Drive straight out through the barrier.** Barriers are made to swing away or break without seriously damaging your vehicle [[src:ts-new-signs-2027]]. The back of the barrier may show the new sign [[sign:E35|E35]] (from 5 January 2027) or the text *Kör genom bommen* – "drive through the barrier" [[src:vmf|6:8]].

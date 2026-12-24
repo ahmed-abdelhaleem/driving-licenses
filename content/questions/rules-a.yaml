@@ -986,11 +986,12 @@
 - id: lc-trapped
   area: rules
   lesson: railway-crossings
-  q: You are trapped on a level crossing between closed barriers. What may the text on the back of the barrier tell you?
-  options: ["Kör genom bommen – drive through the barrier", "Vänta – wait", "Backa – reverse", "Ring – call"]
+  q: Both barriers come down while your car is on the level crossing. What should you do?
+  image: "sign:E35"
+  options: ["Drive on, straight through the barrier", "Stop beside the tracks and sound the horn", "Get out and lift the barrier by hand", "Reverse to the middle and wait for the train"]
   answer: 0
-  explain: The back of a barrier may say *Kör genom bommen* – **drive through the barrier**. The barrier is built to give way.
-  src: ["vmf|6:8"]
+  explain: "**Drive through the barrier.** It is made to swing away or break without seriously damaging the car, while a train cannot stop in time. The green sign E35 (new from 5 January 2027) or the text *Kör genom bommen* on the back of the barrier tells you the same thing."
+  src: ["vmf|6:8", ts-new-signs-2027]
 
 - id: lc-stop-look-listen
   area: rules
