@@ -12,7 +12,7 @@ The theory test itself is the same for manual and automatic cars; the paths diff
 
 ## What is on the site
 
-- **A course** of 68 lessons in six stages that build on each other: foundations, signs and markings, traffic rules, your vehicle, risk and conditions, you and the environment. Every lesson starts with goals, ends with a recap and five questions, and is ticked off with four right. Every stage ends with a **checkpoint** (15 questions, 12 to pass). A licence guide with the practical steps stands beside the course.
+- **Structured lessons** (68) in a course of six stages that build on each other: foundations, signs and markings, traffic rules, your vehicle, risk and conditions, you and the environment. Every lesson starts with goals, ends with a recap and five questions, and is ticked off with four right. Every stage ends with a **checkpoint** (15 questions, 12 to pass). A licence guide with the practical steps stands beside the course.
 - **One clear next step**: the start page and the course roadmap always show what to do next, how many mistakes are due for repetition (a wrong answer comes back until it has been right three times, over about five days), and how ready you are in each of the five test areas.
 - **Every official road sign, marking and signal** (345, with 613 images) with an English name, the meaning translated from the official description, and practical advice.
 - **A dictionary** of 209 Swedish licence and traffic words with plain-English definitions, law references, related words, two-way flashcards, and – for 184 of them – a sign, photo or diagram.
