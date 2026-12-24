@@ -8,6 +8,13 @@ goals:
   - Know the legal helmet requirements for riders and passengers
   - Recognise an approved motorcycle helmet and wear it correctly
   - Choose protective clothing that protects and makes you visible
+recap:
+  - "Helmet for **both** rider and passenger; the rider is responsible for passengers **under 15**."
+  - "Look for the **E mark**: ECE 22.05 or 22.06. Fasten the strap properly."
+  - "No stickers, paint, holes or add-ons on the shell; replace a helmet after a hard blow."
+  - "No law on clothing, but jacket, trousers, gloves and boots with protectors prevent injuries."
+  - "**Bright colours** by day, **reflective material** in the dark."
+updated: 24 December 2026
 sources: [tf, tsfs-2017-94, tsfs-2011-19, tv-mc-safety]
 ---
 

@@ -8,6 +8,13 @@ goals:
   - Know the car's different ways of braking
   - Understand what ABS does and how to brake with and without it
   - Make an effective emergency stop like the one in the driving test
+recap:
+  - "A **locked wheel** cannot steer. **ABS** stops the wheels locking, so you can brake hard **and** steer."
+  - "ABS does not promise a shorter stop, and never replaces speed and distance."
+  - "Emergency stop: brake **as hard as you can at once** and keep the pressure, even if the pedal pulses."
+  - "Long descent: low gear, so the brakes do not **overheat** and lose their effect."
+  - "Pulling to one side, a soft pedal or a red brake light: have it repaired before you drive."
+updated: 24 December 2026
 sources: [tv-driving-b, tsfs-2011-20, tv-vehicle-safety, uk-hc-general]
 ---
 

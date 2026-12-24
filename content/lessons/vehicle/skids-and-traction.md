@@ -8,6 +8,14 @@ goals:
   - Explain what affects grip and how weight transfer changes it
   - Recognise understeer and oversteer and know how to respond
   - Know how drive type, aquaplaning and ESC affect the car
+recap:
+  - "Grip is **shared**: what you use for braking is not left for steering."
+  - "**Understeer** = the front slides, the car goes wide. Ease off and steer a little less."
+  - "**Oversteer** = the rear slides. Ease off and steer **in the direction of the skid**."
+  - "**Four-wheel drive** helps you accelerate – not brake or steer."
+  - "**Aquaplaning**: ease off the accelerator, no hard braking or sharp steering."
+  - "A flashing **ESC** light means the road is slippery: slow down."
+updated: 24 December 2026
 sources: [tsfs-2011-20, tv-vehicle-safety, ts-tyres, tf, uk-hc-general, uk-hc-weather]
 ---
 

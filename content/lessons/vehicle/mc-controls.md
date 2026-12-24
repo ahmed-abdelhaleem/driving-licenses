@@ -8,6 +8,13 @@ goals:
   - Know where every control is and which hand or foot works it
   - Know the usual gear pattern and how to move off and change gear
   - Understand low-speed control with the clutch, as in the manoeuvre test
+recap:
+  - "Right hand: **throttle and front brake**. Right foot: **rear brake**. Left hand: **clutch**. Left foot: **gears**."
+  - "Gear pattern: **1 – N – 2 – 3 – 4 – 5 (– 6)**."
+  - "Crawling: steady throttle, slipping clutch, light **rear** brake, eyes up."
+  - "Indicators often do **not** switch themselves off."
+  - "Mirrors show little – always do a **shoulder check**."
+updated: 24 December 2026
 sources: [tsfs-2011-19, tv-mc, eu-168-2013]
 ---
 

@@ -8,6 +8,14 @@ goals:
   - Know why bends are the most common place for motorcycle crashes
   - Understand counter-steering and leaning
   - Choose speed, position and line so you keep a margin through the bend
+recap:
+  - "Most fatal motorcycle crashes are **single-vehicle** crashes, and the most common place is a **bend**."
+  - "Finish braking **before** you lean; steady throttle through the bend."
+  - "**Look** where you want to go – the motorcycle follows your eyes."
+  - "**Counter-steering**: push the right grip to go right, the left grip to go left."
+  - "Keep your **head and shoulders** out of the oncoming lane, not only the wheels."
+  - "Too fast into the bend? Keep looking through it and **lean more** – do not panic-brake."
+updated: 24 December 2026
 sources: [tv-mc-safety, tsfs-2011-19, tv-mc, tf]
 ---
 

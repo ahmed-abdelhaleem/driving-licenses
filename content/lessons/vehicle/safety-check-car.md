@@ -8,6 +8,13 @@ goals:
   - Carry out each check in the driving test's safety check
   - Recognise common faults and suggest what to do
   - Understand why a car with faults must not be driven
+recap:
+  - "Lights, wipers, steering, brakes, tyres, fluids, warning lights – be ready to check each one **and** say what you would do about a fault."
+  - "The brake pedal should be **firm** and stop well above the floor."
+  - "Oil, coolant and brake fluid: between **MIN and MAX**. Never open the coolant cap on a hot engine."
+  - "Tyre pressure: check **cold tyres** against the owner's manual."
+  - "Faults in brakes, steering, tyres or lights in darkness: **do not drive**."
+updated: 24 December 2026
 sources: [tv-driving-b, tsfs-2011-20, ts-tyres, tf]
 ---
 

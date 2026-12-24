@@ -8,6 +8,13 @@ goals:
   - Know the minimum tread depths in summer and in winter conditions
   - Know when winter tyres are required and what counts as winter road conditions
   - Know the rules for studded tyres and the advice on pressure and placement
+recap:
+  - "Minimum tread: **1.6 mm** in summer conditions, **3 mm** on winter tyres when they are required."
+  - "Winter tyres are required **1 December – 31 March** when there are **winter road conditions**."
+  - "Winter road conditions = snow, ice, slush or frost on **any part** of the road."
+  - "Studded tyres: allowed **1 October – 15 April**, otherwise only in winter road conditions. Never mix studded and non-studded."
+  - "Put the **best tyres on the rear axle** – also on front-wheel-drive cars."
+updated: 24 December 2026
 sources: [tf, tsfs-2009-19, ts-winter-tyres, ts-tyres]
 ---
 

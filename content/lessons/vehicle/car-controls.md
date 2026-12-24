@@ -8,6 +8,12 @@ goals:
   - Set up a safe driving position before you drive
   - Know what the pedals and main switches do
   - React correctly to red and yellow warning lights
+recap:
+  - "Set up in this order: **seat, backrest, head restraint, steering wheel, mirrors, belt**."
+  - "**Red** warning light: stop as soon as it is safe. **Yellow**: drive carefully and have it checked soon. **Green and blue**: information."
+  - "Mirrors never show everything. **Mirror – signal – shoulder check** before every change of position."
+  - "The windscreen pillars can hide a pedestrian or cyclist – move your head at junctions."
+updated: 24 December 2026
 sources: [tv-driving-b, tsfs-2011-20, tf]
 ---
 
@@ -29,8 +35,8 @@ At the driving test you must adjust the **seat, [[term:nackstod|head restraint]]
 
 | Pedal | Manual car | Automatic car |
 |---|---|---|
-| Left | **Clutch** (left foot) | – (no clutch; often a wide brake pedal) |
-| Middle | **Brake** (right foot) | – |
+| Left | **Clutch** (left foot) | – (there is no clutch pedal) |
+| Middle | **Brake** (right foot) | **Brake** (right foot) – often a wider pedal |
 | Right | **Accelerator** (right foot) | **Accelerator** (right foot) |
 
 In an automatic car there are only two pedals: **brake and accelerator, both with the right foot**. The left foot rests. See [[lesson:manual-gearbox]] or [[lesson:automatic-gearbox]].

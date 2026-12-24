@@ -8,6 +8,13 @@ goals:
   - Explain weight transfer and why the front brake matters most
   - Make an efficient, controlled emergency stop with both brakes
   - Know what ABS does on a motorcycle and how to brake in a bend
+recap:
+  - "The **front brake** gives about **three-quarters** of the braking power – but always use **both**."
+  - "**Squeeze** progressively; never grab."
+  - "Brake **upright and before the bend**."
+  - "With ABS: brake hard and keep the pressure. Without: as hard as you can without locking a wheel."
+  - "Must you brake in a bend? Gently with both brakes, or straighten up first if there is room."
+updated: 24 December 2026
 sources: [tv-mc, tsfs-2011-19, eu-168-2013, tv-mc-safety]
 ---
 

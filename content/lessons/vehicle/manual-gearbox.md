@@ -8,6 +8,14 @@ goals:
   - Explain what the clutch does and what the biting point is
   - Move off, change gear and stop smoothly
   - Use the gears for engine braking and economical driving
+recap:
+  - "Clutch **down** = engine and wheels disconnected. The **biting point** is where the car wants to move."
+  - "Hill start: parking brake on, find the biting point, give gas, release the brake."
+  - "Change up **early** and drive in the highest gear the engine handles without struggling."
+  - "Long, steep descent: a **low gear** lets the engine hold the speed and keeps the brakes cool."
+  - "Never coast in neutral or with the clutch down."
+  - "Park **in gear** with the parking brake on."
+updated: 24 December 2026
 sources: [tv-driving-b, tsfs-2011-20, uk-hc-general]
 ---
 

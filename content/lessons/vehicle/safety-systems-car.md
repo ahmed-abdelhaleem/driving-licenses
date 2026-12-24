@@ -8,6 +8,13 @@ goals:
   - Explain how belts, airbags and head restraints protect you
   - Know the main driver-assistance systems and what they do
   - Understand why assistance systems never replace an attentive driver
+recap:
+  - "**Passive** safety protects you in a crash (belt, airbag). **Active** safety helps you avoid it (ABS, ESC, automatic braking)."
+  - "The **seat belt** matters most: tight, low over the hips, over the middle of the shoulder."
+  - "No child under about **140 cm** in front of an **active airbag**."
+  - "Head restraint: high and close, so it protects your neck when you are hit **from behind**."
+  - "Assistance systems have limits. **You** are always responsible."
+updated: 24 December 2026
 sources: [tv-vehicle-safety, tv-car-safety, tf, ts-children, tsfs-2011-20]
 ---
 

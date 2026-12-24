@@ -8,6 +8,14 @@ goals:
   - Know what each selector position does and when to use it
   - Drive an automatic smoothly using only the right foot
   - Park an automatic safely and use engine braking downhill
+recap:
+  - "Two pedals, **one foot**: the right foot brakes and accelerates, the left foot rests."
+  - "Select **P** and **R** only when the car stands **still**."
+  - "In D or R the car **creeps** as soon as you release the brake."
+  - "Long, steep descent: choose a lower range (**L**, **B**, **2** or **M –**)."
+  - "Parking: foot brake → **parking brake** → **P**."
+  - "A driving test in an automatic gives **code 78**: automatic cars only."
+updated: 24 December 2026
 sources: [ts-card, ts-b, tv-driving-b]
 ---
 
@@ -60,7 +68,7 @@ An automatic gives less engine braking in D than a manual car in a low gear. On 
 
 ## Parking
 
-Stop with the brake, select **P**, and apply the **parking brake** – especially on a slope. Then switch off. Many cars apply the electric parking brake automatically.
+Stop with the foot brake, apply the **parking brake**, select **P**, release the foot brake and switch off. Many cars apply the electric parking brake automatically.
 
 ::: warning P is not a brake
 P locks the gearbox with a small pin. On a steep slope, put on the **parking brake before** you select P and release the foot brake, so the weight of the car rests on the brake and not on the pin.

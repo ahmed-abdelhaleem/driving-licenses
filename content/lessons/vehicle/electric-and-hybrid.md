@@ -8,6 +8,13 @@ goals:
   - Tell battery-electric, hybrid and plug-in hybrid cars apart
   - Know how an electric car drives differently and what that means for safety
   - Know the rules for charging places
+recap:
+  - "**Battery electric** and **plug-in hybrid** cars charge from the grid; an ordinary **hybrid** does not."
+  - "Expect **instant power**, more **weight** and almost no **sound** at low speed."
+  - "Regenerative braking charges the battery, but use the foot brake to stop properly."
+  - "Cold weather shortens the **range**."
+  - "Only vehicles that can be **plugged in** may park at a charging place."
+updated: 24 December 2026
 sources: [tf, vmf, ts-future, ts-faq, tv-theory-b]
 ---
 

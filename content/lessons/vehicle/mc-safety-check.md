@@ -8,6 +8,13 @@ goals:
   - Carry out each check in the riding test's safety check
   - Recognise common faults and suggest what to do
   - Know the extra checks a motorcycle needs compared with a car
+recap:
+  - "Know the list: lights and horn, brakes, tyres and rims, chain, stand, mirrors, bearings, suspension, oil, kill switch."
+  - "The brake light must come on with **both** the front lever and the rear pedal."
+  - "**Chain**: right slack, clean and lubricated. Too loose can jump off; too tight wears the bearings."
+  - "The **side stand** must fold up fully and stay there."
+  - "For every fault, be ready to say **what you would do**."
+updated: 24 December 2026
 sources: [tv-mc, tsfs-2011-19, tf]
 ---
 
