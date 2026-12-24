@@ -7,10 +7,10 @@
   lesson: basic-duties
   q: Who does the law say you must show **special consideration** for?
   options:
-    - Children, older people, school crossing patrols and people with a visible disability or illness
-    - Only pedestrians at crossings
-    - Drivers of emergency vehicles only
-    - Cyclists on cycle tracks only
+    - "Children, older people and people with a visible disability"
+    - "Only pedestrians who are standing at a crossing"
+    - "Only drivers of buses, taxis and emergency vehicles"
+    - "Cyclists on cycle tracks, but not on the carriageway"
   answer: 0
   explain: The duty of care requires special consideration for **children, older people, school crossing patrols** and people who clearly have a **disability or illness** that hinders them in traffic.
   src: ["tf|2:1"]
@@ -29,10 +29,10 @@
   lesson: basic-duties
   q: You are below the alcohol limit but feel clearly affected after one drink. May you drive?
   options:
-    - No – nobody may drive who cannot drive safely, whatever the limit
-    - Yes – you are below the limit
-    - Yes, if you drive slowly
-    - Yes, if a passenger has a licence
+    - "No – you must also be able to drive safely"
+    - "Yes – below the limit you may always drive"
+    - "Yes – if you drive slowly and only a short way"
+    - "Yes – if there is a passenger with a licence"
   answer: 0
   explain: A vehicle may not be driven by anyone who – because of illness, tiredness, alcohol or other substances, or any other reason – **cannot drive safely**. This applies whatever the limits say.
   src: ["tf|3:1"]
@@ -42,10 +42,10 @@
   lesson: basic-duties
   q: What does the law say about the distance to the vehicle in front?
   options:
-    - It must be long enough to avoid running into it if it slows down or stops, and make overtaking easier for others
-    - At least 3 seconds
-    - At least 50 metres outside built-up areas
-    - At least one car length per 10 km/h
+    - "You must be able to stop if it slows down or stops"
+    - "It must be at least 50 metres outside built-up areas"
+    - "It must be at least one car length for every 10 km/h"
+    - "It must be exactly 3 seconds in all weather conditions"
   answer: 0
   explain: The law gives **no number**. The distance must be adapted so there is **no risk of running into** the vehicle in front if it slows down or stops, and so that others can **overtake** more easily. 3 seconds is only a rule of thumb.
   src: ["tf|3:2"]
@@ -55,10 +55,10 @@
   lesson: basic-duties
   q: An ambulance with siren and blue lights comes up behind you. What does the law require?
   options:
-    - Make way for it – and stop if necessary
-    - Speed up to the speed limit
-    - Stop at once wherever you are
-    - Nothing, if you are on a main road
+    - "Make way, and stop if you need to"
+    - "Speed up so that it is not held up"
+    - "Stop at once, wherever you happen to be"
+    - "Drive on as usual if you are on a main road"
   answer: 0
   explain: A road user must **make way** for an emergency vehicle using its siren and blue lights, and **stop if necessary**. Usually you move as far right as you safely can and slow down.
   src: ["tf|2:5"]
@@ -68,10 +68,10 @@
   lesson: basic-duties
   q: You wait at a red light. A fire engine with siren and blue lights needs to get past you. What should you do?
   options:
-    - Make room as well as you safely can without creating new danger – check the traffic around you
-    - Drive straight out into the junction against red
-    - Stay still – red always means stop
-    - Turn off the engine
+    - "Make room as well as you can without causing danger"
+    - "Drive straight out into the junction against the red light"
+    - "Stay exactly where you are, because red always means stop"
+    - "Switch off the engine and show that you have seen it"
   answer: 0
   explain: You must make way and stop if necessary – but do what you **safely** can. A sudden move into a junction can cause a collision; the duty of care still applies.
   src: ["tf|2:5", "tf|2:1"]
@@ -90,10 +90,10 @@
   lesson: basic-duties
   q: You indicate that you are going to change lanes. Does that give you the right to move over?
   options:
-    - No – you must still make sure it can be done without danger or unnecessary obstruction
-    - Yes – after three flashes
-    - Yes, if you indicate in good time
-    - Yes, on a motorway
+    - "No – you must still check that it is safe"
+    - "Yes – after the indicator has flashed three times"
+    - "Yes – if you have indicated in good time"
+    - "Yes – but only on motorways and expressways"
   answer: 0
   explain: Signalling **does not give you the right** to go. You must still make sure the manoeuvre can be done without danger or unnecessary obstruction.
   src: ["tf|3:66", "tf|3:43"]
@@ -103,10 +103,10 @@
   lesson: basic-duties
   q: When must you use the direction indicator?
   options:
-    - When you start from the roadside, turn, turn around, change lanes or otherwise move sideways noticeably
-    - Only when there are other vehicles around
-    - Only when turning left
-    - Only in built-up areas
+    - "Whenever you turn, change lanes or move noticeably sideways"
+    - "Only when you can see that there are other vehicles around"
+    - "Only when you turn left, because right turns are obvious"
+    - "Only in built-up areas and on roads with several lanes"
   answer: 0
   explain: You must signal when you intend to **start from the roadside, turn around, turn, change lanes** or otherwise move sideways in a way that is not insignificant – in good time, clearly, and stop when the manoeuvre is done.
   src: ["tf|3:65"]
@@ -116,10 +116,10 @@
   lesson: basic-duties
   q: When may you use the horn?
   options:
-    - When needed to prevent danger – and no longer than necessary
-    - To greet friends
-    - To tell a slow driver to hurry up
-    - Whenever you overtake
+    - "When it is needed to prevent danger"
+    - "When you want to greet somebody you know"
+    - "When a slow driver should let you pass"
+    - "Every time you overtake another vehicle"
   answer: 0
   explain: The horn – and a flash of the headlights – may only be used when needed to **prevent danger**, and not longer than necessary.
   src: ["tf|3:64"]
@@ -129,10 +129,10 @@
   lesson: basic-duties
   q: Part of your load falls onto the road. What must you do?
   options:
-    - Remove it at once – or, if you cannot, warn others until it is removed
-    - Drive on and report it the next day
-    - Nothing if it is small
-    - Call a tow truck and drive on
+    - "Remove it at once, or warn others until it is gone"
+    - "Drive on and report it to the police the next day"
+    - "Nothing, if it is lighter than about five kilograms"
+    - "Move it over to the oncoming traffic's side of the road"
   answer: 0
   explain: Whoever has caused something dangerous to be on the road must **remove it immediately**. If that is not possible, they must **warn others** – for example by marking it – until it has been removed.
   src: ["tf|2:10"]
@@ -142,10 +142,10 @@
   lesson: basic-duties
   q: You accidentally knock over a road sign. What should you do?
   options:
-    - Put it back, or tell the police or road authority at once
-    - Leave it – it is the municipality's job
-    - Take it with you
-    - Put it anywhere at the roadside
+    - "Put it back, or report it at once"
+    - "Leave it – the municipality checks all signs"
+    - "Take it with you so that nobody runs over it"
+    - "Lay it down at the roadside, face down"
   answer: 0
   explain: You may never move or change a road sign or other traffic device. If you have knocked one over, put it back or tell the **police or road authority** at once.
   src: ["tf|2:9"]
@@ -155,10 +155,10 @@
   lesson: basic-duties
   q: Which of these is against the rules?
   options:
-    - Letting the engine make more noise than necessary near homes
-    - Driving at the speed limit at night
-    - Using dipped beam in daylight
-    - Stopping at a red light
+    - "Letting the engine make needless noise near homes"
+    - "Driving at the speed limit at night past a hospital"
+    - "Using dipped beam in the middle of a sunny day"
+    - "Driving with the radio on in a residential area"
   answer: 0
   explain: A motor vehicle may not make more **noise** or exhaust fumes than necessary, and you may not drive around needlessly near homes.
   src: ["tf|4:7", "tf|4:8"]
@@ -168,7 +168,11 @@
   lesson: basic-duties
   exam: false
   q: A friend borrows your car in January and it has summer tyres in winter conditions. Who can be responsible?
-  options: ["Also you, as the owner", "Only your friend", "Only the tyre shop", "Nobody"]
+  options:
+    - "You too, as the owner"
+    - "Only your friend, as the driver"
+    - "Only the workshop that fitted the tyres"
+    - "Nobody, if the friend did not know"
   answer: 0
   explain: The **owner** is responsible for making sure the vehicle is not used in breach of certain rules – for example winter tyres when required, or overloading – even when someone else drives it.
   src: ["tf|1:5"]
@@ -188,10 +192,10 @@
   lesson: road-position
   q: In town, a street has a 50 km/h limit and two marked lanes in your direction. Which lane may you use?
   options:
-    - The lane most suitable for your onward journey
-    - Only the right-hand lane
-    - Only the left-hand lane
-    - Only the lane with the least traffic
+    - "The one that suits your onward journey best"
+    - "Only the right-hand one, except when you overtake"
+    - "Only the left-hand one, except when you turn right"
+    - "Only the one where there is least traffic"
   answer: 0
   explain: On roads with a limit of **70 km/h or lower** and at least two marked lanes in your direction, you may use the lane that is **most suitable** for your onward journey.
   src: ["tf|3:7"]
@@ -201,10 +205,10 @@
   lesson: road-position
   q: On a 50 km/h street with two lanes in your direction, when may you change lanes?
   options:
-    - Only to stop or park, to overtake, or to get into the right lane before a junction
-    - Whenever the other lane moves faster
-    - Never
-    - Only in queues
+    - "To overtake, to stop or park, or before a junction"
+    - "Whenever the other lane moves a little faster"
+    - "Never – you must stay in the lane you started in"
+    - "Only when there is a queue in both of the lanes"
   answer: 0
   explain: Where you may choose your lane freely, you may change lanes **only** to stop or park, to overtake, or to get into a suitable lane before turning.
   src: ["tf|3:9"]
@@ -214,10 +218,10 @@
   lesson: road-position
   q: There are dense queues in **all** lanes in your direction. Who may change lanes?
   options:
-    - Only the driver in the right-hand lane – others only to stop, park or get into the right lane for a junction
-    - Everyone, if they indicate
-    - Only the driver in the left-hand lane
-    - Nobody
+    - "The driver in the right-hand lane"
+    - "The driver in the left-hand lane"
+    - "Everybody who indicates in good time"
+    - "Nobody, until the queue has dissolved"
   answer: 0
   explain: In dense queues in all lanes, only the driver in the **rightmost** lane may change lanes. Others may only do so to stop or park, or to get into a suitable lane before a junction.
   src: ["tf|3:9"]
@@ -245,10 +249,10 @@
   lesson: road-position
   q: When may you reverse?
   options:
-    - Only when it can be done without danger or obstruction to others
-    - Only in car parks
-    - Never on public roads
-    - Whenever you have your hazard lights on
+    - "When there is no danger or obstruction to others"
+    - "Only in car parks and on private land"
+    - "Never on a public road, only on your own drive"
+    - "Whenever you have switched on the hazard lights"
   answer: 0
   explain: You may reverse or turn around only if it can be done **without danger or obstruction**. On motorways and expressways it is never allowed.
   src: ["tf|3:46", "tf|9:1"]
@@ -268,10 +272,10 @@
   lesson: speed-limits
   q: The limit is 90 km/h, but thick fog lets you see only 60 metres. How fast may you drive?
   options:
-    - Only so fast that you can stop within the distance you can see
-    - 90 km/h – the limit applies
-    - 70 km/h – the base speed
-    - 80 km/h if you use fog lights
+    - "So slowly that you can stop within what you see"
+    - "90 km/h, because the limit always applies"
+    - "70 km/h, because it is the base speed in fog"
+    - "80 km/h, as long as you use the fog lights"
   answer: 0
   explain: Your speed must always be adapted to the conditions, and never so high that you **cannot stop within the distance you can see**. The limit is a maximum, not a target.
   src: ["tf|3:14"]
@@ -308,10 +312,10 @@
   lesson: speed-limits
   q: In which of these situations does the law specifically require a low enough speed?
   options:
-    - When approaching a bus that has stopped to let passengers on or off
-    - On a straight motorway in good weather
-    - When overtaking
-    - When driving downhill on a dry road
+    - "When you come up to a bus that is letting people off"
+    - "When you drive on a straight motorway in good weather"
+    - "When you overtake a tractor on a wide country road"
+    - "When you drive on a main road outside a built-up area"
   answer: 0
   explain: The law lists situations needing low speed – among them approaching a **tram, bus or school bus** that has stopped for passengers, built-up areas, crossings, sharp bends, hill crests, dazzle, slippery roads, children and animals, road works and accidents.
   src: ["tf|3:15"]
@@ -320,7 +324,11 @@
   area: rules
   lesson: speed-limits
   q: The road is full of puddles and slush, and pedestrians walk on the pavement. What must you do?
-  options: ["Slow down so you do not splash them", "Keep the speed limit", "Sound the horn as a warning", "Drive in the middle of the road"]
+  options:
+    - "Slow down so that you do not splash them"
+    - "Keep to the limit – they can walk further in"
+    - "Sound the horn so that they move away"
+    - "Drive as close to the pavement as you can"
   answer: 0
   explain: On **dirty roads** where others risk being splashed, the law requires a low enough speed.
   src: ["tf|3:15"]
@@ -329,7 +337,11 @@
   area: rules
   lesson: speed-limits
   q: Is it allowed to drive unnecessarily slowly or brake suddenly without reason?
-  options: ["No – not if it hinders others", "Yes, always", "Yes, below 30 km/h", "Only on motorways"]
+  options:
+    - "No – not if it hinders others"
+    - "Yes – slow driving is always allowed"
+    - "Yes – if the limit is above 70 km/h"
+    - "Yes – if you use the hazard lights"
   answer: 0
   explain: You may not drive **unnecessarily slowly** or brake suddenly without good reason in a way that hinders others.
   src: ["tf|3:16"]
@@ -370,10 +382,10 @@
   paths: [motorcycle]
   q: Which trailer may a two-wheeled motorcycle tow?
   options:
-    - One at most 125 cm wide, weighing at most half the motorcycle's kerb weight – and never with passengers in it
-    - Any light trailer up to 750 kg
-    - Any trailer if the motorcycle has more than 50 kW
-    - Motorcycles may never tow trailers
+    - "A trailer up to half the motorcycle's kerb weight"
+    - "Any light trailer with a total weight up to 750 kg"
+    - "Any trailer, if the motorcycle has more than 50 kW"
+    - "None – a motorcycle may never tow a trailer"
   answer: 0
   explain: A two-wheeled motorcycle may tow a trailer of at most **125 cm** width that weighs at most **half the motorcycle's kerb weight**. Passengers may never ride in it.
   src: ["tf|4:15a", "tf|4:15b"]
@@ -382,7 +394,11 @@
   area: rules
   lesson: speed-limits
   q: What is the highest speed on a pedestrian street?
-  options: ["Walking pace", "20 km/h", "30 km/h", "10 km/h"]
+  options:
+    - "Walking pace"
+    - "20 km/h by day, 30 at night"
+    - "30 km/h"
+    - "10 km/h"
   answer: 0
   explain: On a pedestrian street and in a walking-speed area, vehicles may go at most **walking pace**.
   src: ["tf|8:1"]
@@ -411,10 +427,10 @@
   lesson: right-of-way
   q: At a junction without signs you have a car on your left. Its driver does not seem to slow down. What do you do?
   options:
-    - Be ready to stop – having priority never means you may ignore the risk
-    - Keep going – you have priority
-    - Sound the horn and accelerate
-    - Flash your headlights and keep going
+    - "Be ready to stop – you cannot rely on your right"
+    - "Keep your speed, because the other driver must give way"
+    - "Sound the horn and accelerate to get through first"
+    - "Flash your headlights and keep the same speed"
   answer: 0
   explain: "The car on your left must give way to you, but the **duty of care** still applies: if the other driver does not give way, you must do what you can to avoid a collision."
   src: ["tf|3:18", "tf|2:1"]
@@ -424,10 +440,10 @@
   lesson: right-of-way
   q: You drive out of a car park onto a street. A car comes from your **left**. Who goes first?
   options:
-    - The car on the street – you give way to everyone when leaving a car park
-    - You – the car comes from the left
-    - Whoever is faster
-    - You, if you indicate
+    - "The car on the street"
+    - "You, because it comes from your left"
+    - "You, if you have indicated in time"
+    - "The one who reaches the street first"
   answer: 0
   explain: When you come onto a road from a **car park, property, petrol station** or similar, you must give way to **every vehicle** whose path crosses yours – the right-hand rule does not apply.
   src: ["tf|3:21"]
@@ -437,10 +453,10 @@
   lesson: right-of-way
   q: You drive out of a driveway, across a pavement, onto the street. Who must you give way to?
   options:
-    - Pedestrians on the pavement and all vehicles on the street
-    - Only vehicles from the right
-    - Only vehicles from the left
-    - Nobody – the driveway is yours
+    - "Everybody on the pavement and on the street"
+    - "Only the vehicles that come from your right"
+    - "Only the pedestrians – not the vehicles on the street"
+    - "Nobody, because the right-hand rule applies"
   answer: 0
   explain: Driving out from a **property** across a footpath, you give way to **pedestrians** on it and to **all vehicles** on the road.
   src: ["tf|3:21", "tf|3:58"]
@@ -450,10 +466,10 @@
   lesson: right-of-way
   q: In which order do these decide who goes first at a junction?
   options:
-    - Police officer → traffic lights → signs and markings → general rules
-    - Signs → police officer → traffic lights → general rules
-    - Traffic lights → police officer → general rules → signs
-    - General rules → signs → traffic lights → police officer
+    - "Police officer → traffic lights → signs → general rules"
+    - "Signs → police officer → traffic lights → general rules"
+    - "Traffic lights → police officer → general rules → signs"
+    - "General rules → signs → traffic lights → police officer"
   answer: 0
   explain: A **police officer** overrides everything; a working **traffic light** overrides give-way and stop signs; **signs and markings** override the **general rules** such as the right-hand rule.
   src: ["tf|2:3", "tf|2:2"]
@@ -472,10 +488,10 @@
   lesson: right-of-way
   q: Four cars arrive at the same time at an unsigned crossroads, one from each direction. What happens?
   options:
-    - Nobody can go by the right-hand rule alone – the drivers must agree carefully
-    - The car going straight on goes first
-    - The biggest vehicle goes first
-    - The car from the north goes first
+    - "The drivers must agree – everybody has somebody on the right"
+    - "The car that is going straight on has priority over the rest"
+    - "The biggest vehicle goes first and the others follow after it"
+    - "The car that is turning left goes first to clear the junction"
   answer: 0
   explain: Everyone has a car on their right, so the **right-hand rule** cannot decide. The drivers must **agree** – carefully, with eye contact and clear signals.
   src: ["tf|3:18", "tf|2:1"]
@@ -494,10 +510,10 @@
   lesson: right-of-way
   q: The queue ahead continues through the junction. When may you drive into the junction?
   options:
-    - When there is room for your whole vehicle on the other side
-    - Whenever you have green
-    - When the car in front starts moving
-    - Never in a queue
+    - "When your whole vehicle has room on the other side"
+    - "As soon as the traffic light shows green for you"
+    - "As soon as the car in front of you starts moving"
+    - "When no vehicle is waiting on the crossing road"
   answer: 0
   explain: Drive so that you **will not block** crossing traffic if you have to stop. Wait before the junction until there is room on the other side.
   src: ["tf|3:20"]
@@ -506,7 +522,11 @@
   area: rules
   lesson: right-of-way
   q: A bus has stopped at a stop **without a traffic island**, and passengers are getting off. You pass on its right side (for example a tram in the middle of the street). What must you do?
-  options: ["Stop and let the passengers get on and off", "Drive past slowly", "Sound the horn", "Pass on the left instead"]
+  options:
+    - "Stop and let the passengers get on and off"
+    - "Drive past at walking pace, close to the kerb"
+    - "Sound the horn so that the passengers wait"
+    - "Drive past if you can keep one metre's distance"
   answer: 0
   explain: When you pass a tram or bus stopped at a stop **without a traffic island**, on its right side, you must **stop** and let passengers get on and off.
   src: ["tf|3:58"]
@@ -515,7 +535,11 @@
   area: rules
   lesson: right-of-way
   q: You meet pedestrians walking on a narrow road without a footpath. What must you do?
-  options: ["Give them enough room and time to step aside", "Sound the horn so they move", "Keep your speed – they must move", "Flash your lights"]
+  options:
+    - "Give them room and time to step aside"
+    - "Sound the horn so that they move off the road"
+    - "Keep your speed, because they must move"
+    - "Flash the main beam so that they see you"
   answer: 0
   explain: When you **meet or overtake** pedestrians, you must give them enough **room and time** to step aside.
   src: ["tf|3:58"]
@@ -535,10 +559,10 @@
   lesson: turning-and-lanes
   q: How do you position the car when you turn right at a junction?
   options:
-    - As close to the right edge of the carriageway as is suitable
-    - In the middle of the road
-    - Close to the centre line
-    - It does not matter
+    - "As close to the right edge as is suitable"
+    - "In the middle of your half of the carriageway"
+    - "As close to the centre line as possible"
+    - "Anywhere, as long as you indicate in time"
   answer: 0
   explain: When turning right, keep as close to the **right edge** as is suitable – then a cyclist cannot end up on your right.
   src: ["tf|3:26"]
@@ -548,10 +572,10 @@
   lesson: turning-and-lanes
   q: On a two-way road, where should you be when you turn left?
   options:
-    - As close to the centre of the carriageway as possible
-    - Close to the right edge
-    - In the oncoming lane
-    - Anywhere, if you indicate
+    - "As close to the centre of the road as possible"
+    - "As close to the right edge of the road as possible"
+    - "Partly in the oncoming lane, to give a better view"
+    - "Anywhere, as long as you indicate in time"
   answer: 0
   explain: When turning left on a two-way road, keep as close to the **centre** as possible – on a one-way road, close to the left edge – and end up on the right side of the road you turn into.
   src: ["tf|3:26"]
@@ -560,7 +584,11 @@
   area: rules
   lesson: turning-and-lanes
   q: Before you turn right, what does the law say you must pay special attention to?
-  options: ["The traffic behind you – for example cyclists on your right", "The traffic signals only", "The traffic on your left", "Pedestrians on the other side of the road"]
+  options:
+    - "The traffic behind you"
+    - "The traffic from the left"
+    - "The traffic lights for pedestrians"
+    - "The vehicles that are parked after the junction"
   answer: 0
   explain: A driver may turn only without danger or unnecessary obstruction to others going the same way, and **special attention** must be paid to the **traffic behind**.
   src: ["tf|3:26"]
@@ -570,10 +598,10 @@
   lesson: turning-and-lanes
   q: A cyclist is on your right before a junction. You will turn right. Which is true?
   options:
-    - The cyclist may be going straight on – or even left – so check the mirror and blind spot
-    - A cyclist on the right always turns right
-    - The cyclist must give way to you
-    - Cyclists must always wait behind cars
+    - "The cyclist may go straight on, so check the blind spot"
+    - "The cyclist will turn right, because they are on the right"
+    - "The cyclist must give way to you, because you indicate"
+    - "The cyclist must stop and wait until all cars have passed"
   answer: 0
   explain: Cyclists may keep to the **right** before a junction even when going **left** – they cross to the far side and turn there. Check your mirror and **blind spot** before turning right.
   src: ["tf|3:28"]
@@ -583,10 +611,10 @@
   lesson: turning-and-lanes
   q: You and an oncoming car both turn left at a junction. How do you pass each other?
   options:
-    - Left side to left side – in front of each other – if it can be done safely
-    - Right side to right side – behind each other
-    - One must wait until the other has turned
-    - It is forbidden for both to turn left at the same time
+    - "Left side to left side, in front of each other"
+    - "Right side to right side, behind each other"
+    - "One waits until the other has left the junction"
+    - "You may not both turn left at the same time"
   answer: 0
   explain: Two vehicles from opposite directions that **both turn left** may pass each other on the **left**, in front of each other, if it can be done without danger or inconvenience.
   src: ["tf|3:27"]
@@ -596,10 +624,10 @@
   lesson: turning-and-lanes
   q: Do you have to signal when you **enter** a roundabout?
   options:
-    - No – there is only one direction to drive
-    - Yes, always left
-    - Yes, always right
-    - Only in two-lane roundabouts
+    - "No – there is only one way to go"
+    - "Yes – always to the left before you enter"
+    - "Yes – always to the right before you enter"
+    - "Only if the roundabout has two lanes"
   answer: 0
   explain: Transportstyrelsen's guide says there is **no requirement to signal** when you drive into a roundabout. You must signal **right when you leave** and when you change lanes in it.
   src: [ts-roundabout]
@@ -618,10 +646,10 @@
   lesson: turning-and-lanes
   q: You leave a two-lane roundabout from the **left-hand lane**. What must you watch out for?
   options:
-    - Vehicles in the right-hand lane that may be going further round – you are changing lanes
-    - Nothing – the left lane has priority
-    - Pedestrians in the middle of the roundabout
-    - Only traffic entering the roundabout
+    - "Vehicles on your right that continue round"
+    - "Nothing – the left-hand lane has priority on exit"
+    - "Vehicles that are waiting to enter the roundabout"
+    - "Pedestrians who are crossing the central island"
   answer: 0
   explain: Leaving from the left-hand lane means you **cross** the right-hand lane – a lane change. Take extra care with vehicles there, which may be going further round.
   src: [ts-roundabout, "tf|3:43"]
@@ -631,10 +659,10 @@
   lesson: turning-and-lanes
   q: How do you use an acceleration lane?
   options:
-    - Match the speed of the traffic you are joining, and move out as soon as it is safe
-    - Stop at the end and wait for a gap
-    - Drive slowly to the end, then move out
-    - Move out immediately, whatever the traffic
+    - "Match the speed, and move out when it is safe"
+    - "Stop at the end and wait until there is a gap"
+    - "Drive slowly to the end of the lane, then move out"
+    - "Move out at once, because the others must let you in"
   answer: 0
   explain: On an acceleration lane, adapt your speed to the traffic in the lane you are entering, and leave the acceleration lane as soon as it can be done without danger or unnecessary obstruction.
   src: ["tf|3:23"]
@@ -663,10 +691,10 @@
   lesson: meeting-and-overtaking
   q: Which of these stops you from overtaking?
   options:
-    - The car behind you has already started to overtake you
-    - The car in front drives at the speed limit
-    - The road is dry
-    - It is daytime
+    - "The car behind has started to overtake you"
+    - "The car in front is driving at the speed limit"
+    - "The road has only one lane in each direction"
+    - "The car in front has a trailer behind it"
   answer: 0
   explain: You may not overtake if someone behind you has **started to overtake you**, if the driver in front has signalled to overtake or move left, or if the lane is not free far enough – and only if it can be done without danger.
   src: ["tf|3:32", "tf|3:36"]
@@ -685,10 +713,10 @@
   lesson: meeting-and-overtaking
   q: You are on a main road. Side roads have give-way signs. May you overtake before a junction (if it is otherwise safe)?
   options:
-    - Yes – the drivers on the crossing road must give way
-    - No – never before a junction
-    - Only if the junction has traffic lights
-    - Only motorcycles
+    - "Yes – the crossing traffic must give way"
+    - "No – overtaking before a junction is always forbidden"
+    - "Only if the junction has working traffic lights"
+    - "Only if you ride a motorcycle or a moped"
   answer: 0
   explain: The ban on overtaking before junctions does not apply when signs show that drivers on the crossing road must **give way or stop**. It must still be safe.
   src: ["tf|3:39"]
@@ -707,10 +735,10 @@
   lesson: meeting-and-overtaking
   q: Before a hill crest with limited view you come up behind a cyclist. May you overtake if you can do it safely?
   options:
-    - Yes – two-wheeled vehicles without a sidecar are excepted, but only when it is safe
-    - No – never before a hill crest
-    - Only if the cyclist signals
-    - Only in built-up areas
+    - "Yes – the ban does not cover two-wheeled vehicles"
+    - "No – nobody may be overtaken before a hill crest"
+    - "Only if the cyclist gives you a clear sign to pass"
+    - "Only if the road is inside a built-up area"
   answer: 0
   explain: The overtaking bans at junctions, level crossings and places with limited view do not apply to **two-wheeled vehicles without a sidecar** – but overtaking must always be **safe**.
   src: ["tf|3:39", "tf|3:32"]
@@ -720,10 +748,10 @@
   lesson: meeting-and-overtaking
   q: A car has stopped before an uncontrolled pedestrian crossing. What do you do?
   options:
-    - Stop too – it may be stopping for a pedestrian you cannot see
-    - Overtake it carefully
-    - Sound the horn
-    - Pass on the right
+    - "Stop too – a pedestrian may be hidden behind it"
+    - "Overtake it slowly, if you see nobody on the crossing"
+    - "Sound the horn and drive past at walking pace"
+    - "Pass it on the right, where there is more room"
   answer: 0
   explain: You may not overtake just before or on an uncontrolled crossing. The car may have stopped for a pedestrian hidden from your view.
   src: ["tf|3:40"]
@@ -733,10 +761,10 @@
   lesson: meeting-and-overtaking
   q: You notice a car behind is overtaking you. What must you do?
   options:
-    - Keep as far right as possible and not speed up
-    - Speed up so the overtake is shorter
-    - Brake hard
-    - Move to the left to block it
+    - "Keep to the right and do not speed up"
+    - "Speed up so that the overtaking takes less time"
+    - "Brake firmly so that it is over sooner"
+    - "Move to the left so that the driver changes their mind"
   answer: 0
   explain: When someone overtakes you, keep **as far right as possible** and do **not increase your speed** or make it harder in any other way.
   src: ["tf|3:38"]
@@ -755,10 +783,10 @@
   lesson: meeting-and-overtaking
   q: After overtaking on a road with one lane in each direction, what do you do?
   options:
-    - Move back to the right as soon as it is safe and convenient
-    - Stay in the left lane until the next junction
-    - Brake to let the overtaken car pass again
-    - Signal left for 3 seconds
+    - "Move back to the right as soon as it is safe"
+    - "Stay on the left until you reach the next junction"
+    - "Brake, so that the overtaken car can pass you"
+    - "Drive in the middle until you see oncoming traffic"
   answer: 0
   explain: After overtaking, return to the right as soon as it is safe and suitable, and keep a safe sideways distance while you pass.
   src: ["tf|3:37", "tf|3:33"]
@@ -768,10 +796,10 @@
   lesson: meeting-and-overtaking
   q: You drive a slow vehicle on a narrow, winding road and a queue builds up behind you. What should you do?
   options:
-    - Slow down and pull aside as soon as possible to let them pass
-    - Keep going – they must wait
-    - Speed up beyond the vehicle's limits
-    - Stop in the road
+    - "Slow down and pull aside as soon as you can"
+    - "Keep going – those behind have to be patient"
+    - "Drive faster than your vehicle is allowed to go"
+    - "Stop in your lane and wave the others past"
   answer: 0
   explain: Drivers of slow or wide vehicles on narrow or winding roads should **slow down and pull aside** as soon as possible to let others pass.
   src: ["tf|3:38"]
@@ -791,10 +819,10 @@
   lesson: pedestrians-and-cyclists
   q: Who counts as a **pedestrian** under the rules?
   options:
-    - A person walking beside and pushing a motorcycle
-    - A person riding an e-scooter at 20 km/h
-    - A person cycling slowly
-    - A moped rider in a queue
+    - "Somebody pushing a motorcycle"
+    - "Somebody cycling at walking pace"
+    - "Somebody riding an e-scooter at 20 km/h"
+    - "Somebody on a class II moped in a queue"
   answer: 0
   explain: The rules for pedestrians also apply to people who **walk beside and push** a bicycle, moped or motorcycle, ski, skate, push a pram or wheelchair, and similar.
   src: ["tf|1:4"]
@@ -813,10 +841,10 @@
   lesson: pedestrians-and-cyclists
   q: An electrically assisted bicycle counts as a cycle if the motor …
   options:
-    - only helps when you pedal, stops helping above 25 km/h and has at most 250 W
-    - helps up to 45 km/h
-    - has up to 1,000 W
-    - can drive the bicycle without pedalling
+    - "only helps while you pedal, up to 25 km/h"
+    - "helps you up to 45 km/h while you pedal"
+    - "has a power of up to 1,000 W and a speed limiter"
+    - "can drive the bicycle up to 30 km/h on its own"
   answer: 0
   explain: An e-bike is a **cycle** if the motor only helps when you pedal, gives **no help above 25 km/h**, and has at most **250 watts**.
   src: ["vtdl|2"]
@@ -826,10 +854,10 @@
   lesson: pedestrians-and-cyclists
   q: A 16-year-old cyclist rides on the carriageway on a 50 km/h street even though there is a cycle track. Is that allowed?
   options:
-    - Yes – cyclists aged 15 or more may use the carriageway with special care where the limit is 50 km/h or lower, if it suits their destination better
-    - No – cyclists must always use the cycle track
-    - Only at night
-    - Only if they wear a helmet
+    - "Yes – from the age of 15, if the limit is at most 50 km/h"
+    - "No – a cycle track must always be used if there is one"
+    - "Yes – but only between sunset and sunrise with lights on"
+    - "Yes – if the cyclist wears a helmet and a reflective vest"
   answer: 0
   explain: Bicycles normally use the cycle track, but a cyclist who is **at least 15** may use the carriageway instead, with special care, where the limit is **50 km/h or lower** and it suits the destination better.
   src: ["tf|3:6"]
@@ -838,7 +866,11 @@
   area: rules
   lesson: pedestrians-and-cyclists
   q: May cyclists ride side by side on the road?
-  options: ["Yes, when it causes no danger or inconvenience", "Never", "Only on cycle streets", "Only children"]
+  options:
+    - "Yes – if it causes no danger or trouble"
+    - "No – cyclists must always ride one behind the other"
+    - "Yes – but only on cycle streets"
+    - "Yes – but only children under 15"
   answer: 0
   explain: Cyclists ride one behind the other, but may ride **side by side** when it can be done without danger or inconvenience.
   src: ["tf|6:1"]
@@ -856,7 +888,11 @@
   area: rules
   lesson: pedestrians-and-cyclists
   q: A 7-year-old cycles on the footpath where there is no cycle track. Is that allowed?
-  options: ["Yes – children up to and including the year they turn 8 may", "No – never", "Only with a parent", "Only on Sundays"]
+  options:
+    - "Yes – until the end of the year they turn 8"
+    - "No – cycling on a footpath is always forbidden"
+    - "Yes – until the day they turn 15"
+    - "Only if an adult walks beside the child"
   answer: 0
   explain: Children up to and including the year they turn **eight** may cycle on the **footpath** if there is no cycle track.
   src: ["tf|3:12a"]
@@ -874,7 +910,11 @@
   area: rules
   lesson: pedestrians-and-cyclists
   q: At a crossing with traffic lights, your light turns green while a pedestrian who started on green is still crossing. What do you do?
-  options: ["Let the pedestrian finish crossing", "Drive on – you have green", "Sound the horn", "Drive around the pedestrian"]
+  options:
+    - "Let the pedestrian finish crossing"
+    - "Drive on, because you have the green light"
+    - "Sound the horn so that the pedestrian hurries"
+    - "Drive round behind the pedestrian at once"
   answer: 0
   explain: At a supervised crossing, obey the signals and give pedestrians who stepped out correctly **time to cross** – even if you have green.
   src: ["tf|3:60"]
@@ -885,10 +925,10 @@
   paths: [car-manual, car-automatic]
   q: You have parked by the kerb on a street with cyclists. What should you do before opening the driver's door?
   options:
-    - Look in the mirror and over your shoulder – the door may not be opened in a way that causes danger
-    - Open quickly to save time
-    - Sound the horn first
-    - Nothing – cyclists must keep their distance
+    - "Check the mirror and look over your shoulder"
+    - "Open it quickly so that it is open a short time"
+    - "Sound the horn so that the cyclists know"
+    - "Nothing – cyclists must keep their distance"
   answer: 0
   explain: Doors may not be opened in a way that causes **danger**. Check the mirror and look over your shoulder – a cyclist may be right beside you.
   src: ["tf|3:50"]
@@ -907,7 +947,11 @@
   area: rules
   lesson: railway-crossings
   q: A train has passed, and the barriers are **going up** but the lights still flash. May you drive onto the crossing?
-  options: ["No – wait until the barriers are fully up and the lights have stopped", "Yes, as soon as the train has passed", "Yes, if no other train is visible", "Yes, slowly"]
+  options:
+    - "No – wait until the lights have gone out"
+    - "Yes – as soon as the train has passed"
+    - "Yes – if you can see that no other train is coming"
+    - "Yes – if the barrier is more than halfway up"
   answer: 0
   explain: You may not drive in while a barrier is going down, is down **or is going up**, or while the lights flash or the bell rings. Another train may come.
   src: ["tf|2:7"]
@@ -917,10 +961,10 @@
   lesson: railway-crossings
   q: A queue stands just beyond a level crossing. When may you drive over?
   options:
-    - Only when there is room for your whole vehicle on the other side
-    - When the lights are not flashing
-    - When the barriers are up
-    - When the car in front starts
+    - "When there is room for your vehicle beyond it"
+    - "When the red lights are not flashing"
+    - "When the barriers are fully up"
+    - "When the car in front of you starts moving"
   answer: 0
   explain: You may not enter a level crossing if there is a risk you will **have to stop** on it.
   src: ["tf|2:7"]
@@ -930,10 +974,10 @@
   lesson: railway-crossings
   q: The lights start flashing just as you reach the crossing. What does Trafikverket advise?
   options:
-    - Stop before the barriers if you can – if you cannot, drive on. Never stop on the track
-    - Always brake hard
-    - Reverse at once
-    - Stop on the crossing and wait
+    - "Stop if you can – otherwise drive on over"
+    - "Always brake as hard as possible, wherever you are"
+    - "Reverse at once to at least 30 metres from the track"
+    - "Stop on the crossing and wait for the train to see you"
   answer: 0
   explain: "Trafikverket: **stop before the barriers if you can; if you cannot, drive on. Never stop on the track.**"
   src: [tv-level-crossings]
@@ -944,10 +988,10 @@
   image: sign:Y1
   q: Below the red lights of this level-crossing signal a **white** light flashes. What does it mean?
   options:
-    - It makes the crossing easier to notice – it is not a signal to drive
-    - You may drive on
-    - A train is coming in 10 seconds
-    - The signal is broken
+    - "It only makes the crossing easier to notice"
+    - "It means that you may drive on without looking"
+    - "It means that a train is coming within 10 seconds"
+    - "It means that the signal is out of order"
   answer: 0
   explain: The white flashing light below the red lights is there to make the crossing **easier to notice**. Red flashing lights mean **stop**.
   src: ["vmf|6:6"]
@@ -965,7 +1009,11 @@
   area: rules
   lesson: railway-crossings
   q: How close to a level crossing may you park?
-  options: ["Not within 30 metres before or after it", "Not within 10 metres before it", "Not on it – otherwise anywhere", "Not within 100 metres"]
+  options:
+    - "Not within 30 metres of it"
+    - "Not within 10 metres of it"
+    - "Not within 100 metres of it"
+    - "Anywhere except on the tracks"
   answer: 0
   explain: Parking is forbidden within **30 metres** of a level crossing – before and after it. Stopping or parking on the crossing is always forbidden.
   src: ["tf|3:55", "tf|3:47"]
@@ -975,10 +1023,10 @@
   lesson: railway-crossings
   q: Your car stops on a level crossing and will not start. What do you do first?
   options:
-    - Get everyone out and away from the tracks, then call 112
-    - Try to restart the engine again and again
-    - Put out the warning triangle on the track
-    - Stay in the car with the hazard lights on
+    - "Get everybody out and off the tracks"
+    - "Try to start the engine again and again"
+    - "Put out the warning triangle on the tracks"
+    - "Stay in the car and switch on the hazard lights"
   answer: 0
   explain: "Get everyone out and **well away** from the tracks at once, and call **112**. The crossing's ID number is on the back of the St Andrew's cross. Only try to move the car if there is clearly time."
   src: ["tf|3:57", tv-level-crossings]
@@ -998,10 +1046,10 @@
   lesson: railway-crossings
   q: Why does Trafikverket tell you to always stop, look and listen at level crossings?
   options:
-    - Trains are quiet and fast, have a long braking distance and cannot swerve
-    - Trains always sound their horn, so you only need to listen
-    - Level crossings are always guarded
-    - Trains must give way to cars
+    - "Trains are fast and quiet and cannot stop in time"
+    - "Trains always sound the horn, so it is enough to listen"
+    - "Trains must give way to cars that have already stopped"
+    - "Trains only pass where there are barriers or lights"
   answer: 0
   explain: Trains are **quiet, fast**, have a **long braking distance** and **cannot swerve or stop suddenly**. They in principle always have priority.
   src: [tv-level-crossings, "tf|2:5"]

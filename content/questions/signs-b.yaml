@@ -16,7 +16,11 @@
   area: rules
   lesson: direction-signs
   q: You pass a **place name sign** (F10) with the name of a village, but no built-up area sign (E5). Does the 50 km/h rule for built-up areas start?
-  options: ["No – only the E5 sign starts a built-up area", "Yes – all place name signs start it", "Yes, if there are houses on both sides", "Only at night"]
+  options:
+    - "No – only the E5 sign starts it"
+    - "Yes – all signs with a place name do"
+    - "Yes – if there are houses on both sides"
+    - "Only until you have passed the last house"
   answer: 0
   explain: The place name sign only tells you the **name** of the place. A built-up area is decided in a local traffic regulation and marked with **E5**.
   src: ["vmf|2:17", "vmf|2:12", "tf|10:1"]
@@ -27,10 +31,10 @@
   image: sign:E7
   q: Which rules apply on a street with this sign?
   options:
-    - Walking pace, no parking, give way to pedestrians – and motor vehicles may only cross, except for deliveries and some other needs
-    - 30 km/h and parking on the right side only
-    - Only bicycles may be ridden there
-    - Normal traffic rules, but pedestrians have priority at crossings
+    - "Walking pace, and you give way to pedestrians"
+    - "30 km/h, and parking only on the right side"
+    - "Cycling is allowed, but all other vehicles are banned"
+    - "Normal rules, but pedestrians go first at crossings"
   answer: 0
   explain: "On a **pedestrian street** (E7): vehicles at most **walking pace**, **no parking**, drivers **give way to pedestrians**. Motor vehicles may only cross it, except when needed for deliveries, goods or residents' transport, hotel guests, or sick or disabled people."
   src: ["tf|8:1"]
@@ -41,10 +45,10 @@
   image: sign:E9
   q: May you drive through an area with this sign?
   options:
-    - Yes – at walking pace, giving way to pedestrians and without parking
-    - No – only residents may drive there
-    - Yes – at most 30 km/h
-    - Only to deliver goods
+    - "Yes – at walking pace"
+    - "No – only residents may"
+    - "Yes – at 30 km/h at the most"
+    - "Only if you deliver goods there"
   answer: 0
   explain: "In a **walking-speed area** (E9) you may drive through, but at most at **walking pace**, you must **give way to pedestrians**, and you may **not park**."
   src: ["tf|8:1"]
@@ -74,10 +78,10 @@
   image: sign:E11
   q: What is this sign?
   options:
-    - A recommended lower speed – but you must always adapt your speed to the conditions
-    - A speed limit that is checked by camera
-    - A minimum speed
-    - The speed limit for heavy vehicles only
+    - "A recommended lower speed"
+    - "A limit that is checked by camera"
+    - "The lowest speed you may drive at"
+    - "The speed limit for heavy vehicles"
   answer: 0
   explain: "**E11** is a **recommendation** – a stretch where it is suitable to drive slower than the limit. The law still requires you to adapt your speed to the conditions, so ignoring it can still be breaking the law."
   src: ["vmf|2:12", "tf|3:14"]
@@ -88,10 +92,10 @@
   image: sign:E15
   q: Two lanes merge into one. What does the law require?
   options:
-    - Both drivers adapt to each other with mutual consideration
-    - The left lane always has priority
-    - The right lane always has priority
-    - The faster vehicle goes first
+    - "Both drivers adapt to each other"
+    - "The left lane always goes first"
+    - "The right lane always goes first"
+    - "The faster vehicle goes first"
   answer: 0
   explain: Where lanes merge, the drivers must adapt with **mutual consideration**. If you see someone wanting to move into your lane, adjust your speed to make it easier for them. Taking turns (the zip principle) is common practice.
   src: ["vmf|2:12", "tf|3:44", "tf|3:43"]
@@ -101,7 +105,11 @@
   lesson: information-signs
   image: sign:E18
   q: May you park at a place with this sign?
-  options: ["No – it is for meeting and letting others pass", "Yes, for up to 24 hours", "Yes, at night", "Yes, if you leave the hazard lights on"]
+  options:
+    - "No – it is for meeting and passing"
+    - "Yes – for up to 24 hours at a time"
+    - "Yes – but only during the night"
+    - "Yes – with the hazard lights on"
   answer: 0
   explain: "**E18** marks a **passing place** on a narrow road. Parking there is not allowed."
   src: ["tf|3:55"]
@@ -112,10 +120,10 @@
   image: sign:E22
   q: A bus stop is shown only with this sign – nothing is marked on the road. Where may you **not** stop or park?
   options:
-    - From 20 metres before to 5 metres after the sign – except briefly for passengers if buses are not hindered
-    - Within 10 metres on both sides
-    - Within 50 metres before the sign
-    - Only right next to the sign
+    - "From 20 m before to 5 m after the sign"
+    - "From 10 m before to 10 m after the sign"
+    - "From 5 m before to 20 m after the sign"
+    - "From 50 m before to 10 m after the sign"
   answer: 0
   explain: If the stop is not marked on the road, you may not stop or park from **20 m before to 5 m after** the sign – except briefly to let people in or out, if it does not hinder the buses.
   src: ["tf|3:54"]
@@ -125,10 +133,10 @@
   lesson: information-signs
   q: On a 50 km/h street, a bus at a stop signals that it is pulling out. What must you do?
   options:
-    - Slow down and stop if needed, so the bus can get out
-    - Overtake the bus quickly
-    - Sound the horn and keep going
-    - Nothing – the bus must wait for a gap
+    - "Slow down and stop if needed"
+    - "Overtake it before it pulls out"
+    - "Sound the horn and keep your speed"
+    - "Nothing – it has to wait for a gap"
   answer: 0
   explain: Where the limit is **50 km/h or lower**, you must slow down – and stop if needed – to let a bus that signals it is leaving a bus stop get out.
   src: ["tf|3:45"]
@@ -148,10 +156,10 @@
   image: sign:E24
   q: What does this sign tell you?
   options:
-    - That a camera may check your speed or other rules ahead
-    - That filming is forbidden
-    - That a speed camera stands exactly at the sign
-    - That a tourist viewpoint is ahead
+    - "A camera may check traffic ahead"
+    - "Taking photos is forbidden here"
+    - "The camera stands exactly at the sign"
+    - "There is a scenic viewpoint ahead"
   answer: 0
   explain: "**E24 (automatic traffic surveillance)** tells you a camera may check speed or other rules – or register you for taxes or fees. It normally stands 40–300 m before the camera."
   src: ["vmf|2:12", "tsfs-2019-74|6:30"]
@@ -171,7 +179,11 @@
   area: rules
   lesson: direction-signs
   q: A direction sign has a **green** background. Where does it lead?
-  options: ["Along or to a motorway or expressway", "To a park", "To a temporary diversion", "To a private road"]
+  options:
+    - "To a motorway or expressway"
+    - "To a park or a nature reserve"
+    - "To a temporary diversion"
+    - "To a private road"
   answer: 0
   explain: Green direction signs lead along or to a **motorway or expressway**. Blue ones lead to public roads, white ones to local destinations.
   src: ["vmf|2:14"]
@@ -180,7 +192,11 @@
   area: rules
   lesson: direction-signs
   q: A direction sign is **yellow with a red border**. What does it lead to?
-  options: ["A private road (*enskild väg*)", "A motorway", "A hospital", "A temporary diversion"]
+  options:
+    - "A private road"
+    - "A hospital"
+    - "A motorway"
+    - "A temporary diversion"
   answer: 0
   explain: Yellow with a red border means the sign leads along or to a **private road**.
   src: ["vmf|2:14"]
@@ -198,7 +214,11 @@
   area: rules
   lesson: direction-signs
   q: What does a **brown** direction sign lead to?
-  options: ["A destination of tourist interest", "A private road", "A temporary diversion", "A railway station"]
+  options:
+    - "A tourist destination"
+    - "A private road"
+    - "A temporary diversion"
+    - "A railway station"
   answer: 0
   explain: Brown signs with white text lead to destinations of **tourist interest**.
   src: ["vmf|2:14"]
@@ -207,7 +227,11 @@
   area: rules
   lesson: direction-signs
   q: What does a **white** direction sign with black text lead to?
-  options: ["A local destination, institution or facility", "A motorway", "A private road", "A diversion"]
+  options:
+    - "A local place or facility"
+    - "A motorway or expressway"
+    - "A private road"
+    - "A temporary diversion"
   answer: 0
   explain: White signs lead to **local destinations** in a town, or to institutions and facilities.
   src: ["vmf|2:14"]
@@ -226,10 +250,10 @@
   lesson: direction-signs
   q: A road number on a direction sign has a **dashed border**. What does that mean?
   options:
-    - The road leads to the road with that number
-    - The road is temporarily closed
-    - The road is a private road
-    - The road has a low weight limit
+    - "The road leads to that road"
+    - "The road is closed for now"
+    - "The road is a private road"
+    - "The road has a low weight limit"
   answer: 0
   explain: A **dashed border** around a road number means the road **leads to** the road with that number.
   src: ["vmf|2:17"]
@@ -240,10 +264,10 @@
   image: sign:F26-1
   q: What does this sign mean?
   options:
-    - A lane is closed and traffic is led into the lane for the opposite direction
-    - Move over to the other lane in your direction
-    - Two lanes become three
-    - A motorway exit ahead
+    - "Your lane is led over to the oncoming side"
+    - "You must move to another lane in your direction"
+    - "Two lanes become three after the road works"
+    - "The next motorway exit is closed to traffic"
   answer: 0
   explain: "**F26** means a lane is temporarily closed and **no other lane in your direction** can be used, so traffic is led into the opposite lane. F25 means you can move to another lane in your direction."
   src: ["vmf|2:17"]
@@ -263,7 +287,11 @@
   area: rules
   lesson: additional-panels
   q: A no-parking sign has the panel **8–17 (8–14)** and **8–13** in red. Is parking banned on a normal **Saturday at 15:00**?
-  options: ["No – on Saturdays the ban ends at 14:00", "Yes – until 17:00", "Yes – all day", "Yes – until 13:00"]
+  options:
+    - "No – the ban ends at 14:00"
+    - "Yes – the ban ends at 17:00"
+    - "Yes – the ban applies all day"
+    - "No – there is no ban on Saturdays"
   answer: 0
   explain: Numbers **in brackets** apply on a weekday before a Sunday or public holiday – usually Saturday – so the ban is 08:00–14:00. At 15:00 you may park.
   src: ["vmf|2:30"]
@@ -272,7 +300,11 @@
   area: rules
   lesson: additional-panels
   q: A no-parking sign has the panel **8–18 (8–15)** – no red numbers. Is parking banned on a **Sunday at 12:00**?
-  options: ["No – without red numbers the ban does not apply on Sundays and holidays", "Yes – 08:00–18:00", "Yes – 08:00–15:00", "Yes – all day"]
+  options:
+    - "No – there are no red numbers"
+    - "Yes – from 08:00 to 18:00"
+    - "Yes – from 08:00 to 15:00"
+    - "Yes – the ban applies all day"
   answer: 0
   explain: "**Red numbers** are for Sundays and public holidays. If there are none, the rule does **not** apply on those days."
   src: ["vmf|2:30"]
@@ -291,10 +323,10 @@
   lesson: additional-panels
   q: A no-parking sign has the panel **20–06** (black, no brackets). Is parking banned on a **Tuesday at 03:00**?
   options:
-    - Yes – the period after midnight belongs to the following day
-    - No – the ban only applies 20:00–24:00
-    - No – night times are never banned
-    - Only on Saturdays
+    - "Yes – the ban covers this time"
+    - "No – the ban ends at 24:00"
+    - "No – the ban starts on Wednesday"
+    - "Only if it is a public holiday"
   answer: 0
   explain: If the time on a panel runs past midnight, the period after midnight applies on the **following day**. Monday 20:00 to Tuesday 06:00 is banned.
   src: ["vmf|2:30"]
@@ -355,10 +387,10 @@
   lesson: additional-panels
   q: Under a P sign there is **one** panel with a parking-disc symbol, **"2 tim"** and **"8–18 (8–15)"**. You park on a Saturday at 16:00. What applies?
   options:
-    - No time limit and no disc – the conditions apply only 08:00–15:00 on Saturdays
-    - At most 2 hours with a disc
-    - Parking is forbidden
-    - At most 2 hours without a disc
+    - "No time limit and no parking disc"
+    - "At most 2 hours, with a parking disc"
+    - "At most 2 hours, without a parking disc"
+    - "Parking is forbidden after 15:00"
   answer: 0
   explain: Instructions on the **same panel** apply together. On a Saturday the conditions apply 08:00–15:00, so at 16:00 neither the time limit nor the disc applies.
   src: ["vmf|2:2", "vmf|2:30"]
@@ -368,10 +400,10 @@
   lesson: additional-panels
   q: A panel under a sign shows **3.5 t** with the "total weight" wording (T5). Which vehicles does the sign apply to?
   options:
-    - Vehicles whose registered total weight is above 3.5 tonnes
-    - Vehicles that weigh more than 3.5 tonnes right now
-    - All vehicles with a trailer
-    - All vehicles lighter than 3.5 tonnes
+    - "Vehicles with a total weight above 3.5 tonnes"
+    - "Vehicles that weigh more than 3.5 tonnes right now"
+    - "Vehicles with a trailer, whatever they weigh"
+    - "Vehicles with a total weight below 3.5 tonnes"
   answer: 0
   explain: "Panel **T5** refers to the **total weight** – the highest weight the vehicle is registered for – not what it weighs at the moment."
   src: ["vmf|2:30"]
@@ -382,10 +414,10 @@
   lesson: road-markings
   q: A line along the middle of the road has **long dashes and short gaps**. What is it?
   options:
-    - A warning line – crossing is allowed but unsuitable
-    - A centre line – crossing is fine
-    - A solid line – crossing is forbidden
-    - An edge line
+    - "A warning line – crossing is unsuitable"
+    - "A centre line – crossing is fine"
+    - "A solid line – crossing is always forbidden"
+    - "An edge line – the shoulder is on the other side"
   answer: 0
   explain: "The **warning line** (M3, line 3 : gap 1) separates opposite directions where it is unsuitable to cross, and can warn that a solid line is coming."
   src: ["vmf|4:4"]
@@ -425,7 +457,11 @@
   area: rules
   lesson: road-markings
   q: A double line in the middle of the road is **broken on your side and solid on the other side**. May you cross it?
-  options: ["Yes, with care – the line nearest you decides", "No – the solid line forbids it", "Only in daylight", "Only to turn left"]
+  options:
+    - "Yes – the line nearest you decides"
+    - "No – the solid line forbids everyone to cross"
+    - "Yes – but only in daylight and good visibility"
+    - "Yes – but only when you turn left"
   answer: 0
   explain: With combined lines, **the line nearest to you decides**. A broken line on your side means you may cross – with care.
   src: ["vmf|4:7", "tf|3:11"]
@@ -453,10 +489,10 @@
   lesson: road-markings
   q: The edge line is **broken**. A faster car comes up behind you. What may you do?
   options:
-    - Move onto the shoulder for a moment to let it pass, if the shoulder is suitable
-    - Nothing – the shoulder is only for cyclists
-    - Speed up to the speed limit
-    - Stop on the carriageway
+    - "Move onto the shoulder for a moment to let it pass"
+    - "Nothing – the shoulder is only for cyclists and mopeds"
+    - "Stop on the carriageway and wave the car past"
+    - "Move over the centre line so that it can pass on the right"
   answer: 0
   explain: If needed to make it easier for other traffic, the shoulder may be used **temporarily** by other vehicles too – when the edge line is not solid.
   src: ["tf|3:12"]
@@ -494,7 +530,11 @@
   lesson: road-markings
   image: sign:M22
   q: A **broken yellow line** is painted along the kerb. What does it mean?
-  options: ["No parking – stopping is allowed", "No stopping or parking", "Parking allowed for 2 hours", "Cycle lane"]
+  options:
+    - "Parking is forbidden"
+    - "Stopping and parking are forbidden"
+    - "Parking is allowed for two hours"
+    - "There is a cycle lane along the kerb"
   answer: 0
   explain: "**M22**, a broken yellow line, means **no parking**. It can also show the extent of a bus stop."
   src: ["vmf|4:9"]
@@ -517,10 +557,10 @@
   lesson: road-markings
   q: You want to stop next to a **solid line between lanes**. What is required?
   options:
-    - At least 3 metres between your vehicle and the line, unless a broken line runs between you and it
-    - At least 1 metre
-    - Your hazard lights must be on
-    - Nothing special
+    - "At least 3 metres between your car and the line"
+    - "At least 1 metre between your car and the line"
+    - "That you have switched on the hazard lights"
+    - "Nothing – the line does not affect stopping"
   answer: 0
   explain: You may not stop or park along a solid lane line if there is **less than 3 metres** between your vehicle and the line – unless a broken line runs between them. Otherwise others would have to cross the solid line to pass.
   src: ["tf|3:53"]
@@ -531,10 +571,10 @@
   image: sign:M17a
   q: At a junction there is a marked box like this in front of the stop line for cars. What do you do as a driver?
   options:
-    - Stop at your own stop line and leave the box free
-    - Stop in the box
-    - Use the box when you turn right
-    - Park in the box at night
+    - "Stop at your own stop line and leave it free"
+    - "Stop in the box, so that more cars get through"
+    - "Use the box when you are going to turn right"
+    - "Use the box if there is no cyclist in it"
   answer: 0
   explain: "**M17a (cycle box)** shows a suitable place for cyclists and class II moped riders to wait. Drivers stop at their stop line and leave the box free."
   src: ["vmf|4:8"]
@@ -565,10 +605,10 @@
   image: sign:SIG2
   q: What does red and yellow together mean?
   options:
-    - Green is coming immediately – but you may not start yet
-    - You may start if the junction is empty
-    - The signal is out of order
-    - Stop if you can, otherwise drive on
+    - "Green is coming, but you may not start yet"
+    - "You may start if the junction is empty"
+    - "The signal is out of order – drive carefully"
+    - "Stop if you can – red is coming next"
   answer: 0
   explain: Red + yellow means green is coming **immediately**. Otherwise it means the same as red – you may **not** start yet.
   src: ["vmf|3:6"]
@@ -591,10 +631,10 @@
   lesson: signals-and-police
   q: The main light shows **red**, and a **green arrow to the left** is lit next to it. What may you do?
   options:
-    - Turn left – the green arrow applies to its direction
-    - Nothing – red applies to everything
-    - Go straight on
-    - Turn right
+    - "Turn left"
+    - "Go straight on"
+    - "Turn left or right"
+    - "Nothing – the red light covers everything"
   answer: 0
   explain: A **green arrow** means you may drive in the arrow's direction **even if another light is shown at the same time**.
   src: ["vmf|3:6"]
@@ -617,10 +657,10 @@
   lesson: signals-and-police
   q: You have green, but the traffic beyond the junction is standing still. What should you do?
   options:
-    - Wait – do not drive in if you risk having to stop in the junction
-    - Drive in and wait in the junction
-    - Drive in and use the hazard lights
-    - Turn instead
+    - "Wait until there is room beyond the junction"
+    - "Drive in, and wait in the middle of the junction"
+    - "Drive in with the hazard lights switched on"
+    - "Turn right instead, even if you planned to go on"
   answer: 0
   explain: You must not drive into a junction in a way that makes you stop there and block the crossing traffic.
   src: ["tf|3:20"]
@@ -631,10 +671,10 @@
   image: sign:SIG5
   q: The traffic light only flashes yellow. What does that mean?
   options:
-    - The signal is not working – take special care and follow the signs and general rules
-    - Stop and wait for green
-    - You have priority
-    - The light will turn green within 10 seconds
+    - "Take care, and follow the signs and the rules"
+    - "Stop and wait until the light turns green"
+    - "You have priority over the crossing traffic"
+    - "The light will turn red within a few seconds"
   answer: 0
   explain: Flashing yellow is shown when the signal is out of order or temporarily not working. It means **take special care** – the signs and the general rules apply.
   src: ["vmf|3:5", "vmf|3:6"]
@@ -644,10 +684,10 @@
   lesson: signals-and-police
   q: The green pedestrian light **flashes**. What should drivers expect?
   options:
-    - That pedestrians may still be on the crossing after their light turns red
-    - That pedestrians must run
-    - That drivers get green at once
-    - That the crossing closes
+    - "That pedestrians may still be crossing"
+    - "That pedestrians have just got a green light"
+    - "That drivers get a green light immediately"
+    - "That the signal for pedestrians is broken"
   answer: 0
   explain: A flashing green person means red is coming soon. A pedestrian still on the road when it turns red should **continue** to the other side – so expect people on the crossing.
   src: ["vmf|3:8"]
@@ -658,10 +698,10 @@
   image: sign:SIG12
   q: This signal is lit over your lane on a motorway. What must you do?
   options:
-    - Leave the lane – it and the shoulder beside it may not be used
-    - Slow down to 70 km/h
-    - Stop in the lane
-    - Continue – it is only a warning
+    - "Leave the lane"
+    - "Stop in the lane and wait"
+    - "Slow down to 70 km/h in the lane"
+    - "Drive on – it is only a warning"
   answer: 0
   explain: A **red cross** over a lane means the lane – and the shoulder beside it – may **not** be used.
   src: ["vmf|3:15"]
@@ -671,7 +711,11 @@
   lesson: signals-and-police
   image: sign:SIG13
   q: This yellow arrow is lit over your lane. What does it mean?
-  options: ["Change lane in the direction of the arrow", "Exit the motorway", "The lane ends in 1 km", "Overtaking is allowed"]
+  options:
+    - "Change lane in the arrow's direction"
+    - "Leave the motorway at the next exit"
+    - "The lane has ended – stop at the arrow"
+    - "Overtaking is allowed on that side"
   answer: 0
   explain: A **yellow arrow** lane signal means **change lane** in the direction of the arrow.
   src: ["vmf|3:15"]
@@ -681,7 +725,11 @@
   lesson: signals-and-police
   image: sign:SIG16
   q: Two red lights flash in turn outside a fire station. What do you do?
-  options: ["Stop at the stop line or before the signal", "Slow down and drive on carefully", "Drive on – it is only for fire engines", "Sound the horn"]
+  options:
+    - "Stop at the stop line or before the signal"
+    - "Slow down and drive on carefully if nothing comes"
+    - "Drive on – the signal is only for the fire engines"
+    - "Drive on quickly, so that you leave the exit free"
   answer: 0
   explain: Two red lights flashing in turn mean **stop** – at the stop line or before the signal. They are used at fire and ambulance stations, opening bridges, airfields, tunnels and similar places.
   src: ["vmf|3:19", "vmf|3:20"]
@@ -701,10 +749,10 @@
   lesson: signals-and-police
   q: Next to the ordinary traffic light there is a signal with **white symbols** (S, bars). You drive a car in an ordinary lane. Who is that signal for?
   options:
-    - Buses and trams in scheduled services, and those using the bus lane – not you
-    - All vehicles
-    - Only taxis
-    - Cyclists
+    - "Buses and trams in service"
+    - "Everybody, when the other light is broken"
+    - "Taxis and cars with several passengers"
+    - "Cyclists who are going straight on"
   answer: 0
   explain: Signals with white symbols apply to **vehicles in scheduled services and trams**, and to everyone using a bus lane where they stand. In an ordinary lane, follow your own traffic light.
   src: ["vmf|3:9", "vmf|3:10"]
@@ -767,7 +815,11 @@
   lesson: signals-and-police
   image: sign:P10
   q: The police car in front of you shows this sign. What must you do?
-  options: ["Follow it and stop when it stops", "Overtake it", "Keep a 100 m distance", "Turn off at the next exit"]
+  options:
+    - "Follow it and stop when it stops"
+    - "Overtake it, because it is going to turn"
+    - "Keep 100 metres behind it and drive on"
+    - "Turn off the road at the next exit"
   answer: 0
   explain: "**P10** means the vehicle **behind** the police car must **follow it** and stop when it stops."
   src: ["vmf|7:2"]
@@ -809,7 +861,11 @@
   lesson: signals-and-police
   image: sign:X1
   q: What do these yellow arrows on a blue board tell you?
-  options: ["You must turn sharply in the direction of the arrows", "A motorway exit", "Overtaking is allowed to the right", "The road becomes one-way"]
+  options:
+    - "The road bends sharply that way"
+    - "The motorway exit is on that side"
+    - "You may overtake on that side"
+    - "The road becomes one-way from here"
   answer: 0
   explain: "**X1 (marker arrows)** means you must turn **sharply** in the direction of the arrows – for example at a sharp bend."
   src: ["vmf|5:1"]
@@ -819,10 +875,10 @@
   lesson: signals-and-police
   q: The marker boards X1–X3 sometimes have a **red** background instead of blue. Why?
   options:
-    - They are used at road works or for another temporary reason
-    - They warn of a railway crossing
-    - They mark a motorway
-    - They are old and faded
+    - "They mark something temporary, like road works"
+    - "They warn of a railway crossing round the bend"
+    - "They stand on motorways instead of main roads"
+    - "They mean that you must stop before the bend"
   answer: 0
   explain: When X1, X2 or X3 are used at **road works** or for another **temporary** reason, the background is red instead of blue.
   src: ["vmf|5:1"]

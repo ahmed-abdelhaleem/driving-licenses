@@ -49,7 +49,11 @@
   lesson: theory-test
   exam: false
   q: Which of these can you **not** use as ID at the theory test?
-  options: ["The digital BankID card on your phone", "A Swedish passport", "A Swedish national ID card", "A Swedish driving licence"]
+  options:
+    - "BankID on your phone"
+    - "A Swedish passport"
+    - "A Swedish national ID card"
+    - "A Swedish driving licence"
   answer: 0
   explain: You must show a valid **physical** ID document. Digital IDs such as Freja eID and the digital BankID card are not accepted.
   src: [tv-before]
@@ -59,7 +63,11 @@
   lesson: theory-test
   exam: false
   q: What can happen if you cheat at the theory test?
-  options: ["You are reported to the police and banned from tests for one or two years", "You only have to retake the test the same day", "You lose one point", "Nothing, if it is the first time"]
+  options:
+    - "You are banned from tests for a year or two"
+    - "You have to take the test again the same day"
+    - "You lose one point for each wrong answer"
+    - "Nothing, if it is the first time you do it"
   answer: 0
   explain: Cheating means a police report for a false declaration, a **ban from tests for one or two years**, the test is cancelled and any other booked test is cancelled.
   src: [tv-general]
@@ -80,19 +88,23 @@
   lesson: learner-permit
   q: What is a learner's permit (*körkortstillstånd*)?
   options:
-    - A decision that you meet the medical and personal requirements for a licence
-    - A licence that lets you drive alone for one year
-    - A certificate that you have passed the theory test
-    - A permit for your supervisor to teach you
+    - "A decision that you are allowed to practise"
+    - "A licence that lets you drive alone for a year"
+    - "A certificate that you have passed the theory test"
+    - "A permit for your supervisor to teach you"
   answer: 0
-  explain: The law defines the learner's permit as a decision that the applicant meets the **medical and personal requirements** for a licence. You need it to practise and to take the tests – it does not let you drive alone.
+  explain: "The learner's permit shows that you meet the **medical and personal requirements** for a licence. You must have one before you **practise** and before you can take the tests."
   src: ["kkl|1:1"]
 
 - id: st-permit-valid
   area: rules
   lesson: learner-permit
   q: How long is a learner's permit valid?
-  options: ["Five years, and it cannot be extended", "Two years, and it can be extended", "Until you are 25", "One year"]
+  options:
+    - "Five years"
+    - "One year"
+    - "Two years, and it can be extended"
+    - "Until you turn 25"
   answer: 0
   explain: The permit is valid for **five years** and **cannot be extended**. After that you must apply for a new one.
   src: [ts-permit]
@@ -101,7 +113,11 @@
   area: rules
   lesson: learner-permit
   q: What visual acuity do you need for a car or motorcycle licence?
-  options: ["At least 0.5 with both eyes together – glasses or lenses allowed", "At least 1.0 in each eye without glasses", "At least 0.2 in the better eye", "There is no requirement"]
+  options:
+    - "0.5 with both eyes together"
+    - "1.0 in each eye, without glasses"
+    - "0.2 in the better eye"
+    - "0.8 in both eyes, without glasses"
   answer: 0
   explain: You need a visual acuity of at least **0.5** when you look with both eyes together. Glasses or contact lenses are allowed.
   src: [ts-medical]
@@ -111,7 +127,11 @@
   lesson: learner-permit
   exam: false
   q: From what age can you apply for a learner's permit?
-  options: ["There is no minimum age for applying", "15", "16", "18"]
+  options:
+    - "There is no minimum age"
+    - "15 years"
+    - "16 years"
+    - "17 years and 6 months"
   answer: 0
   explain: There is **no minimum age** for applying. The age limits apply to **practising** and to **getting the licence**.
   src: [ts-permit]
@@ -121,7 +141,11 @@
   lesson: learner-permit
   exam: false
   q: You got a learner's permit for a car (B). Can you use the same permit for the motorcycle licence (A)?
-  options: ["Yes, while it is valid – both are in group 1", "No, every category needs its own permit", "Only if you apply within six months", "Only after you have passed the car test"]
+  options:
+    - "Yes – as long as it is valid"
+    - "No – every category needs its own"
+    - "Only if you apply within six months"
+    - "Only when you have passed the car test"
   answer: 0
   explain: Learner's permits come in groups. **Group 1** covers AM, A1, A2, A, B and BE (and tractors), so the same valid permit covers both.
   src: [ts-permit]
@@ -131,10 +155,10 @@
   lesson: learner-permit
   q: What does being "suitable with regard to personal circumstances" require?
   options:
-    - That you are not unreliable as to sobriety and can be expected to respect the traffic rules
-    - That you own a car
-    - That you have finished school
-    - That you have a job
+    - "That you can be expected to be sober and law-abiding"
+    - "That you own a car or have access to one at home"
+    - "That you have finished nine years of compulsory school"
+    - "That you have lived in Sweden for at least five years"
   answer: 0
   explain: The law requires that the applicant is **not unreliable in matters of sobriety** and can be expected to **respect the traffic rules** and show consideration, judgement and responsibility in traffic.
   src: ["kkl|3:2"]
@@ -155,7 +179,11 @@
   lesson: practice-driving
   paths: [car-manual, car-automatic]
   q: From what age may you practise driving a car with a light trailer?
-  options: ["17 years and 6 months", "16 years", "18 years", "17 years"]
+  options:
+    - "17 years and 6 months"
+    - "16 years and 6 months"
+    - "18 years"
+    - "16 years"
   answer: 0
   explain: Practice with a **light trailer** – or in a light truck – is allowed from **17 years and 6 months**.
   src: ["kkl|4:2", ts-practice]
@@ -175,10 +203,10 @@
   lesson: practice-driving
   q: Which requirements must a private supervisor (*handledare*) meet?
   options:
-    - At least 24 years old and a licence for the vehicle type for at least 5 of the last 10 years
-    - At least 18 years old and a licence for at least 1 year
-    - At least 21 years old and an instructor's training
-    - At least 30 years old and no traffic fines ever
+    - "Be at least 24 and have had a licence for 5 of the last 10 years"
+    - "Be at least 18 and have had a licence for at least 1 year"
+    - "Be at least 21 and have a certificate as a driving instructor"
+    - "Be at least 30 and never have had a traffic fine of any kind"
   answer: 0
   explain: A supervisor must be at least **24** and have held a licence for the vehicle type for a total of at least **five of the last ten years**. They must also be approved by Transportstyrelsen for each learner.
   src: ["kkl|4:7", ts-supervisor]
@@ -207,7 +235,11 @@
   lesson: practice-driving
   exam: false
   q: How long is a supervisor approval valid?
-  options: ["Five years – but it ends at once if the supervisor's licence is revoked", "One year", "Until the learner passes", "Ten years"]
+  options:
+    - "Five years"
+    - "One year"
+    - "Ten years"
+    - "Until the learner has passed"
   answer: 0
   explain: The approval is valid for **five years**, and it ends **at once** if the supervisor's licence is revoked.
   src: ["kkl|4:8"]
@@ -225,7 +257,11 @@
   area: rules
   lesson: practice-driving
   q: Where must the ÖVNINGSKÖR sign be during practice?
-  options: ["Clearly visible from behind, without blocking the view", "On the front windscreen", "Inside the car on the dashboard", "It is only needed on motorways"]
+  options:
+    - "On the back, easy to see from behind"
+    - "On the windscreen, so oncoming drivers see it"
+    - "On the dashboard, inside the vehicle"
+    - "On the back, but only on motorways"
   answer: 0
   explain: The green and white **ÖVNINGSKÖR** sign must be **clearly visible from behind** and must not block the view.
   src: [ts-practice]
@@ -235,7 +271,11 @@
   lesson: practice-driving
   exam: false
   q: Is an introduction course (*introduktionsutbildning*) required before private practice in a car today?
-  options: ["No – the requirement was removed on 1 August 2026", "Yes, for both learner and supervisor", "Yes, but only for the learner", "Only for motorcycles"]
+  options:
+    - "No – not since 1 August 2026"
+    - "Yes – for the learner and the supervisor"
+    - "Yes – but only for the learner"
+    - "Only if the supervisor is under 30"
   answer: 0
   explain: Since **1 August 2026** the introduction course is no longer required. The supervisor must still be approved, and the learner still needs a valid learner's permit.
   src: [ts-intro-removed]
@@ -246,10 +286,10 @@
   paths: [motorcycle]
   q: How may a supervisor follow a motorcycle learner during private practice?
   options:
-    - As a passenger on the same motorcycle, or on their own motorcycle
-    - In a car right behind the learner
-    - By phone, from home
-    - On a bicycle
+    - "On the same motorcycle, or on another"
+    - "In a car right behind the learner"
+    - "On foot, on a closed practice area only"
+    - "By phone, with a headset in the helmet"
   answer: 0
   explain: The supervisor must either ride as a **passenger** on the same motorcycle or ride **their own motorcycle** – not follow in a car – and can only practise with **one learner at a time**.
   src: [ts-practice]
@@ -268,7 +308,11 @@
   area: rules
   lesson: risk-education
   q: What is part 1 of the risk education (*riskettan*) about?
-  options: ["Alcohol, other drugs, tiredness and other risky behaviour", "Skid training on a slippery track", "Parking and reversing", "First aid"]
+  options:
+    - "Alcohol, other drugs and tiredness"
+    - "Skids and braking on a slippery track"
+    - "Parking, reversing and turning round"
+    - "First aid at the scene of an accident"
   answer: 0
   explain: Part 1 is about **alcohol, other drugs, tiredness and other risky behaviour**. Part 2 is about speed, safety and driving in difficult conditions.
   src: ["tsfs-2012-40|1:2", ts-risk-car, ts-risk-mc]
@@ -277,7 +321,11 @@
   area: rules
   lesson: risk-education
   q: How long is the risk education valid?
-  options: ["Until you get your licence, but at most five years", "One year", "For life", "Two years from part 2"]
+  options:
+    - "At most five years"
+    - "At most one year"
+    - "For the rest of your life"
+    - "Two years, counted from part 2"
   answer: 0
   explain: The risk education is valid **until the day you get your licence**, but **at most five years**.
   src: [ts-risk-car]
@@ -286,7 +334,11 @@
   area: rules
   lesson: risk-education
   q: You did the risk education for a car. Does it count for a motorcycle licence?
-  options: ["No – the motorcycle needs its own risk education", "Yes, it counts for all categories", "Only part 1 counts", "Yes, if it is less than one year old"]
+  options:
+    - "No – motorcycles have their own"
+    - "Yes – it counts for all categories"
+    - "Yes – if it is less than a year old"
+    - "Only part 1 counts, not part 2"
   answer: 0
   explain: The car course **does not count** for a motorcycle, and the motorcycle course does not count for a car.
   src: [ts-risk-car, ts-risk-mc]
@@ -335,10 +387,10 @@
   lesson: after-the-test
   q: Your licence is revoked for speeding during your probation period. What must you do to get a licence again?
   options:
-    - Get a new learner's permit, do the risk education again and pass both tests again
-    - Just wait for the waiting period to end
-    - Only pass a new driving test
-    - Only pay a fee
+    - "Start again: permit, risk education and both tests"
+    - "Wait until the waiting period is over – nothing more"
+    - "Take a new driving test, but no other part again"
+    - "Pay a fee and show a new certificate from an optician"
   answer: 0
   explain: A revocation **during probation** means a new **learner's permit**, a new **risk education** and **both the theory test and the driving test** again – whatever the waiting period.
   src: [ts-revoked, "kkl|5:15"]
@@ -361,7 +413,11 @@
   lesson: after-the-test
   paths: [motorcycle]
   q: You have had a B licence for three years and now pass the test for category A. How long is the probation for the new category?
-  options: ["None – only what is left of the older licence's probation, which has ended", "Two years", "One year", "Until you are 24"]
+  options:
+    - "None – the first one is over"
+    - "Two years from the new test"
+    - "One year from the new test"
+    - "Until you have turned 24"
   answer: 0
   explain: If you already have a valid licence with a category other than AM, the new category only gets the probation time that is **left** on the older licence – here none.
   src: ["kkl|3:18"]
@@ -371,10 +427,10 @@
   lesson: after-the-test
   q: What must you carry when you drive?
   options:
-    - Your licence – or, within two months of it being issued but not yet handed out, an ID document
-    - Only the car's registration certificate
-    - Nothing, the police can check the register
-    - Your learner's permit
+    - "Your driving licence"
+    - "The learner's permit you had before"
+    - "The vehicle's insurance letter"
+    - "Nothing – the police can look it up"
   answer: 0
   explain: The driver must carry the **licence**. If it has been issued but not yet handed out, an **ID document** is enough during the first two months.
   src: ["kkl|3:15"]
@@ -393,7 +449,11 @@
   lesson: after-the-test
   exam: false
   q: What happens if you never collect your new licence card?
-  options: ["It is not valid if it has not been collected within one year", "It is posted to you again every month", "Nothing – the licence is valid anyway", "You must take the driving test again after 6 months"]
+  options:
+    - "It stops being valid after a year"
+    - "It is posted to you again every month"
+    - "Nothing – you can drive without it for ever"
+    - "You must take the driving test again after 6 months"
   answer: 0
   explain: A licence that has not been collected within **one year** from the day it was issued is **not valid**.
   src: ["kkl|3:13"]
@@ -416,7 +476,11 @@
   paths: [car-manual, car-automatic]
   exam: false
   q: Which car may you use for the category B driving test?
-  options: ["A car from Trafikverket or a driving school", "Your own car", "Any car that is insured", "Your supervisor's car"]
+  options:
+    - "One from Trafikverket or a driving school"
+    - "Your own, if it has been inspected in time"
+    - "Any car, as long as it has full insurance"
+    - "Your supervisor's, if it has two mirrors"
   answer: 0
   explain: You must use a car from **Trafikverket** or from a **driving school** – not your own car.
   src: [tv-driving-b, tv-prices]
@@ -428,10 +492,10 @@
   exam: false
   q: Which three parts does the car driving test have?
   options:
-    - Safety check, special manoeuvres and driving in traffic
-    - Theory questions, parking and motorway driving
-    - Skid track, parking and a written test
-    - Only driving in traffic
+    - "Safety check, manoeuvres and driving in traffic"
+    - "Theory questions, parking and motorway driving"
+    - "Slippery track, parking and a written test"
+    - "Safety check, first aid and driving in traffic"
   answer: 0
   explain: The driving test has a **safety check**, **special manoeuvres** (for example parking, reversing, hill start and efficient braking) and **driving in traffic**.
   src: [tv-driving-b]
@@ -443,10 +507,10 @@
   exam: false
   q: You stall the engine once during the driving test, without causing danger. What happens?
   options:
-    - It can be fine – it matters if it happens many times
-    - You fail at once
-    - The test is paused and restarted
-    - You must do the efficient braking again
+    - "You can still pass"
+    - "You fail immediately"
+    - "The test starts again from the beginning"
+    - "You must do the efficient braking twice"
   answer: 0
   explain: Stalling **once** can be fine if it does not cause danger. If it happens many times, it shows you need more practice.
   src: [tv-driving-b]
@@ -491,10 +555,10 @@
   exam: false
   q: Which motorcycle meets the requirements for a category A riding test?
   options:
-    - 55 kW, 190 kg kerb weight, 650 cm³ combustion engine, manual gearbox
-    - 35 kW, 160 kg, 500 cm³
-    - 11 kW, 125 cm³
-    - 50 kW, 170 kg, 600 cm³
+    - "55 kW, 190 kg, 650 cm³"
+    - "35 kW, 160 kg, 500 cm³"
+    - "50 kW, 170 kg, 600 cm³"
+    - "11 kW, 130 kg, 125 cm³"
   answer: 0
   explain: A category A test motorcycle needs at least **50 kW**, a kerb weight **over 175 kg**, and with a combustion engine at least **595 cm³** – and a manual gearbox with a clutch lever.
   src: [tv-mc]
@@ -506,10 +570,10 @@
   paths: [car-manual, car-automatic]
   q: What does code 78 on a driving licence mean?
   options:
-    - You may only drive vehicles with automatic transmission
-    - You must wear glasses
-    - You may not drive on motorways
-    - You may only drive electric cars
+    - "You may only drive automatic vehicles"
+    - "You must wear glasses or lenses when you drive"
+    - "You may not drive on motorways"
+    - "You may only drive electric vehicles"
   answer: 0
   explain: Code **78** means the licence is limited to vehicles with **automatic transmission**. You get it if you pass the driving test in a car with an automatic gearbox.
   src: [tv-theory-b, ts-card]
@@ -530,10 +594,10 @@
   paths: [car-manual, car-automatic]
   q: You have code 78 (not set for medical reasons) and want to drive manual cars. What do you need?
   options:
-    - Pass a new driving test in a manual car – no new theory test or learner's permit
-    - Take both the theory test and the driving test again
-    - Apply to Transportstyrelsen – no test is needed
-    - Wait two years after your probation
+    - "A new driving test in a manual car"
+    - "A new theory test and a new driving test"
+    - "An application to Transportstyrelsen, without a test"
+    - "To wait until your probation period is over"
   answer: 0
   explain: You take a **new driving test in a manual car**. No new learner's permit is needed (unless the condition is medical), and no new risk education or theory test.
   src: ["kkl|3:7a", "kkl|3:4b", tv-theory-b]
@@ -625,10 +689,10 @@
   paths: [motorcycle]
   q: When can you get a category A (heavy motorcycle) licence?
   options:
-    - At 24 – or at 20 if you have held A2 for at least two years
-    - At 18
-    - At 21 – or at 18 with A1
-    - At 25
+    - "At 24, or at 20 with A2 for two years"
+    - "At 21, or at 18 with A1 for two years"
+    - "At 18, as soon as you have a permit"
+    - "At 25, whatever you have held before"
   answer: 0
   explain: Category A needs you to be **24** (direct access), or **20** if you have held **A2 for at least two years** (step access).
   src: ["kkl|3:1"]

@@ -7,10 +7,10 @@
   lesson: motorways
   q: What is the main difference between a motorway and an expressway?
   options:
-    - A motorway has separate carriageways for each direction; an expressway can have oncoming traffic on the same carriageway
-    - An expressway has a 120 km/h limit
-    - Motorcycles may only use expressways
-    - Expressways have level junctions
+    - "A motorway always has separate carriageways"
+    - "An expressway always has a limit of 120 km/h"
+    - "An expressway may be used by cyclists and mopeds"
+    - "A motorway never has any signed exits"
   answer: 0
   explain: Both have no level junctions and slip roads only. A **motorway** has **two separate carriageways**; an **expressway** can have traffic in both directions on the **same carriageway**.
   src: ["tf|10:7"]
@@ -28,7 +28,11 @@
   area: rules
   lesson: motorways
   q: You drive on an expressway (*motortrafikled*) and have seen no speed limit sign. What is the limit?
-  options: ["70 km/h – the base speed", "110 km/h", "90 km/h", "100 km/h"]
+  options:
+    - "70 km/h"
+    - "90 km/h"
+    - "100 km/h"
+    - "110 km/h"
   answer: 0
   explain: An expressway has **no limit of its own**. Without signs, the base speed of **70 km/h** applies. (The 110 km/h rule is only for motorways.)
   src: ["tf|3:17", "tf|9:1"]
@@ -51,10 +55,10 @@
   lesson: motorways
   q: Where may you stop on a motorway or expressway (when your vehicle works)?
   options:
-    - Only at places signed as parking or rest areas
-    - On the shoulder for at most 5 minutes
-    - Anywhere with hazard lights on
-    - At slip roads
+    - "Only at signed parking or rest areas"
+    - "On the shoulder, for at most 5 minutes"
+    - "Anywhere, with the hazard lights switched on"
+    - "On slip roads, if other vehicles can still pass"
   answer: 0
   explain: Vehicles may not be stopped or parked except at places **signed as parking places or rest areas**. This applies on expressways and slip roads too.
   src: ["tf|9:1", "tf|9:2"]
@@ -73,10 +77,10 @@
   lesson: motorways
   q: You drive in the right-hand lane of a motorway. A car on the acceleration lane is about to join. What does the law ask of you?
   options:
-    - Adjust your speed to make it easier for it to join
-    - Keep your speed – you have priority
-    - Sound the horn
-    - Brake to a stop
+    - "Adjust your speed so that it is easier to join"
+    - "Keep your speed exactly, because you have priority"
+    - "Sound the horn so that the driver waits for you"
+    - "Brake to a stop and wave the driver in ahead"
   answer: 0
   explain: A driver who sees that someone wants to move into their lane must **adjust the speed** to make it easier. If it is safe, moving to the left lane also helps.
   src: ["tf|3:43"]
@@ -95,10 +99,10 @@
   lesson: motorways
   q: Your car breaks down on the shoulder of a 110 km/h motorway. Must you put out a warning triangle?
   options:
-    - Yes – the limit is above 50 km/h and the car stands where stopping is not allowed
-    - No – hazard lights are enough on motorways
-    - Only at night
-    - Only if the car stands in a lane
+    - "Yes – you may not stop there and the limit is high"
+    - "No – hazard lights are enough on a motorway"
+    - "Only if it is dark or the visibility is poor"
+    - "Only if the car is standing in one of the lanes"
   answer: 0
   explain: Where the limit is **above 50 km/h** and the vehicle stands on the carriageway or shoulder where stopping is not allowed, a **warning triangle** must be put out. Get everyone out on the side away from traffic, behind the barrier if there is one.
   src: ["tf|3:57"]
@@ -109,10 +113,10 @@
   paths: [car-manual, car-automatic]
   q: May you tow a broken-down car on a tow rope along a motorway?
   options:
-    - No – a towed car may go at most 30 km/h, and only vehicles allowed at least 40 km/h may use motorways
-    - Yes, at most 30 km/h on the shoulder
-    - Yes, if the rope is marked
-    - Yes, in the right-hand lane
+    - "No – a towed car is too slow for a motorway"
+    - "Yes – at most 30 km/h on the hard shoulder"
+    - "Yes – if the rope is marked with a coloured cloth"
+    - "Yes – if you stay in the right-hand lane"
   answer: 0
   explain: A car on a tow rope or bar may go at most **30 km/h**, but only vehicles allowed to go **at least 40 km/h** may be driven on motorways and expressways.
   src: ["tf|4:20", "tf|9:1"]
@@ -131,7 +135,11 @@
   area: rules
   lesson: stopping-and-parking
   q: You stand still in a queue at a red light. Is that stopping or parking?
-  options: ["Neither – it is caused by the traffic", "Stopping", "Parking", "Both"]
+  options:
+    - "Neither – the traffic causes it"
+    - "Stopping, because the engine is on"
+    - "Parking, because you sit still"
+    - "Stopping at first, then parking after a minute"
   answer: 0
   explain: Standing still because of the **traffic** – a queue or a red light – or to avoid danger is neither stopping nor parking.
   src: ["vtdf|2"]
@@ -149,7 +157,11 @@
   area: rules
   lesson: stopping-and-parking
   q: May you stop to let a passenger out 5 metres before a crossing cycle track?
-  options: ["No – not on it or within 10 metres before it", "Yes – stopping is always allowed", "Yes, if it is quick", "Only on Sundays"]
+  options:
+    - "No – not within 10 metres before it"
+    - "Yes – stopping is allowed everywhere"
+    - "Yes – if it takes less than a minute"
+    - "Yes – if there is no cyclist in sight"
   answer: 0
   explain: Stopping and parking is forbidden **on, or within 10 metres before**, a crossing cycle track or footpath – and the same before pedestrian crossings, cycle passages and cycle crossings.
   src: ["tf|3:53"]
@@ -158,7 +170,11 @@
   area: rules
   lesson: stopping-and-parking
   q: Where of these may you **never** stop?
-  options: ["Near a hill crest where the view is blocked", "On a straight residential street", "In a marked parking space", "At a petrol station"]
+  options:
+    - "Near a hill crest with a blocked view"
+    - "On a straight street in a residential area"
+    - "On a main road outside a built-up area"
+    - "On the right-hand side of a one-way street"
   answer: 0
   explain: You may not stop or park on or near a **hill crest**, or in or near a **bend** where the view is blocked.
   src: ["tf|3:53"]
@@ -190,10 +206,10 @@
   lesson: stopping-and-parking
   q: Which is true on a main road (*huvudled*)?
   options:
-    - You may stop briefly, but not park
-    - You may park for up to 2 hours
-    - You may neither stop nor park
-    - You may park at night only
+    - "You may stop, but not park"
+    - "You may neither stop nor park"
+    - "You may park for at most 2 hours"
+    - "You may only park at night"
   answer: 0
   explain: Parking is forbidden on a **main road**. Stopping briefly – for example to let someone out – is allowed if nothing else forbids it.
   src: ["tf|3:55"]
@@ -203,10 +219,10 @@
   lesson: stopping-and-parking
   q: May you park in front of the entrance to someone's property?
   options:
-    - No – not in front of it, or so that traffic to and from it is seriously hindered
-    - Yes, for up to one hour
-    - Yes, if you leave a phone number
-    - Yes, outside working hours
+    - "No – never in front of an entrance"
+    - "Yes – for at most one hour in the daytime"
+    - "Yes – if you leave your phone number in the window"
+    - "Yes – if the entrance is not in use right now"
   answer: 0
   explain: You may not park on a road **in front of the entrance to a property**, or so that vehicles going to or from it are seriously hindered.
   src: ["tf|3:55"]
@@ -216,10 +232,10 @@
   lesson: stopping-and-parking
   q: May you park on the carriageway beside a car that is already parked along the kerb?
   options:
-    - No – unless the other vehicle is a two-wheeled bicycle, moped or motorcycle
-    - Yes, for a short time
-    - Yes, with hazard lights on
-    - Yes, in a one-way street
+    - "No – not beside a parked car"
+    - "Yes – for as long as it takes to run an errand"
+    - "Yes – with the hazard lights switched on"
+    - "Yes – if the street is one-way"
   answer: 0
   explain: Parking beside another vehicle stopped or parked along the edge (double parking) is forbidden – unless it is a **two-wheeled** bicycle, moped or motorcycle without a sidecar.
   src: ["tf|3:55"]
@@ -237,7 +253,11 @@
   area: rules
   lesson: stopping-and-parking
   q: Which vehicles may be parked on a footpath or cycle track?
-  options: ["Only two-wheeled bicycles and two-wheeled class II mopeds", "All vehicles for up to 10 minutes", "Motorcycles", "Small cars"]
+  options:
+    - "Two-wheeled bicycles and class II mopeds"
+    - "All two-wheeled vehicles, motorcycles included"
+    - "All vehicles, for at most 10 minutes"
+    - "Small cars, if pedestrians can still pass"
   answer: 0
   explain: On a **footpath or cycle track**, only two-wheeled bicycles and two-wheeled class II mopeds may stop or park.
   src: ["tf|3:48"]
@@ -247,10 +267,10 @@
   lesson: stopping-and-parking
   q: What must you do when you leave a parked car?
   options:
-    - Make sure it cannot start rolling and that nobody else can use it
-    - Leave the key in it so it can be moved
-    - Turn on the hazard lights
-    - Nothing in particular
+    - "Make sure that it cannot roll away or be used by others"
+    - "Leave the key in it, so that it can be moved if needed"
+    - "Switch on the hazard lights if the street is narrow"
+    - "Turn the front wheels towards the middle of the road"
   answer: 0
   explain: The driver must make sure the vehicle **cannot start moving by itself** (parking brake and gear or P), and take steps so that **nobody can use it** without permission – lock it and take the key.
   src: ["tf|3:50"]
@@ -259,7 +279,11 @@
   area: rules
   lesson: stopping-and-parking
   q: You park on an unlit country road in darkness, on the carriageway. Which lights must show?
-  options: ["Parking lights and rear lights", "Main beam", "Hazard lights only", "No lights"]
+  options:
+    - "Parking lights and rear lights"
+    - "Dipped beam and front fog lights"
+    - "Only the hazard warning lights"
+    - "None, if the car has reflectors"
   answer: 0
   explain: In darkness, a vehicle stopped or parked **on a road** must show **parking lights and rear lights** – unless the road is well lit or the vehicle stands outside the carriageway and shoulder.
   src: ["tf|3:74", "tf|3:75"]
@@ -269,10 +293,10 @@
   lesson: stopping-and-parking
   q: Your car breaks down in a place where parking is not allowed. What does the law say?
   options:
-    - Have it moved to a suitable place as soon as possible
-    - You may leave it there for 24 hours
-    - You may leave it until the next weekday
-    - Nothing – a broken-down car is exempt
+    - "Have it moved as soon as possible"
+    - "You may leave it for at most 24 hours"
+    - "You may leave it until the next weekday"
+    - "Nothing – the ban does not cover broken cars"
   answer: 0
   explain: If an accident or engine failure leaves the vehicle where stopping or parking is not allowed, it must be moved to a suitable place **as soon as possible**.
   src: ["tf|3:51"]
@@ -292,10 +316,10 @@
   lesson: stopping-and-parking
   q: Where must you place a parking ticket?
   options:
-    - At the front of the vehicle, easy to read from outside
-    - In the glove compartment
-    - On the rear window
-    - In your pocket
+    - "At the front, easy to read from outside"
+    - "In the glove compartment, together with the receipt"
+    - "On the rear window, on the side facing the street"
+    - "Anywhere, as long as you can show it afterwards"
   answer: 0
   explain: A parking ticket must be put at the **front** of the vehicle (or on it if not possible) so it can easily be read from outside.
   src: ["tf|3:49a"]
@@ -315,10 +339,10 @@
   lesson: vehicle-lights
   q: May you drive with only daytime running lights at dusk?
   options:
-    - No – in darkness, dusk, dawn or bad weather you need dipped beam
-    - Yes, always
-    - Yes, in built-up areas
-    - Yes, if the street lights are on
+    - "No – then you need dipped beam"
+    - "Yes – they are made for all light conditions"
+    - "Yes – as long as you are in a built-up area"
+    - "Yes – if the street lights are switched on"
   answer: 0
   explain: Daytime running lights may only replace dipped beam **in daylight** with good visibility – not in **darkness, dusk, dawn** or when the weather makes dipped beam necessary.
   src: ["tf|3:71"]
@@ -328,10 +352,10 @@
   lesson: vehicle-lights
   q: Why can daytime running lights be dangerous in rain or fog?
   options:
-    - On many cars they do not light the rear lamps, so the car is hard to see from behind
-    - They dazzle oncoming drivers
-    - They use too much electricity
-    - They are not allowed on motorways
+    - "The rear lights are often off"
+    - "They dazzle the oncoming drivers"
+    - "They shine too far and light up the fog"
+    - "They switch themselves off in the rain"
   answer: 0
   explain: On many cars the daytime running lights do **not** light the rear lamps. In rain, snow or fog the car can be almost invisible from behind – so switch to **dipped beam**.
   src: ["tf|3:71", ts-lighting]
@@ -341,10 +365,10 @@
   lesson: vehicle-lights
   q: When **must** you use main beam?
   options:
-    - When your field of vision with dipped beam is not enough to drive safely at your speed
-    - Always outside built-up areas at night
-    - Only on motorways
-    - Never – main beam is optional
+    - "When dipped beam does not let you see far enough"
+    - "Always at night outside built-up areas, even in traffic"
+    - "Only on motorways that have no street lights"
+    - "Never – main beam is always up to the driver"
   answer: 0
   explain: Main beam **must** be used when the driver's field of vision, given the speed, is otherwise not enough to drive safely.
   src: ["tf|3:70"]
@@ -354,10 +378,10 @@
   lesson: vehicle-lights
   q: In which situation may you **not** use main beam?
   options:
-    - On a road that is adequately lit by street lights
-    - On a dark country road with no other traffic
-    - When there is a risk of animals
-    - On a motorway at night with no traffic ahead
+    - "On a road with good street lighting"
+    - "On a dark country road with no other traffic"
+    - "On a road where there is a risk of animals"
+    - "On an unlit motorway with no traffic ahead"
   answer: 0
   explain: Main beam may not be used on a **well-lit** stretch, when it can **dazzle** an oncoming driver, when meeting a train or ship along the road if dazzle is possible, or **close behind** another vehicle.
   src: ["tf|3:70"]
@@ -367,10 +391,10 @@
   lesson: vehicle-lights
   q: A car comes towards you on a dark road. When do you switch to dipped beam?
   options:
-    - In good time, before its driver can be dazzled
-    - When the cars are side by side
-    - Only if the other driver flashes you
-    - Never – you need to see
+    - "In good time, before the driver is dazzled"
+    - "When the two cars are side by side"
+    - "Only if the other driver flashes at you"
+    - "When you can read the other car's number plate"
   answer: 0
   explain: Main beam may not be used at a distance where the oncoming driver can be **dazzled**. Dip in good time and look towards the right edge of the road.
   src: ["tf|3:70", "tf|3:67"]
@@ -380,10 +404,10 @@
   lesson: vehicle-lights
   q: When may you use the **rear fog light**?
   options:
-    - Only in fog, heavy precipitation or similarly poor visibility – and not so that it dazzles drivers behind
-    - Whenever it is dark
-    - Whenever it rains a little
-    - When someone drives too close behind
+    - "Only in fog or similarly poor visibility"
+    - "Whenever it is dark outside built-up areas"
+    - "Whenever it rains, so that you are seen better"
+    - "When somebody is driving too close behind you"
   answer: 0
   explain: The rear fog light may only be used in **fog, heavy precipitation or similarly poor visibility**, and in a way that does not dazzle drivers behind you.
   src: ["tf|3:72"]
@@ -404,10 +428,10 @@
   paths: [motorcycle]
   q: Which lights may a motorcycle use **together** in daylight?
   options:
-    - Dipped beam, daytime running lights and fog lights
-    - Only dipped beam
-    - Only daytime running lights
-    - Main beam and rear fog light
+    - "Dipped beam and daytime running lights"
+    - "Main beam and rear fog light"
+    - "Main beam and daytime running lights"
+    - "Hazard lights and parking lights"
   answer: 0
   explain: In daylight a motorcycle may use dipped beam, daytime running lights and fog lights **at the same time** – an exception that does not apply to cars.
   src: ["tf|3:71"]
@@ -416,7 +440,11 @@
   area: rules
   lesson: vehicle-lights
   q: Which colour of light may a vehicle show **backwards** while driving (not reversing)?
-  options: ["Not white – except when reversing or working", "White", "Blue", "Any colour"]
+  options:
+    - "Any allowed colour except white"
+    - "Only white, so that you are seen well"
+    - "Only blue, so that you are not taken for a train"
+    - "Any colour, as long as it does not flash"
   answer: 0
   explain: A vehicle may only show white or yellow light **forwards**, and **no white light backwards** except when reversing or working.
   src: ["tf|3:76"]
@@ -425,7 +453,11 @@
   area: rules
   lesson: vehicle-lights
   q: A road maintenance vehicle ahead has **amber flashing beacons**. What should you do?
-  options: ["Slow down and be ready to stop", "Overtake it quickly", "Pull over and stop", "Nothing special"]
+  options:
+    - "Slow down and be ready to stop"
+    - "Overtake it quickly to get out of the way"
+    - "Pull over at once and wait until it has gone"
+    - "Nothing – amber lights are only information"
   answer: 0
   explain: Amber warning beacons are used by vehicles such as road maintenance vehicles. **Slow down and be ready to stop.**
   src: [ts-lighting]
@@ -435,10 +467,10 @@
   lesson: vehicle-lights
   q: When are the hazard warning lights meant to be used?
   options:
-    - When your vehicle stands still after a breakdown or accident and temporarily obstructs traffic
-    - When you park illegally for a short time
-    - When you drive slowly in rain
-    - When you thank another driver
+    - "When your vehicle has broken down and is in the way"
+    - "When you park for a short time where it is forbidden"
+    - "When you drive slowly in heavy rain or fog"
+    - "When you want to thank another driver"
   answer: 0
   explain: Hazard warning lights are for when your vehicle is **standing still after a breakdown or accident** and temporarily obstructs traffic.
   src: [ts-lighting, "tf|3:76"]
@@ -448,7 +480,11 @@
   area: rules
   lesson: passengers-and-loads
   q: Who must use a seat belt in a car?
-  options: ["Everyone, if a seat with a belt is available", "Only the driver", "Only passengers in the front", "Only on motorways"]
+  options:
+    - "Everybody who has a seat with a belt"
+    - "Only the driver and the front passenger"
+    - "Everybody, but only outside built-up areas"
+    - "Only children and passengers in the back"
   answer: 0
   explain: Everyone travelling in a vehicle with seat belts must use a seat with a belt, if one is available, and **use the belt**.
   src: ["tf|4:10"]
@@ -486,10 +522,10 @@
   paths: [car-manual, car-automatic]
   q: Where must you **never** put a rear-facing baby seat?
   options:
-    - On a seat with an active passenger airbag
-    - In the back seat
-    - Behind the driver
-    - In the middle of the back seat
+    - "On a seat with an active airbag"
+    - "On a seat behind the driver"
+    - "In the middle of the back seat"
+    - "On a seat that has no ISOFIX mounts"
   answer: 0
   explain: Never put a child in a baby seat, child seat or booster on a seat with an **active passenger airbag** – it can be deadly.
   src: [ts-children]
@@ -520,10 +556,10 @@
   paths: [motorcycle]
   q: Who must wear a helmet on a motorcycle?
   options:
-    - Everyone on it – with exceptions such as a passenger under seven using other suitable head protection
-    - Only the rider
-    - Only passengers under 15
-    - Only outside built-up areas
+    - "Everybody on it, with a few exceptions"
+    - "Only the rider – the passenger may choose"
+    - "Only the rider and passengers under 15"
+    - "Everybody, but only outside built-up areas"
   answer: 0
   explain: Everyone on a motorcycle or moped must wear a protective helmet. The rider must make sure passengers under 15 wear one.
   src: ["tf|4:9"]
@@ -532,7 +568,11 @@
   area: rules
   lesson: passengers-and-loads
   q: A load sticks out **more than 1 metre behind** your car in darkness. How must it be marked?
-  options: ["With a red light and red reflectors", "With a white light", "With an orange flag only", "It does not need marking"]
+  options:
+    - "With a red light and red reflectors"
+    - "With a white light and white reflectors"
+    - "With an orange flag that is at least 40 cm wide"
+    - "Not at all, if it sticks out less than 2 metres"
   answer: 0
   explain: A load sticking out more than 1 m behind must be marked; in darkness, dusk, dawn or bad weather with a **red light and red reflectors** at the back (white at the front).
   src: ["tf|3:82"]
@@ -542,10 +582,10 @@
   lesson: passengers-and-loads
   q: What does the law say about a load?
   options:
-    - It may not be a danger, fall off, drag behind or make the vehicle harder to drive – secure and cover it if needed
-    - It only needs to be secured on motorways
-    - Only trucks must secure loads
-    - It may stick out any distance if it is light
+    - "It may not be a danger or fall off"
+    - "It only has to be secured on motorways"
+    - "Only trucks and trailers have to secure it"
+    - "It may stick out freely as long as it is light"
   answer: 0
   explain: A load may not be carried so that it can **endanger people, damage property, drag behind or fall off**, cause dust, make driving harder or cause noise. It must be **secured** and **covered** when needed.
   src: ["tf|3:80"]
@@ -554,7 +594,11 @@
   area: rules
   lesson: passengers-and-loads
   q: Which of these is **not** allowed when you load your car?
-  options: ["The load hides the brake lights", "The load is in the boot", "The load is strapped down", "The load is on a roof rack"]
+  options:
+    - "The load hides the brake lights"
+    - "The load lies on the back seat"
+    - "The load is strapped to a roof rack"
+    - "The load weighs more than the driver"
   answer: 0
   explain: A load may not block your **view**, make the vehicle hard to manoeuvre, or hide **indicators, brake lights, lamps or headlights**.
   src: ["tf|3:78"]
@@ -564,10 +608,10 @@
   lesson: passengers-and-loads
   q: Five adults and heavy luggage are going in your car. What must you check?
   options:
-    - That the car's total weight in the registration certificate is not exceeded
-    - Only the tyre tread
-    - That the seats are comfortable
-    - Nothing – passengers do not count
+    - "That the car's total weight is not exceeded"
+    - "That everybody weighs less than 100 kg"
+    - "That the luggage is not higher than the seats"
+    - "Nothing – passengers do not count as weight"
   answer: 0
   explain: The vehicle's **total weight** may never be exceeded – people and luggage count. Check the registration certificate.
   src: ["tf|4:4"]
@@ -601,7 +645,11 @@
   lesson: towing-trailers
   paths: [car-manual, car-automatic]
   q: Your car's total weight is 2,400 kg. The trailer's total weight is 1,300 kg. May you tow it with a plain B licence?
-  options: ["No – together 3,700 kg, so you need B96 or BE", "Yes – the trailer is under 3,500 kg", "Yes, if it is empty", "Yes, at most 40 km/h"]
+  options:
+    - "No – together they are over 3,500 kg"
+    - "Yes – the trailer itself is under 3,500 kg"
+    - "Yes – as long as the trailer is empty"
+    - "Yes – but at most at 40 km/h"
   answer: 0
   explain: The trailer is over 750 kg, so car + trailer total weights must be **at most 3,500 kg**. 2,400 + 1,300 = 3,700 kg → you need **B96** (up to 4,250 kg combined) or **BE**.
   src: ["kkl|2:5", "vtdl|2", "kkl|2:7a"]
@@ -612,10 +660,10 @@
   paths: [car-manual, car-automatic]
   q: What is **kerb weight** (*tjänstevikt*)?
   options:
-    - The vehicle ready to drive – fuel, oil, tools and, for a car, the driver
-    - The heaviest the vehicle may weigh
-    - The weight of the load
-    - The weight on the rear axle
+    - "The weight of the vehicle ready to drive"
+    - "The highest weight the vehicle may have"
+    - "The weight of the people and the load"
+    - "The weight that rests on the rear axle"
   answer: 0
   explain: Kerb weight is the vehicle **ready to drive**, with fuel, oil, water, tools and spare wheel – and for a car the **driver**.
   src: ["vtdl|2"]
@@ -636,7 +684,11 @@
   paths: [car-manual, car-automatic]
   exam: false
   q: Where do you find the maximum weight of a **braked** trailer your car may tow?
-  options: ["Field O.1 in the registration certificate", "Field O.2", "On the tow bar", "In the driving licence"]
+  options:
+    - "In field O.1 of the registration certificate"
+    - "In field O.2 of the registration certificate"
+    - "On your driving licence, beside the category"
+    - "On a sticker inside the fuel filler flap"
   answer: 0
   explain: In the registration certificate, **O.1** is the maximum braked trailer weight, **O.2** unbraked, and **F.3** the maximum combined weight.
   src: [ts-trailer-weights]
@@ -647,10 +699,10 @@
   paths: [car-manual, car-automatic]
   q: You tow a car with a tow rope and there is more than 2 metres between the cars. What must you do?
   options:
-    - Mark the rope clearly, for example with a flag
-    - Nothing
-    - Drive with the hazard lights on only
-    - Use a rope at least 10 metres long
+    - "Mark it clearly, for example with a flag"
+    - "Nothing – only ropes over 5 metres need marking"
+    - "Use the hazard lights instead of marking it"
+    - "Shorten it – more than 2 metres is forbidden"
   answer: 0
   explain: If the distance between the towing and towed vehicle is more than **2.0 m**, the rope or bar must be **clearly marked**.
   src: ["tf|4:5"]
@@ -671,10 +723,10 @@
   lesson: phones-and-distraction
   q: What does the law say about using a mobile phone while driving?
   options:
-    - You may not hold it in your hand while using it, and any use must not affect your driving
-    - It is allowed if you drive slowly
-    - It is allowed at red lights with the phone in your hand
-    - Only texting is forbidden
+    - "You may not hold it in your hand and use it"
+    - "You may use it freely if you drive slowly"
+    - "You may hold it as long as you stand at a red light"
+    - "You may hold it for calls, but not for messages"
   answer: 0
   explain: A driver may **never hold** a phone or other communication device in the hand while using it, and may only use it hands-free if it **does not affect the driving**.
   src: ["tf|4:10e"]
@@ -684,10 +736,10 @@
   lesson: phones-and-distraction
   q: Is talking on a hands-free phone while driving risk-free?
   options:
-    - No – the conversation itself takes attention; end the call if it affects your driving
-    - Yes – hands-free is completely safe
-    - Yes, if the call is short
-    - It is forbidden
+    - "No – the conversation takes attention too"
+    - "Yes – as long as both hands are on the wheel"
+    - "Yes – if the call lasts less than two minutes"
+    - "No – it is forbidden while the vehicle moves"
   answer: 0
   explain: Hands-free is allowed but **not required**, and it does not remove the risk – the **conversation itself** takes your attention. End the call if it affects your driving.
   src: [ts-mobile, "tf|4:10e"]
@@ -705,7 +757,11 @@
   area: rules
   lesson: phones-and-distraction
   q: During private practice, the supervisor holds a phone to read a message. Is that allowed?
-  options: ["No – the supervisor counts as the driver", "Yes – the supervisor is not driving", "Yes, if the learner drives slowly", "Only in built-up areas"]
+  options:
+    - "No – the supervisor counts as the driver"
+    - "Yes – only the person at the wheel is driving"
+    - "Yes – if the learner is driving slowly"
+    - "Yes – if the message is about the driving"
   answer: 0
   explain: The phone rule also applies to the **supervisor**, because the supervisor counts as the driver during practice.
   src: [ts-mobile]
@@ -728,7 +784,11 @@
   area: rules
   lesson: special-areas
   q: In a walking-speed area, where can you expect pedestrians?
-  options: ["Anywhere – the whole surface is for them", "Only on the pavement", "Only at crossings", "Nowhere – it is for cars"]
+  options:
+    - "On the whole surface"
+    - "Only on the pavements"
+    - "Only at marked crossings"
+    - "Nowhere – they may not enter"
   answer: 0
   explain: A walking-speed area is designed so that pedestrians use the **whole surface** – expect people and children playing anywhere.
   src: ["tf|10:8", "tf|8:1"]
@@ -738,10 +798,10 @@
   lesson: special-areas
   q: When may you drive a car along a pedestrian street (not just across it)?
   options:
-    - When needed for deliveries, or transport of goods, residents, hotel guests or sick or disabled people to an address there
-    - Whenever you go slowly
-    - At night
-    - To find a parking space
+    - "To deliver goods to an address there"
+    - "To look for a free parking space"
+    - "To avoid a queue on another street"
+    - "Whenever you drive at walking pace"
   answer: 0
   explain: On a pedestrian street motor vehicles may only **cross** – except when needed for **deliveries** to shops, **goods or residents** to an address, **hotel guests**, or **sick or disabled** people.
   src: ["tf|8:1"]
@@ -750,7 +810,11 @@
   area: rules
   lesson: special-areas
   q: You turn onto a cycle street from another road. Who gives way?
-  options: ["You – to vehicles on the cycle street", "The cyclists – to you", "Whoever comes from the right", "Nobody"]
+  options:
+    - "You do – to the vehicles on it"
+    - "The cyclists do – because you drive a car"
+    - "The one who has the other on the right"
+    - "Nobody – the first to arrive goes first"
   answer: 0
   explain: A driver who comes **onto** a cycle street from another road must **give way** to vehicles on it.
   src: ["tf|8:1a"]
@@ -771,10 +835,10 @@
   paths: [car-manual, car-automatic]
   q: Which cars may be driven in an environmental zone of **class 3**?
   options:
-    - Mainly electric, fuel-cell and certain gas cars
-    - All cars meeting Euro 6
-    - All hybrids
-    - Only taxis
+    - "Mainly electric and fuel-cell cars"
+    - "All cars that meet Euro 6 or better"
+    - "All hybrids, whatever fuel they use"
+    - "All cars built after the year 2020"
   answer: 0
   explain: Class 3 is the strictest. For cars it allows mainly **electric**, **hydrogen fuel-cell** and certain **gas** vehicles.
   src: ["tf|4:22d", ts-zones]
@@ -783,7 +847,11 @@
   area: rules
   lesson: special-areas
   q: May you stop in a road tunnel to look at the map?
-  options: ["No – stopping and parking are forbidden in tunnels", "Yes, with hazard lights on", "Yes, in the right-hand lane", "Yes, if traffic is light"]
+  options:
+    - "No – stopping there is forbidden"
+    - "Yes – with the hazard lights on"
+    - "Yes – if you stay in the right-hand lane"
+    - "Yes – if there is no traffic behind you"
   answer: 0
   explain: You may not stop or park in a **tunnel or underpass**. Emergency lay-bys are only for breakdowns and emergencies.
   src: ["tf|3:53"]
@@ -793,10 +861,10 @@
   lesson: special-areas
   q: Do the traffic rules apply in a public car park or at a petrol station?
   options:
-    - Yes – places generally used for motor traffic count as roads
-    - No – they are private property
-    - Only the speed limits apply
-    - Only at night
+    - "Yes – it counts as a road"
+    - "No – it is private property"
+    - "Only the speed limits apply there"
+    - "Only when the shop is open"
   answer: 0
   explain: Every road, street, square or other place **generally used for motor traffic** counts as a road, so the normal rules apply in public car parks and at petrol stations.
   src: ["vtdf|2"]

@@ -8,10 +8,10 @@
   paths: [car-automatic]
   q: How are the pedals arranged and operated in an automatic car?
   options:
-    - There is no clutch pedal – only accelerator and brake, both operated with the right foot
-    - There are three pedals, and the left foot operates the brake
-    - Accelerator with the right foot and brake with the left foot
-    - There is a clutch pedal used only when starting the engine
+    - "Two pedals, both worked with the right foot"
+    - "Two pedals – the left foot brakes, the right accelerates"
+    - "Three pedals – the left foot works the brake"
+    - "Three pedals – the clutch is only used at the start"
   answer: 0
   explain: An automatic car has **no clutch pedal**. Both the **accelerator** and the **brake** are worked with the **right foot**, while the left foot rests on the floor so you cannot press both pedals at once.
   src: [ts-faq, tv-theory-b]
@@ -22,10 +22,10 @@
   paths: [car-automatic]
   q: You pass the category B driving test in an automatic car. How is this shown on your driving licence?
   options:
-    - Code 78 in field 12 on the back of the card, limiting you to automatic transmission
-    - A separate category called B-Auto on the front of the card
-    - Nothing is printed on the card – you may drive manual cars after two years
-    - Code 96 in field 12 on the back of the card
+    - "Code 78 in field 12 on the back"
+    - "A category called B-Auto on the front"
+    - "Code 96 in field 12 on the back"
+    - "Nothing – it only shows in the register"
   answer: 0
   explain: Passing the test in an automatic car gives **code 78** in **field 12** on the back of the licence card, meaning you may only drive cars with automatic transmission.
   src: [ts-card, tv-theory-b]
@@ -64,10 +64,10 @@
   paths: [car-automatic]
   q: When parking an automatic car on a steep slope, why should you apply the parking brake before releasing the foot brake rather than relying on **P** alone?
   options:
-    - P only locks the gearbox with a small pin; the parking brake holds the car's weight and keeps it from rolling
-    - P disconnects the wheels completely like neutral
-    - The parking brake charges the 12-volt battery while parked
-    - P only works while the engine is running
+    - "P only locks the gearbox with a small pin"
+    - "P disconnects the wheels, just like neutral"
+    - "P only works for as long as the engine is running"
+    - "P releases itself when the gearbox gets cold"
   answer: 0
   explain: Position **P** is not a service brake – it locks the gearbox with a small pin. Applying the **parking brake** first lets the brakes carry the car's weight and ensures the parked vehicle cannot start rolling.
   src: ["tf|3:50", "tsfs-2011-20|2:2"]
@@ -79,10 +79,10 @@
   image: sign:A3
   q: You come to a long, steep descent marked with this sign in an automatic car. How can you stop the brakes from overheating?
   options:
-    - Select a lower range (such as L, B, 2 or manual –) so engine braking helps hold the speed
-    - Shift the selector into N so the gearbox stays cool
-    - Keep gentle, continuous pressure on the brake pedal all the way down in D
-    - Switch off the ignition and coast down
+    - "Choose a lower range, so the engine brakes"
+    - "Move the selector to N, so the gearbox stays cool"
+    - "Stay in D and press the brake lightly all the way"
+    - "Switch off the ignition and roll down"
   answer: 0
   explain: In normal **D** an automatic gives modest engine braking. Selecting a **lower range** (L, B, 2 or manual mode) lets the engine hold the speed back so the wheel brakes do not overheat.
   src: ["vmf|2:5", "tf|3:14", "tsfs-2011-20|2:2"]
@@ -93,10 +93,10 @@
   paths: [car-automatic]
   q: Why should you never shift an automatic car into **N** (neutral) to coast downhill?
   options:
-    - You lose engine braking, your speed builds up faster and you have to use the foot brake much more
-    - It immediately locks the front wheels
-    - It switches off the headlights and indicators
-    - It activates kick-down acceleration
+    - "You lose the engine braking"
+    - "The front wheels lock immediately"
+    - "The headlights and indicators go out"
+    - "The gearbox changes down by itself (kick-down)"
   answer: 0
   explain: Coasting in **neutral** removes engine braking, lets downhill speed increase quickly, puts extra load on the foot brake and reduces control.
   src: ["uk-hc-general|rule 122"]
@@ -107,10 +107,10 @@
   paths: [car-automatic]
   q: Most automatic cars **creep** slowly when **D** or **R** is engaged. What does this mean when stopping at traffic lights or in a queue?
   options:
-    - Keep your foot on the brake whenever you stand still in D or R, because the car moves as soon as you release it
-    - You must switch off the engine at every red light so the car stays still
-    - The car only moves if you press kick-down
-    - You must hold the car still with the accelerator
+    - "Keep your foot on the brake while you stand still"
+    - "Switch off the engine at every red traffic light"
+    - "Hold the car still with a little accelerator"
+    - "Nothing – the car only moves when you use kick-down"
   answer: 0
   explain: Because most automatics **creep** forwards in D and backwards in R without gas, you must keep your **foot on the brake** (or use hold/parking brake) whenever stationary.
   src: ["tsfs-2011-20|2:2", "tf|3:14"]
@@ -122,10 +122,10 @@
   paths: [car-manual]
   q: What happens when you press the clutch pedal fully down in a manual car?
   options:
-    - The engine is disconnected from the gearbox and wheels, so you can change gear or stop without stalling
-    - Engine braking becomes twice as strong
-    - All four wheels are braked hydraulically
-    - Reverse gear is selected automatically
+    - "The engine is disconnected from the wheels"
+    - "The engine braking becomes twice as strong"
+    - "All four wheels are braked at the same time"
+    - "The gearbox moves to neutral by itself"
   answer: 0
   explain: Pressing the **clutch pedal** fully down disconnects the engine from the gearbox and wheels so you can change gear smoothly or come to a stop with the engine running.
   src: ["tsfs-2011-20|2:2"]
@@ -136,10 +136,10 @@
   paths: [car-manual]
   q: How should you use a manual gearbox to keep fuel consumption and exhaust emissions low?
   options:
-    - Change up early at fairly low engine speed and drive in the highest gear in which the engine pulls smoothly
-    - Stay in 2nd or 3rd gear at high rpm so the engine stays warm
-    - Coast in neutral before every bend and hill
-    - Accelerate in 1st gear all the way to 50 km/h before changing up
+    - "Change up early and use the highest suitable gear"
+    - "Stay in 2nd or 3rd gear so that the engine stays warm"
+    - "Put the gear in neutral before every bend and hill"
+    - "Stay in 1st gear until you have reached 50 km/h"
   answer: 0
   explain: Changing up **early** and using the **highest gear** the engine pulls without struggling keeps engine speed low and reduces fuel consumption – a technique required by the B curriculum.
   src: ["tsfs-2011-20|3:2"]
@@ -151,10 +151,10 @@
   image: sign:A3
   q: You come to a long, steep descent warned of by this sign in a manual car. How should you use the gears?
   options:
-    - Select a lower gear so engine braking helps control the speed and the foot brakes do not overheat
-    - Put the gearbox in neutral to save fuel on the descent
-    - Hold the clutch pedal down all the way down the hill
-    - Change up to 6th gear so the engine offers as little resistance as possible
+    - "Choose a lower gear, so the engine brakes"
+    - "Put the gearbox in neutral, to save fuel"
+    - "Hold the clutch pedal down all the way"
+    - "Change up, so that the engine resists less"
   answer: 0
   explain: In a **lower gear**, lifting off the accelerator gives strong **engine braking**, helping control your speed on a steep descent without overheating the wheel brakes.
   src: ["vmf|2:5", "tf|3:14", "tsfs-2011-20|2:2"]
@@ -179,10 +179,10 @@
   paths: [car-manual]
   q: Why should you not rest your foot on the clutch pedal while driving or hold the car still on an uphill slope by slipping the clutch?
   options:
-    - It wears out the clutch quickly – use the foot brake or parking brake to hold the car still
-    - It locks the steering wheel
-    - It switches off ABS and ESC
-    - It makes the brake lights stay on
+    - "The clutch wears out faster"
+    - "The steering wheel can lock"
+    - "ABS and ESC switch themselves off"
+    - "The brake fluid gets too hot"
   answer: 0
   explain: Resting your foot on the pedal or holding the car on a slope at the biting point causes unnecessary friction and **wears out the clutch quickly**. Hold the car with the brake or parking brake instead.
   src: ["tsfs-2011-20|2:2"]
@@ -223,10 +223,10 @@
   paths: [car-manual, car-automatic]
   q: In which situations must you use the car's direction indicators?
   options:
-    - Before turning, changing lanes, pulling out from the kerb or making any notable sideways move
-    - Only when turning left at traffic lights
-    - Only if you can see another car directly behind you
-    - Only on roads with a speed limit above 50 km/h
+    - "Before you turn, change lanes or pull out"
+    - "Only when you turn left at traffic lights"
+    - "Only if you can see another car behind you"
+    - "Only on roads with a limit above 50 km/h"
   answer: 0
   explain: You must give a clear signal in good time before **pulling out from the edge, turning, changing lanes** or otherwise moving sideways on the road.
   src: ["tf|3:65"]
@@ -237,10 +237,10 @@
   paths: [car-manual, car-automatic]
   q: Even with properly adjusted mirrors, where are a car's main blind spots (*döda vinklar*)?
   options:
-    - Beside the rear corners of the car and behind the windscreen pillars (A-pillars)
-    - Directly in front of the number plate at 50 metres
-    - Only directly behind the rear bumper when driving at motorway speed
-    - Cars with wide-angle door mirrors have no blind spots at all
+    - "At the rear corners and behind the windscreen pillars"
+    - "Right in front of the number plate, about 50 metres away"
+    - "Only right behind the rear bumper, on motorways"
+    - "Nowhere, if the door mirrors are of the wide-angle type"
   answer: 0
   explain: "Mirrors never show everything: the main blind spots are **beside the rear corners** (turn your head before changing position) and **behind the windscreen pillars**, which can hide a pedestrian or cyclist at a junction."
   src: ["tf|3:43", "tsfs-2011-20|3:2"]
@@ -251,10 +251,10 @@
   paths: [car-manual, car-automatic]
   q: While you are driving, a **red** warning light for oil pressure or the brake system stays on. What should you do?
   options:
-    - Stop as soon as it is safe and investigate – do not drive on with a red brake or oil warning
-    - Continue to your destination and check the manual at the weekend
-    - Accelerate to raise the oil pressure
-    - Switch the headlights off and on to reset the dashboard
+    - "Stop as soon as it is safe and find out why"
+    - "Drive home first and then look in the manual"
+    - "Accelerate a little, so that the pressure rises"
+    - "Switch the ignition off and on while you roll"
   answer: 0
   explain: A **red** dashboard light warns of a serious fault or danger (such as brake failure, low oil pressure or overheating). **Stop as soon as it is safe** and do not drive on.
   src: [tv-driving-b, "tf|3:14", "tsfs-2011-20|2:2"]
@@ -265,10 +265,10 @@
   paths: [car-manual, car-automatic]
   q: How should your head restraint be adjusted before you drive?
   options:
-    - With its top roughly level with the top of your head, and close to the back of your head
-    - As low as possible, resting against your shoulders
-    - Tilted far back so your head cannot touch it
-    - Removed unless you are driving on a motorway
+    - "The top level with the top of your head"
+    - "As low as possible, against your shoulders"
+    - "Tilted back, so that your head never touches it"
+    - "At the same height for everybody in the car"
   answer: 0
   explain: Setting the head restraint **roughly level with the top of your head** and **close behind your head** protects your neck against whiplash injury in a rear-end collision.
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -279,10 +279,10 @@
   paths: [car-manual, car-automatic]
   q: What does the category B course plan require you to be able to explain about the car?
   options:
-    - Its construction, functions, protection systems and how different drive systems affect handling, safety and the environment
-    - How to rebuild the gearbox and replace a timing belt yourself
-    - The exact retail price and tax band of every car class
-    - Only where the fuel cap and windscreen washer reservoir are located
+    - "How it is built, works and protects you"
+    - "How to rebuild the gearbox yourself"
+    - "What every type of car costs to buy and own"
+    - "Only where the fuel cap and washer fluid are"
   answer: 0
   explain: Transportstyrelsen's B curriculum (*TSFS 2011:20*) requires you to explain the car's **construction and functions**, its **protection systems**, and how different **drive systems** affect handling, safety and the environment.
   src: ["tsfs-2011-20|2:2"]
@@ -309,10 +309,10 @@
   paths: [car-manual, car-automatic]
   q: How do you check the engine oil level accurately on a car that has a dipstick?
   options:
-    - Park on level ground with the engine off, pull out the dipstick, wipe it, push it fully back in, pull it out again and check that the oil is between MIN and MAX
-    - Keep the engine revving at 3,000 rpm and read the oil splash on the dipstick immediately
-    - Open the radiator cap and look inside the expansion tank
-    - Park on a steep uphill slope so the oil collects at the back of the sump
+    - "On level ground, engine off, between MIN and MAX"
+    - "With the engine at high revs, on level ground"
+    - "By opening the radiator cap and looking inside"
+    - "On a steep hill, so that the oil runs to the back"
   answer: 0
   explain: "With the car on **level ground** and the engine switched off, pull the dipstick, **wipe it clean**, push it all the way back in and pull it out again: the level should lie between the **MIN and MAX** marks."
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -323,10 +323,10 @@
   paths: [car-manual, car-automatic]
   q: Why must you never unscrew the coolant expansion tank cap while the engine is hot?
   options:
-    - The cooling system is under pressure and scalding hot liquid or steam can spray out
-    - Air entering the tank immediately drains the engine oil
-    - Opening the cap erases the car's fault memory
-    - Coolant freezes as soon as it meets outside air
+    - "Hot liquid under pressure can spray out"
+    - "Air gets in and empties the engine of oil"
+    - "The car's computer loses its fault codes"
+    - "The coolant freezes when it meets the air"
   answer: 0
   explain: When the engine is hot, the coolant is **hot and pressurised**. Check the level against the **MIN and MAX** marks on the outside of the tank when cold, and never open the cap on a hot engine.
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -337,10 +337,10 @@
   paths: [car-manual, car-automatic]
   q: When checking the foot brake with the engine running, how should a healthy brake pedal feel?
   options:
-    - Firm, stopping well above the floor and not sinking slowly when you hold steady pressure on it
-    - Soft and spongy, going all the way down to the carpet
-    - Slowly sinking to the floor over five seconds so excess pressure can escape
-    - Completely rigid so it does not move at all even before pressing
+    - "Firm, and it does not sink under pressure"
+    - "Soft, and it goes all the way to the floor"
+    - "It sinks slowly for about five seconds"
+    - "Hard, and it does not move at all"
   answer: 0
   explain: With the engine running, the brake pedal should stop **well above the floor**, feel **firm** rather than spongy, and **not sink** under steady foot pressure (sinking can indicate a leak in the hydraulic system).
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -351,10 +351,10 @@
   paths: [car-manual, car-automatic]
   q: With the engine running and the car stationary, you turn the steering wheel slightly left and right to check the steering. What indicates that it is in order?
   options:
-    - The front wheels start turning almost at once, without excessive free play (*glapp*)
-    - You can turn the steering wheel a quarter of a turn before the wheels move
-    - The steering wheel pulls strongly to the right by itself
-    - The power steering works intermittently in steps
+    - "The front wheels start turning almost at once"
+    - "The wheel turns a quarter of a turn before they move"
+    - "The steering wheel pulls to the right by itself"
+    - "The steering gets heavy and light in steps"
   answer: 0
   explain: The front wheels should respond **almost immediately** when you move the steering wheel. Noticeable **free play** (*glapp*) or uneven steering is a dangerous fault that must be repaired before driving.
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -365,10 +365,10 @@
   paths: [car-manual, car-automatic]
   q: During a check under the bonnet you see that the brake fluid level has fallen near or below the MIN mark. What should you keep in mind?
   options:
-    - A falling brake fluid level can mean worn brake pads or a leak – have a workshop check the brakes rather than just driving on
-    - Brake fluid is used up like washer fluid and only needs topping up with water
-    - Low brake fluid only affects the parking brake, not the foot brake
-    - It is normal in summer and rises again when you drive fast
+    - "The pads may be worn, or there may be a leak"
+    - "It has been used up, so you can fill up with water"
+    - "It only affects the parking brake, not the foot brake"
+    - "It is normal in summer and rises when you drive"
   answer: 0
   explain: Brake fluid sits in a closed hydraulic circuit. A falling level can indicate **worn brake pads** or a **fluid leak** – do not drive with faulty brakes; have a workshop inspect the system.
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -379,10 +379,10 @@
   paths: [car-manual, car-automatic]
   q: Before driving in darkness you find that the car's dipped-beam headlights do not work and cannot be fixed on the spot. May you drive anyway?
   options:
-    - No – a car with faults in lights needed for darkness, or in brakes, steering or tyres, must not be driven until repaired
-    - Yes, if you drive with hazard warning lights on the whole way
-    - Yes, as long as you stay below 50 km/h
-    - Yes, if it is the owner's car rather than yours
+    - "No – it must be repaired first"
+    - "Yes – with the hazard lights on all the way"
+    - "Yes – as long as you stay below 50 km/h"
+    - "Yes – if you use the front fog lights instead"
   answer: 0
   explain: Both the owner and the driver are responsible for not using an unsafe vehicle in breach of the rules. Faults in **brakes, steering, tyres, or lights in darkness** make the car dangerous to drive.
   src: ["tf|1:5", "tf|3:14"]
@@ -409,10 +409,10 @@
   paths: [car-manual, car-automatic]
   q: What is the key difference between a **plug-in hybrid** (*laddhybrid*) and an ordinary **hybrid** (*elhybrid*)?
   options:
-    - A plug-in hybrid can be charged externally from the grid (and may use a charging place), whereas an ordinary hybrid cannot
-    - An ordinary hybrid has no combustion engine, whereas a plug-in hybrid has two
-    - Only an ordinary hybrid uses regenerative braking
-    - A plug-in hybrid runs on hydrogen gas
+    - "Only the plug-in hybrid can be charged from the grid"
+    - "Only the ordinary hybrid has a combustion engine"
+    - "Only the ordinary hybrid can use regenerative braking"
+    - "Only the plug-in hybrid runs on hydrogen"
   answer: 0
   explain: A **plug-in hybrid** (PHEV) has a larger battery that can be **charged externally** from the grid, so it may park at a charging place. An ordinary **hybrid** (HEV) charges its small battery only while driving and braking, and cannot be plugged in.
   src: ["tf|3:54"]
@@ -423,10 +423,10 @@
   paths: [car-manual, car-automatic]
   q: What happens during **regenerative braking** when you lift off the accelerator in an electric or hybrid car?
   options:
-    - The electric motor works as a generator, slowing the car down and feeding energy back into the battery
-    - The parking brake engages gently on the rear wheels
-    - The ABS pump pulses the brake fluid to warm the tyres
-    - The gearbox shifts into neutral so the car rolls further
+    - "The motor slows the car and charges the battery"
+    - "The parking brake is applied gently at the back"
+    - "The ABS pump sends brake fluid to the front wheels"
+    - "The gearbox goes to neutral so that the car rolls on"
   answer: 0
   explain: In **regenerative braking**, the electric motor acts as a generator when you ease off the accelerator, slowing the car and recovering energy into the battery – though you still use the **foot brake** whenever you need to stop firmly.
   src: ["tsfs-2011-20|2:2"]
@@ -437,10 +437,10 @@
   paths: [car-manual, car-automatic]
   q: Why must you be extra gentle with the accelerator when pulling away in an electric car on a snowy or icy road?
   options:
-    - An electric motor delivers full pulling force immediately from standstill, which can easily make the wheels spin
-    - Electric cars do not have winter tyres or traction control
-    - Regenerative braking turns off the steering assistance on ice
-    - Electric motors stall if you accelerate slowly
+    - "The motor has its full force from standstill"
+    - "Electric cars may not have winter tyres"
+    - "The steering is switched off when it is icy"
+    - "The motor stalls if you accelerate slowly"
   answer: 0
   explain: Electric motors give **instant torque** from standstill. On slippery winter roads, pressing the accelerator too hard can immediately break traction, so accelerate very smoothly.
   src: ["tf|3:14", "tsfs-2011-20|2:2"]
@@ -451,10 +451,10 @@
   paths: [car-manual, car-automatic]
   q: Why is the driving range of a battery-electric car often noticeably shorter in cold winter weather?
   options:
-    - A cold battery delivers less energy and heating the cabin uses extra electricity
-    - Electric motors use twice as much electricity because dipped beam is on
-    - Winter tyres are forbidden on electric cars
-    - Regenerative braking drains the battery instead of charging it
+    - "A cold battery gives less, and the heating uses more"
+    - "The motor needs twice as much when dipped beam is on"
+    - "Winter tyres are not allowed on electric cars"
+    - "Regenerative braking empties the battery in the cold"
   answer: 0
   explain: In cold temperatures the battery delivers less energy and **heating the car** draws power from the battery. Pre-heating the car while it is still plugged into the charger helps preserve range.
   src: ["tsfs-2011-20|2:2"]
@@ -466,10 +466,10 @@
   paths: [car-manual, car-automatic]
   q: You make an emergency stop in a car with ABS and feel the brake pedal pulsing rapidly with a rattling noise. What should you do?
   options:
-    - Keep pressing the brake pedal firmly all the way to a stop – the pulsing is normal when ABS works
-    - Release the brake pedal at once because the brakes are about to fail
-    - Pump the brake pedal up and down yourself
-    - Pull the parking brake instead of using the foot brake
+    - "Keep pressing hard until the car has stopped"
+    - "Release the pedal, because the brakes are failing"
+    - "Pump the pedal up and down in the same rhythm"
+    - "Pull the parking brake instead of the foot brake"
   answer: 0
   explain: A pulsing pedal and rattling sound are **normal** signs that **ABS** is preventing the wheels from locking. Keep **firm, continuous pressure** on the brake pedal (and clutch down in a manual car) while steering if needed.
   src: ["uk-hc-general|rule 120"]
@@ -479,12 +479,12 @@
   lesson: brakes-and-abs
   paths: [car-manual, car-automatic]
   image: sign:A3
-  q: On a long, steep descent marked with this sign, what can happen if you hold the foot brake on continuously, and how do you avoid it?
+  q: "On a long, steep descent with this sign, what can happen if you hold the foot brake on all the way?"
   options:
-    - The brakes can overheat and lose effect (*brake fade*) – select a lower gear for engine braking and brake firmly in short periods
-    - The brake fluid freezes – keep the gearbox in neutral to warm the discs
-    - ABS permanently switches off – pump the parking brake instead
-    - Nothing happens, because hydraulic brakes cannot overheat
+    - "The brakes overheat and lose their effect"
+    - "The brake fluid freezes in the cold air"
+    - "The ABS switches itself off for good"
+    - "Nothing – modern brakes cannot overheat"
   answer: 0
   explain: Riding the brakes down a long hill makes them very hot and can cause **brake fade** (loss of braking power). Use a **lower gear** so the engine holds the car back, and apply the foot brake in short, firm periods when needed.
   src: ["tsfs-2011-20|2:2", "vmf|2:5"]
@@ -495,10 +495,10 @@
   paths: [car-manual, car-automatic]
   q: If the engine is switched off – for example in a car being towed – how does the foot brake behave?
   options:
-    - The brake pedal feels much heavier to press because the brake servo is not assisting you
-    - The foot brake does not work at all without the engine running
-    - The wheels lock automatically as soon as you touch the pedal
-    - Only the rear wheels are braked
+    - "It is much heavier to press"
+    - "It does not work at all"
+    - "It locks the wheels at the first touch"
+    - "It only brakes the rear wheels"
   answer: 0
   explain: The hydraulic foot brake still works, but the **brake servo** normally relies on the running engine, so you have to press the pedal **much harder** to get the same braking force.
   src: ["tsfs-2011-20|2:2"]
@@ -508,12 +508,12 @@
   area: vehicle
   lesson: mc-controls
   paths: [motorcycle]
-  q: On most manual motorcycles with the gear pattern **1 – N – 2 – 3 – 4 – 5 – 6**, where is neutral (**N**) and how is first gear selected?
+  q: "The gears of a motorcycle are ordered 1 – N – 2 – 3 – 4 – 5 – 6. How do you select **first** gear from neutral?"
   options:
-    - Neutral is a half-step between 1st and 2nd; press the left-foot lever down for 1st and lift up for higher gears
-    - Neutral is below 1st; lift the lever up for 1st and press down for higher gears
-    - Neutral is above 6th; press a button on the right handlebar for 1st
-    - First gear and neutral are selected with the right-foot pedal
+    - "Press the foot lever down"
+    - "Lift the foot lever up"
+    - "Press the foot lever down twice"
+    - "Lift the foot lever up half a step"
   answer: 0
   explain: On most motorcycles **1st gear is down** with the left foot, **2nd and higher gears are up**, and **neutral (N)** sits as a half-step between 1st and 2nd, shown by a green N light.
   src: ["tsfs-2011-19|2:2", tv-mc]
@@ -524,10 +524,10 @@
   paths: [motorcycle]
   q: On an ordinary manual motorcycle, which two main riding controls are worked by your **right hand**?
   options:
-    - The throttle twist grip and the front brake lever
-    - The clutch lever and the front brake lever
-    - The throttle twist grip and the clutch lever
-    - The rear brake lever and the gear selector
+    - "The throttle and the front brake"
+    - "The clutch and the front brake"
+    - "The throttle and the clutch"
+    - "The rear brake and the gear lever"
   answer: 0
   explain: Your **right hand** operates the **throttle** (twist grip) and the **front brake lever**, while your left hand operates the clutch lever, your left foot shifts gear and your right foot presses the rear brake pedal.
   src: ["tsfs-2011-19|2:2", tv-mc]
@@ -539,10 +539,10 @@
   paths: [motorcycle]
   q: When checking the brake light on a motorcycle before riding, what must you check?
   options:
-    - That the brake light comes on both when you pull the front brake lever and when you press the rear brake pedal, tested separately
-    - Only that it comes on when both brakes are applied hard together
-    - Only that the rear brake pedal lights it – the front brake has no switch
-    - That it flashes continuously while riding in daylight
+    - "That it comes on for each brake by itself"
+    - "That it comes on when both brakes are used together"
+    - "That the rear brake lights it – the front one never does"
+    - "That it flashes the whole time while you ride"
   answer: 0
   explain: Front and rear brakes have separate switches, so check that the **brake light illuminates with the front brake lever alone and with the rear brake pedal alone**.
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -553,10 +553,10 @@
   paths: [motorcycle]
   q: Why must a motorcycle's drive chain have neither too much nor too little slack?
   options:
-    - Too loose and the chain can jump off the sprockets; too tight and it wears the gearbox and wheel bearings
-    - A loose chain locks the front brake, while a tight chain drains engine oil
-    - Chain slack only affects exhaust noise and has no effect on safety
-    - The chain must be completely taut with zero up-and-down movement
+    - "Loose, it can jump off; tight, it wears the bearings"
+    - "Loose, it locks the front brake; tight, it leaks engine oil"
+    - "It only affects the noise, so it does not matter for safety"
+    - "It must always be completely tight, without any movement"
   answer: 0
   explain: Check chain slack midway between the sprockets against the owner's manual (along with lubrication, stiff links and hooked sprocket teeth). **Too loose** risks the chain jumping off; **too tight** damages bearings and suspension movement.
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -568,10 +568,10 @@
   exam: false
   q: Which bearings can you be asked to check in the safety check at the category A riding test?
   options:
-    - Steering head bearing, swingarm bearing and wheel bearings
-    - Crankshaft main bearings inside the engine block
-    - Gearbox internal shaft bearings
-    - Alternator and starter-motor bearings
+    - "Steering head, swingarm and wheel bearings"
+    - "The main bearings of the engine's crankshaft"
+    - "The bearings of the shafts in the gearbox"
+    - "The bearings of the alternator and starter motor"
   answer: 0
   explain: At the riding test, Trafikverket's safety check covers **steering head, swingarm and wheel bearings** – checking for smooth movement without play, knocking or notches.
   src: [tv-mc]
@@ -582,10 +582,10 @@
   paths: [motorcycle]
   q: What do you check on the motorcycle's stand during a safety check?
   options:
-    - That the side stand (and any centre stand) folds up fully and stays up securely
-    - That the side stand stays halfway down when cornering left
-    - That the motorcycle can be ridden in traffic with the side stand down
-    - Only that the stand has fresh paint
+    - "That it folds up fully and stays there"
+    - "That it hangs halfway down in left-hand bends"
+    - "That you can ride with it down at low speed"
+    - "That it has been painted against rust"
   answer: 0
   explain: A stand that drops or does not fold up **fully** can catch the ground in a left-hand bend and cause a crash. Many motorcycles also have a cut-out switch that stops the engine if a gear is engaged with the side stand down.
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -596,10 +596,10 @@
   paths: [motorcycle]
   q: How do you check the suspension and shock absorbers on a motorcycle?
   options:
-    - Push down front and rear so the bike compresses and returns smoothly once without bouncing, and check the fork tubes and shock for oil leaks
-    - Let all the air out of the tyres to see if the wheel rims touch the ground
-    - Bounce the motorcycle so it keeps oscillating up and down three or four times
-    - Ride with the front wheel off the ground
+    - "Push it down – it should come back once, without bouncing"
+    - "Let the air out of the tyres and see if the rims touch"
+    - "Bounce it – it should keep moving up and down three times"
+    - "Ride it with the front wheel in the air for a few metres"
   answer: 0
   explain: Healthy damping lets the suspension compress and rebound **smoothly once** without continuing to bounce, and there should be **no oil leaks** on the front fork tubes or rear shock absorber.
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -608,12 +608,12 @@
   area: vehicle
   lesson: mc-safety-check
   paths: [motorcycle]
-  q: When should you measure a motorcycle's tyre pressure, and when might it need adjusting?
+  q: "When should you measure the tyre pressure on a motorcycle?"
   options:
-    - Measure when the tyres are cold against the owner's manual, and adjust the pressure as specified when carrying a passenger or heavy luggage
-    - Measure immediately after a long motorway ride while the tyres are hot
-    - Halve the tyre pressure in rain to get a wider contact patch
-    - Never change the pressure for a passenger
+    - "When the tyres are cold"
+    - "Right after a long motorway ride"
+    - "When the passenger has got on"
+    - "When the tyres are wet"
   answer: 0
   explain: Check tyre pressure **when the tyres are cold**, using the values in the owner's manual – which often specifies a higher pressure when riding with a **passenger**.
   src: ["tsfs-2011-19|2:2", "tf|3:14"]
@@ -625,10 +625,10 @@
   exam: false
   q: If you find a fault during the safety check at the motorcycle riding test, what is expected of you?
   options:
-    - Explain what should be done about the fault – and know that a motorcycle with dangerous brake, tyre, steering or lighting faults must not be ridden
-    - Dismantle the wheel or fork on the test ground yourself
-    - Ride faster during the traffic part to make up the lost time
-    - Nothing – identifying faults is only part of the car test
+    - "Explain what should be done about it"
+    - "Take the wheel off and repair it on the spot"
+    - "Say nothing, because it leads to a failed test"
+    - "Ride more slowly during the rest of the test"
   answer: 0
   explain: Both Trafikverket's riding test rules and the category A curriculum require you to carry out simple checks and **suggest measures** to make sure the motorcycle is safe and roadworthy.
   src: [tv-mc, "tsfs-2011-19|2:2", "tf|3:14"]
@@ -640,10 +640,10 @@
   paths: [car-automatic]
   q: What happens when you press the accelerator pedal **all the way down** (*kick-down*) in an automatic car?
   options:
-    - The gearbox shifts down quickly to a lower gear to deliver maximum acceleration, for example when overtaking
-    - The gearbox shifts up to the highest gear to save fuel
-    - The parking pin engages to limit top speed
-    - The car switches into neutral until you release the pedal
+    - "It changes down for maximum acceleration"
+    - "It changes up to the highest gear to save fuel"
+    - "It limits the top speed to protect the engine"
+    - "It goes to neutral until you release the pedal"
   answer: 0
   explain: "Pressing the accelerator right to the floor triggers **kick-down**: the automatic gearbox shifts down rapidly for strong acceleration when overtaking or merging, though good planning avoids relying on it unnecessarily."
   src: ["tsfs-2011-20|2:2"]
@@ -652,14 +652,14 @@
   area: vehicle
   lesson: automatic-gearbox
   paths: [car-automatic]
-  q: When may you move an automatic gear selector into **P** (Park) or **R** (Reverse), and what must you normally press to move out of **P**?
+  q: "When may you move the selector of an automatic car to P or R?"
   options:
-    - Select P or R only when the car is standing completely still, and press the foot brake to move the selector out of P
-    - Select R while still rolling forward at up to 15 km/h, and press the horn to unlock P
-    - Select P at 30 km/h to help the car stop on ice
-    - Move freely out of P without touching the brake pedal
+    - "When the car stands completely still"
+    - "When the car rolls slower than about 15 km/h"
+    - "When the engine has been switched off"
+    - "When you have released the foot brake"
   answer: 0
-  explain: Both **P** and **R** may only be selected when the vehicle is **completely stationary**, and you normally keep your **right foot on the brake pedal** to shift out of P into R or D.
+  explain: "Choose **P** and **R** only when the car stands **completely still**. Otherwise you can damage the gearbox. You normally have to press the **foot brake** to move the selector out of P."
   src: ["tsfs-2011-20|2:2"]
 
 - id: mg-low-vs-high-gears
@@ -668,10 +668,10 @@
   paths: [car-manual]
   q: How do **low gears** (1st and 2nd) differ from **high gears** (5th and 6th) in a manual car?
   options:
-    - Low gears give strong pulling power at low speed, while high gears keep engine speed (rpm) low for quiet, economical cruising
-    - Low gears give the highest top speed and lowest fuel consumption
-    - High gears give the strongest pulling power for steep hill starts
-    - All forward gears give the same pulling force and engine speed
+    - "Low gears pull strongly; high gears keep the revs low"
+    - "Low gears give the highest top speed and use least fuel"
+    - "High gears pull most strongly when you start on a hill"
+    - "All forward gears pull equally hard at the same speed"
   answer: 0
   explain: "**Low gears** multiply torque for moving off and steep climbs, while **high gears** let the engine turn slowly at cruising speeds, cutting noise, wear and fuel use."
   src: ["tsfs-2011-20|2:2"]
@@ -682,10 +682,10 @@
   paths: [car-manual]
   q: When braking a manual car to a complete stop at a red light, when should you press the clutch pedal down?
   options:
-    - Just before the car stops and the engine revs drop too low, so you keep engine braking first and avoid stalling
-    - Two hundred metres before the traffic light, before touching the foot brake
-    - Never – let the engine stall at every red light
-    - Only after the car has already stood still for five seconds
+    - "Just before the revs get too low"
+    - "About 200 metres before the light"
+    - "After the car has stood still for a moment"
+    - "Never – the engine should stall at the stop"
   answer: 0
   explain: Staying in gear while slowing down gives **engine braking** and stability; press the **clutch pedal down just before stopping** so the engine does not stall, then select neutral if waiting.
   src: ["tsfs-2011-20|2:2", "uk-hc-general|rule 122"]
@@ -694,12 +694,12 @@
   area: vehicle
   lesson: car-controls
   paths: [car-manual, car-automatic]
-  q: What do a **yellow/orange** warning light and a **blue** tell-tale light on a car's dashboard normally mean?
+  q: "A **yellow** or orange warning light comes on in the dashboard. What does it normally mean?"
   options:
-    - Yellow/orange indicates something to check or a system fault (drive carefully and have it checked soon); blue indicates that main-beam headlights are on
-    - Yellow/orange means stop immediately on the carriageway; blue means the engine coolant is frozen
-    - Both are purely decorative and require no attention
-    - Blue means low oil pressure; yellow means dipped beam is on
+    - "Something needs to be checked soon"
+    - "You must stop at once, wherever you are"
+    - "The main beam is switched on"
+    - "Nothing – it is only information"
   answer: 0
   explain: "**Red** means serious danger (stop as soon as safe), **yellow/orange** indicates a fault or check needed soon (such as ABS, ESC or tyre pressure), and **blue** shows that **main beam** (*helljus*) is switched on – dip in time for other traffic."
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -710,10 +710,10 @@
   paths: [car-manual, car-automatic]
   q: How should you wear the seat belt so it protects you properly in a collision?
   options:
-    - Tight against the body without twists, with the lap strap low across the hips and the diagonal strap over the middle of the shoulder
-    - Loosely over a thick puffed winter coat, with the shoulder strap tucked under your arm
-    - With the lap strap high across your stomach and slack pulled out for comfort
-    - Behind your back whenever driving below 50 km/h
+    - "Tight, low over the hips and over the shoulder"
+    - "Loosely over a thick coat, and under one arm"
+    - "High over the stomach, with a little slack"
+    - "Behind your back when you drive below 50 km/h"
   answer: 0
   explain: The belt works best **snug against the pelvis and collarbone** – lap part **low over the hips**, diagonal part across the **middle of the shoulder**, no twists, and open or remove bulky winter coats so there is no slack.
   src: ["tf|4:10", "tsfs-2011-20|2:2", tv-vehicle-safety]
@@ -722,14 +722,14 @@
   area: vehicle
   lesson: safety-check-car
   paths: [car-manual, car-automatic]
-  q: During a pre-drive check of the car's tyres, when should air pressure be measured and what are the legal minimum tread depths?
+  q: "When should you measure the tyre pressure of a car?"
   options:
-    - Check pressure when the tyres are cold against the owner's manual; tread depth must be at least 1.6 mm in summer conditions and at least 3 mm on required winter tyres
-    - Check pressure right after fast motorway driving while hot; minimum tread is 0.5 mm all year
-    - Inflate every tyre to the maximum sidewall burst number; minimum tread is 5 mm in summer
-    - Tyre pressure only matters on the driven wheels
+    - "When the tyres are cold"
+    - "Right after driving on a motorway"
+    - "When the car is fully loaded"
+    - "Only when you change to winter tyres"
   answer: 0
-  explain: Measure air pressure on **cold tyres** against the car's specified values, inspect for cuts/bulges, and verify at least **1.6 mm** tread depth (at least **3 mm** from 1 December to 31 March in winter road conditions).
+  explain: "The pressure rises when the tyres get warm, so the values in the owner's manual are for **cold** tyres. Look for cuts and bulges at the same time."
   src: [ts-tyres, tv-driving-b]
 
 - id: sc-warning-light-selftest
@@ -738,10 +738,10 @@
   paths: [car-manual, car-automatic]
   q: How do you verify that the car's dashboard warning systems work before driving off?
   options:
-    - Switch on the ignition – the warning lights illuminate briefly as a self-test and should go out once the engine starts (except e.g. parking brake if still applied)
-    - Disconnect the battery cables while the engine is running
-    - Drive at 70 km/h and pull the parking brake to test every light
-    - Warning lamps only come on during the annual vehicle inspection
+    - "They come on with the ignition and then go out"
+    - "They stay on for as long as the engine is running"
+    - "They come on when you disconnect the battery"
+    - "They can only be tested at the yearly inspection"
   answer: 0
   explain: Turning on the ignition triggers a **self-test** where key warning lamps light up (showing the bulbs/circuits work) and then extinguish; a warning light that **stays on** indicates an active fault.
   src: [tv-driving-b, "tsfs-2011-20|2:2"]
@@ -753,10 +753,10 @@
   image: sign:E31-3
   q: Which passenger cars are generally allowed to drive in an **environmental zone class 3** marked with this sign?
   options:
-    - Electric cars, hydrogen fuel-cell cars and Euro 6 gas cars
-    - All Euro 5 petrol cars and Euro 5 diesel cars
-    - Any ordinary non-plug-in petrol hybrid
-    - Only vehicles registered more than 30 years ago
+    - "Electric, fuel-cell and Euro 6 gas cars"
+    - "All petrol and diesel cars from Euro 5"
+    - "All hybrids that cannot be charged"
+    - "All cars that are more than 30 years old"
   answer: 0
   explain: "**Environmental zone class 3** is the strictest class: for light vehicles, only **electric**, **fuel-cell** and **Euro 6 gas** vehicles may enter (apart from specific exemptions such as disabled parking permits or *färdtjänst*)."
   src: ["tf|4:22d"]
@@ -767,10 +767,10 @@
   paths: [car-manual, car-automatic]
   q: What practical step helps preserve an electric car's driving range on a cold winter morning?
   options:
-    - Pre-heat the cabin while the car is still plugged into the charger, so heating energy comes from the grid rather than the driving battery
-    - Drive in the lowest regeneration mode with windows open
-    - Under-inflate the tyres to create more rolling warmth
-    - Accelerate hard and brake late to heat the brake discs
+    - "Heating the car while it is still plugged in"
+    - "Driving with the windows open and the heater off"
+    - "Letting some air out of the tyres to warm them up"
+    - "Accelerating hard and braking late to warm the brakes"
   answer: 0
   explain: Cabin heating draws substantial energy in winter. **Pre-heating the car while connected to the charger** warms the interior (and often the battery) using grid power before you unplug.
   src: ["tsfs-2011-20|2:2"]
@@ -781,10 +781,10 @@
   paths: [car-manual, car-automatic]
   q: Why do you press the **clutch pedal** down at the same time as the **brake pedal** during an emergency stop in a manual car with ABS?
   options:
-    - Disconnecting the engine prevents it from stalling as the car stops, keeping power steering and ABS control working cleanly
-    - Pressing the clutch locks all four wheels so the car skids faster
-    - ABS cannot operate unless the gear lever is moved into reverse
-    - It doubles hydraulic pressure in the parking brake
+    - "The engine does not stall when the car stops"
+    - "The wheels lock, so the car stops faster"
+    - "ABS only works when the clutch pedal is down"
+    - "The parking brake gets twice the pressure"
   answer: 0
   explain: Pressing **brake + clutch firmly at once** lets ABS regulate wheel slip unimpeded by engine stall and ensures the engine stays running if you have to steer and pull clear after avoiding the hazard.
   src: ["uk-hc-general|rule 120", tv-driving-b]
@@ -795,10 +795,10 @@
   paths: [car-manual, car-automatic]
   q: You brake gently on a straight, flat road and notice the car pulls noticeably to one side. What does this indicate?
   options:
-    - A fault in the brakes (or uneven tyre/steering condition) – do not ignore it; have the car checked before continuing
-    - Normal ABS operation at low speed
-    - That the brake fluid reservoir is too full
-    - That engine braking is stronger on the left side of the engine
+    - "There is a fault – have the car checked"
+    - "ABS is working, as it does at low speed"
+    - "There is too much fluid in the brake system"
+    - "The engine brakes more on one side"
   answer: 0
   explain: Pulling to one side under braking, a spongy/sinking pedal, grinding noises or a lit red brake warning lamp are **clear signs of brake faults** – have them inspected and repaired before driving on.
   src: [tv-driving-b, "tsfs-2011-20|2:2", "tf|3:14"]
@@ -809,10 +809,10 @@
   paths: [car-manual, car-automatic]
   q: Which option correctly distinguishes **active safety** systems from **passive safety** systems in a car?
   options:
-    - Active safety helps avoid a crash (e.g. ABS, ESC, AEB); passive safety protects occupants during a crash (e.g. seat belts, airbags, head restraints)
-    - Active safety only works when parked; passive safety steers the car on motorways
-    - Seat belts and crumple zones are active safety; ABS and ESC are passive safety
-    - Passive safety requires pressing a button before every journey
+    - "Active helps to avoid a crash; passive protects you in one"
+    - "Active works when the car is parked; passive works when it moves"
+    - "Seat belts and airbags are active; ABS and ESC are passive"
+    - "Active works by itself; passive must be switched on by you"
   answer: 0
   explain: "**Active safety** systems (ABS, ESC, collision warning, AEB, lane keeping) help prevent accidents, while **passive safety** features (seat belts, airbags, head restraints, crash-absorbing body structure) reduce injuries if a crash occurs."
   src: ["tsfs-2011-20|2:2", tv-vehicle-safety]
@@ -824,10 +824,10 @@
   paths: [motorcycle]
   q: What must a motorcyclist remember after signalling and completing a turn or lane change?
   options:
-    - Switch the indicator off manually – many motorcycle indicators do not self-cancel, and an indicator left flashing can mislead a car into pulling out in front of you
-    - Leave the left indicator flashing in towns to be easier to spot
-    - Indicators on all motorcycles switch off automatically as soon as you lean
-    - Motorcyclists use hand signals only and do not need indicator switches
+    - "Switch the indicator off yourself"
+    - "Leave it on, so that others see you better"
+    - "Nothing – it goes out when you lean"
+    - "Show with your hand that you have finished"
   answer: 0
   explain: Unlike cars, many motorcycles have **non-self-cancelling indicators**. Always cancel your signal immediately after finishing the manoeuvre so waiting drivers at the next side road do not think you are turning off.
   src: ["tf|3:65", "tsfs-2011-19|2:2"]
@@ -838,10 +838,10 @@
   paths: [motorcycle]
   q: While crawling at walking pace through a tight turn with the handlebars turned, why should you avoid grabbing the **front brake**?
   options:
-    - With the handlebars turned at low speed, abrupt front braking compresses the forks to one side and can tip the motorcycle over – control speed with the clutch and light rear brake
-    - The front brake disconnects below 15 km/h
-    - Using the front brake at walking pace overheats the disc immediately
-    - The rear brake locks the handlebars straight
+    - "The motorcycle can easily tip over"
+    - "The front brake does not work below 15 km/h"
+    - "The brake disc overheats at walking pace"
+    - "The handlebars lock when you brake"
   answer: 0
   explain: At walking pace (*krypkörning*), keep your eyes up, slip the **clutch** at the biting point with steady light throttle, and steady the bike with **gentle rear brake** rather than grabbing the front brake with turned bars.
   src: ["tsfs-2011-19|2:2", tv-mc]
@@ -852,10 +852,10 @@
   paths: [motorcycle]
   q: Why is turning your head for a **shoulder check** (*döda vinkeln*) before moving sideways even more vital on a motorcycle than in a car?
   options:
-    - Motorcycle mirrors are smaller, vibrate more and leave wide blind spots beside and behind the rider
-    - Motorcycles are not required to have mirrors when ridden in daylight
-    - Turning your head automatically cancels the direction indicators
-    - Motorcycle mirrors only show the road surface, not traffic behind
+    - "The mirrors leave wide areas you cannot see"
+    - "Motorcycles do not need mirrors in daylight"
+    - "Turning your head switches the indicators off"
+    - "The mirrors only show the road surface"
   answer: 0
   explain: Because motorcycle mirrors have a **narrower field of view and can vibrate**, a direct **head-turn shoulder check** into the blind spot is essential before every pull-out, lane change or turn.
   src: ["tsfs-2011-19|3:2", "tf|3:43"]
@@ -866,10 +866,10 @@
   paths: [motorcycle]
   q: How do you check a motorcycle's **steering-head** and **wheel/swingarm** bearings for wear or play?
   options:
-    - Check that lifted steering turns smoothly lock-to-lock without notches and does not knock when rocked with the front brake on, and that lifted wheels have no sideways play
-    - Spin the rear wheel at 80 km/h on the side stand and listen to the exhaust
-    - Loosen the front axle nut two turns before every ride
-    - Pour engine oil over the steering lock and brake discs
+    - "The steering turns evenly, and the wheels have no play"
+    - "The rear wheel sounds right at 80 km/h on the side stand"
+    - "The front axle nut can be loosened two turns by hand"
+    - "The brake discs have a thin and even film of oil"
   answer: 0
   explain: Notchy steering or knocking at the steering head (checked while rocking forward against the front brake) and **sideways play** in the wheels or swingarm indicate worn or loose bearings that impair stability.
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -880,10 +880,10 @@
   paths: [motorcycle]
   q: How is the engine oil level normally checked on a motorcycle?
   options:
-    - Follow the owner's manual – typically holding the motorcycle upright on level ground and reading the sight glass or dipstick between MIN and MAX
-    - With the motorcycle leaned far over on the side stand on a steep hill while the engine revs
-    - By opening the brake fluid reservoir on the right handlebar
-    - Motorcycles use sealed lifetime oil that is never checked
+    - "With the motorcycle upright on level ground"
+    - "With the motorcycle on its side stand on a hill"
+    - "By opening the reservoir on the right handlebar"
+    - "Never – the oil lasts as long as the motorcycle"
   answer: 0
   explain: Most motorcycles measure engine oil in a **sight glass** or on a **dipstick** with the bike **held upright on level ground** (always verify the exact procedure in the owner's manual).
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -894,10 +894,10 @@
   paths: [motorcycle]
   q: Which items belong to a thorough pre-ride check of a motorcycle's braking system?
   options:
-    - Firm lever and pedal feel without touching the grip or footrest, fluid between MIN and MAX, adequate pad thickness, undamaged discs, and testing each brake while pushing the bike
-    - Greasing the brake discs so they do not rust in the rain
-    - Adjusting the front brake lever so it touches the throttle grip under light finger pressure
-    - Testing only the rear brake, since the front brake is for emergencies only
+    - "Firm lever and pedal, enough fluid and thick pads"
+    - "Grease on the discs, so that they do not rust in rain"
+    - "A lever that touches the grip when you press lightly"
+    - "Only the rear brake – the front is for emergencies"
   answer: 0
   explain: Inspect **lever/pedal firmness and travel**, **brake fluid reservoirs** (MIN–MAX), **brake pads** and **discs**, and roll the bike forward testing **front and rear brakes separately** (plus both brake-light switches).
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -908,10 +908,10 @@
   paths: [motorcycle]
   q: Why is a cut, bulge, embedded nail or wrong pressure in a tyre even more critical on a motorcycle than on a car?
   options:
-    - A motorcycle balances and corners on only two small contact patches – a sudden loss of grip or pressure, especially at the front, can immediately cause a fall
-    - Motorcycle tyres have no tread grooves at all
-    - A car can drive safely on bare wheel rims whereas a motorcycle cannot
-    - Low pressure on a motorcycle only affects fuel consumption, not cornering
+    - "You balance on only two small contact areas"
+    - "Motorcycle tyres do not have any tread pattern"
+    - "A car can be driven without air in the tyres"
+    - "The pressure only affects the fuel consumption"
   answer: 0
   explain: Everything a rider does – leaning, braking and accelerating – relies on **two small patches of rubber**. Inspect tread depth across the tyre, cold pressure, rims/spokes and sidewall/tread damage carefully.
   src: ["tsfs-2011-19|2:2", "tf|3:14"]
@@ -922,10 +922,10 @@
   paths: [motorcycle]
   q: Why must you apply a motorcycle's front brake with a **progressive squeeze** rather than grabbing the lever abruptly?
   options:
-    - An initial light squeeze shifts weight forward onto the front tyre and compresses the forks, giving the tyre far more grip before full braking force builds
-    - Grabbing the lever activates reverse gear on ABS motorcycles
-    - Progressive braking sends all braking power to the rear wheel instead
-    - It keeps the brake light from illuminating too brightly
+    - "The weight moves forward first and gives more grip"
+    - "The brake light would otherwise shine too strongly"
+    - "The braking force then goes to the rear wheel instead"
+    - "The ABS would otherwise switch itself off for good"
   answer: 0
   explain: "**Squeeze, do not grab:** letting weight transfer onto the front tyre over a fraction of a second presses the rubber into the asphalt so it can handle strong braking without locking."
   src: ["sgi-mc|Braking"]
@@ -934,12 +934,12 @@
   area: vehicle
   lesson: mc-braking
   paths: [motorcycle]
-  q: What happens if you brake hard while leaned over in a bend on a motorcycle, and what should you do if you **must** slow down mid-bend?
+  q: "What easily happens if you brake hard while the motorcycle leans in a bend?"
   options:
-    - Hard braking consumes grip needed for cornering and makes the motorcycle stand up and run wide – brake gently and progressively, or straighten up first if space allows
-    - Hard front braking makes the motorcycle lean deeper into the inside of the bend
-    - Locking the rear wheel in a bend helps steer tight hairpins safely on public roads
-    - Leaning gives extra tyre grip so you can brake harder than on a straight
+    - "It stands up and runs wide"
+    - "It leans further into the bend"
+    - "It stops faster than on a straight"
+    - "It turns more tightly than before"
   answer: 0
   explain: Tyre grip is shared between **cornering and braking**, and braking while leaned makes the bike **stand upright and drift wide**. Finish braking **before** the bend; if forced to brake in the bend, do so smoothly or straighten up first where safe.
   src: ["sgi-mc|Braking", "tf|3:14"]
@@ -950,10 +950,10 @@
   paths: [motorcycle]
   q: What should your gaze and body posture be during a hard straight-line stop on a motorcycle, such as the 70 and 90 km/h stops at the riding test?
   options:
-    - Keep the motorcycle upright, look far ahead (not down at the front wheel), keep arms slightly bent and grip the tank firmly with your knees
-    - Lock your elbows straight, slide forward onto the handlebars and stare directly at the front tyre
-    - Stand high on the footrests and pull only the clutch lever
-    - Lean the motorcycle to one side while locking the rear wheel
+    - "Upright, eyes far ahead, knees against the tank"
+    - "Straight elbows, eyes on the front tyre"
+    - "Standing on the footrests, eyes on the brake lever"
+    - "Leaning to one side, eyes on the road edge"
   answer: 0
   explain: Looking **far ahead** helps balance and direction, while **gripping the tank with your knees** and keeping **slightly bent arms** stops your body weight from slamming onto the handlebars under heavy deceleration.
   src: [tv-mc, "sgi-mc|Quick stops"]
@@ -964,10 +964,10 @@
   paths: [motorcycle]
   q: When entering a blind **left-hand** bend on a two-way country road on a motorcycle, why should you stay well to the right of your lane rather than near the centre line?
   options:
-    - It improves your view round the bend and keeps your leaning head and shoulders out of the oncoming lane, where oncoming vehicles may cut the corner
-    - Because traffic on country roads drives on the left in bends
-    - Because loose gravel never collects near the right road edge
-    - So you can accelerate across the centre line at the apex
+    - "You see further, and your head stays in your lane"
+    - "The traffic on country roads keeps left in bends"
+    - "There is never any loose gravel at the right-hand edge"
+    - "You can cross the centre line in the middle of the bend"
   answer: 0
   explain: In a **left-hand bend**, leaning left tilts your upper body and head well inside your wheel track. Keeping **towards the right** (while watching the edge for gravel) opens your sightline early and keeps a vital margin to oncoming traffic.
   src: [tv-mc-safety, "tsfs-2011-19|2:2", "tf|3:14"]
@@ -978,10 +978,10 @@
   paths: [motorcycle]
   q: Where should you direct your eyes when riding through a curve on a motorcycle?
   options:
-    - Turn your head and look far through the bend towards where you want to go – the motorcycle tends to follow your gaze
-    - Fix your eyes on the crash barrier or ditch on the outside of the bend to avoid hitting it
-    - Look straight down at the speedometer and front mudguard
-    - Watch the rear mirror continuously from entry to exit
+    - "Far through the bend, where you want to go"
+    - "At the crash barrier, so that you avoid it"
+    - "At the speedometer and the front wheel"
+    - "In the mirror, from the start to the end"
   answer: 0
   explain: Target fixation pulls riders towards whatever they stare at. **Turn your head and look far through the exit** of the bend, keeping a light, steady throttle and relaxed arms.
   src: ["sgi-mc|Turning", "tsfs-2011-19|2:2"]
@@ -992,10 +992,10 @@
   paths: [motorcycle]
   q: If you misjudge a dry bend and feel you are carrying slightly too much speed midway through, what is normally the safest response?
   options:
-    - Do not panic-brake or stare off the road – look where you want to go, keep smooth throttle and press the inside grip to lean more
-    - Grab a fistful of front brake while staring at the outer verge
-    - Pull in the clutch and coast upright into the oncoming lane
-    - Switch off the kill switch mid-corner
+    - "Look where you want to go and lean more"
+    - "Brake hard at the front and look at the verge"
+    - "Pull in the clutch and straighten up"
+    - "Switch off the engine in the middle of the bend"
   answer: 0
   explain: "Panic-braking stands the bike up and sends it wide. Modern tyres usually allow **more lean angle** than riders expect: **look through the turn**, keep **smooth throttle** and **counter-steer to lean further** (or brake very progressively if unavoidable)."
   src: ["sgi-mc|Turning", "tsfs-2011-19|2:2"]
@@ -1006,10 +1006,10 @@
   paths: [motorcycle]
   q: You carry a 13-year-old passenger on your motorcycle (and you are at least 18). Who is legally responsible if the passenger rides without a helmet?
   options:
-    - You as the rider are responsible for ensuring that passengers under 15 wear a protective helmet
-    - Only the passenger's parents at home
-    - Passengers under 15 are exempt from wearing helmets on motorcycles
-    - Only passengers over 18 need a helmet
+    - "You, because you are the rider"
+    - "The passenger's parents"
+    - "The passenger, who is old enough"
+    - "Nobody – children do not need a helmet"
   answer: 0
   explain: Under chapter 4, section 9 of the Road Traffic Ordinance, both rider and passenger must wear a protective helmet (children under 7 may use other suitable head protection), and **the driver/rider is responsible for passengers under 15 wearing one**.
   src: ["tf|4:9"]
@@ -1018,14 +1018,14 @@
   area: vehicle
   lesson: mc-protective-gear
   paths: [motorcycle]
-  q: Which two rules apply to a motorcycle helmet's visor at dusk/night and to a helmet that has suffered a hard impact?
+  q: "Your helmet has taken a hard blow but looks undamaged. What should you do?"
   options:
-    - Use a clear visor rather than a dark/tinted one in poor light or darkness, and replace any helmet that has taken a hard blow even if it looks undamaged outside
-    - A dark-tinted visor is best at night to block oncoming headlights, and dropped helmets can be repaired with glue and paint
-    - Visors are illegal after sunset, and helmets never lose shock absorption after a crash
-    - Scratched tinted visors improve night contrast
+    - "Replace it"
+    - "Use it, but only in towns"
+    - "Repair the inside with glue"
+    - "Use it until you see a crack"
   answer: 0
-  explain: Tinted or scratched visors severely cut visibility and worsen glare at dusk and night – use a **clean, clear visor**. And impact foam inside a helmet crushes permanently on a hard blow even when the outer shell looks intact, so **replace** the helmet.
+  explain: "The foam inside a helmet is crushed by a hard blow and does not recover, even if the shell looks whole. **Replace** the helmet."
   src: ["uk-hc-mc|rule 83", "uk-hc-mc|rule 84", "tsfs-2017-94|6"]
 
 
@@ -1051,10 +1051,10 @@
   paths: [motorcycle]
   q: "Why should you release the clutch smoothly – often with a small blip of throttle – when changing **down** a gear on a motorcycle?"
   options:
-    - "Matching engine speed prevents abrupt engine braking that could jerk or chatter the rear wheel, keeping the motorcycle stable"
-    - "Downshifting without full throttle switches off the headlight"
-    - "It locks the rear wheel intentionally to turn sharper"
-    - "Motorcycles cannot change down while moving above 30 km/h"
+    - "The rear wheel does not jerk or lose its grip"
+    - "The headlight would otherwise go out for a moment"
+    - "The rear wheel locks, so that you can turn more sharply"
+    - "The gearbox cannot change down above 30 km/h"
   answer: 0
   explain: "Releasing the clutch abruptly into a lower gear forces the rear wheel to spin up the engine suddenly, which can unsettle or briefly chirp/skid the rear tyre – especially on wet asphalt. Smooth clutch release (with a gentle throttle match) keeps the bike settled."
   src: ["tsfs-2011-19|2:2"]
@@ -1065,10 +1065,10 @@
   paths: [motorcycle]
   q: "What must you show at the start of the low-speed section of the category A manoeuvre test (*manöverprov*)?"
   options:
-    - "Pushing and manoeuvring the motorcycle with the engine off, then crawling slowly through turns – including stopping and starting while turning – controlling speed mainly with the clutch"
-    - "Accelerating from 0 to 100 km/h in first gear with one hand off the bars"
-    - "Coasting down a ramp in neutral with both feet off the footrests"
-    - "Riding figure-eights at 50 km/h using only the front brake while handlebars are at full lock"
+    - "Pushing the motorcycle with the engine off"
+    - "Accelerating to 100 km/h in first gear"
+    - "Rolling down a ramp with your feet in the air"
+    - "Riding a figure of eight at 50 km/h"
   answer: 0
   explain: "Trafikverket's low-speed manoeuvre test begins by **pushing the motorcycle with the engine off**, followed by **crawling** (*krypkörning*) through a slow turn course – including **stopping and starting in a turn** – regulating pace primarily with the **clutch**."
   src: [tv-mc]
@@ -1077,12 +1077,12 @@
   area: vehicle
   lesson: mc-safety-check
   paths: [motorcycle]
-  q: "When inspecting a chain-driven motorcycle during the safety check, what signs on the sprockets (*dreven*) and chain links tell you they are worn or need attention?"
+  q: "Which sign on the sprockets (*dreven*) shows that a motorcycle's chain drive is worn?"
   options:
-    - "Hooked (shark-fin) teeth on the sprockets, stiff/kinked links, dry/rusty rollers or wrong vertical slack midway between the sprockets"
-    - "Teeth that are symmetrical and covered in a thin film of chain lube"
-    - "A slight up-and-down slack matching the millimetre range in the owner's manual"
-    - "Chain wear can only be checked by disassembling the engine casing"
+    - "Hooked teeth, like shark fins"
+    - "Even teeth on both sides"
+    - "A thin film of chain lubricant"
+    - "A little slack in the chain"
   answer: 0
   explain: "Check **chain slack** midway between sprockets against the manual, make sure the chain is **clean, lubricated and free of stiff links**, and check that sprocket teeth are not worn into **hooked points**."
   src: [tv-mc, "tsfs-2011-19|2:2"]
@@ -1091,14 +1091,14 @@
   area: vehicle
   lesson: mc-safety-check
   paths: [motorcycle]
-  q: "If your motorcycle transfers power via a **drive belt** or a **drive shaft** (*kardan*) instead of a chain, what do you inspect during the safety check?"
+  q: "Your motorcycle has a drive **shaft** (*kardan*) instead of a chain. What do you look for in the safety check?"
   options:
-    - "For a belt: cracks, stone damage and tension; for a shaft drive: oil leaks around the shaft housing"
-    - "Neither belts nor shaft drives are ever part of Trafikverket's safety check"
-    - "Lubricate a rubber drive belt heavily with engine oil before every ride"
-    - "Check that the drive shaft has 40 mm of vertical slack by hand"
+    - "Oil leaks around the shaft"
+    - "The right slack, about 40 mm"
+    - "Hooked teeth on the sprocket"
+    - "Nothing – a shaft is never checked"
   answer: 0
-  explain: "Power transmission is on Trafikverket's safety-check list regardless of type: inspect a **drive belt** for cracks, embedded stones/damage and tension, and inspect a **shaft drive** for **oil leaks** at the housing seals."
+  explain: "On a **shaft drive** you look for **oil leaks**. On a **drive belt** you look for cracks, damage from stones and the right tension."
   src: [tv-mc, "tsfs-2011-19|2:2"]
 
 - id: mcv-fork-seal-leak
@@ -1107,10 +1107,10 @@
   paths: [motorcycle]
   q: "During a pre-ride check you spot greasy oil rings leaking down a front fork tube. Why must that be repaired before riding?"
   options:
-    - "Fork damping deteriorates and leaking fork oil can run down onto the front brake pads/disc and front tyre, ruining braking and grip"
-    - "Fork tubes are meant to leak oil onto the front brake disc to prevent squealing"
-    - "It affects appearance only and has no impact on handling or braking"
-    - "Adding extra air to the rear tyre compensates for leaking front forks"
+    - "The oil can reach the brake and the front tyre"
+    - "The oil is meant to keep the brake disc quiet"
+    - "The motorcycle does not start without fork oil"
+    - "It does not – a leak only affects how it looks"
   answer: 0
   explain: "Oil leaking past front fork seals harms **suspension control** and can drip straight onto the **front brake disc/pads and tyre**, severely reducing front braking power and cornering grip."
   src: [tv-mc, "tf|3:14"]
@@ -1119,14 +1119,14 @@
   area: vehicle
   lesson: mc-safety-check
   paths: [motorcycle]
-  q: "Why do most motorcycles have an electrical cut-out switch on the side stand, and what should you check on the stand itself?"
+  q: "Why do most motorcycles have a cut-out switch on the side stand?"
   options:
-    - "The stand must fold up fully and stay up, and the cut-out stops the engine if you engage gear with the side stand down so you cannot ride off and lever the bike off the road in a left bend"
-    - "The switch turns on main beam automatically whenever you park"
-    - "The side stand should hang halfway down while riding to catch the bike in low-speed turns"
-    - "The cut-out only works in reverse gear"
+    - "So that you cannot ride off with it down"
+    - "So that the main beam comes on when you park"
+    - "So that the stand can catch you in slow turns"
+    - "So that the engine starts when you fold it up"
   answer: 0
-  explain: "Riding off with a side stand protruding can dig into the tarmac in the very first **left-hand lean** and throw the motorcycle. Check that return springs pull the stand **fully up** and that the safety cut-out works."
+  explain: "If you ride off with the stand down, it can hit the road in the first **left-hand bend** and throw the motorcycle over. Also check that the stand folds up **fully** and stays there."
   src: [tv-mc]
 
 - id: mcv-helmet-exemptions-law
@@ -1135,10 +1135,10 @@
   paths: [motorcycle]
   q: "Under the Road Traffic Ordinance (TrF 4 kap. 9 §), in which situation is a person on a motorcycle exempt from the protective-helmet rule?"
   options:
-    - "When the motorcycle is stationary, inside a car park/petrol station/workshop area, or for a passenger under seven using another suitable head protection"
-    - "On any sunny summer day where the speed limit is 50 km/h or lower"
-    - "Whenever riding fewer than two kilometres to a shop"
-    - "For any adult passenger holding onto the rider's waist"
+    - "When riding at walking pace in a workshop area"
+    - "When the limit is 50 km/h or lower in summer"
+    - "When the trip is shorter than two kilometres"
+    - "When an adult passenger holds on to the rider"
   answer: 0
   explain: "**TrF 4 kap. 9 §** requires an approved helmet for both rider and passenger, with narrow statutory exceptions such as when **stationary**, within a **car park, petrol station or workshop area**, or a **passenger under 7** wearing other suitable head protection."
   src: ["tf|4:9"]
@@ -1147,14 +1147,14 @@
   area: vehicle
   lesson: mc-protective-gear
   paths: [motorcycle]
-  q: "Why should a motorcycle jacket and trousers fit fairly closely, and why do ordinary trainers and thin fashion gloves give poor crash protection?"
+  q: "Why should a motorcycle jacket and trousers fit closely?"
   options:
-    - "A close fit keeps impact protectors over shoulders, elbows, hips and knees during a slide, while hands hit the ground first and ordinary shoes easily tear or come off"
-    - "Loose flapping jackets reduce air resistance and save fuel at 110 km/h"
-    - "Protectors are only decorative padding for rain"
-    - "Trainers protect ankles better than stiff motorcycle boots"
+    - "The protectors stay in place if you fall"
+    - "Loose clothes save fuel at high speed"
+    - "The protectors are only against the rain"
+    - "Tight clothes make it easier to lean"
   answer: 0
-  explain: "Loose gear lets **armour twist away** from joints the instant you slide. Dedicated **wrist-covering motorcycle gloves** with reinforced palms protect hands (which instinctively go out first), and **ankle-supporting motorcycle boots** stay on and protect joints."
+  explain: "In loose clothes the protectors **slide away** from shoulders, elbows, hips and knees when you fall. Real motorcycle **gloves** and **boots** protect your hands and ankles."
   src: [tv-mc-safety, "tsfs-2011-19|2:2"]
 
 - id: mcv-cold-wet-concentration
@@ -1163,10 +1163,10 @@
   paths: [motorcycle]
   q: "Why do windproof/rain layers in cold weather and ventilated motorcycle gear in hot weather both count as **road-safety** choices?"
   options:
-    - "Becoming chilled, soaked or overheated saps concentration and slows reactions – and ventilated protective gear stops riders being tempted to ride in a T-shirt"
-    - "Rain gear shortens a wet road's braking friction"
-    - "Weather comfort only matters on rides longer than 500 km"
-    - "Cold hands make the front brake grab harder automatically"
+    - "Being cold, wet or too hot makes you slower"
+    - "Rain clothes make the braking distance shorter"
+    - "Cold hands make the front brake grip harder"
+    - "Comfort only matters on trips over 500 km"
   answer: 0
   explain: "Shivering from cold/wet wind or overheating in summer quickly degrades **focus, smooth control inputs and reaction speed** – proper weather-matched protective gear keeps your mind on traffic."
   src: ["tsfs-2011-19|2:2", tv-mc-safety]
@@ -1175,14 +1175,14 @@
   area: vehicle
   lesson: mc-cornering
   paths: [motorcycle]
-  q: "What do Trafikverket's analyses of fatal motorcycle crashes in Sweden reveal about bends, speed and head-on collisions?"
+  q: "Which is the most common type of **fatal** motorcycle crash, according to Trafikverket?"
   options:
-    - "Single-vehicle crashes in bends are the most common fatal crash, only about 3 in 10 kept the speed limit, and in 8 of 10 fatal head-on crashes the motorcycle crossed into the oncoming lane"
-    - "Almost all fatal motorcycle crashes happen while parked or crawling below 15 km/h"
-    - "In 9 of 10 fatal head-on crashes, riders were travelling well below the speed limit in straight tunnels"
-    - "Bends account for fewer than 5 % of serious motorcycle crashes"
+    - "A single-vehicle crash in a bend"
+    - "A crash with a car while parking"
+    - "A crash with a wild animal at night"
+    - "A crash in a queue below 15 km/h"
   answer: 0
-  explain: "Trafikverket's in-depth studies show **bends** and **single-vehicle run-offs** dominate fatal motorcycle crashes, speed was excessive in roughly **7 of 10**, and **8 of 10** fatal head-on rider crashes involved the **motorcycle drifting into the oncoming lane**."
+  explain: "Trafikverket's studies show that **single-vehicle crashes in bends** are the most common. Only about **3 in 10** of the riders kept to the speed limit, and in **8 of 10** fatal head-on crashes the motorcycle was in the oncoming lane."
   src: [tv-mc-safety]
 
 - id: mcv-right-bend-head-lean
@@ -1191,10 +1191,10 @@
   paths: [motorcycle]
   q: "Why must a motorcyclist keep a clear safety margin away from the centre line in bends – especially in left-handers, and even when positioning for view in right-handers?"
   options:
-    - "When the bike leans left your head and torso lean across the line even if your tyres stay inside, and oncoming vehicles often cut or hug the centre line"
-    - "Road paint in the exact middle of the road has double the grip of clean asphalt"
-    - "Swedish law requires motorcycles to ride on the gravel verge through every curve"
-    - "Leaning makes a motorcycle narrower than its tyres"
+    - "Your head can lean over the line in a left bend"
+    - "The paint on the line has much more grip than asphalt"
+    - "The law says that you must ride on the shoulder in bends"
+    - "The motorcycle gets narrower than its tyres when it leans"
   answer: 0
   explain: "A leaning rider's **upper body and helmet project well inside the tyre track**, so riding near the centre line in a left-hand bend can put your head directly into oncoming traffic!"
   src: [tv-mc-safety, "tf|3:14"]
@@ -1205,10 +1205,10 @@
   paths: [motorcycle]
   q: "Why is a slightly **later turn-in** safer than diving early to the inside of a blind bend on a country road?"
   options:
-    - "Staying wider on entry lets you see further round the bend and spot the exit or hazards before committing, while keeping you away from the oncoming lane"
-    - "An early turn-in always gives a longer view around trees on the inside"
-    - "Turning in late lets you accelerate hard before you can see the exit"
-    - "Late turn-in means braking hard at maximum lean angle"
+    - "You see further round the bend before you commit"
+    - "You can accelerate hard before you see the exit"
+    - "You can brake hard while you lean the most"
+    - "You get closer to the oncoming traffic's lane"
   answer: 0
   explain: "Waiting slightly longer before turning in (**late apex / late turn-in**) opens up your **sightline through the curve** before you commit to lean and throttle, and helps prevent running wide towards oncoming traffic on exit."
   src: ["tsfs-2011-19|2:2", "tf|3:14"]
@@ -1217,12 +1217,12 @@
   area: vehicle
   lesson: mc-braking
   paths: [motorcycle]
-  q: "What does a **combined brake system** (CBS, *kombinerade bromsar*) do on a motorcycle, and how does it differ from ABS?"
+  q: "What does a combined brake system (CBS) do on a motorcycle?"
   options:
-    - "CBS links the brakes so one lever or pedal applies braking force to both wheels, whereas ABS actively prevents wheel lock-up when grip is exceeded"
-    - "CBS is another name for cornering ABS and makes wheel lock physically impossible on ice"
-    - "CBS disconnects the front brake above 50 km/h"
-    - "EU rules forbid CBS on motorcycles of 125 cc or smaller"
+    - "One control brakes both wheels"
+    - "It stops the wheels from locking"
+    - "It switches off the front brake above 50 km/h"
+    - "It makes the rear brake light brighter"
   answer: 0
   explain: "**CBS** links front and rear brakes (permitted as an alternative to ABS on new motorcycles **≤ 125 cc** under EU rules; **> 125 cc** must have **ABS**). Unlike ABS, CBS alone does not sense and release an impending wheel lock."
   src: [eu-168-2013, tv-mc-safety]

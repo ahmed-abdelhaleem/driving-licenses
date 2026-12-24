@@ -32,10 +32,10 @@
   exam: false
   q: The test car has a reversing camera. May you use it during the driving test?
   options:
-    - Yes, but only as a complement to looking around yourself
-    - No, technical aids must be switched off
-    - Yes, and then you do not need to look around
-    - Only if the examiner is not watching
+    - "Yes, but you must also look around yourself"
+    - "No, all technical aids must be switched off"
+    - "Yes, and then you do not need to look around"
+    - "Only if the examiner allows it in advance"
   answer: 0
   explain: You may use technical aids such as a reversing camera, but **only as a complement** to looking around yourself.
   src: [tv-driving-b]
@@ -62,10 +62,10 @@
   exam: false
   q: What is the most common reason why people are not allowed to take the driving test?
   options:
-    - An invalid ID document, for example one that has expired
-    - Arriving in their own car
-    - Being nervous
-    - Not having a reversing camera
+    - "The ID document is not valid"
+    - "The candidate comes in their own car"
+    - "The candidate has forgotten the glasses"
+    - "The candidate's supervisor is not there"
   answer: 0
   explain: The most common reason is an **invalid ID document** – for example one that has expired.
   src: [tv-driving-b]
@@ -109,10 +109,10 @@
   exam: false
   q: You will take the driving test in an automatic car. Which theory test do you take?
   options:
-    - The same category B theory test as everyone else – questions about manual gearboxes can appear
-    - A special automatic theory test without gearbox questions
-    - No theory test – it is replaced by a longer driving test
-    - The theory test for B96
+    - "The same as everybody else for category B"
+    - "A special one without questions about gears"
+    - "None – the driving test is longer instead"
+    - "The one for extended B (B96)"
   answer: 0
   explain: There is only **one theory test** for category B. It applies to both manual and automatic drivers, and questions about manual gearboxes **can appear**.
   src: [tv-theory-b]
@@ -155,10 +155,10 @@
   paths: [car-manual, car-automatic]
   q: What does the extended B licence (B96) allow?
   options:
-    - A car and trailer with a combined total weight over 3,500 kg but not over 4,250 kg
-    - Cars with a total weight up to 4,250 kg without a trailer
-    - Any trailer, whatever its weight
-    - Buses with up to 16 passengers
+    - "A car and trailer together up to 4,250 kg"
+    - "A car without a trailer up to 4,250 kg"
+    - "Any trailer, as long as the car is under 3,500 kg"
+    - "A small bus with up to 16 passengers"
   answer: 0
   explain: "**B96** allows a car and trailer with a combined total weight over 3,500 kg but **not over 4,250 kg**. It needs a special driving test."
   src: ["kkl|2:7a"]
@@ -180,10 +180,10 @@
   exam: false
   q: You live in Sweden and already hold a car licence from another EEA country. What applies?
   options:
-    - You cannot get a Swedish B licence through the tests, but you can exchange your licence for a Swedish one
-    - You must take both Swedish tests to keep driving
-    - You must hold both licences at the same time
-    - You only need to take the Swedish theory test
+    - "You can exchange it for a Swedish licence"
+    - "You must take both Swedish tests to keep driving"
+    - "You must hold both licences at the same time"
+    - "You only need to take the Swedish theory test"
   answer: 0
   explain: You cannot hold a driving licence from another EEA country when you get a Swedish B licence. If you have one, you can **exchange** it for a Swedish one instead.
   src: [ts-b]
@@ -268,10 +268,10 @@
   exam: false
   q: The registration certificate of your test motorcycle does not state the engine power. What should you do?
   options:
-    - Get a certificate of the power from Transportstyrelsen and bring it
-    - Nothing – the power is not checked
-    - Ask the examiner to measure it at the test
-    - Bring the sales receipt from the dealer
+    - "Get a certificate from Transportstyrelsen"
+    - "Nothing – nobody checks the power at the test"
+    - "Ask the examiner to measure it before the test"
+    - "Bring the receipt that you got from the dealer"
   answer: 0
   explain: The motorcycle must be registered in Sweden and you show the current registration certificate. If it does not state the engine power, get a **certificate of the power from Transportstyrelsen** and bring it.
   src: [tv-mc]
@@ -316,10 +316,10 @@
   exam: false
   q: You got your A1 licence in 2008 and now want category A. What about the motorcycle risk education?
   options:
-    - You must do it, because you got A1 before 1 November 2009
-    - You never need it when you already have A1
-    - The car risk education is enough
-    - You only need part 1
+    - "You must do it before the test"
+    - "You never need it if you have A1"
+    - "The one for cars (category B) is enough"
+    - "You only need part 1, the theory part"
   answer: 0
   explain: An A1 or A2 licence for which you did the motorcycle risk education counts – but if you took **A1 before 1 November 2009**, you **must** do the risk education.
   src: [ts-a]
@@ -331,10 +331,10 @@
   exam: false
   q: You live in Sweden and hold a motorcycle licence from another EEA country. What applies?
   options:
-    - You can exchange it for a Swedish licence instead of getting a new A licence through the tests
-    - You must take both Swedish tests and keep both licences
-    - It is valid in Sweden only for one year
-    - You must do a new risk education and the theory test
+    - "You can exchange it for a Swedish licence"
+    - "You must take both Swedish tests within a year"
+    - "It is valid in Sweden for one year only"
+    - "You must do the risk education again first"
   answer: 0
   explain: To get a Swedish A licence you cannot hold a licence from another EEA country; it can be **exchanged** for a Swedish one instead.
   src: [ts-a]
@@ -344,12 +344,12 @@
   area: rules
   lesson: after-the-test
   exam: false
-  q: How is your new driving licence card delivered, and how long does it wait before being returned?
+  q: "How do you get your new driving licence card?"
   options:
-    - By registered mail (REK) to a PostNord service point, where you collect it in person with a valid physical ID within 14 days
-    - Straight to your home letterbox within five working days
-    - Digitally in BankID, with no physical card sent
-    - To Trafikverket's test office, where it waits for one year
+    - "By registered mail that you collect with ID"
+    - "As an ordinary letter in your letterbox"
+    - "Only in your phone, with BankID"
+    - "From the examiner, at the end of the driving test"
   answer: 0
   explain: Transportstyrelsen sends the card by **registered mail (REK)** to a PostNord service point. You must collect it **in person** with a valid physical ID document (e-ID is not accepted), and it waits **14 days** before being returned.
   src: [ts-delivery]
@@ -359,10 +359,10 @@
   lesson: after-the-test
   q: A driver whose probation period has ended has their licence revoked for speeding, with a waiting period (*spärrtid*) of four months. Must they take new tests?
   options:
-    - No – outside probation, a new licence can be issued without new tests when the waiting period is one year or less
-    - Yes – every revocation requires both the theory test and the driving test again
-    - Only a new theory test is required
-    - Only a new driving test is required
+    - "No – the waiting period is not over one year"
+    - "Yes – both tests, whenever a licence is revoked"
+    - "Yes – but only a new theory test"
+    - "Yes – but only a new driving test"
   answer: 0
   explain: Outside the probation period, a driver whose waiting period is **one year or less** (for example for speeding or running a red light) can get a new licence without new tests. When the waiting period is **longer than one year**, everyone must take the tests again.
   src: [ts-revoked]
@@ -401,10 +401,10 @@
   lesson: risk-education
   q: What is part 2 of the risk education (*risktvåan*) mainly about?
   options:
-    - Speed, safety and driving or riding in difficult road and weather conditions
-    - Alcohol, other drugs and tiredness in a classroom
-    - Applying for a learner's permit and checking eyesight
-    - First aid and CPR at an accident scene
+    - "Speed, safety and difficult road conditions"
+    - "Alcohol, other drugs and tiredness in traffic"
+    - "Applying for a permit and checking your eyesight"
+    - "First aid and CPR at the scene of an accident"
   answer: 0
   explain: Part 2 is practical and covers **speed, safety and driving in different road and weather conditions** (while part 1 covers alcohol, drugs, tiredness and other risky behaviour).
   src: [ts-risk-car, ts-risk-mc]
@@ -415,10 +415,10 @@
   exam: false
   q: How does Trafikverket see that you have completed the risk education when you arrive for the theory test?
   options:
-    - The approved course provider reports your completed course to Transportstyrelsen
-    - You hand in a paper certificate signed by your supervisor
-    - You tick a box on the touch screen before starting the test
-    - Only driving schools can report it, so private learners cannot take it
+    - "The course provider reports it"
+    - "You hand in a certificate signed by your supervisor"
+    - "You tick a box on the screen before the test"
+    - "Your driving school sends a letter with the booking"
   answer: 0
   explain: The approved risk-education provider **reports directly to Transportstyrelsen** when you have completed the course, and Trafikverket checks that both parts are valid.
   src: [ts-risk-car, tv-theory-b]
@@ -429,10 +429,10 @@
   exam: false
   q: You practise privately without a driving school. How do you take the compulsory risk education?
   options:
-    - You contact and book directly with an approved risk-education provider yourself
-    - Private learners do not need to take the risk education
-    - Your private supervisor holds the course for you
-    - Trafikverket gives the course as part of the driving test
+    - "You book it yourself with an approved provider"
+    - "You do not need it if you only practise privately"
+    - "Your private supervisor holds the course for you"
+    - "Trafikverket gives it as part of the driving test"
   answer: 0
   explain: Everyone taking B or A needs valid risk education (unless exempt under step-access or code-78 rules). Private learners **contact an approved risk-education provider themselves** to book parts 1 and 2.
   src: [ts-risk-car]
@@ -458,10 +458,10 @@
   exam: false
   q: If you do not pass the theory test in the morning, may you take another theory test for the same licence category later the same day?
   options:
-    - No – you may take at most one theory test per day for the same category
-    - Yes, up to two times on the same day
-    - Yes, whenever there is a free slot
-    - No – you must always wait at least 14 days
+    - "No – at most one a day for each category"
+    - "Yes – up to two times on the same day"
+    - "Yes – as long as there is a free time"
+    - "No – you must always wait at least 14 days"
   answer: 0
   explain: Trafikverket allows **only one theory test per day** for the same licence category.
   src: [tv-theory-b]
@@ -473,10 +473,10 @@
   lesson: after-the-test
   q: Besides the regular 10-year renewal cycle for categories A and B, when else must your driving licence card be renewed?
   options:
-    - When the card is lost or destroyed, or when a personal detail shown on it changes
-    - Every time you move to a different street in Sweden
-    - At the end of the two-year probation period
-    - Whenever you buy a different car or motorcycle
+    - "When a personal detail on it changes"
+    - "When you move to another street in Sweden"
+    - "When your two-year probation period ends"
+    - "When you buy another car or motorcycle"
   answer: 0
   explain: Under chapter 3, section 14 of the Driving Licence Act, a licence must also be renewed if it has been **lost or destroyed** or if **any detail on it changes** (and it is valid from the day it is issued).
   src: ["kkl|3:14", "kkl|3:11"]
@@ -485,12 +485,12 @@
   area: rules
   lesson: after-the-test
   exam: false
-  q: Under the EU's fourth driving licence directive (planned to apply to accompanied driving from 26 November 2028, not yet in force), what will accompanied B driving from age 17 mean?
+  q: "The EU's new driving licence directive is planned to introduce accompanied driving for category B (not yet in force). What does it mean?"
   options:
-    - Getting a B licence at 17, while driving until 18 only with an experienced companion (at least 24, five years' EU licence, no revocation in that period) in the front seat
-    - Driving completely alone across Sweden from age 17
-    - Taking the theory test at 15 without a learner's permit
-    - Driving heavy trucks up to 7,500 kg at age 17
+    - "A licence at 17, with a companion until 18"
+    - "A licence at 17, without any other conditions"
+    - "The theory test at 15, without a learner's permit"
+    - "The right to drive trucks up to 7,500 kg at 17"
   answer: 0
   explain: From **26 November 2028** the directive introduces **accompanied category B driving from 17** with a qualified companion until turning 18 – though learners today must follow the rules currently in force (age 18 for B).
   src: [ts-future]
@@ -501,10 +501,10 @@
   paths: [car-automatic]
   q: A car has an automated or dual-clutch gearbox that shifts gears mechanically, with **no clutch pedal** for the driver. Does it count as automatic or manual for your licence?
   options:
-    - As automatic – any vehicle without a clutch pedal counts as automatic, so a driving test in it gives code 78
-    - As manual, because there are mechanical gears inside the gearbox
-    - As manual, provided it has steering-wheel paddles
-    - Neither – you need a special dual-clutch code
+    - "Automatic, because there is no clutch pedal"
+    - "Manual, because there are gears in the gearbox"
+    - "Manual, if it has paddles at the steering wheel"
+    - "Neither – it needs a code of its own on the licence"
   answer: 0
   explain: Transportstyrelsen counts any vehicle **without a clutch pedal** – including dual-clutch, automated-manual and electric cars – as **automatic** (shown as **78**, or **A.** on older cards).
   src: [ts-faq, ts-b]
@@ -530,10 +530,10 @@
   paths: [car-manual, car-automatic]
   q: Besides passenger cars, light trucks, mopeds and three-/four-wheeled motorcycles, which vehicles does a category B licence also entitle you to drive?
   options:
-    - Tractors (traktor a and b), class I motor implements and terrain vehicles (*terrängvagn*)
-    - Heavy buses in scheduled city traffic
-    - Two-wheeled heavy motorcycles over 35 kW
-    - Heavy trucks over 3,500 kg
+    - "Tractors and terrain vehicles"
+    - "Buses in scheduled city traffic"
+    - "Heavy motorcycles with two wheels"
+    - "Trucks with a total weight over 3,500 kg"
   answer: 0
   explain: A category B licence also covers **tractors**, **class I motor implements** (*motorredskap klass I*) and **terrain vehicles** (*terrängvagn*), as well as class I and class II mopeds.
   src: ["kkl|2:2", "kkl|2:7b", ts-vehicles]
@@ -557,10 +557,10 @@
   lesson: learner-permit
   q: What can happen if you drive or practise privately without being entitled to – for example without a valid learner's permit or with someone who is not an approved supervisor?
   options:
-    - It counts as unlawful driving (*olovlig körning*), punishable by a fine, and your learner's permit can be revoked
-    - Only the car owner receives a small parking charge
-    - Nothing, as long as a green ÖVNINGSKÖR plate is attached to the back
-    - You only have to wait an extra week before booking the theory test
+    - "You can be fined for unlawful driving"
+    - "Only the owner of the car gets a parking charge"
+    - "Nothing, as long as the ÖVNINGSKÖR sign is on the car"
+    - "You have to wait an extra week for the theory test"
   answer: 0
   explain: Driving without entitlement – including private practice without a valid permit or approved supervisor – is the crime **unlawful driving** (*olovlig körning*), and Transportstyrelsen can **revoke your learner's permit**.
   src: ["tbl|3", ts-supervisor]
@@ -569,14 +569,14 @@
   area: rules
   lesson: learner-permit
   exam: false
-  q: Which statement is true about medical certificates when applying for a group 1 learner's permit today?
+  q: "You have ADHD and apply for a learner's permit. Do you need to send a doctor's certificate because of it?"
   options:
-    - Common asthma medicines and over-the-counter painkillers need no doctor's certificate, and since 15 January 2026 ADHD or autism no longer requires a routine doctor's certificate
-    - Everyone who wears glasses or contact lenses must send a hospital specialist certificate
-    - Anyone using asthma inhalers is barred from group 1 permits
-    - Every applicant must visit a doctor in addition to an optician
+    - "No – not since 15 January 2026"
+    - "Yes – a new one every second year"
+    - "Yes – one from a specialist at a hospital"
+    - "Only if the permit is for a motorcycle"
   answer: 0
-  explain: Transportstyrelsen specifies when a doctor's certificate is required (for example certain diabetes treatments or epilepsy). Common non-prescription painkillers, asthma medicine and contraceptive pills need none, and from **15 January 2026** ADHD or autism no longer requires sending a doctor's certificate.
+  explain: "Since **15 January 2026** ADHD or autism alone no longer requires a routine doctor's certificate. Common asthma medicines and over-the-counter painkillers do not need one either. The **eye test** is for everybody."
   src: [ts-medical]
 
 - id: st-risk-attitudes-passengers
@@ -584,10 +584,10 @@
   lesson: risk-education
   q: Besides alcohol, other drugs and tiredness, which everyday risk factors are covered in part 1 of the risk education?
   options:
-    - How attitudes, passengers, mobile phones and stress affect safety – and how to avoid riding with an impaired driver
-    - Replacing brake pads and changing engine oil
-    - Calculating trailer tax and registration fees
-    - Navigating motorways using paper maps
+    - "Attitudes, passengers, phones and stress"
+    - "Changing brake pads and engine oil"
+    - "Working out trailer weights and vehicle tax"
+    - "Finding your way on motorways with paper maps"
   answer: 0
   explain: Part 1 (*riskettan*) addresses **alcohol, other drugs, tiredness and risky behaviour** – including **attitudes, group/passenger influence, mobile phones and stress**, plus strategies never to drive or ride under the influence.
   src: [tsfs-2012-40, ts-risk-car, ts-risk-mc]
@@ -597,12 +597,12 @@
   lesson: risk-education
   paths: [car-manual, car-automatic]
   exam: false
-  q: Under Transportstyrelsen's rules for category B risk education, what is the minimum teaching time for each part and the maximum number of students per course?
+  q: "How long is each part of the risk education for category B, at least?"
   options:
-    - At least 180 minutes of teaching per part (excluding breaks), with at most 16 students
-    - At least 45 minutes per part, with up to 100 students
-    - Two full eight-hour days per part, one-to-one only
-    - There is no minimum duration or group limit
+    - "180 minutes"
+    - "45 minutes"
+    - "90 minutes"
+    - "16 hours"
   answer: 0
   explain: For category B, each part of the risk education must comprise **at least 180 minutes** of teaching (not counting breaks) with **at most 16 participants**.
   src: [tsfs-2012-40]
@@ -614,10 +614,10 @@
   exam: false
   q: Which minimum motorcycle specification applies when taking part 2 of the risk education for category A or A2?
   options:
-    - A two-wheeled motorcycle with at least 20 kW net power and at least 245 cm³ (or at least 0.15 kW/kg if electric)
-    - Any class I moped capable of 45 km/h
-    - Only a heavy motorcycle above 70 kW and 1,000 cm³
-    - A three-wheeled scooter under 11 kW
+    - "A motorcycle with at least 20 kW"
+    - "A class I moped that goes 45 km/h"
+    - "A motorcycle with at least 70 kW"
+    - "A three-wheeled scooter under 11 kW"
   answer: 0
   explain: For category A and A2 risk education part 2, you ride a two-wheeled motorcycle with **at least 20 kW** net power – and **at least 245 cm³** for combustion engines or **at least 0.15 kW/kg** for electric motorcycles – wearing full undamaged protective gear.
   src: [ts-risk-mc]
@@ -626,12 +626,12 @@
   area: rules
   lesson: theory-test
   exam: false
-  q: What is provided at your seat in Trafikverket's theory-test room, and what must you do with your mobile phone?
+  q: "May you use a calculator at the theory test?"
   options:
-    - Headphones (to listen in Swedish) and a calculator are at your seat, and your phone must be switched off completely
-    - You use your own phone calculator in flight mode
-    - Paper dictionaries and notes from your driving school are provided at your desk
-    - No calculator is allowed – all weight questions must be done mentally without aids
+    - "Yes – there is one at your seat"
+    - "Yes – the one in your phone, in flight mode"
+    - "Yes – but only one that you bring yourself"
+    - "No – you must work everything out in your head"
   answer: 0
   explain: Everything needed – including **headphones** (with Swedish audio) and a **calculator** – is in the test room, and your **mobile phone must be turned off completely**.
   src: [tv-theory-b]

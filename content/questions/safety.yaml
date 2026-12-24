@@ -8,10 +8,10 @@
   lesson: speed-and-stopping-distance
   q: What does the **stopping distance** consist of?
   options:
-    - The distance you travel while reacting plus the braking distance
-    - Only the braking distance
-    - The distance to the vehicle in front
-    - The distance shown on the speedometer
+    - "Reaction distance plus braking distance"
+    - "Only the distance while the brakes are on"
+    - "Braking distance plus the length of the car"
+    - "The distance to the vehicle in front of you"
   answer: 0
   explain: The overall stopping distance is the **reaction (thinking) distance** – travelled before you even start braking – plus the **braking distance**. Never get closer to the vehicle in front than you can stop.
   src: ["uk-hc-general|rule 126"]
@@ -20,7 +20,11 @@
   area: safety
   lesson: speed-and-stopping-distance
   q: You double your speed. What happens to the braking distance, roughly?
-  options: ["It becomes about four times longer", "It doubles", "It stays the same with ABS", "It becomes three times longer"]
+  options:
+    - "It becomes about four times longer"
+    - "It becomes about twice as long"
+    - "It becomes about eight times longer"
+    - "It stays the same if you have ABS"
   answer: 0
   explain: The energy of a moving vehicle grows with the **square** of the speed, so double the speed gives about **four times** the braking distance – and much harder crash forces.
   src: [tv-safety-facts]
@@ -38,7 +42,11 @@
   area: safety
   lesson: speed-and-stopping-distance
   q: According to Trafikverket, how does the risk of injury for an unprotected road user over 65 change between 30 and 50 km/h?
-  options: ["It is three times higher at 50 km/h", "It is about the same", "It is 10 % higher at 50 km/h", "It is lower at 50 km/h"]
+  options:
+    - "It is three times higher at 50 km/h"
+    - "It is about the same at both speeds"
+    - "It is about 10 % higher at 50 km/h"
+    - "It is twice as high at 30 km/h"
   answer: 0
   explain: Trafikverket reports that the risk of injury for unprotected road users over 65 is **three times higher at 50 km/h** than at 30 km/h.
   src: [tv-safety-facts]
@@ -57,10 +65,10 @@
   lesson: speed-and-stopping-distance
   q: Does Swedish law set the following distance as a number of seconds or metres?
   options:
-    - No – it must be long enough to avoid running into the vehicle in front if it slows down or stops
-    - Yes – 3 seconds
-    - Yes – 2 seconds
-    - Yes – 50 metres outside built-up areas
+    - "No – only that you must be able to stop in time"
+    - "Yes – at least 3 seconds, in all conditions"
+    - "Yes – at least 2 seconds in dry weather"
+    - "Yes – at least 50 metres outside built-up areas"
   answer: 0
   explain: The law gives **no number**. The distance must be adapted so you do not run into the vehicle in front if it slows down or stops. Counting seconds is a practical rule of thumb.
   src: ["tf|3:2"]
@@ -79,10 +87,10 @@
   lesson: speed-and-stopping-distance
   q: You drive at night with dipped beam. Your stopping distance is longer than the stretch your lights show. What does that mean?
   options:
-    - You are driving too fast – you must be able to stop within the distance you can see
-    - Nothing, if you keep the speed limit
-    - You must switch on the fog lights
-    - You should drive closer to the car in front to use its lights
+    - "You are driving too fast"
+    - "Nothing, as long as you keep to the limit"
+    - "You must switch on the front fog lights"
+    - "You should follow the car in front more closely"
   answer: 0
   explain: The speed may never be so high that you cannot **stop within the distance you can see**. Slow down, and use main beam when it is allowed and needed.
   src: ["tf|3:14", "tf|3:70"]
@@ -93,10 +101,10 @@
   lesson: seeing-and-planning
   q: Which of these does the curriculum require you to show when you drive?
   options:
-    - Good scanning routines and sufficient safety margins
-    - The ability to drive fast in bends
-    - Knowledge of car prices
-    - Driving without using the mirrors
+    - "Good scanning and enough safety margin"
+    - "The ability to drive fast through bends"
+    - "That you can drive without using the mirrors"
+    - "That you always keep exactly to the limit"
   answer: 0
   explain: The curriculum requires **good scanning routines**, **sufficient safety margins**, identifying risks and foreseeing how situations can develop.
   src: ["tsfs-2011-20|3:2", "tsfs-2011-19|3:2"]
@@ -106,10 +114,10 @@
   lesson: seeing-and-planning
   q: A ball rolls out into the street from between parked cars. What should you expect?
   options:
-    - That a child may run out after it – slow down and be ready to stop
-    - Nothing – just drive around the ball
-    - That the ball will stop by itself
-    - That a dog is playing
+    - "That a child may run out after it"
+    - "That it will roll back to where it came from"
+    - "Nothing, if you can steer round the ball"
+    - "That somebody is throwing balls at the cars"
   answer: 0
   explain: "Read the clues: a ball means a **child** may follow. The law requires a low enough speed when you approach children, and care to avoid accidents."
   src: ["tf|3:15", "tf|2:1"]
@@ -119,10 +127,10 @@
   lesson: seeing-and-planning
   q: You approach a bus that has stopped to let passengers off. What does the law require?
   options:
-    - A low enough speed – people may cross in front of or behind the bus
-    - Overtaking it quickly
-    - Sounding the horn
-    - Nothing special
+    - "A speed that is low enough"
+    - "That you stop behind it and wait"
+    - "That you sound the horn as you pass"
+    - "That you overtake it as fast as you can"
   answer: 0
   explain: The law requires a low enough speed when approaching a **tram, bus or school bus** that has stopped to let passengers on or off. People may step out in front of or behind it.
   src: ["tf|3:15"]
@@ -133,10 +141,10 @@
   lesson: roads-and-environments
   q: On a road with a central barrier that alternates between one and two lanes in your direction, where can you overtake?
   options:
-    - Only where you have two lanes in your direction
-    - Anywhere, if no one is coming
-    - Only on the shoulder
-    - Nowhere
+    - "Only where you have two lanes"
+    - "Anywhere, if nobody is coming"
+    - "Only on the shoulder, on the right"
+    - "Nowhere – overtaking is forbidden there"
   answer: 0
   explain: The barrier separates the directions, so you can only overtake where **two lanes** run in your direction – the lane you use must be free for a long enough distance. Do not start just before the two lanes end.
   src: ["tf|3:36", "tf|3:44"]
@@ -156,10 +164,10 @@
   lesson: darkness-and-weather
   q: Visibility is reduced by heavy snowfall. What does the law say about your speed?
   options:
-    - It must be low enough for the circumstances
-    - You may keep the speed limit
-    - You must drive at most 30 km/h
-    - You must stop and wait
+    - "It must suit the conditions"
+    - "You may keep to the speed limit"
+    - "It must be 30 km/h at the most"
+    - "You must stop until it has cleared"
   answer: 0
   explain: The law specifically demands a low enough speed when **visibility is reduced** by light or weather, and you must always be able to stop within the distance you can see.
   src: ["tf|3:15", "tf|3:14"]
@@ -177,7 +185,11 @@
   area: safety
   lesson: darkness-and-weather
   q: It starts to rain after a long dry, warm spell. What should you expect?
-  options: ["The road may become slippery", "Better grip than usual", "No change", "Shorter braking distances"]
+  options:
+    - "The road may become slippery"
+    - "The grip is better than usual"
+    - "The braking distance gets shorter"
+    - "Nothing changes in the first hour"
   answer: 0
   explain: If it rains after a **dry spell**, the road may become **slippery**.
   src: ["uk-hc-weather|rule 237"]
@@ -187,10 +199,10 @@
   lesson: darkness-and-weather
   q: In fog, a car stays close behind you. What should you do?
   options:
-    - Keep a speed at which you can stop within what you can see – do not speed up to get away
-    - Speed up to get away from it
-    - Brake hard to warn it
-    - Switch off your rear lights
+    - "Keep a speed that suits what you can see"
+    - "Speed up until you have got away from it"
+    - "Brake hard so that it keeps its distance"
+    - "Switch off the rear lights so it loses you"
   answer: 0
   explain: In fog, be able to stop **well within the distance you can see**, keep a safe distance, and **do not accelerate** to get away from a vehicle that is too close behind you.
   src: ["uk-hc-weather|rule 235", "tf|3:14"]
@@ -200,10 +212,10 @@
   lesson: darkness-and-weather
   q: The fog seems to be clearing. What should you keep in mind?
   options:
-    - Fog often lies in patches – you can suddenly be in thick fog again
-    - You can speed up to the limit at once
-    - Fog never comes back on the same road
-    - You can switch off all lights
+    - "You can suddenly be in thick fog again"
+    - "You can go back to the limit straight away"
+    - "Fog never returns on the same road"
+    - "You should now switch on the main beam"
   answer: 0
   explain: Fog can drift in patches. Even if it seems to be clearing, you can suddenly find yourself in **thick fog** again.
   src: ["uk-hc-weather|rule 234"]
@@ -213,10 +225,10 @@
   lesson: darkness-and-weather
   q: Where are strong side-wind gusts most likely to push a vehicle off course?
   options:
-    - On open stretches, on bridges and at gaps in hedges or forest
-    - In tunnels
-    - In town centres between tall buildings only
-    - On roads with many bends
+    - "On bridges and other open stretches"
+    - "In tunnels and under wide bridges"
+    - "On roads that go through dense forest"
+    - "On streets with buildings on both sides"
   answer: 0
   explain: Strong gusts can blow a car, cyclist or motorcyclist off course on **open stretches**, on **bridges** and at **gaps** in hedges or forest. Sign A24 warns of places where side wind is common.
   src: ["uk-hc-weather|rule 232", "vmf|2:5"]
@@ -226,10 +238,10 @@
   lesson: darkness-and-weather
   q: Why should you keep further back from the vehicle in front in heavy rain?
   options:
-    - Rain and spray make it hard to see and be seen, and stopping distances are at least double
-    - To save fuel
-    - Because the law sets 100 m in rain
-    - To avoid getting the car dirty
+    - "You see less and need longer to stop"
+    - "The law requires 100 metres in rain"
+    - "You save fuel when the road is wet"
+    - "The spray can put out your headlights"
   answer: 0
   explain: In wet weather keep well back – **spray** makes it hard to see and be seen, and stopping distances are **at least double** those on dry roads.
   src: ["uk-hc-weather|rule 227"]
@@ -241,10 +253,10 @@
   paths: [car-manual, car-automatic]
   q: Your windscreen is covered in ice. What should you do before driving?
   options:
-    - Clear all windows completely, and the lights and mirrors
-    - Scrape a small peephole in front of the driver
-    - Drive slowly until the heater melts the ice
-    - Only clear the front side windows
+    - "Clear all windows, lights and mirrors"
+    - "Clear a hole in front of the driver's seat"
+    - "Drive slowly until the heater melts the ice"
+    - "Clear the windscreen and the front side windows"
   answer: 0
   explain: "You must be able to see: clear snow and ice from **all** windows, make sure the **mirrors** are clear, and clean the **lights** and number plates."
   src: ["uk-hc-weather|rule 229", "tf|3:14"]
@@ -255,10 +267,10 @@
   paths: [car-manual, car-automatic]
   q: Why should you clear snow from the roof of the car before you drive?
   options:
-    - It can fall off into the path of other road users, or slide over your windscreen when you brake
-    - It makes the car heavier
-    - It is only for looks
-    - It damages the paint
+    - "It can fall on others or over your windscreen"
+    - "It makes the car too high for most tunnels"
+    - "It cools the engine so that it uses more fuel"
+    - "It is only for looks – there is no real need"
   answer: 0
   explain: Remove all snow that might **fall off into the path of other road users** – it can also slide down over your windscreen when you brake.
   src: ["uk-hc-weather|rule 229"]
@@ -268,10 +280,10 @@
   lesson: winter-driving
   q: A snow plough is clearing the road ahead. When may you overtake it?
   options:
-    - Only when the lane you will use has been cleared
-    - Whenever there is no oncoming traffic
-    - Never
-    - When it signals with amber lights
+    - "When the lane you will use is cleared"
+    - "Whenever there is no oncoming traffic"
+    - "Never – overtaking a plough is forbidden"
+    - "When its amber lights start to flash"
   answer: 0
   explain: Snow ploughs may throw out snow on both sides. Do **not overtake** unless the lane you intend to use **has been cleared**. Their amber lights mean slow down and be ready to stop.
   src: ["uk-hc-weather|rule 230", ts-lighting]
@@ -337,10 +349,10 @@
   lesson: wildlife
   q: You hit a roe deer. It gets up and runs into the forest, apparently unhurt. What must you do?
   options:
-    - Mark the place and call 112 to notify the police
-    - Nothing – it was not hurt
-    - Follow it to check that it is fine
-    - Report it to your insurance company only
+    - "Mark the place and notify the police"
+    - "Nothing – it was clearly not injured"
+    - "Follow it into the forest to check on it"
+    - "Only report it to your insurance company"
   answer: 0
   explain: The duty to **mark the place and notify the police** applies **even if the animal does not look injured** or lies dead at the spot.
   src: [polisen-wildlife]
@@ -349,7 +361,11 @@
   area: safety
   lesson: wildlife
   q: On which side of the road should you mark the place after a wildlife crash?
-  options: ["The side where the animal disappeared", "The side where you stopped", "Always the right side", "Both sides"]
+  options:
+    - "Where the animal disappeared"
+    - "Where you have parked your car"
+    - "Always on the right-hand side"
+    - "On both sides, 100 metres apart"
   answer: 0
   explain: Mark the place – with the special marking strip or something clearly visible like a plastic bag – on the side of the road where the animal **disappeared**.
   src: [polisen-wildlife, viltolycka-krock]
@@ -359,10 +375,10 @@
   lesson: wildlife
   q: An injured elk disappears into the forest after a collision. What should you do?
   options:
-    - Do not follow it – the police send a specially trained tracker
-    - Follow it to end its suffering
-    - Wait for it to come back
-    - Drive away – it is the hunters' job
+    - "Leave it – the police send a tracker"
+    - "Follow it, to end its suffering"
+    - "Wait on the spot until it comes back"
+    - "Drive on – it is a matter for the landowner"
   answer: 0
   explain: Do **not** follow or track an injured animal yourself. The police contact a specially trained tracker. Stay reachable by phone.
   src: [polisen-wildlife, viltolycka-krock]
@@ -371,7 +387,11 @@
   area: safety
   lesson: wildlife
   q: Must you notify the police if you hit a **reindeer**?
-  options: ["Yes – even though reindeer are not wild animals", "No – reindeer are domestic animals", "Only if it dies", "Only in Norrbotten"]
+  options:
+    - "Yes – although it is not a wild animal"
+    - "No – because it is a domestic animal"
+    - "Only if the reindeer has died"
+    - "Only if the car has been damaged"
   answer: 0
   explain: You must also notify the police if you have hit a **reindeer**, even though reindeer do not count as wild animals.
   src: [polisen-wildlife, viltolycka-faq]
@@ -380,7 +400,11 @@
   area: safety
   lesson: wildlife
   q: Must you notify the police after hitting a **fox or a hare**?
-  options: ["No – they are not covered by the duty to report", "Yes, always", "Only in daylight", "Only if the car is damaged"]
+  options:
+    - "No – the duty does not cover them"
+    - "Yes – the duty covers all animals"
+    - "Yes – but only if the car is damaged"
+    - "Only if the animal is still alive"
   answer: 0
   explain: The duty to report covers bear, wolf, wolverine, lynx, elk, deer, roe deer, otter, wild boar, mouflon and eagle (and reindeer). A **hare, badger or fox** does not have to be reported.
   src: [viltolycka-faq, polisen-wildlife]
@@ -389,7 +413,11 @@
   area: safety
   lesson: wildlife
   q: After a collision with a **wild boar**, where should you put the marking strip?
-  options: ["About 100 metres from the place – and tell the police", "Right at the place", "On the car", "No marking is needed"]
+  options:
+    - "About 100 metres from the place"
+    - "Right beside the injured animal"
+    - "On the nearest road sign, on its back"
+    - "Nowhere – it does not need marking"
   answer: 0
   explain: For **wild boar, bear, wolf and lynx**, put the marking strip about **100 m** from the place and inform the police that you have done so.
   src: [viltolycka-krock]
@@ -398,7 +426,11 @@
   area: safety
   lesson: wildlife
   q: What happens if you do not notify the police after hitting an elk?
-  options: ["It is an offence and can give a fine", "Nothing", "Only your insurance is affected", "You lose your licence for a year"]
+  options:
+    - "You can be fined"
+    - "Nothing, if the elk died"
+    - "Only the insurance is affected"
+    - "You lose your licence for a year"
   answer: 0
   explain: Not notifying the police after a collision with these animals is an **offence** under the hunting regulations and can give **day-fines**. Insurance companies also usually require that it was reported via 112.
   src: [polisen-wildlife, viltolycka-faq]
@@ -408,10 +440,10 @@
   lesson: wildlife
   q: You pass a place where a wildlife crash has just happened. What should you do?
   options:
-    - Slow down – a tracker and dog may be working there, and an injured animal may be near
-    - Speed up to get past quickly
-    - Stop and take photos
-    - Sound the horn to scare animals away
+    - "Slow down – people or animals may be near"
+    - "Speed up so that you are not in the way"
+    - "Stop and help to look for the animal"
+    - "Sound the horn to scare animals away"
   answer: 0
   explain: Slow down and pass carefully – a **tracker with a dog** may be working on or beside the road, and an injured animal may be nearby.
   src: [viltolycka-faq]
@@ -422,10 +454,10 @@
   lesson: vulnerable-road-users
   q: Why should you look twice for motorcycles before turning or pulling out at a junction?
   options:
-    - They are hard to see, and their speed and distance are easily misjudged
-    - Because they always have priority
-    - Because they are slower than cars
-    - Because they must give way to you
+    - "They are easy to miss and misjudge"
+    - "They always have priority at junctions"
+    - "They are normally slower than cars"
+    - "They may not use their horn in towns"
   answer: 0
   explain: Other road users often have difficulty seeing motorcyclists – and drivers may not see them at all, or misjudge their **distance or speed**, especially at **junctions**.
   src: ["tsfs-2011-19|3:2", "uk-hc-mc|rule 86"]
@@ -434,7 +466,11 @@
   area: safety
   lesson: vulnerable-road-users
   q: You approach children walking beside the road. What does the law require?
-  options: ["A speed low enough for the situation", "Sounding the horn", "Keeping the limit", "Flashing the headlights"]
+  options:
+    - "A speed that is low enough"
+    - "A warning with the horn"
+    - "That you stop until they have gone"
+    - "That you flash the main beam"
   answer: 0
   explain: The law requires a low enough speed when approaching **children** on or beside the road, and special consideration for them.
   src: ["tf|3:15", "tf|2:1"]
@@ -444,10 +480,10 @@
   lesson: vulnerable-road-users
   q: How much room should you leave when you overtake a cyclist?
   options:
-    - A safe sideways distance – if you cannot, wait behind
-    - At least 10 cm
-    - The same as when overtaking a car
-    - It does not matter if you are fast
+    - "So much that it is safe – otherwise wait"
+    - "At least 10 cm on each side of the mirror"
+    - "As much as when you overtake a car"
+    - "As little as possible, to pass quickly"
   answer: 0
   explain: When overtaking, leave a **safe sideways distance**. Cyclists can wobble or swerve round potholes. If oncoming traffic prevents it, wait.
   src: ["tf|3:33"]
@@ -458,10 +494,10 @@
   lesson: accidents-first-aid
   q: You are involved in a traffic accident, but it was not your fault. What does the law require?
   options:
-    - Stay at the scene, help the injured as far as you can, and give your name and address if asked
-    - You may leave, since it was not your fault
-    - Only call your insurance company
-    - Leave your phone number on the windscreen
+    - "Stay, help and give your name if asked"
+    - "Nothing – only the person at fault must stay"
+    - "Only that you call your insurance company"
+    - "Only that you leave your number on the car"
   answer: 0
   explain: A road user involved in a traffic accident – **with or without being at fault** – must **stay**, help the injured as far as they can, and give name, address and information about the event if asked.
   src: ["tf|2:8"]
@@ -493,10 +529,10 @@
   lesson: accidents-first-aid
   q: Someone has been seriously injured in a crash. When may you move the vehicles?
   options:
-    - Only if they are a danger to other traffic – and do not remove traces that can matter for the investigation
-    - Always at once, to clear the road
-    - Never, even if they block a motorway
-    - Only after one hour
+    - "Only if they are a danger to other traffic"
+    - "Always at once, so that the road is clear"
+    - "Never, not even when they block a motorway"
+    - "Only when the police have been there"
   answer: 0
   explain: Normally a vehicle that is a danger or obstruction should be moved at once – but if someone has been **killed or seriously injured**, move it only if it is a **danger** to other traffic, and do not remove **traces** that matter for the investigation.
   src: ["tf|2:8"]
@@ -519,10 +555,10 @@
   lesson: accidents-first-aid
   q: How do you give chest compressions to an adult during CPR?
   options:
-    - 5–6 cm deep, 100–120 times a minute, 30 compressions then 2 breaths
-    - 1–2 cm deep, 60 times a minute
-    - 10 cm deep, 30 times a minute
-    - 15 compressions then 15 breaths
+    - "5–6 cm deep, 100–120 times a minute"
+    - "1–2 cm deep, 100–120 times a minute"
+    - "5–6 cm deep, 30–40 times a minute"
+    - "8–10 cm deep, 60–80 times a minute"
   answer: 0
   explain: "Press in the **middle of the chest**, **5–6 cm** deep, **100–120 times a minute**: 30 compressions, then 2 rescue breaths, and continue 30:2."
   src: [1177-cpr]
@@ -545,10 +581,10 @@
   lesson: accidents-first-aid
   q: A person is unconscious but breathes normally. What do you do?
   options:
-    - Place them in the recovery position, keep them warm and watch their breathing
-    - Start chest compressions
-    - Sit them up
-    - Give them water
+    - "Put them in the recovery position"
+    - "Start chest compressions at once"
+    - "Sit them up and give them some water"
+    - "Lay them on their back with raised legs"
   answer: 0
   explain: Put them in the **recovery position** (*stabilt sidoläge*) – on the side, so the tongue cannot block the airway – keep them warm and keep watching the breathing.
   src: [1177-shock]
@@ -558,10 +594,10 @@
   lesson: accidents-first-aid
   q: An injured person is bleeding heavily from the leg. What do you do?
   options:
-    - Press hard directly on the wound and keep pressing until the ambulance staff take over
-    - Raise the leg and wait
-    - Wash the wound first
-    - Give the person something to drink
+    - "Press hard directly on the wound"
+    - "Raise the leg and wait for the ambulance"
+    - "Wash the wound carefully with clean water"
+    - "Give the person something warm to drink"
   answer: 0
   explain: Press **hard and directly** on the wound – with a cloth or your bare hands – and keep pressing until the ambulance staff tell you to stop.
   src: [1177-bleeding]
@@ -570,7 +606,11 @@
   area: safety
   lesson: accidents-first-aid
   q: A piece of glass is stuck in a bleeding wound. What do you do?
-  options: ["Leave it and press around it", "Pull it out at once", "Push it in further", "Pour water over it"]
+  options:
+    - "Leave it and press around it"
+    - "Pull it out and then press"
+    - "Push it in to stop the bleeding"
+    - "Rinse the wound with cold water"
   answer: 0
   explain: Do **not remove** objects stuck in a wound – press beside them.
   src: [1177-bleeding]
@@ -580,10 +620,10 @@
   lesson: accidents-first-aid
   q: A conscious injured person is pale, cold, sweaty and has a fast weak pulse – signs of shock. What do you do?
   options:
-    - Lay them on their back with the legs raised, keep them warm, do not leave them, give nothing to eat or drink
-    - Give them something sweet to drink
-    - Make them walk around
-    - Sit them up and leave to get help
+    - "Lay them down, legs raised, and keep them warm"
+    - "Give them something hot and sweet to drink"
+    - "Help them to stand up and walk around slowly"
+    - "Sit them up in a car and drive to a hospital"
   answer: 0
   explain: For shock in a conscious person, lay them on their **back with the legs raised**, keep them **warm** and **calm**, do not leave them alone, and give **nothing to eat or drink**.
   src: [1177-shock]
@@ -593,10 +633,10 @@
   lesson: accidents-first-aid
   q: A defibrillator (*hjärtstartare*) is available during CPR. What do you do?
   options:
-    - Use it as soon as possible – it gives spoken instructions and cannot harm the person
-    - Only a doctor may use it
-    - Use it only if CPR has failed for 30 minutes
-    - Never use it outdoors
+    - "Use it as soon as possible"
+    - "Wait – only a doctor may use it"
+    - "Wait until CPR has failed for 30 minutes"
+    - "Leave it if you are outdoors in the rain"
   answer: 0
   explain: Use a **defibrillator** as soon as one is available. It gives spoken instructions and cannot harm the person.
   src: [1177-cpr]
@@ -606,10 +646,10 @@
   lesson: accidents-first-aid
   q: An injured motorcyclist lies on the road wearing a helmet. Should you take it off?
   options:
-    - Not unless it is essential, for example to keep the airway open
-    - Yes, always, so the rider can breathe
-    - Yes, to check for head injuries
-    - Only if the rider asks
+    - "Only if it is essential, for example for the airway"
+    - "Yes – always, so that the rider can breathe better"
+    - "Yes – so that you can look for injuries to the head"
+    - "No – it may never be removed, whatever happens"
   answer: 0
   explain: Do **not remove** a motorcyclist's helmet unless it is **essential** and you know how. Then keep the head and neck as still as possible.
   src: ["uk-hc-incidents|rule 283"]
@@ -649,7 +689,11 @@
   lesson: mc-cornering
   paths: [motorcycle]
   q: In fatal motorcycle crashes, how many riders were judged to have kept to the speed limit?
-  options: ["Only about three in ten", "About nine in ten", "All of them", "About half"]
+  options:
+    - "About three in ten"
+    - "About five in ten"
+    - "About seven in ten"
+    - "About nine in ten"
   answer: 0
   explain: Trafikverket's analyses show that only **three in ten** riders were judged to have kept to the limit. Speeding can both cause the crash and make the injuries worse.
   src: [tv-mc-safety]
@@ -659,7 +703,11 @@
   lesson: mc-cornering
   paths: [motorcycle]
   q: In 8 of 10 fatal head-on crashes involving a motorcyclist, what happened?
-  options: ["The motorcycle crossed into the oncoming lane", "A car crossed into the motorcycle's lane", "A truck overtook", "An animal ran out"]
+  options:
+    - "The motorcycle was in the oncoming lane"
+    - "The car was in the motorcycle's lane"
+    - "The motorcycle was hit while overtaking a truck"
+    - "An animal ran out in front of the motorcycle"
   answer: 0
   explain: In **8 of 10** fatal head-on crashes with motorcyclists, the **motorcycle crossed into the oncoming lane** – often in bends or when overtaking.
   src: [tv-mc-safety]
@@ -680,10 +728,10 @@
   paths: [motorcycle]
   q: In a traffic queue, where should you position your motorcycle?
   options:
-    - So that the driver in front can see you in their mirrors
-    - Directly behind the car, in the middle
-    - In the blind spot beside the car
-    - On the shoulder
+    - "Where the driver in front can see you"
+    - "Beside the rear door of the car in front"
+    - "Right behind the car in front, close to it"
+    - "On the shoulder, to the right of the queue"
   answer: 0
   explain: Position yourself so that drivers in front **can see you in their mirrors**, and watch for pedestrians crossing between vehicles and cars changing lanes.
   src: ["uk-hc-mc|rule 88"]
@@ -693,7 +741,11 @@
   lesson: mc-visibility-and-position
   paths: [motorcycle]
   q: Must a motorcycle ride with its headlight on in daylight?
-  options: ["Yes – a motor vehicle with headlights must use them", "No – only at night", "Only outside built-up areas", "Only in rain"]
+  options:
+    - "Yes – always when it is ridden"
+    - "No – only in the dark and in bad weather"
+    - "Only on roads outside built-up areas"
+    - "Only if it was built after the year 2003"
   answer: 0
   explain: A motor vehicle that has headlights must use them when driving on a road – and dipped headlights make you more conspicuous.
   src: ["tf|3:68", "uk-hc-mc|rule 86"]
@@ -704,10 +756,10 @@
   paths: [motorcycle]
   q: What should you expect when you overtake a large truck on a motorcycle in strong wind?
   options:
-    - Turbulence from the truck can push the motorcycle sideways
-    - Better grip in the truck's slipstream
-    - Nothing special
-    - The wind will stop completely
+    - "It can push you sideways"
+    - "It pulls you along and saves fuel"
+    - "The wind stops until you have passed"
+    - "The tyres get better grip beside it"
   answer: 0
   explain: Large vehicles create **turbulence** in windy weather, and motorcyclists are **particularly affected**.
   src: ["uk-hc-weather|rule 233"]
@@ -718,10 +770,10 @@
   paths: [motorcycle]
   q: Near a petrol station you see a shiny patch on the wet road where diesel may have been spilt. What do you do?
   options:
-    - Treat it as very slippery – ride round it if you can, otherwise upright and as smoothly as possible
-    - Brake hard on it to test the grip
-    - Lean harder so you get past it quickly
-    - Nothing – diesel does not affect grip
+    - "Ride round it, or cross it upright and smoothly"
+    - "Brake hard on it so that you know how the grip is"
+    - "Lean a little more so that you get past quickly"
+    - "Ride as usual – diesel evaporates in the rain"
   answer: 0
   explain: Spilt **diesel** makes the surface **very slippery**, and shiny patches on a wet road are slippery too. Ride round it if you can – otherwise keep the motorcycle upright and brake, accelerate and steer as little and as smoothly as possible.
   src: ["uk-hc-weather|rule 227", "sgi-mc|Slippery surfaces", "sgi-mc|Rain"]
@@ -731,7 +783,11 @@
   lesson: mc-road-surface
   paths: [motorcycle]
   q: Which road factor does Trafikverket name as important for motorcycle safety?
-  options: ["Even and predictable friction", "Many speed bumps", "Wide road markings", "Dark asphalt"]
+  options:
+    - "Even friction"
+    - "Dark asphalt"
+    - "Many speed bumps"
+    - "Wide road markings"
   answer: 0
   explain: Trafikverket lists **even and predictable friction** among the infrastructure measures for motorcycle safety – and works on maintenance requirements for **loose gravel**.
   src: [tv-mc-safety]
@@ -742,10 +798,10 @@
   paths: [motorcycle]
   q: What does the motorcycle curriculum say about road conditions?
   options:
-    - You must explain how the road condition affects the motorcycle's handling
-    - Road conditions only matter for cars
-    - Motorcycles are not affected by gravel
-    - You may only ride on dry roads
+    - "You must know how they affect the handling"
+    - "They only need to be known by car drivers"
+    - "You may only ride on dry roads at first"
+    - "They only matter for motorcycles without ABS"
   answer: 0
   explain: The curriculum requires you to explain **how the road condition affects the motorcycle's handling**, and how different road conditions and environments affect riding and safety.
   src: ["tsfs-2011-19|2:2", "tsfs-2011-19|4:2"]

@@ -33,12 +33,12 @@
   area: environment
   lesson: eco-driving
   paths: [car-manual, car-automatic]
-  q: Up to what outdoor temperature is an engine heater worth using, and how much fuel can a warm start save?
+  q: "Up to what outdoor temperature is an engine heater worth using?"
   options:
-    - Up to +10 °C – a warm start can cut start-up fuel use by up to 1 decilitre and reduce engine wear and exhaust emissions
-    - Only below −20 °C – above that it saves no fuel at all
-    - Up to +25 °C in summer – saving 2 litres per start
-    - Only when the car has been parked for more than a week
+    - "Up to about +10 °C"
+    - "Only below about −20 °C"
+    - "Up to about +25 °C"
+    - "Only below about 0 °C"
   answer: 0
   explain: An engine heater pays off all the way up to **+10 °C** (run for about 30 minutes), cutting the extra fuel burnt right after starting by **up to 1 decilitre** while lowering harmful cold-start emissions.
   src: [em-heater]
@@ -63,10 +63,10 @@
   paths: [motorcycle]
   q: Which two habits lower both fuel consumption and noise when riding a motorcycle?
   options:
-    - Changing up early to avoid unnecessary high engine revs, and removing bulky top boxes or panniers when you do not need them
-    - Riding one gear lower than usual and keeping empty side cases fitted all year for stability
-    - Coasting with the clutch pulled in and accelerating hard between corners
-    - Lowering tyre pressure below the manual's value to soften the ride
+    - "Changing up early, and removing top boxes you do not need"
+    - "Riding one gear lower than usual, and keeping the side cases on"
+    - "Coasting with the clutch in, and accelerating hard after bends"
+    - "Lowering the tyre pressure, and riding close behind other vehicles"
   answer: 0
   explain: High engine revs increase both **fuel use and noise**, while unnecessary **top boxes and side bags** increase **air resistance** – especially above 70 km/h.
   src: [ts-eco, em-eco]
@@ -77,10 +77,10 @@
   image: fig:air-resistance
   q: Why does fuel or energy consumption climb so steeply when you raise your speed from 70 km/h to 110 km/h?
   options:
-    - Air resistance grows with the square of the speed – doubling your speed quadruples the air resistance
-    - The tyres double in weight at motorway speed
-    - Higher gears inject extra fuel even on a flat road at low speed
-    - Engine cooling stops working above 80 km/h
+    - "Twice the speed gives four times the air resistance"
+    - "Twice the speed gives twice the weight on the tyres"
+    - "The engine's cooling uses most of the fuel above 80 km/h"
+    - "The highest gears inject extra fuel to protect the engine"
   answer: 0
   explain: "**Air resistance** increases with the **square** of the speed, which is the main reason every extra 10 km/h above 70–75 km/h adds roughly **0.5–1.0 dl per 10 km**."
   src: [ts-eco]
@@ -90,10 +90,10 @@
   lesson: eco-driving
   q: Before you even start the engine, which choices do the car and motorcycle curricula ask you to weigh for safety and the environment?
   options:
-    - Choice of transport mode, travel companions, route and departure time – for example combining errands or avoiding rush-hour queues
-    - Only which brand of windscreen washer fluid is cheapest
-    - Only whether to park facing north or south
-    - Choice of paint colour and wheel rim diameter
+    - "How you travel, with whom, which way and when"
+    - "Only which way is the shortest in kilometres"
+    - "Only whether the tank or battery is full enough"
+    - "Only which vehicle in the family is the newest"
   answer: 0
   explain: Both course plans (*TSFS 2011:20* and *TSFS 2011:19*) require you to explain how your choice of **means of transport, travel companions and route** affects both road safety and the environment.
   src: ["tsfs-2011-20|4:2", "tsfs-2011-19|4:2"]
@@ -103,10 +103,10 @@
   lesson: eco-driving
   q: How does keeping a generous following distance to the vehicle ahead help you drive more economically?
   options:
-    - You can keep an even speed and ease off early for engine braking instead of repeatedly braking and accelerating
-    - You ride in the slipstream of the car ahead so air resistance disappears
-    - It lets you coast in neutral with the engine switched off
-    - Following distance affects safety only and has no effect on fuel use
+    - "You can keep an even speed instead of braking and accelerating"
+    - "You ride in the slipstream, so the air resistance disappears"
+    - "You can switch off the engine and coast when the queue slows down"
+    - "It does not – the distance only matters for safety, not for fuel"
   answer: 0
   explain: Every unnecessary brake application turns kinetic energy into wasted heat. A **good following gap** lets you look far ahead, smooth out small speed changes and **avoid stopping**.
   src: [em-eco, ts-eco]
@@ -117,10 +117,10 @@
   lesson: environment-and-vehicles
   q: How can carbon dioxide (CO₂) emissions from a petrol or diesel vehicle be reduced?
   options:
-    - By burning less fossil fuel – through driving less, eco-driving, energy-efficient vehicles or renewable biofuels/electricity
-    - By fitting a standard catalytic converter, which turns all CO₂ into oxygen
-    - By driving in a lower gear so the exhaust pipe gets hotter
-    - By switching from non-studded to studded winter tyres
+    - "By burning less petrol and diesel"
+    - "By fitting a better catalytic converter"
+    - "By driving in a lower gear so the exhaust gets hotter"
+    - "By changing the engine oil more often"
   answer: 0
   explain: "**Carbon dioxide (CO₂)** is formed in direct proportion to the carbon-based fuel burnt. Cleaner engines cut toxic exhaust gases, whereas cutting fossil CO₂ depends on **driving less, higher energy efficiency, biofuels and electrification**."
   src: [ts-climate, ts-air]
@@ -130,10 +130,10 @@
   lesson: environment-and-vehicles
   q: Besides disturbing sleep and concentration, what health risk has long-term exposure to high road-traffic noise been linked to?
   options:
-    - A higher risk of heart and circulatory (cardiovascular) disease
-    - Colour blindness in daylight
-    - Immediate loss of balance when walking
-    - Vitamin deficiency
+    - "Heart and circulatory disease"
+    - "Reduced night vision and colour blindness"
+    - "Lung disease from noise particles"
+    - "Vitamin deficiency"
   answer: 0
   explain: Transportstyrelsen notes that nearly **2 million people** in Sweden live with traffic noise above **55 dBA**, and long-term exposure is linked to disturbed sleep, impaired learning and a higher risk of **heart and circulatory disease**.
   src: [ts-noise]
@@ -156,10 +156,10 @@
   lesson: environment-and-vehicles
   q: Even if a vehicle does not meet the Euro-class or drivetrain requirement of an environmental zone, which journeys are among the exemptions mentioned by Transportstyrelsen?
   options:
-    - Special transport services (*färdtjänst*) and vehicles whose driver or passenger holds a disabled parking permit
-    - Any private car driven only at weekends
-    - Vehicles carrying a roof box on holiday trips
-    - Commuters driving alone during morning rush hour
+    - "Vehicles whose driver or passenger has a disabled parking permit"
+    - "Private cars that are only driven in the zone at weekends"
+    - "Cars with at least three people, during the morning rush hour"
+    - "Vehicles registered in another municipality than the zone"
   answer: 0
   explain: Environmental zones have specific exemptions, including vehicles used in **special transport services** (*färdtjänst*) and vehicles carrying a driver or passenger with a **parking permit for people with disabilities**.
   src: [ts-zones]
@@ -170,10 +170,10 @@
   image: sign:C44
   q: What does this prohibitory sign mean on a city street?
   options:
-    - Motor vehicles with studded tyres may not be driven there
-    - Winter tyres of all kinds are forbidden
-    - Snow chains are compulsory for all cars
-    - Only vehicles with studded tyres may enter
+    - "Studded tyres are forbidden for motor vehicles"
+    - "Winter tyres of all kinds are forbidden"
+    - "Snow chains are compulsory for all cars"
+    - "Only vehicles with studded tyres may enter"
   answer: 0
   explain: Sign **C44** bans motor vehicles fitted with **studded tyres** (*dubbdäck*), used by municipalities on selected streets to cut **PM10 wear particles** in town air. Non-studded winter tyres are allowed.
   src: ["tf|10:2", "vmf|2:8", ts-air]
@@ -183,10 +183,10 @@
   lesson: environment-and-vehicles
   q: Does switching from a combustion car to a battery-electric car eliminate **all** particle emissions from driving?
   options:
-    - No – an electric car produces no exhaust, but it still releases wear particles from tyres, brakes and the road surface
-    - Yes – electric cars produce zero particles of any kind
-    - No – electric motors burn engine oil and emit black soot
-    - Only when the battery is below 20 % charge
+    - "No – tyres, brakes and road surface still wear"
+    - "Yes – an electric car gives off no particles at all"
+    - "No – electric motors burn oil and give off soot"
+    - "Yes – but only when the battery is fully charged"
   answer: 0
   explain: Battery-electric vehicles have **no tailpipe exhaust**, yet like all road vehicles they still generate **wear particles** from **tyres, brakes and the road surface** (though regenerative braking reduces brake-pad wear).
   src: [ts-air]
@@ -196,10 +196,10 @@
   lesson: environment-and-vehicles
   q: Why are regular servicing, checking under your parked vehicle for leaks and keeping correct tyre pressure environmental measures as well as safety checks?
   options:
-    - Right tyre pressure and a healthy engine cut fuel use and exhaust emissions, while fixing oil or fluid leaks prevents ground and water pollution
-    - Servicing is only done to keep the paint shiny
-    - Under-inflated tyres save fuel by gripping less
-    - Small oil drips on asphalt evaporate harmlessly without reaching storm drains
+    - "They cut fuel use and keep oil out of the ground and water"
+    - "They keep the paint shiny, so the car needs less washing"
+    - "They make the tyres grip less, which saves fuel in summer"
+    - "They are only for safety and have no effect on the environment"
   answer: 0
   explain: Proper **maintenance and tyre pressure** reduce fuel consumption and emissions, and fixing **oil or fluid leaks** keeps harmful substances out of soil and stormwater drains.
   src: [ts-eco, hbg-wash, "tsfs-2011-20|2:2", "tsfs-2011-19|2:2"]
@@ -209,10 +209,10 @@
   lesson: environment-and-vehicles
   q: What happens to the dirty water if you wash your vehicle on the street or on an unpaved/paved home driveway?
   options:
-    - It often flows untreated via storm drains into streams, lakes or the sea, carrying oil, detergents and asphalt residues
-    - Every street gutter sends rainwater through a full oil and chemical separator first
-    - Detergents neutralise oil and heavy metals so they fertilise nearby lakes
-    - It is harmless as long as you rinse with cold water
+    - "It often runs untreated into streams, lakes or the sea"
+    - "It always passes an oil separator before it leaves the street"
+    - "The detergent breaks down the oil so that nothing harmful is left"
+    - "It is harmless as long as you rinse with cold water"
   answer: 0
   explain: Street storm drains normally lead **straight into local waterways** without treatment. Always use a **car wash with water treatment** or a **self-service hall with oil and sludge separators**, together with eco-labelled products.
   src: [hbg-wash]
@@ -236,10 +236,10 @@
   lesson: fatigue
   q: Which of these is a classic warning sign that you are becoming dangerously tired behind the wheel or handlebars?
   options:
-    - Having trouble remembering the last few kilometres, missing signs or exits, feeling cold and letting your speed or lane position wander
-    - Checking your mirrors systematically every few seconds
-    - Feeling hungry after two hours of daytime driving
-    - Keeping a steady three-second gap to the vehicle ahead
+    - "You cannot remember the last few kilometres"
+    - "You check your mirrors every few seconds"
+    - "You feel hungry after two hours of driving"
+    - "You keep a steady three-second gap to the car ahead"
   answer: 0
   explain: Repeated yawning, heavy eyelids, **forgetting the last few kilometres**, **missing signs/exits**, **feeling chilly or irritable**, and **unintended speed or lane drift** all warn that sleep is close – stop and rest.
   src: [vti-fatigue, "tsfs-2012-40|5:3"]
@@ -250,10 +250,10 @@
   image: sign:H13
   q: You feel very drowsy while driving on a motorway. Where may you stop to sleep or rest?
   options:
-    - At the next signed rest area or parking place – or by taking the next exit off the motorway, never on the hard shoulder
-    - Immediately on the hard shoulder with parking lights on
-    - On the central reserve between the two carriageways
-    - In an emergency tunnel lay-by for a 20-minute nap
+    - "At the next rest area or parking place, or after the next exit"
+    - "On the hard shoulder, if you leave the parking lights on"
+    - "On the central reserve between the two carriageways"
+    - "In an emergency lay-by, for a nap of at most 20 minutes"
   answer: 0
   explain: Stopping or parking on a motorway or expressway is **only allowed at signed parking places or rest areas** (or leave at the next exit). The hard shoulder is for emergencies/breakdowns only.
   src: ["tf|9:1", vti-fatigue-law]
@@ -263,10 +263,10 @@
   lesson: fatigue
   q: If a tired driver nods off (*mikrosömn*) for just two seconds at 90 km/h, how far does the vehicle travel completely uncontrolled?
   options:
-    - About 50 metres (25 metres per second)
-    - About 9 metres
-    - About 18 metres
-    - About 180 metres
+    - "About 50 metres"
+    - "About 10 metres"
+    - "About 25 metres"
+    - "About 180 metres"
   answer: 0
   explain: At **90 km/h** a vehicle covers **25 metres every second**, so a two-second microsleep sends it **50 metres** without anyone steering or braking.
   src: [vti-fatigue]
@@ -290,10 +290,10 @@
   lesson: attitudes-and-risk
   q: Why does limited driving or riding experience raise crash risk for beginners even when they try to follow every rule?
   options:
-    - Operating the controls and gears still takes up much of their mental attention, leaving less capacity to scan traffic and spot hazards early
-    - Beginners always have worse eyesight than experienced drivers
-    - Learner and probation vehicles have weaker brakes
-    - Traffic rules require new drivers to use different lanes
+    - "Handling the vehicle still takes much of their attention"
+    - "Beginners always have worse eyesight than experienced drivers"
+    - "Vehicles used by beginners normally have weaker brakes"
+    - "Beginners must keep to other lanes than experienced drivers"
   answer: 0
   explain: Experienced drivers handle gears, pedals and positioning largely automatically, freeing attention to **read clues far ahead**. When vehicle handling still demands conscious effort, hazards are noticed later.
   src: ["tsfs-2011-20|5:1", "tsfs-2011-19|5:1", "tsfs-2012-40|5:3"]
@@ -301,14 +301,14 @@
 - id: pf-stress-anger
   area: personal
   lesson: attitudes-and-risk
-  q: How do strong emotions such as anger, stress or running late affect driving, and what is the safest way to handle them?
+  q: "You are stressed and angry behind the wheel. How does that affect your driving?"
   options:
-    - They narrow attention and tempt drivers into smaller margins and riskier overtakes – leave earlier, let provocation go and focus on your own driving
-    - Adrenaline from anger sharpens hazard perception and shortens stopping distances
-    - Driving fast until you overtake the driver who annoyed you calms stress safely
-    - Stress affects learners only and disappears once you pass the test
+    - "You notice less and accept smaller safety margins"
+    - "You see dangers earlier because adrenaline sharpens attention"
+    - "You stop in a shorter distance because you react harder"
+    - "Not at all, once you have passed the driving test"
   answer: 0
-  explain: The risk-education curriculum highlights **stress, passengers, mobile phones and attitudes** as safety risks. Leave with time to spare and refuse to be provoked – you only control your own choices.
+  explain: "Stress and anger take attention away from the traffic and tempt you into smaller margins. Leave in good time, and let other drivers' behaviour go – you can only control your own."
   src: ["tsfs-2012-40|5:3", "tsfs-2011-20|5:2"]
 
 - id: pf-rule-willingness
@@ -316,10 +316,10 @@
   lesson: attitudes-and-risk
   q: Why do the car and motorcycle curricula explicitly address a driver's **willingness to follow traffic rules**?
   options:
-    - Road designs and Vision Zero protections only prevent serious crashes if drivers keep speed limits, distances, sobriety and priority rules
-    - Following rules only matters during the 45-minute driving test
-    - Traffic rules are optional guidelines outside built-up areas
-    - Willingness to follow rules affects parking fines only, not safety or the environment
+    - "Safe roads only protect people who also follow the rules"
+    - "Following the rules only matters during the driving test"
+    - "The rules are only recommendations outside built-up areas"
+    - "It only affects parking fines, not safety or the environment"
   answer: 0
   explain: Both *TSFS 2011:20* and *TSFS 2011:19* require you to understand how **lack of willingness to follow rules** harms both **road safety and the environment** – roads and vehicles are built around drivers respecting the limits.
   src: ["tsfs-2011-20|5:2", "tsfs-2011-19|5:2", tv-vision-zero]
@@ -330,10 +330,10 @@
   lesson: alcohol-and-drugs
   q: Can a vehicle used in repeated drink-driving or repeated unlawful driving be taken away permanently?
   options:
-    - Yes – the vehicle can be confiscated (*förverkat*) if needed to prevent further traffic crimes
-    - No – Swedish law only allows fines, never confiscating a vehicle
-    - Only if the vehicle is unregistered and uninsured
-    - Only heavy trucks, never private cars or motorcycles
+    - "Yes – if it is needed to prevent more traffic crimes"
+    - "No – Swedish law only allows fines, never taking the vehicle"
+    - "Only if the vehicle is both unregistered and uninsured"
+    - "Only heavy trucks, never private cars or motorcycles"
   answer: 0
   explain: Under section 7 of the Traffic Offences Act (*trafikbrottslagen*), a vehicle used in a traffic crime can be **confiscated** when needed to prevent continued offences, especially repeated drink-driving or unlawful driving.
   src: ["tbl|7"]
@@ -341,12 +341,12 @@
 - id: pf-alcolock-code69-rules
   area: personal
   lesson: alcohol-and-drugs
-  q: A driver is granted a conditional licence with an alcolock (code 69) after drink-driving. Which rules apply while driving with it?
+  q: "A driver has a licence with an alcolock condition (code 69) after drink-driving. What applies?"
   options:
-    - They may drive only in Sweden and only in a vehicle fitted with their own approved alcolock, blowing below 0.10 mg/l before starting and at random re-tests during the drive
-    - They may drive any car across the EU as long as they carry a pocket breathalyser
-    - They only blow once in the morning and can lend the car without blowing during the trip
-    - Code 69 cancels any court fine or sentence for the drink-driving offence
+    - "They may only drive in Sweden, in a vehicle with their approved alcolock"
+    - "They may drive any car in the EU if they carry a pocket breathalyser"
+    - "They only need to blow once each morning, and may then lend out the car"
+    - "They no longer have to pay the fine or serve the sentence for the crime"
   answer: 0
   explain: An alcolock licence (**code 69**) is valid **only in Sweden** and **only for vehicles fitted with your own approved alcolock**, requires random breath samples **during the trip** as well as at start-up, and does not replace the criminal penalty.
   src: ["kkl|5:22", ts-alcolock]
@@ -356,10 +356,10 @@
   lesson: consequences
   q: The police stop you for a serious traffic offence and you accept and sign an on-the-spot fine (*ordningsbot*). Can Transportstyrelsen still revoke your licence?
   options:
-    - Yes – signing the fine settles the criminal penalty, and Transportstyrelsen makes a separate licence decision based on it
-    - No – paying an on-the-spot fine prevents Transportstyrelsen from acting on your licence
-    - Only if you appeal the fine in court afterwards
-    - Only during the first month of your probation period
+    - "Yes – the licence is a separate decision"
+    - "No – paying the fine settles the whole matter"
+    - "Only if you appeal against the fine in court afterwards"
+    - "Only during the first month of your probation period"
   answer: 0
   explain: The **penalty** (fine) and the **licence intervention** (*körkortsingripande*) are two separate legal consequences; an accepted *ordningsbot* counts like a final judgment when Transportstyrelsen decides on revocation or a warning.
   src: ["kkl|5:1", ts-police-seize]
@@ -369,10 +369,10 @@
   lesson: consequences
   q: You lend your car or motorcycle to a friend knowing they do not hold a valid licence for it. Can **you** be punished?
   options:
-    - Yes – allowing someone to drive unlawfully is itself an offence punishable with fines
-    - No – only the person behind the wheel or handlebars commits an offence
-    - Only if an accident happens during the trip
-    - Only if you are sitting in the passenger seat at the time
+    - "Yes – letting someone drive unlawfully is also a crime"
+    - "No – only the person who drives commits a crime"
+    - "Only if an accident happens during the trip"
+    - "Only if you are sitting in the vehicle at the time"
   answer: 0
   explain: Under section 3 of the Traffic Offences Act, **allowing someone without the right to drive a vehicle to drive it** (*tillåtande av olovlig körning*) is punishable by **fines**.
   src: ["tbl|3"]
@@ -384,10 +384,10 @@
   lesson: eco-driving
   q: "Why does releasing the accelerator early and letting the vehicle slow down with engine braking save energy and reduce wear?"
   options:
-    - "You use the wheel brakes less instead of turning speed into heat, and in electric or hybrid cars releasing the accelerator also recovers energy"
-    - "Engine braking doubles fuel injection to lubricate the cylinders"
-    - "It only helps above 110 km/h on motorways"
-    - "Engine braking locks the rear wheels to shorten stopping distance"
+    - "The wheel brakes wear less, and less energy is lost as heat"
+    - "The engine gets extra fuel, which lubricates the cylinders"
+    - "The rear wheels lock, which makes the stopping distance shorter"
+    - "The gearbox cools down, but only at speeds above 110 km/h"
   answer: 0
   explain: "Easing off the accelerator in good time lets **engine braking** slow the vehicle smoothly without wasting energy as brake heat – and in electric or hybrid cars **regenerative braking** feeds energy back to the battery."
   src: [em-eco, ts-eco]
@@ -397,10 +397,10 @@
   lesson: eco-driving
   q: "How should you drive uphill according to Trafikverket's nine eco-driving steps?"
   options:
-    - "Keep an even pressure on the accelerator and accept that your speed drops slightly rather than pressing hard to force the speed up"
-    - "Floor the accelerator in a low gear so you reach the crest faster"
-    - "Pump the accelerator rhythmically on the climb"
-    - "Slip the clutch halfway down to keep engine revs high"
+    - "Keep an even pressure and accept that the speed drops a little"
+    - "Press the accelerator to the floor in a low gear to the top"
+    - "Pump the accelerator in an even rhythm all the way up"
+    - "Slip the clutch halfway so that the engine revs stay high"
   answer: 0
   explain: "Trafikverket's step 6 is to **roll downhill** in gear and keep an **even accelerator uphill**, accepting a slight drop in speed instead of pressing hard and burning disproportionate fuel."
   src: [em-eco]
@@ -410,10 +410,10 @@
   lesson: eco-driving
   q: "Why is Step 1 of eco-driving **“Plan ahead – avoid stopping”**?"
   options:
-    - "Every full stop wastes the kinetic energy you used to build speed as heat in the brakes, forcing extra fuel burn to accelerate from standstill again"
-    - "Modern tyres lose pressure whenever the vehicle comes to a complete halt"
-    - "Traffic lights stay red longer if a vehicle stops completely at the stop line"
-    - "Catalytic converters switch off permanently every time the wheels stop turning"
+    - "Getting going again from standstill takes a lot of extra fuel"
+    - "The tyres lose pressure every time the vehicle stands still"
+    - "Traffic lights stay red longer when a vehicle stops at the line"
+    - "The catalytic converter switches off when the wheels stop"
   answer: 0
   explain: "Accelerating a heavy vehicle from standstill takes far more energy than rolling through smoothly. Looking far ahead and easing off early often lets queues or red lights clear before you have to stop."
   src: [em-eco, ts-eco]
@@ -449,10 +449,10 @@
   lesson: eco-driving
   q: "If you must use a combustion car for three short errands in town, why is combining them into a single round trip much cleaner than making three separate trips hours apart?"
   options:
-    - "After the first leg the engine and exhaust-cleaning system are already warm, avoiding repeated cold starts where fuel use and emissions per kilometre peak"
-    - "Short trips use less fuel per kilometre when the engine has cooled down completely between stops"
-    - "Tyre rolling resistance disappears once you park twice in a row"
-    - "Combining errands only saves time and makes no difference to exhaust emissions"
+    - "The engine and the exhaust cleaning are already warm"
+    - "The engine uses less fuel when it has cooled between stops"
+    - "The tyres roll more easily after the car has been parked twice"
+    - "It only saves time – the emissions are exactly the same"
   answer: 0
   explain: "**Cold starts** burn extra fuel and emit far more pollutants before the engine and catalytic converter reach operating temperature. Combining errands avoids starting cold over and over."
   src: [em-heater, "tsfs-2011-20|4:2", "tsfs-2011-19|4:2"]
@@ -462,10 +462,10 @@
   lesson: environment-and-vehicles
   q: "Which substances in vehicle exhaust help form harmful **ground-level ozone** (*marknära ozon*)?"
   options:
-    - "Nitrogen dioxide (nitrogen oxides) and organic substances (hydrocarbons)"
-    - "Pure water vapour and nitrogen gas"
-    - "Tyre rubber crumbs alone"
-    - "Helium and road salt"
+    - "Nitrogen dioxide and organic substances"
+    - "Water vapour and pure nitrogen gas"
+    - "Rubber particles from the tyres"
+    - "Road salt that whirls up in dry weather"
   answer: 0
   explain: "Transportstyrelsen highlights **nitrogen dioxide** and **organic substances** in vehicle exhaust: besides irritating airways directly, they react in sunlight to form harmful **ground-level ozone**."
   src: [ts-air]
@@ -475,10 +475,10 @@
   lesson: environment-and-vehicles
   q: "Roughly how many people in Sweden are exposed to traffic noise above **55 dBA** outside their homes?"
   options:
-    - "Almost 20 % of the population – about 2 million people – with road traffic as by far the largest source"
-    - "Fewer than 10,000 people, almost all next to airports"
-    - "About 2 % of the population, mainly along railway lines"
-    - "Only people living inside environmental zone class 3"
+    - "About 2 million people"
+    - "About 10,000 people"
+    - "About 200,000 people"
+    - "About 6 million people"
   answer: 0
   explain: "**Noise** affects more people in Sweden than any other transport environmental impact: nearly **20 % of the population (about 2 million people)** live with outdoor traffic noise above **55 dBA**, mostly from road traffic."
   src: [ts-noise]
@@ -486,12 +486,12 @@
 - id: env-low-speed-noise-source
   area: environment
   lesson: environment-and-vehicles
-  q: "At **low speeds** on town streets, which source makes most of a vehicle's noise – and how can you reduce it?"
+  q: "Which source makes most of a car's noise at low speed on a town street?"
   options:
-    - "The engine and drivetrain – electric vehicles are much quieter here, and smooth driving without high engine revs cuts noise"
-    - "Wind roar over the roof – only driving faster reduces it"
-    - "Tyre noise always dominates below 30 km/h regardless of revs"
-    - "Brake-disc cooling fans"
+    - "The engine and drivetrain"
+    - "The wind over the roof"
+    - "The tyres against the road"
+    - "The brake discs and their cooling fans"
   answer: 0
   explain: "At **low speeds** the **engine** dominates (so electric cars and calm low-rev driving are much quieter), whereas at **higher speeds** **tyre-to-road rolling noise** dominates."
   src: [ts-noise]
@@ -502,10 +502,10 @@
   image: sign:E31-2
   q: "Which minimum emission standards apply to passenger cars, light buses and light trucks entering an **environmental zone class 2**?"
   options:
-    - "Petrol vehicles must meet at least Euro 5, and diesel vehicles must meet at least Euro 6"
-    - "Only pure battery-electric and hydrogen cars may enter class 2"
-    - "Any petrol or diesel car from Euro 2 onwards is allowed"
-    - "Class 2 applies only to heavy trucks and heavy buses over 3.5 tonnes"
+    - "Petrol cars at least Euro 5, diesel cars at least Euro 6"
+    - "Only electric cars and hydrogen cars, whatever their age"
+    - "All petrol and diesel cars from Euro 2 and newer"
+    - "None – class 2 only covers heavy trucks and heavy buses"
   answer: 0
   explain: "In **environmental zone class 2** (sign **E31-2**), cars, light buses and light trucks must meet at least **Euro 5** for petrol and **Euro 6** for diesel."
   src: [ts-zones]
@@ -529,10 +529,10 @@
   lesson: environment-and-vehicles
   q: "Which vehicles are regulated by **environmental zone class 1** in Sweden?"
   options:
-    - "Heavy trucks and heavy buses only – not passenger cars or motorcycles"
-    - "Motorcycles and class I mopeds only"
-    - "Passenger cars older than five years"
-    - "Bicycles and e-scooters"
+    - "Only heavy trucks and heavy buses"
+    - "Only motorcycles and class I mopeds"
+    - "All passenger cars older than five years"
+    - "All motor vehicles with a diesel engine"
   answer: 0
   explain: "**Class 1** environmental zones regulate **heavy trucks and heavy buses** only; passenger cars are affected by **class 2** and **class 3**, while motorcycles are outside the environmental-zone classes."
   src: [ts-zones, "tf|4:22"]
@@ -542,10 +542,10 @@
   lesson: environment-and-vehicles
   q: "Alongside choosing a proper car wash or self-service hall with oil and sludge separators, what should you look for when buying car shampoo and other car-care products?"
   options:
-    - "Eco-labelled products (such as the Nordic Swan label), and if a degreaser is needed, one free of aromatic substances"
-    - "Industrial solvent degreasers with high aromatic content so you can rinse faster on the street"
-    - "Household bleach mixed with hot water on a gravel driveway"
-    - "Any product – treatment plants remove all aromatic solvents without effort"
+    - "An eco-label, for example the Nordic Swan"
+    - "A high content of aromatic solvents"
+    - "A strong bleach that also removes tar and rust"
+    - "Nothing special – the treatment plant removes everything"
   answer: 0
   explain: "Choose **eco-labelled** car-care products (for instance the Nordic Swan) and avoid degreasers containing **aromatic substances**, which harm both health and aquatic life."
   src: [hbg-wash]
@@ -555,10 +555,10 @@
   lesson: environment-and-vehicles
   q: "Alongside Euro 5 exhaust limits for new motorcycle types from 2020, what built-in system do EU rules require on new motorcycles to monitor emission-control faults?"
   options:
-    - "On-board diagnostics (OBD) that monitor the emission-control system"
-    - "An automatic engine cut-off whenever speed exceeds 80 km/h"
-    - "A compulsory electric engine block heater"
-    - "Environmental-zone transponders for class 1 zones"
+    - "On-board diagnostics (OBD)"
+    - "A speed limiter at 80 km/h"
+    - "An electric engine block heater"
+    - "A transponder for environmental zones"
   answer: 0
   explain: "Under EU Regulation 168/2013, new Euro 5 motorcycles must also carry **on-board diagnostics (OBD)** that monitor the emission-control system and warn of malfunctions."
   src: [eu-168-2013]
@@ -568,10 +568,10 @@
   lesson: environment-and-vehicles
   q: "Modern vehicle engines emit far fewer exhaust pollutants than older cars did. Why does road-traffic air pollution in towns still pose a major health concern?"
   options:
-    - "Many people live and move close to busy urban streets, and non-exhaust wear particles from tyres, brakes and the road surface remain high"
-    - "Catalytic converters stop working inside 50 km/h built-up areas"
-    - "Modern fuels contain more lead than fuels in the 1980s"
-    - "Traffic air pollution only affects rural motorways, never towns"
+    - "Many people live by busy streets, and tyres and roads still wear"
+    - "Catalytic converters stop working where the limit is 50 km/h"
+    - "Today's fuels contain more lead than the fuels of the 1980s"
+    - "It does not – traffic pollution only affects people near motorways"
   answer: 0
   explain: "Even though tailpipe exhaust per vehicle has fallen sharply, **high population density near town streets** keeps human exposure significant, and **wear particles (PM10)** from tyres, brakes and road surfaces persist."
   src: [ts-air]
@@ -580,12 +580,12 @@
 - id: pf-trf-3-1-bicycle
   area: personal
   lesson: alcohol-and-drugs
-  q: "Does the Road Traffic Ordinance's ban on driving when illness, exhaustion, alcohol or drugs prevent safe control (TrF 3 kap. 1 §) also cover riding a **bicycle**?"
+  q: "You are too tired or too drunk to ride safely. Does the law also forbid you to **cycle**?"
   options:
-    - "Yes – TrF 3 kap. 1 § applies to every vehicle including bicycles, whereas the fixed 0.2 ‰ drink-driving limit in TBL 4 § applies to motor vehicles and trams"
-    - "No – Swedish traffic law never restricts cycling after drinking or when exhausted"
-    - "Yes – bicycles have the exact same fixed 0.2 ‰ per-mille limit as cars"
-    - "Only electric bicycles over 25 km/h are covered"
+    - "Yes – the rule applies to all vehicles, bicycles included"
+    - "No – the law never limits cycling after drinking or without sleep"
+    - "Yes – and the limit for cyclists is exactly 0.2 per mille"
+    - "Only if it is an electric bicycle that goes faster than 25 km/h"
   answer: 0
   explain: "**TrF 3 kap. 1 §** forbids driving **any vehicle** (including a bicycle) if alcohol, drugs, illness or exhaustion stops you doing so safely, while the fixed **0.2 ‰ / 0.10 mg/l** statutory limit in *trafikbrottslagen* applies to **motor vehicles and trams**."
   src: ["tf|3:1", "tbl|4"]
@@ -619,12 +619,12 @@
 - id: pf-warning-limit-dui
   area: personal
   lesson: alcohol-and-drugs
-  q: "Below what alcohol level does the Driving Licence Act even allow a **warning** instead of revocation for drink-driving – and below what breath level does Transportstyrelsen give a warning in practice?"
+  q: "A driver has been caught drink-driving. Below what level can the Driving Licence Act allow a **warning** instead of revocation?"
   options:
-    - "By law only below 0.5 ‰ (0.25 mg/l), and in Transportstyrelsen's practice only below 0.15 mg/l in exhaled breath"
-    - "Up to 1.0 ‰ (0.50 mg/l) for any first-time offender"
-    - "A warning is never legally possible at any alcohol level above 0.2 ‰"
-    - "Up to 0.8 ‰ if you drive only in daylight"
+    - "Below 0.5 per mille"
+    - "Below 1.0 per mille"
+    - "Below 0.8 per mille"
+    - "Never – the licence is always revoked"
   answer: 0
   explain: "Under **KKL 5 kap. 9 §**, a warning instead of revocation is ruled out from **0.5 ‰ (0.25 mg/l)** upwards, and in practice Transportstyrelsen only considers a warning below **0.15 mg/l** in breath."
   src: ["kkl|5:9", ts-revocation]
@@ -634,10 +634,10 @@
   lesson: alcohol-and-drugs
   q: "What is **SMADIT**, mentioned by Trafikverket when police stop drivers suspected of drink- or drug-driving?"
   options:
-    - "A cooperation offering suspected drink- or drug-drivers rapid contact with health care and addiction support"
-    - "An automatic fine discount for signing an on-the-spot ticket"
-    - "A smartphone app that estimates when blood alcohol reaches zero"
-    - "A special night-time speed limit on rural roads"
+    - "A quick offer of care and support for alcohol or drug problems"
+    - "A discount on the fine for drivers who confess on the spot"
+    - "An app that works out when your blood alcohol reaches zero"
+    - "A lower speed limit at night on roads with many drunk drivers"
   answer: 0
   explain: "Through **SMADIT** (*Samverkan mot alkohol och droger i trafiken*), people stopped on suspicion of drink- or drug-driving are offered rapid contact with **health care or social services** for help with alcohol or substance problems."
   src: [tv-dui-law]
@@ -645,12 +645,12 @@
 - id: pf-drug-waiting-12m
   area: personal
   lesson: alcohol-and-drugs
-  q: "When a driving licence is revoked for **drug-driving** or for **aggravated / repeated drink-driving**, what waiting periods (*spärrtid*) normally apply?"
+  q: "A licence is revoked for drug-driving. How long is the waiting period (*spärrtid*) normally?"
   options:
-    - "Normally 12 months for drug-driving, and at least 24 months for aggravated or repeated drink-driving"
-    - "1 month for drug-driving, and 2 months for aggravated drink-driving"
-    - "2 weeks for a first offence, 3 months for a repeat offence"
-    - "Permanent lifetime revocation with no possibility of ever reapplying"
+    - "12 months"
+    - "1 month"
+    - "3 months"
+    - "The rest of the driver's life"
   answer: 0
   explain: "Transportstyrelsen's normal waiting period for **drug-driving** is **12 months** (same minimum as alcohol revocation), rising to **at least 24 months** for **aggravated** or **repeated** drink-driving."
   src: [ts-revocation, "kkl|5:6"]
@@ -673,9 +673,9 @@
   lesson: fatigue
   q: "What does VTI advise drivers who have a **sleep disorder** (treated or untreated)?"
   options:
-    - "Be extra cautious about driving – especially after sleeping poorly – because sleep disorders significantly raise fatigue-crash risk"
-    - "Once prescribed treatment starts, poor night sleep no longer affects driving alertness"
-    - "Drive at night between 03:00 and 06:00 when traffic is lighter"
+    - "Be extra careful about driving, above all after a bad night"
+    - "Drive as usual as soon as the treatment has started"
+    - "Drive between 03:00 and 06:00, when there is little traffic"
     - "Drink strong coffee instead of stopping to sleep on long trips"
   answer: 0
   explain: "VTI highlights **sleep disorders** as one of the key risk groups for tired-driving crashes and advises affected drivers – whether treated or not – to take special care, particularly after poor sleep."
@@ -684,12 +684,12 @@
 - id: pf-vision-zero-1997
   area: personal
   lesson: attitudes-and-risk
-  q: "When did the Swedish Parliament (*Riksdagen*) adopt **Vision Zero** (*Nollvisionen*), and how does responsibility work under it?"
+  q: "How is the responsibility divided under Vision Zero (*Nollvisionen*)?"
   options:
-    - "In 1997 – road and vehicle designers build a forgiving system that prevents death or serious injury, while road users have the duty to follow traffic rules"
-    - "In 2024 – placing 100 % of responsibility on road builders so speed limits and sobriety no longer matter"
-    - "In 1967 – aiming only to eliminate minor bumper scratches in car parks"
-    - "In 2010 – applying only to motorways and not rural 70/80 km/h roads"
+    - "Designers build a forgiving system, and road users follow the rules"
+    - "Road builders have all the responsibility, and road users have none"
+    - "Road users have all the responsibility, and road builders have none"
+    - "The police alone are responsible for the number of people killed"
   answer: 0
   explain: "Adopted by the Riksdag in **1997**, **Vision Zero** pairs safer roads, speeds and vehicles with drivers **respecting the rules** (speed, sobriety, seat belts and attention) so human errors do not cost lives."
   src: [tv-vision-zero]
@@ -698,12 +698,12 @@
   area: personal
   lesson: consequences
   image: fig:licence-seized
-  q: "When the police seize your driving licence on the spot (*omhändertagande*), how does the timeline work for Transportstyrelsen's decision?"
+  q: "The police take your driving licence on the spot (*omhändertagande*). What happens next?"
   options:
-    - "The police send the licence within 48 hours, you normally get 14 days to reply, and any revocation waiting period counts from the day the police took your licence"
-    - "The police keep the licence at the station for six months before notifying Transportstyrelsen, and the waiting period only starts a year later"
-    - "The police officer sets the final two-year revocation on the roadside with no right to comment"
-    - "You can keep driving legally until Transportstyrelsen's letter arrives weeks later"
+    - "Transportstyrelsen gets it within 48 hours and decides"
+    - "The police keep it for six months and then decide themselves"
+    - "The police officer decides at the roadside, and you cannot reply"
+    - "You may keep driving until a letter arrives from Transportstyrelsen"
   answer: 0
   explain: "The police send the seized licence and decision to **Transportstyrelsen within 48 hours**; Transportstyrelsen gives you **14 days** to state your view, and any waiting period (*spärrtid*) runs **from the day the police took the licence**."
   src: [ts-police-seize]
@@ -711,12 +711,12 @@
 - id: pf-warning-lookback-years
   area: personal
   lesson: consequences
-  q: "If Transportstyrelsen issues a formal **warning** (*varning*) instead of revoking your licence, for how long does that warning count against you if you commit a new offence?"
+  q: "You get a warning (*varning*) for speeding instead of losing your licence. How long does it count against you?"
   options:
-    - "For 2 years – or 5 years if the warning was for drink-driving"
-    - "For 14 days only"
-    - "Only until the end of the calendar month"
-    - "Forever – three warnings automatically mean prison"
+    - "2 years"
+    - "6 months"
+    - "10 years"
+    - "For ever"
   answer: 0
   explain: "A licence **warning** lets you keep driving, but stays heavily relevant for **2 years** (**5 years** after drink-driving): a new offence during that time makes **revocation** very likely."
   src: [ts-warning]
@@ -724,12 +724,12 @@
 - id: pf-overtake-crossing-revoke
   area: personal
   lesson: consequences
-  q: "Besides serious speeding, running a red light and drink-driving, which of these traffic violations does Transportstyrelsen list as grounds that can lead straight to **licence revocation**?"
+  q: "Which of these can by itself lead to your licence being revoked?"
   options:
-    - "Overtaking at a pedestrian crossing, failing to stop at a stop sign, or keeping too short a distance to the vehicle ahead"
-    - "Forgetting to remove an empty roof rack after a holiday"
-    - "Parking five minutes past a parking-disc time limit on a quiet side street"
-    - "Driving 65 km/h on a dry 70 km/h road with nobody behind you"
+    - "Overtaking at a pedestrian crossing"
+    - "Leaving an empty roof rack on the car"
+    - "Parking five minutes longer than the parking disc allows"
+    - "Driving 65 km/h on a dry road where the limit is 70 km/h"
   answer: 0
   explain: "Transportstyrelsen specifically lists **overtaking at a pedestrian crossing**, **ignoring a stop sign**, **tailgating (failing to keep a safe distance)** and **running a red light** alongside speeding and DUI as serious rule breaches that can revoke your licence."
   src: [ts-revocation, "kkl|5:3"]

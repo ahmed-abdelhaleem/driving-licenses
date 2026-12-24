@@ -15,10 +15,10 @@
   lesson: eco-driving
   q: How does fuel consumption change when you drive faster than about 70–75 km/h?
   options:
-    - It rises by about 0.5–1.0 decilitre per 10 km for every 10 km/h faster
-    - It does not change
-    - It falls, because you reach your goal sooner
-    - It rises only for diesel cars
+    - "It rises, by about 0.5–1.0 decilitre per 10 km for each 10 km/h"
+    - "It stays the same, as long as you use the highest gear"
+    - "It falls, because the engine works for a shorter time"
+    - "It rises in diesel cars but falls in petrol cars and hybrids"
   answer: 0
   explain: For every **10 km/h** above about 70–75 km/h, consumption rises by **0.5–1.0 dl per Swedish mile** (10 km). Air resistance grows quickly with speed.
   src: [ts-eco]
@@ -38,10 +38,10 @@
   paths: [car-manual, motorcycle]
   q: Which gear technique saves fuel?
   options:
-    - Change up early and drive in as high a gear as the engine pulls without struggling
-    - Drive in a low gear with high revs
-    - Change gear as late as possible
-    - Drive in neutral downhill
+    - "Change up early and use as high a gear as possible"
+    - "Stay in a low gear so that the revs are high"
+    - "Change gear as late as the engine allows"
+    - "Put the gear in neutral on every downhill slope"
   answer: 0
   explain: Trafikverket's eco-driving steps include **changing up early** and driving in as **high a gear as possible**.
   src: [em-eco]
@@ -52,10 +52,10 @@
   paths: [car-automatic]
   q: How do you drive an automatic car economically?
   options:
-    - Press the accelerator gently so the gearbox changes up early, and release it early before you stop
-    - Use kick-down often
-    - Always use the lowest drive range
-    - Drive with the left foot on the brake
+    - "Press gently so that the gearbox changes up early"
+    - "Press the pedal to the floor (kick-down) when you start"
+    - "Choose the lowest drive range as often as possible"
+    - "Keep the left foot resting on the brake pedal"
   answer: 0
   explain: A gentle accelerator lets the gearbox **change up early**. Plan ahead, keep an even speed and use engine braking – Trafikverket's eco-driving steps.
   src: [em-eco]
@@ -65,10 +65,10 @@
   lesson: eco-driving
   q: The traffic light far ahead turns red. What is the most economical way to drive?
   options:
-    - Release the accelerator early and let the vehicle roll in gear
-    - Keep your speed and brake hard at the light
-    - Speed up to get through
-    - Change to neutral and coast
+    - "Release the accelerator early and roll in gear"
+    - "Keep your speed and brake firmly at the stop line"
+    - "Speed up so that you get there before it changes"
+    - "Change to neutral and coast to the stop line"
   answer: 0
   explain: "Plan ahead to **avoid stopping**, and use **engine braking**: release the accelerator early. Energy you brake away is lost as heat."
   src: [em-eco]
@@ -78,10 +78,10 @@
   lesson: eco-driving
   q: Many municipalities have local rules on idling. What does Karlskoga's rule say about a stationary vehicle's engine?
   options:
-    - It may run outdoors for at most one minute – except in queues or to power other equipment
-    - It may run as long as you are in the car
-    - It may run to heat the car for 15 minutes
-    - There are no rules on idling
+    - "It may run for at most one minute, with some exceptions"
+    - "It may run for as long as somebody sits in the vehicle"
+    - "It may run for 15 minutes to heat up the vehicle"
+    - "It may run freely, because there is no rule about idling"
   answer: 0
   explain: In Karlskoga a combustion engine in a stationary vehicle may run outdoors for **at most one minute**. The exceptions are traffic queues and powering other equipment – not heating or cooling the vehicle. Rules vary between municipalities.
   src: [karlskoga-idling]
@@ -92,10 +92,10 @@
   paths: [car-manual, car-automatic]
   q: Why use an engine heater (*motorvärmare*) in cold weather?
   options:
-    - A warm engine uses less fuel and lets out less harmful exhaust than a cold one
-    - It makes the car go faster
-    - It is required by law below 0 °C
-    - It charges the battery
+    - "A warm engine uses less fuel and pollutes less"
+    - "The law requires it when it is colder than 0 °C"
+    - "The heater charges the battery during the night"
+    - "The car reaches a higher top speed with a warm engine"
   answer: 0
   explain: A **warm engine uses less fuel** than a cold one, and emissions of carbon dioxide and other harmful substances fall. The heat also reduces wear.
   src: [em-heater]
@@ -105,7 +105,11 @@
   lesson: eco-driving
   paths: [car-manual, car-automatic]
   q: It is around 0 °C. How long before you leave should the engine heater be switched on?
-  options: ["About 1 hour", "All night", "5 minutes", "3 hours"]
+  options:
+    - "About 1 hour"
+    - "About 5 minutes"
+    - "About 4 hours"
+    - "The whole night"
   answer: 0
   explain: "Energimyndigheten's guide – around **0 °C: 1 hour**; colder than −15 °C: 1.5 hours; up to +10 °C: 30 minutes. All night costs more electricity than it saves."
   src: [em-heater]
@@ -115,7 +119,11 @@
   lesson: eco-driving
   paths: [car-manual, car-automatic]
   q: How much electricity does a cabin heater usually use compared with an engine heater?
-  options: ["About three times as much", "The same", "Half as much", "Ten times less"]
+  options:
+    - "About three times as much"
+    - "About the same amount"
+    - "About half as much"
+    - "About ten times as much"
   answer: 0
   explain: A cabin heater normally uses about **three times** as much electricity as an engine heater.
   src: [em-heater]
@@ -133,7 +141,11 @@
   area: environment
   lesson: eco-driving
   q: What should you do with an empty roof box after the holiday?
-  options: ["Take it off – it adds air resistance and fuel use", "Keep it on all year", "Fill it with heavy things", "Open it while driving"]
+  options:
+    - "Take it off, because it increases the air resistance"
+    - "Leave it on, because it makes the car more stable"
+    - "Leave it on, because it only matters when it is full"
+    - "Turn it round, so that the high end points forwards"
   answer: 0
   explain: Removing the **roof box and roof rack** when you do not need them is one of the eco-driving steps – they add air resistance.
   src: [ts-eco, em-eco]
@@ -143,10 +155,10 @@
   lesson: eco-driving
   q: Why are many short trips with a car especially bad for fuel use and emissions?
   options:
-    - The engine is cold for a large part of each trip
-    - Short trips use no fuel
-    - The tyres wear less
-    - The car runs better when cold
+    - "The engine is cold for much of each trip"
+    - "The tyres never reach their right pressure"
+    - "The battery uses petrol when it is not charged"
+    - "They are not – short trips always use the least fuel"
   answer: 0
   explain: A **cold engine** uses more fuel and pollutes more – on short trips it is cold for much of the way. Combine errands, walk, cycle or take public transport when you can.
   src: [em-heater, "tsfs-2011-20|4:2"]
@@ -156,10 +168,10 @@
   lesson: eco-driving
   q: What is one of Trafikverket's eco-driving steps for hills?
   options:
-    - Roll downhill and keep an even accelerator uphill
-    - Accelerate hard uphill to keep the speed
-    - Brake all the way downhill
-    - Drive downhill in neutral
+    - "Roll downhill in gear, and keep an even pedal uphill"
+    - "Accelerate hard uphill so that you do not lose speed"
+    - "Brake lightly all the way down so that the speed is even"
+    - "Put the gear in neutral at the top of every hill"
   answer: 0
   explain: "Trafikverket's steps: **roll** in descents and keep an **even accelerator** in ascents – accept that the speed drops a little uphill."
   src: [em-eco]
@@ -170,10 +182,10 @@
   lesson: environment-and-vehicles
   q: What does exhaust from vehicles contain, according to Transportstyrelsen?
   options:
-    - Particles, nitrogen dioxide and organic substances that help form ground-level ozone
-    - Only water vapour
-    - Only carbon dioxide
-    - Nothing harmful in modern cars
+    - "Particles, nitrogen dioxide and organic substances"
+    - "Only water vapour, because the converter takes the rest"
+    - "Only carbon dioxide, which is harmless to breathe in"
+    - "Nothing harmful, if the car is built after 2015"
   answer: 0
   explain: Exhaust contains **particles, nitrogen dioxide and organic substances**, and contributes to **ground-level ozone**. Traffic also releases wear particles from brakes, tyres and the road surface.
   src: [ts-air]
@@ -182,7 +194,11 @@
   area: environment
   lesson: environment-and-vehicles
   q: Where do **wear particles** from road traffic come from?
-  options: ["Brakes, tyres and the road surface", "Only the exhaust pipe", "Only diesel engines", "The windscreen washer fluid"]
+  options:
+    - "Brakes, tyres and road surface"
+    - "Only from the exhaust pipe"
+    - "Only from diesel engines without a filter"
+    - "Only from the engine's belts and bearings"
   answer: 0
   explain: Road traffic releases wear particles from **brakes, tyres and the road surface** – also from electric vehicles.
   src: [ts-air]
@@ -192,10 +208,10 @@
   lesson: environment-and-vehicles
   q: Why do some city streets ban studded tyres?
   options:
-    - To reduce road wear and the particles (PM10) in the air
-    - Because studded tyres are illegal in towns
-    - To protect tram rails
-    - Because studded tyres give too much grip
+    - "To reduce road wear and particles in the air"
+    - "To protect the tram rails from being scratched"
+    - "Because studded tyres are forbidden in all towns"
+    - "Because studded tyres grip too well on dry asphalt"
   answer: 0
   explain: Levels of inhalable particles (PM10) are high in some larger towns and can be lowered by reducing the **wear between tyres and road**. Municipalities can ban studded tyres on certain streets (sign C44).
   src: [ts-air, "tf|10:2"]
@@ -222,7 +238,11 @@
   area: environment
   lesson: environment-and-vehicles
   q: What is the national target for greenhouse gas emissions from domestic transport in Sweden?
-  options: ["At least 70 % lower in 2030 than in 2010", "Zero by 2025", "10 % lower by 2050", "No target"]
+  options:
+    - "At least 70 % lower in 2030 than in 2010"
+    - "At least 10 % lower in 2050 than in 2010"
+    - "At least 30 % lower in 2030 than in 1990"
+    - "Exactly zero emissions from the year 2025"
   answer: 0
   explain: Emissions from domestic transport (excluding domestic flights) shall fall by at least **70 % by 2030** compared with 2010. Road traffic causes most of these emissions.
   src: [ts-climate]
@@ -232,10 +252,10 @@
   lesson: environment-and-vehicles
   q: Which of these affects how large road traffic's climate emissions are?
   options:
-    - How much we drive, biofuels, energy efficiency and electrification
-    - Only the colour of the cars
-    - Only the number of traffic lights
-    - Only the weather
+    - "How much we drive, and with which fuels"
+    - "How many traffic lights the towns have"
+    - "How many cars are parked outdoors in winter"
+    - "How wide the country's main roads are"
   answer: 0
   explain: Emissions depend on the **amount of traffic**, the use of **biofuels**, the vehicles' **energy efficiency** and how many are **electric**.
   src: [ts-climate]
@@ -245,10 +265,10 @@
   lesson: environment-and-vehicles
   q: What does Transportstyrelsen advise if you want to be sure you can drive everywhere in towns?
   options:
-    - Choose a vehicle with the latest Euro class
-    - Choose the biggest engine
-    - Choose a diesel car
-    - Choose an old car
+    - "Choose a vehicle with the latest Euro class"
+    - "Choose a vehicle with as small an engine as possible"
+    - "Choose a diesel vehicle, because it uses less fuel"
+    - "Choose a vehicle that is more than 30 years old"
   answer: 0
   explain: Because of environmental zones, Transportstyrelsen advises choosing a vehicle with the **latest Euro class**.
   src: [ts-zones]
@@ -259,10 +279,10 @@
   paths: [motorcycle]
   q: Do the environmental zone rules cover motorcycles?
   options:
-    - No – the classes apply to cars, buses and trucks
-    - Yes – all motorcycles need Euro 5
-    - Yes – motorcycles may never enter
-    - Only electric motorcycles
+    - "No – only cars, buses and trucks"
+    - "Yes – they must meet at least Euro 5"
+    - "Yes – they may never enter any zone"
+    - "Only motorcycles with a two-stroke engine"
   answer: 0
   explain: The environmental zone classes apply to heavy trucks and buses (class 1), cars, light trucks and light buses (class 2), and both groups (class 3) – **not motorcycles**.
   src: ["tf|4:22"]
@@ -282,10 +302,10 @@
   lesson: environment-and-vehicles
   q: Where should you wash your car?
   options:
-    - At a car wash with water treatment, or a self-service hall with oil separators
-    - On the street, where the rain washes it away
-    - On the driveway, with lots of detergent
-    - In a lake
+    - "At a car wash that cleans its water"
+    - "On the street, just before it rains"
+    - "On a paved driveway, with plenty of detergent"
+    - "On gravel by a lake, without detergent"
   answer: 0
   explain: Dirty wash water from the street or driveway goes straight to **streams, lakes or the sea**. It contains oil, detergents and asphalt residues that harm plants and animals.
   src: [hbg-wash]
@@ -294,7 +314,11 @@
   area: environment
   lesson: environment-and-vehicles
   q: You need a degreaser for the car. What should you choose?
-  options: ["One without aromatic substances", "The strongest one available", "Petrol", "Any – they are all the same"]
+  options:
+    - "One without aromatic substances"
+    - "The strongest one, so that you need less of it"
+    - "Petrol, because it evaporates by itself"
+    - "Any one – they all affect nature the same way"
   answer: 0
   explain: Degreasers can contain aromatic substances that are harmful to the environment and to people – choose an **aromatic-free** one, and eco-labelled car care products.
   src: [hbg-wash]
@@ -303,7 +327,11 @@
   area: environment
   lesson: environment-and-vehicles
   q: Which of these are alternative fuels for vehicles?
-  options: ["Electricity, biofuels, HVO, biogas and hydrogen", "Only petrol and diesel", "Only coal", "Only electricity"]
+  options:
+    - "Biogas, HVO and hydrogen"
+    - "Petrol, diesel and motor oil"
+    - "Diesel, paraffin and coal"
+    - "Petrol with a higher octane number"
   answer: 0
   explain: Transportstyrelsen names **electricity, biofuels, HVO, hydrogen and biogas** as alternative fuels. Always use a fuel your vehicle is made for.
   src: [ts-climate]
@@ -331,7 +359,11 @@
   area: personal
   lesson: alcohol-and-drugs
   q: What is the penalty for drink-driving (not aggravated)?
-  options: ["Fines or prison for up to six months", "Only a warning", "Prison for at least two years", "Only a fine"]
+  options:
+    - "Fines, or prison for up to six months"
+    - "A warning the first time, then a fine"
+    - "Prison for at least one and at most two years"
+    - "Only a fine, whatever the circumstances"
   answer: 0
   explain: Drink-driving gives **fines or prison for up to six months**. Aggravated drink-driving gives prison for up to two years.
   src: ["tbl|4", "tbl|4a"]
@@ -340,7 +372,11 @@
   area: personal
   lesson: alcohol-and-drugs
   q: Your breath test is taken an hour **after** you stopped driving and shows 0.12 mg/l. Does it count?
-  options: ["Yes – the level during or after the journey counts", "No – only the level while driving counts", "Only if you admit it", "Only on motorways"]
+  options:
+    - "Yes – the level after the journey counts too"
+    - "No – only the level while you were driving counts"
+    - "Only if you admit that you had been drinking"
+    - "Only if you were driving on a motorway"
   answer: 0
   explain: The law says the alcohol concentration **during or after** the journey counts. 0.12 mg/l is above the 0.10 mg/l breath limit.
   src: ["tbl|4"]
@@ -349,7 +385,11 @@
   area: personal
   lesson: alcohol-and-drugs
   q: On average, how fast does the body get rid of alcohol?
-  options: ["About 0.15 per mille an hour – and nothing speeds it up", "About 1 per mille an hour", "Faster if you drink coffee", "Faster if you sleep"]
+  options:
+    - "About 0.15 per mille an hour"
+    - "About 1 per mille an hour"
+    - "About 0.5 per mille an hour, if you drink coffee"
+    - "It stands still until you have slept"
   answer: 0
   explain: The body gets rid of on average about **0.15 per mille per hour** – it varies between people. **Only time** helps.
   src: [tv-alcohol-effects]
@@ -359,10 +399,10 @@
   lesson: alcohol-and-drugs
   q: You drank a lot last night. This morning a breath test would show zero. Are you fit to drive?
   options:
-    - Not necessarily – your ability can be clearly reduced the day after
-    - Yes – zero means fit
-    - Yes, after a strong coffee
-    - Yes, if you slept 8 hours
+    - "Not necessarily – your ability can still be reduced"
+    - "Yes – if the test shows zero you are always fit"
+    - "Yes – if you have had breakfast and a strong coffee"
+    - "Yes – if you have slept for at least eight hours"
   answer: 0
   explain: Trafikverket warns that your ability can be **clearly reduced the day after**, even when the alcohol level is zero – avoid driving then.
   src: [tv-alcohol-effects]
@@ -372,10 +412,10 @@
   lesson: alcohol-and-drugs
   q: Which of these is an effect of alcohol on a driver?
   options:
-    - Tunnel vision, longer reaction time and worse judgement of distance
-    - Better night vision
-    - Faster reactions
-    - Less sensitivity to glare
+    - "Tunnel vision and longer reaction time"
+    - "Sharper sight in the dark"
+    - "Shorter reaction time but worse balance"
+    - "Less sensitivity to glare from other vehicles"
   answer: 0
   explain: Alcohol gives **tunnel vision**, a **longer reaction time** even at low levels, worse **coordination**, worse judgement of **distances**, and more sensitivity to **glare** in the dark.
   src: [tv-alcohol-effects]
@@ -385,10 +425,10 @@
   lesson: alcohol-and-drugs
   q: What is the limit for narcotics in the blood when driving?
   options:
-    - Zero – any narcotic substance in the blood counts, unless taken as prescribed
-    - The same as for alcohol, 0.2 per mille
-    - There is no limit for drugs
-    - Only cannabis is counted
+    - "Zero, unless it is medicine you take as prescribed"
+    - "0.2 per mille, the same as for alcohol"
+    - "There is no limit – it depends on how you drive"
+    - "Zero for cannabis, but other drugs are not covered"
   answer: 0
   explain: "For narcotics there is **zero tolerance**: it is drug-driving if any narcotic substance remains in the blood – unless it was taken as prescribed by a doctor."
   src: ["tbl|4", tv-dui-law]
@@ -398,10 +438,10 @@
   lesson: alcohol-and-drugs
   q: Your doctor prescribed a strong painkiller that makes you drowsy. Who is responsible if you drive?
   options:
-    - You – you can be convicted if you are so affected that you cannot drive safely
-    - The doctor
-    - The pharmacy
-    - Nobody, since it is prescribed
+    - "You – nobody may drive who cannot drive safely"
+    - "The doctor – they decided which medicine you got"
+    - "The pharmacy – they should have refused to sell it"
+    - "Nobody – prescribed medicine is always allowed"
   answer: 0
   explain: Even with a prescription, you can be convicted of drink-driving if you are so affected that you cannot drive safely. **You** are responsible for how a medicine affects you.
   src: ["tbl|4", tv-alcohol-effects]
@@ -410,7 +450,11 @@
   area: personal
   lesson: alcohol-and-drugs
   q: May the police stop you for a breath test even if you have done nothing wrong?
-  options: ["Yes – screening tests need no suspicion", "No – only after an accident", "Only at night", "Only with a court order"]
+  options:
+    - "Yes – no suspicion is needed"
+    - "No – only after an accident"
+    - "No – only if you smell of alcohol"
+    - "Only between 22:00 and 06:00"
   answer: 0
   explain: The police may carry out **breath screening tests without any prior suspicion**.
   src: [tv-dui-law]
@@ -429,10 +473,10 @@
   lesson: alcohol-and-drugs
   q: After drink-driving with alcohol, what can you apply for instead of losing the licence?
   options:
-    - A licence with an alcolock condition for one or two years
-    - A shorter waiting period if you pay a fee
-    - A licence valid only at night
-    - Nothing – revocation is the only option
+    - "A licence with an alcolock condition"
+    - "A licence that is only valid in daytime"
+    - "A shorter waiting period against a higher fine"
+    - "Nothing – the licence is always revoked"
   answer: 0
   explain: You can apply for a licence with an **alcolock condition** – **1 year**, or **2 years** after aggravated or repeated drink-driving. You may then only drive vehicles with your own approved alcolock, and only in Sweden.
   src: ["kkl|5:20", "kkl|5:22", ts-alcolock]
@@ -441,7 +485,11 @@
   area: personal
   lesson: alcohol-and-drugs
   q: Can you get an alcolock licence after drug-driving?
-  options: ["No – only after drink-driving with alcohol", "Yes, always", "Yes, after one year", "Yes, if you pay for it"]
+  options:
+    - "No – it only exists for alcohol"
+    - "Yes – on the same terms as for alcohol"
+    - "Yes – but only after a waiting period of a year"
+    - "Yes – if you pay for the drug tests yourself"
   answer: 0
   explain: The alcolock alternative is only for drink-driving caused by **alcohol** – not if narcotics were in the blood, or if you use narcotics.
   src: [ts-alcolock, "kkl|5:16"]
@@ -451,10 +499,10 @@
   lesson: alcohol-and-drugs
   q: Which factors affect how high your alcohol level gets?
   options:
-    - Sex, body weight, food, what you drank and over how long
-    - Only the number of drinks
-    - Only the time of day
-    - Nothing – everyone gets the same level
+    - "Sex, weight, food, amount and time"
+    - "Only the number of glasses you drink"
+    - "Only which kind of drink you choose"
+    - "Only how used you are to drinking alcohol"
   answer: 0
   explain: "**Sex, body weight, what and how much you have eaten**, what you drank and **over how long** all affect the level. Spirits give a higher level than the same amount of alcohol in wine or beer."
   src: [tv-alcohol-effects]
@@ -474,10 +522,10 @@
   lesson: fatigue
   q: Does the law say anything about driving tired?
   options:
-    - Yes – you may not drive if you cannot drive safely because of exhaustion
-    - No – only alcohol is regulated
-    - Only for truck drivers
-    - Only at night
+    - "Yes – you may not drive if you are too exhausted to do it safely"
+    - "No – the law only covers alcohol, drugs and medicines"
+    - "Yes – but the rule only applies to professional drivers of trucks and buses"
+    - "Yes – you may drive for at most four hours without a break"
   answer: 0
   explain: A vehicle may not be driven by anyone who, because of illness, **exhaustion**, alcohol or other substances, cannot drive it safely.
   src: ["tf|3:1"]
@@ -487,10 +535,10 @@
   lesson: fatigue
   q: According to VTI, how common is it for young drivers to fall asleep, or nearly, at the wheel?
   options:
-    - About 30 % of drivers aged 20–24 report it during the past year
-    - Almost never
-    - About 1 %
-    - All drivers have done it
+    - "About 30 % report it for the past year"
+    - "About 1 % report it for the past year"
+    - "About 5 % report it for the past year"
+    - "About 90 % report it for the past year"
   answer: 0
   explain: In surveys, about **30 %** of drivers aged **20–24** say they have fallen asleep or nearly fallen asleep while driving during the past year. Tiredness may contribute to about 10–40 % of all crashes.
   src: [vti-fatigue]
@@ -500,10 +548,10 @@
   lesson: fatigue
   q: VTI recommends avoiding driving if you have …
   options:
-    - been awake 19 hours or more, or slept less than 5 hours
-    - slept 7 hours
-    - had a coffee
-    - driven for 30 minutes
+    - "slept less than 5 hours"
+    - "slept between 6 and 7 hours"
+    - "drunk coffee in the last hour"
+    - "been awake for more than 8 hours"
   answer: 0
   explain: VTI's recommendation is to avoid driving after being **awake 19 hours or more**, or after **less than 5 hours** of sleep – and to avoid driving at about **03–06**, when the body clock is at its lowest.
   src: [vti-fatigue-law]
@@ -512,7 +560,11 @@
   area: personal
   lesson: fatigue
   q: At what time of day is the body clock at its lowest, so that driving is most risky for tiredness?
-  options: ["Late at night, about 03:00–06:00", "At noon", "In the afternoon, 14:00–16:00", "In the evening, 18:00–20:00"]
+  options:
+    - "About 03:00–06:00"
+    - "About 11:00–13:00"
+    - "About 14:00–16:00"
+    - "About 18:00–20:00"
   answer: 0
   explain: VTI advises avoiding driving when the body clock is at its lowest – **late at night between about 03 and 06**.
   src: [vti-fatigue-law]
@@ -522,10 +574,10 @@
   lesson: fatigue
   q: You notice you are yawning a lot and drifting in the lane. What should you do?
   options:
-    - Stop as soon as you safely can and rest or sleep
-    - Open the window and turn up the music
-    - Speed up to get home sooner
-    - Drink an energy drink and drive on
+    - "Stop as soon as it is safe, and sleep"
+    - "Open the window and turn up the music"
+    - "Drive a little faster to get home sooner"
+    - "Have an energy drink and drive on carefully"
   answer: 0
   explain: VTI's advice is to **stop at once** when you feel tired. Fresh air or music may help for a moment but do not remove the tiredness – rest and sleep do.
   src: [vti-fatigue-law]
@@ -535,10 +587,10 @@
   lesson: fatigue
   q: Which groups does VTI name as being at special risk of tiredness-related crashes?
   options:
-    - Young drivers, professional drivers, shift workers and people with sleep disorders
-    - Only older drivers
-    - Only motorcyclists
-    - Only drivers of electric cars
+    - "Young drivers and shift workers"
+    - "Drivers of electric and hybrid cars"
+    - "Drivers who have just had a holiday"
+    - "Motorcyclists, but not car drivers"
   answer: 0
   explain: Risk groups are **young drivers, professional drivers, shift workers** and drivers with **sleep disorders**.
   src: [vti-fatigue]
@@ -548,10 +600,10 @@
   lesson: fatigue
   q: You know you are very tired but drive anyway, and cause a crash. Can you be convicted?
   options:
-    - Yes – driving while knowingly tired can lead to liability for careless driving
-    - No – tiredness is never punished
-    - Only if you were also drunk
-    - Only professional drivers
+    - "Yes – you can be convicted of careless driving"
+    - "No – being tired is never a reason for punishment"
+    - "Only if you had also been drinking alcohol"
+    - "Only if you drive for a living, for example a bus"
   answer: 0
   explain: The preparatory works of the Traffic Offences Act describe driving while knowingly tired as a conscious risk that can lead to liability for **careless driving** (*vårdslöshet i trafik*).
   src: [vti-fatigue-law, "tbl|1"]
@@ -561,10 +613,10 @@
   lesson: fatigue
   q: How do alcohol and tiredness affect each other?
   options:
-    - Alcohol dampens the body, so you do not notice the tiredness creeping in
-    - Alcohol makes you more alert
-    - They cancel each other out
-    - They have nothing to do with each other
+    - "Alcohol hides the tiredness, so you notice it too late"
+    - "Alcohol makes you more alert during the first few hours"
+    - "They cancel each other out if you drink only a little"
+    - "They do not affect each other at all when you drive"
   answer: 0
   explain: Alcohol has a dampening effect – you **do not notice** that tiredness is creeping in.
   src: [tv-alcohol-effects]
@@ -574,10 +626,10 @@
   lesson: fatigue
   q: The rumble strips at the road edge wake you as you drift onto them. What should you do?
   options:
-    - Stop at the next safe place and rest – it is a sign you are too tired
-    - Continue – the strips will keep you awake
-    - Drive in the middle of the road
-    - Speed up
+    - "Stop at the next safe place and rest"
+    - "Drive on – the strips will keep you awake"
+    - "Move closer to the centre line instead"
+    - "Speed up so that you arrive before you fall asleep"
   answer: 0
   explain: Rumble strips are effective against run-off crashes, but if they wake you, you are **too tired to drive** – stop and rest.
   src: [vti-fatigue-law]
@@ -588,10 +640,10 @@
   lesson: attitudes-and-risk
   q: What does **Vision Zero** (*Nollvisionen*) mean?
   options:
-    - That no one should be killed or seriously injured in traffic
-    - That no one should get a speeding fine
-    - That cars should use zero fuel
-    - That there should be zero traffic in cities
+    - "Nobody is to be killed or seriously injured"
+    - "No accidents at all are to happen on the roads"
+    - "No vehicle is to give off any emissions"
+    - "No driver is to go faster than the speed limit"
   answer: 0
   explain: Vision Zero means that **no one should be killed or seriously injured** in traffic. The Riksdag decided on it in **1997**.
   src: [tv-vision-zero]
@@ -609,7 +661,11 @@
   area: personal
   lesson: attitudes-and-risk
   q: Counted per inhabitant, which age groups have the highest risk of being killed in Swedish road traffic?
-  options: ["People 75 and older, and young adults aged 18–24", "Children under 10", "People aged 40–50", "Everyone has the same risk"]
+  options:
+    - "People aged 18–24, and 75 or older"
+    - "Children under 10, and their parents"
+    - "People aged 40–50, who drive the most"
+    - "The risk is the same in all age groups"
   answer: 0
   explain: Averaged over 2016–2025, the risk per inhabitant is highest for people **75 and older**, followed by **young adults aged 18–24**.
   src: [trafa-2025]
@@ -618,7 +674,11 @@
   area: personal
   lesson: attitudes-and-risk
   q: Where did most people killed in road traffic in 2025 die?
-  options: ["Outside built-up areas – most often on 70 and 80 km/h roads", "In towns on 30 km/h streets", "On motorways", "In car parks"]
+  options:
+    - "On roads outside built-up areas"
+    - "On town streets with a 30 km/h limit"
+    - "On motorways with a limit of 110 or 120 km/h"
+    - "On pedestrian crossings and cycle crossings"
   answer: 0
   explain: "**73 %** died outside built-up areas, most often on roads with **70 or 80 km/h** limits."
   src: [trafa-2025]
@@ -641,10 +701,10 @@
   lesson: attitudes-and-risk
   q: What does the curriculum say about using the car for excitement?
   options:
-    - You should know how to avoid using the vehicle to seek thrills
-    - It is a good way to learn
-    - It is fine outside towns
-    - It is only a problem for motorcyclists
+    - "You should know how to avoid it"
+    - "It is a good way to learn the vehicle's limits"
+    - "It is acceptable outside built-up areas"
+    - "It is only a problem for motorcyclists"
   answer: 0
   explain: The curriculum asks how to avoid using the vehicle as a means of **seeking thrills**, and how impulsive actions, adventure-seeking and play affect safety.
   src: ["tsfs-2011-20|5:2"]
@@ -654,10 +714,10 @@
   lesson: attitudes-and-risk
   q: Why does the curriculum stress a realistic picture of your own driving ability?
   options:
-    - Over-estimating your ability leads to too small safety margins
-    - To make driving lessons longer
-    - Because confident drivers drive slowly
-    - It is not mentioned in the curriculum
+    - "Too much confidence gives too small margins"
+    - "Too much confidence makes people drive too slowly"
+    - "Without it you cannot get a learner's permit"
+    - "It lets the driving school plan fewer lessons"
   answer: 0
   explain: The curriculum wants you to develop a **realistic picture of your own ability**, and the risk education covers the reasons for and consequences of **over-estimating** it.
   src: ["tsfs-2011-20|2:1", "tsfs-2012-40|5:6"]
@@ -667,10 +727,10 @@
   lesson: attitudes-and-risk
   q: As a passenger, what does the risk education want you to think about?
   options:
-    - How to avoid riding with a driver affected by alcohol or drugs
-    - Nothing – passengers have no responsibility
-    - How to help the driver go faster
-    - How to use the phone for the driver
+    - "Not to ride with a driver who has drunk or taken drugs"
+    - "That a passenger never has any responsibility at all"
+    - "How to help the driver to keep up with the traffic"
+    - "How to reach the brake if the driver falls asleep"
   answer: 0
   explain: The risk education asks what you can do to avoid that **you or others** drive or **ride with** a driver affected by alcohol or other drugs.
   src: ["tsfs-2012-40|5:3"]
@@ -691,10 +751,10 @@
   lesson: consequences
   q: You are caught speeding by 35 km/h. Which two things can follow?
   options:
-    - A fine and a decision on your licence from Transportstyrelsen
-    - Only a fine
-    - Only a licence decision
-    - Only a letter of warning from the police
+    - "A fine, and a decision about your licence"
+    - "Only a fine – the licence is not affected"
+    - "Only a letter with a warning from the police"
+    - "Only a new driving test, which you must pay for"
   answer: 0
   explain: A penalty (fine) and a **licence decision** (revocation or warning) are two separate consequences. Speeding 31–40 km/h over the limit normally means **2 months** without a licence.
   src: ["kkl|5:1", ts-revocation]
@@ -731,10 +791,10 @@
   lesson: consequences
   q: Your licence is revoked for two months during your probation period. What must you do to get it back?
   options:
-    - New learner's permit, new risk education and pass both tests again
-    - Just wait two months
-    - Pay a fee
-    - Pass only the driving test
+    - "Start again: permit, risk education and both tests"
+    - "Wait for two months and then get the same licence back"
+    - "Pay a fee to Transportstyrelsen and take a new photo"
+    - "Take the driving test again, but not the theory test"
   answer: 0
   explain: A revocation **during probation** – even a short one – means a new learner's permit, a new risk education and **both** the theory and driving tests again. The new licence gets a new probation.
   src: [ts-revoked, "kkl|5:15"]
@@ -743,7 +803,11 @@
   area: personal
   lesson: consequences
   q: A driver not on probation gets a waiting period longer than one year. What is needed for a new licence?
-  options: ["A learner's permit, the risk education again and both tests", "Only a photo", "Only the theory test", "Nothing"]
+  options:
+    - "New permit, new risk education and both tests"
+    - "Only a new photo and an application form"
+    - "Only the theory test, within three months"
+    - "Nothing – the licence is sent back to you"
   answer: 0
   explain: With a waiting period **longer than one year**, you need a learner's permit, a new risk education and to pass the theory and driving tests again.
   src: [ts-revoked]
@@ -762,10 +826,10 @@
   lesson: consequences
   q: What does a **warning** (*varning*) on your licence mean?
   options:
-    - You keep the licence, but it counts against you for 2 years (5 for drink-driving)
-    - You lose the licence for one month
-    - You must take a new test
-    - Nothing at all
+    - "You keep the licence, but the warning counts later"
+    - "You lose the licence for one month at the most"
+    - "You must take the driving test again within a year"
+    - "Nothing – it is only advice from the police"
   answer: 0
   explain: A warning is a milder decision – you **keep** the licence. It counts against you for **2 years** (5 years for traffic sobriety offences), and new offences are likely to lead to revocation.
   src: [ts-warning]
@@ -793,10 +857,10 @@
   lesson: consequences
   q: What can leaving the scene of an accident you were involved in (*smitning*) lead to?
   options:
-    - Fines or prison up to 6 months (1 year if grave) – and normally revocation for 2–6 months
-    - Nothing if no one saw it
-    - Only a parking fine
-    - Only a warning
+    - "Fines or prison – and a revoked licence"
+    - "Nothing, as long as nobody was injured"
+    - "Only a warning if you report it within a week"
+    - "Only a higher premium from the insurance company"
   answer: 0
   explain: Leaving the scene gives **fines or prison up to six months** (one year if grave), and the licence is normally revoked for **2–6 months** – even if you were not to blame.
   src: ["tbl|5", ts-revocation]
@@ -805,7 +869,11 @@
   area: personal
   lesson: consequences
   q: You drive while your licence is revoked. What is that?
-  options: ["Unlawful driving – fines, or up to 6 months in prison", "Allowed in an emergency", "Only a parking matter", "Allowed during the day"]
+  options:
+    - "A crime – unlawful driving"
+    - "Allowed, if it is an emergency at home"
+    - "Allowed, if you carry the decision with you"
+    - "A minor offence that only gives a parking fine"
   answer: 0
   explain: Driving without the right to drive is **unlawful driving** (*olovlig körning*). If the licence had been revoked, the penalty can be **prison for up to six months**.
   src: ["tbl|3"]
@@ -827,7 +895,11 @@
   area: personal
   lesson: consequences
   q: Someone keeps driving without a licence with the same car. What can the court do?
-  options: ["Confiscate the car, if needed to prevent more crimes", "Nothing", "Only give a warning", "Paint the car"]
+  options:
+    - "Confiscate the car"
+    - "Forbid all repairs of the car"
+    - "Give the car to the insurance company"
+    - "Nothing – the car is private property"
   answer: 0
   explain: A vehicle used in a traffic crime can be **confiscated** if it is needed to prevent further crimes – especially after repeated unlawful driving or drink-driving.
   src: ["tbl|7"]

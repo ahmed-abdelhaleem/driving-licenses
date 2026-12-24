@@ -72,6 +72,20 @@ for (const q of Q) {
   for (const s of q.signs || []) check(signIds.has(s.replace(/-\d+$/, '')) || signIds.has(s), `${where}: unknown sign ${s}`);
 }
 
+// The right answer must not give itself away by being the longest one.
+{
+  const written = Q.filter((q) => !q.gen && q.opts.length === 4);
+  const len = (o) => String(o).replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;/g, '-').length;
+  let longest = 0;
+  for (const q of written) {
+    const right = len(q.opts[q.a]);
+    const other = Math.max(...q.opts.filter((_, i) => i !== q.a).map(len));
+    if (right > other) longest += 1;
+    check(right <= Math.max(other * 1.5, other + 8), `question ${q.id}: the right answer stands out as the longest (${right} against ${other} characters)`);
+  }
+  check(longest <= written.length * 0.35, `the right answer is the longest one in ${longest} of ${written.length} questions – run "node scripts/tools/qopts.mjs stat"`);
+}
+
 // ---------------------------------------------------------------- the exam simulator, run with the site's own code
 const appCtx = { window: ctx.window, console, document: undefined, Math, Date, Map, Set, JSON };
 vm.createContext(appCtx);
@@ -122,6 +136,7 @@ const withPictures = C.glossary.filter((t) => t.imageHtml).length;
 // ---------------------------------------------------------------- lessons
 for (const l of C.lessons) {
   check(l.sources.length > 0, `lesson ${l.id}: cites no source`);
+  check(Array.isArray(l.recap) && l.recap.length >= 3, `lesson ${l.id}: needs a recap of at least three points`);
   for (const s of l.sources) check(sourceIds.has(s.id), `lesson ${l.id}: unknown source ${s.id}`);
   check(!/\[\[[a-z]+:/.test(l.html), `lesson ${l.id}: an unrendered [[shortcode]] is left in the page`);
   check(l.paths.every((p) => PATHS.includes(p)), `lesson ${l.id}: bad paths`);
