@@ -8,6 +8,12 @@ goals:
   - Know exactly what the mobile phone rule forbids
   - Understand why distraction is dangerous, in metres
   - Know practical ways to keep your attention on the road
+recap:
+  - "**Never hold** a phone or similar device in your hand while driving."
+  - "Even hands-free is only allowed if it does **not affect your driving**."
+  - "Two seconds looking down is **22 metres** at 40 km/h and **50 metres** at 90 km/h."
+  - "Set route, music and phone mode **before** you leave; let a passenger or a break handle the rest."
+updated: 24 December 2026
 sources: [tf, ts-mobile]
 ---
 

@@ -8,6 +8,14 @@ goals:
   - Work out whether your B licence lets you tow a given trailer
   - Understand kerb weight, total weight, load capacity and gross weight
   - Know the speed limits and rules when towing a trailer or another vehicle
+recap:
+  - "With **B** you may tow a trailer of at most **750 kg** total weight – or a heavier one if car and trailer together are at most **3,500 kg**."
+  - "**B96** covers up to **4,250 kg** together. **BE** covers trailers up to 3,500 kg."
+  - "Licence rules use the **total weight** in the registration certificate, not what is actually loaded."
+  - "The **car** must be approved for the trailer too – check fields O.1, O.2, F.3 and (34)."
+  - "Speed: normally at most **80 km/h** with a trailer; **30 km/h** when towing a car with a rope or bar."
+  - "A car on a tow rope may never go on a motorway or expressway."
+updated: 24 December 2026
 sources: [kkl, vtdl, tf, ts-weights, ts-trailer-weights, ts-vehicles]
 ---
 

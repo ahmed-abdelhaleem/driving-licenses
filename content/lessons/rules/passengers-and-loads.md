@@ -8,6 +8,14 @@ goals:
   - Know the seat belt rules and the exceptions
   - Know the legal rules and the official advice for children in cars
   - Know how a load must be secured and marked
+recap:
+  - "Everyone must wear a **seat belt**. Children **shorter than 135 cm** need a child seat, booster seat or cushion."
+  - "The **driver** is responsible for passengers **under 15**."
+  - "Never put a child in front of an **active airbag**. Rear-facing is safest until about **four years**."
+  - "Motorcycle: helmets for everyone, at most **one** passenger, and the rider must be **at least 18** to carry one."
+  - "Secure the load so it cannot fall, drag, block your view or hide your lights."
+  - "Mark a load that sticks out **more than 1 metre behind** or **more than 20 cm to the side**."
+updated: 24 December 2026
 sources: [tf, ts-children]
 ---
 
@@ -84,7 +92,7 @@ Every passenger aged 15 or over is responsible for wearing their own belt. The *
 
 - A load may not block your **view**, make the vehicle hard to **manoeuvre**, or hide **indicators, brake lights, lamps or headlights** [[src:tf|3:78]].
 - Straps, ropes and covers may not **hang loose** or drag on the ground [[src:tf|3:81]].
-- A load that sticks out **in front**, or **more than 1 metre behind**, must be clearly **marked**. In darkness, dusk, dawn or bad weather it must be marked at the front with a **white light and white reflectors**, and at the back with a **red light and red reflectors** [[src:tf|3:82]].
+- A load that sticks out **in front**, or **more than 1 metre behind**, must be clearly **marked** (less than 1 metre in front needs no marking if others can clearly see it). In darkness, dusk, dawn or bad weather it must be marked at the front with a **white light and white reflectors**, and at the back with a **red light and red reflectors** [[src:tf|3:82]].
 - A load that sticks out more than **20 cm to the side**, or is more than 260 cm wide, must also be clearly marked [[src:tf|3:83]].
 - The vehicle's **total weight** may never be exceeded – people and luggage count [[src:tf|4:4]]. Check the registration certificate.
 

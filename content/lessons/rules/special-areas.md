@@ -8,6 +8,14 @@ goals:
   - Know the three rules that apply on pedestrian streets and in walking-speed areas
   - Know the rules on cycle streets and in bus lanes
   - Know what an environmental zone means for your vehicle
+recap:
+  - "**Pedestrian street** and **walking-speed area**: walking pace, no parking, give way to pedestrians."
+  - "On a pedestrian street motor vehicles may normally only **cross**."
+  - "**Cycle street**: at most 30 km/h, adapt to the cyclists, park only in marked places."
+  - "Leaving any of these three, you **give way** to the traffic on the road you enter."
+  - "A **bus lane** may only be crossed – you may not drive, stop or park in it."
+  - "**Environmental zone**: check that your vehicle's emission class is allowed before you drive in."
+updated: 24 December 2026
 sources: [tf, vmf]
 ---
 
@@ -72,7 +80,7 @@ An **environmental zone** (*miljözon*) is an area inside a built-up area where 
 
 | Class | Applies to | Who may drive there (simplified) |
 |---|---|---|
-| **1** | Heavy trucks and buses | Vehicles registered for the first time within the last six years, apart from some exceptions [[src:tf|4:22a]] |
+| **1** | Heavy trucks and buses | Vehicles registered for the first time within the last six years (not counting the current year), apart from some exceptions [[src:tf|4:22a]] |
 | **2** | Cars, light trucks and light buses | **Petrol** (spark-ignition) vehicles meeting at least **Euro 5**; **diesel** vehicles meeting **Euro 6** [[src:tf|4:22b]] |
 | **3** | Both groups | Mainly **electric**, **hydrogen fuel cell** and certain **gas** vehicles (for heavy vehicles also certain plug-in hybrids) [[src:tf|4:22c]] [[src:tf|4:22d]] |
 

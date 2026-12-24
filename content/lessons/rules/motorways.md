@@ -8,6 +8,14 @@ goals:
   - Know the difference between a motorway and an expressway
   - Join and leave a motorway correctly using acceleration and deceleration lanes
   - Know the special prohibitions on motorways and expressways
+recap:
+  - "Only motor vehicles built for and allowed to do **at least 40 km/h** – no mopeds, cyclists or pedestrians."
+  - "Never stop, park, reverse or turn round. Missed your exit? Drive on to the **next** one."
+  - "Joining: match your speed on the **acceleration lane** and move out when it is safe. No acceleration lane means you **give way**."
+  - "Leaving: move into the **deceleration lane** early and slow down **there**, not on the motorway."
+  - "Motorway: 110 km/h unless signed otherwise. An **expressway** has no limit of its own and may have **oncoming traffic**."
+  - "Breakdown: hazard lights, everyone out behind the barrier, warning triangle, call for help."
+updated: 24 December 2026
 sources: [tf, vmf, tsfs-2019-74]
 ---
 

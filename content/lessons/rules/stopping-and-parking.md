@@ -8,6 +8,15 @@ goals:
   - Know the legal difference between stopping and parking
   - Know the places where stopping or parking is always forbidden, with the distances
   - Know how to stop and park correctly and safely
+recap:
+  - "**Stopping** = letting people in or out, or loading. **Everything else** is parking – also waiting in the car."
+  - "Never stop within **10 metres before** a pedestrian or cycle crossing, or within **10 metres of a junction**."
+  - "Never stop where it is dangerous: near a hidden **hill crest or bend**, in a tunnel, roundabout, cycle lane or bus lane."
+  - "No parking on a **main road**, in front of a **property entrance**, or within **30 metres** of a level crossing."
+  - "Bus stop without markings: keep **20 metres before and 5 metres after** the sign free."
+  - "On public streets in built-up areas: at most **24 hours** in a row on weekdays, unless signs say otherwise."
+  - "Set the parking disc to the **next half hour**."
+updated: 24 December 2026
 sources: [tf, vtdf, vmf, ts-parking]
 ---
 
@@ -128,7 +137,7 @@ How to read the signs and panels is explained in [[lesson:additional-panels]].
 
 ## If the vehicle breaks down
 
-If an accident, engine failure or similar leaves your vehicle where stopping or parking is not allowed, you must have it moved to a suitable place **as soon as possible** [[src:tf|3:51]]. Where the limit is **above 50 km/h** and the vehicle stands on the carriageway or shoulder where it may not stop, you must put out a **warning triangle** [[src:tf|3:57]]. See [[lesson:accidents-first-aid]].
+If an accident, engine failure or similar leaves your vehicle where stopping or parking is not allowed, you must have it moved to a suitable place **as soon as possible** [[src:tf|3:51]]. Where the limit is **above 50 km/h** and the vehicle stands on the carriageway or shoulder where it may not stop, you must put out a **warning triangle** [[src:tf|3:57]]. You must also put one out if you park on the carriageway for another reason and weather or something else makes your vehicle hard to see in time [[src:tf|3:57]]. See [[lesson:accidents-first-aid]].
 
 ## Parking fines and removal
 

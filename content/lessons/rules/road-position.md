@@ -8,7 +8,15 @@ goals:
   - Know the keep-right rule and its exceptions
   - Know when you may and may not change lanes, including in queues
   - Know the rules for reversing, turning round and passing traffic islands
-sources: [tf]
+recap:
+  - "Basic rule: drive in the **right-hand lane**."
+  - "You may choose the lane that suits your journey where **lane signs** show destinations, or where the limit is **70 km/h or lower** and you have **at least two marked lanes** your way."
+  - "Keep the **whole vehicle** inside one lane, and never change lanes over a **solid line**."
+  - "In dense queues only the driver in the **rightmost** lane may change lanes – except to stop, park or get into position before a junction."
+  - "Any sideways move must be **without danger or unnecessary obstruction** to others."
+  - "Reverse or turn round only without danger or obstruction – and **never** on a motorway or expressway."
+updated: 24 December 2026
+sources: [tf, uk-hc-using]
 ---
 
 ## Drive on the carriageway – and keep right
@@ -74,5 +82,5 @@ You must pass to the **right** of a traffic island or other device in the middle
 You may **reverse or turn round** only if it can be done **without danger or obstruction** to other road users [[src:tf|3:46]]. On a **motorway** and an **expressway** you may never reverse or turn round [[src:tf|9:1]] [[src:tf|9:2]].
 
 ::: tip Reversing safely
-Reverse slowly and as short a distance as possible. Look back over your shoulder as well as in the mirrors – children and other small road users are easy to miss. If you cannot see, get out and look, or ask someone to guide you. It is often safer to reverse **into** a parking space and drive **out** forwards.
+Check the mirrors and the blind spots first – look especially for **children**. Reverse slowly, looking mainly through the rear window, and no further than necessary. If you cannot see clearly, ask someone to guide you. Where you can, reverse **into** a parking space or driveway and drive **out** forwards [[src:uk-hc-using|rules 201–203]].
 :::

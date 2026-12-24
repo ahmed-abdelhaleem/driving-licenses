@@ -8,7 +8,15 @@ goals:
   - Know the basic duty of care and who deserves special consideration
   - Know what to do when an emergency vehicle comes with siren and blue lights
   - Know when and how you must signal, and what signalling does not give you
-sources: [tf, kkl]
+recap:
+  - "The **duty of care** always applies – also when you have right of way."
+  - "Show special consideration for **children, older people, school crossing patrols and people with a disability or illness**."
+  - "Never drive if **illness, tiredness, alcohol, drugs or medicine** means you cannot drive safely – whatever the limits say."
+  - "Keep a gap that lets you **stop in time** and makes it easier for others to overtake."
+  - "Make way for **emergency vehicles** with siren and blue lights, **trains and trams** – stop if necessary."
+  - "Signal **in good time**. A signal shows what you intend to do; it does **not** give you the right to do it."
+updated: 24 December 2026
+sources: [tf, kkl, uk-hc-care, uk-hc-general, sgi-mc]
 ---
 
 ## The duty of care
@@ -54,7 +62,7 @@ This rule applies **whatever the limits say**. Even below the alcohol limit, or 
 **In English:** "The distance to a vehicle in front must be adapted so that there is no risk of running into it if it slows down or stops. The distance must also be adapted so that it is easier for others to overtake."
 :::
 
-The law gives **no number** – your distance must be long enough for the **speed and conditions**. A common rule of thumb (not a law) is to stay at least **3 seconds** behind in good conditions, and much more on wet or icy roads. [[lesson:speed-and-stopping-distance]] explains why.
+The law gives **no number** – your distance must be long enough for the **speed and conditions**. Official driver handbooks recommend a gap of **two to three seconds** in good conditions, and much more on wet or icy roads [[src:uk-hc-general|rule 126]] [[src:sgi-mc|Three-second rule]]. That is advice, not a Swedish law. [[lesson:speed-and-stopping-distance]] explains why.
 
 When you drive behind a slow vehicle on a road where others want to overtake, leave a **gap** so that an overtaking car can pull in between you.
 
@@ -73,18 +81,17 @@ When you drive behind a slow vehicle on a road where others want to overtake, le
 
 [[photo:ambulance-blue-lights]]
 
-An [[term:utryckningsfordon|emergency vehicle]] (ambulance, fire engine, police) with **siren and blue lights** must get through. What to do:
+An [[term:utryckningsfordon|emergency vehicle]] (ambulance, fire engine, police) with **siren and blue lights** must get through. The law only says make way and stop if necessary. The practical steps below follow official advice [[src:uk-hc-care|rule 219]]:
 
 ::: steps
-1. **Stay calm and look** – where is it coming from, and where does it want to go?
-2. **Make room** – usually by moving as far to the **right** as you safely can and slowing down.
-3. **Stop if necessary** [[src:tf|2:5]] – but try not to stop where you block its way, for example in the middle of a junction.
-4. **Do not follow** close behind the emergency vehicle through queues or junctions.
-5. When it has passed, check for **more emergency vehicles** before you drive on.
+1. **Do not panic.** Look and listen – where is it coming from, and where does it want to go?
+2. **Make room** in good time, and **stop if necessary** [[src:tf|2:5]]. You must still obey signs and signals yourself – making room gives you no right to drive through a red light.
+3. **Choose a good place.** Avoid stopping just before a hill crest, in a bend or where the road is narrow, and do not brake harshly.
+4. When it has passed, check for **more emergency vehicles** before you drive on.
 :::
 
 ::: warning Making room must not create new danger
-Do what you **safely** can. A sudden swerve or hard braking can cause a collision with the traffic around you – the duty of care still applies [[src:tf|2:1]].
+Do what you **safely** can. Do not endanger yourself or others, and do not drive up on the pavement [[src:uk-hc-care|rule 219]]. The duty of care still applies [[src:tf|2:1]].
 :::
 
 ## Do not break into a column
@@ -103,7 +110,7 @@ You may not break into or in any other way obstruct a **military column**, a col
 
 - When you intend to **stop or slow down quickly**, your brake lights show it [[src:tf|3:65]].
 - **Signalling does not give you the right to go.** You must still make sure the manoeuvre can be done without danger or unnecessary obstruction [[src:tf|3:66]].
-- Use the **horn or headlight flash** only when needed to **prevent danger**, and not longer than necessary [[src:tf|3:64]].
+- When it is needed to **prevent or avert danger**, you **must** warn others with the **horn or a headlight flash** – but never longer than necessary [[src:tf|3:64]].
 
 ## Things you must never do
 

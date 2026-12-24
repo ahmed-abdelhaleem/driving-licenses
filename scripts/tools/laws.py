@@ -5,6 +5,7 @@
   laws.py show tf 3:17 [...]    print one or more sections
   laws.py lesson <lesson-id>    print a lesson followed by every section it cites
   laws.py cites                 check that every cited section exists
+  laws.py quotes                check that every quoted Swedish law text matches the current law
 
 Texts are cached in .cache/laws (not committed). Run fetch first.
 """
@@ -62,6 +63,24 @@ def cites(text):
             seen.append((k, loc))
     return seen
 
+def quotes():
+    norm = lambda x: re.sub(r'[^0-9a-zåäöé]+', '', re.sub(r'-\s*\n\s*', '', re.sub(r'[*_]|\[\[[a-z]+:[^\]|]*\|?|\]\]', '', x)).lower())
+    bad = n = 0
+    for f in sorted(glob.glob(os.path.join(ROOT, 'content/lessons/*/*.md'))):
+        for k, loc, body in re.findall(r'^::: law (\w+) (\S+)[^\n]*\n((?:>.*\n)+)', open(f).read(), re.M):
+            if k not in LAWS:
+                print('  (not a statute, check by hand)', os.path.basename(f), k, loc)
+                continue
+            n += 1
+            law = norm(show(k, loc) or '')
+            quote = re.sub(r'^> ?', '', body, flags=re.M)
+            for part in re.split(r'…|\.\.\.|\n\s*\n|\[[^\]]*\]', quote):
+                if norm(part) and norm(part) not in law:
+                    bad += 1
+                    print(os.path.basename(f), k, loc, 'DIFFERS:', part.strip()[:300])
+    print(n, 'quotes checked,', bad, 'differences')
+    return bad > 0
+
 def main(a):
     if not a or a[0] in ('-h', '--help'):
         print(__doc__)
@@ -76,6 +95,8 @@ def main(a):
         print(text, '\n' + '=' * 70)
         for k, loc in cites(text):
             print(f'[{k} {loc}]', show(k, loc) or 'NOT FOUND', '\n')
+    elif a[0] == 'quotes':
+        return quotes()
     elif a[0] == 'cites':
         bad = n = 0
         for f in glob.glob(os.path.join(ROOT, 'content/**/*.*'), recursive=True):

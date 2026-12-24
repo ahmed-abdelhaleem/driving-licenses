@@ -8,6 +8,15 @@ goals:
   - Apply the right-hand rule and know when it does not apply
   - Know the situations where you must give way to all traffic
   - Know your duties to pedestrians, cyclists, buses and trams
+recap:
+  - "Work in order: **police officer → traffic lights → signs and markings → exit situations → right-hand rule**."
+  - "The **right-hand rule** applies where no sign, signal or other rule decides: give way to vehicles from your right, bicycles included."
+  - "Coming out of a **car park, property, petrol station, path, cycle street, pedestrian street or across a pavement**: give way to **everyone**."
+  - "Entering a **roundabout**: give way to every vehicle already in it."
+  - "Turning left: **oncoming traffic** goes first. After any turn, let **pedestrians and cyclists** on the crossing pass."
+  - "Where the limit is **50 km/h or lower**, let a bus that signals pull out from its stop."
+  - "Give way **clearly**: slow down in good time or stop."
+updated: 24 December 2026
 sources: [tf, vmf]
 ---
 
@@ -43,7 +52,7 @@ You come to a junction with no signs. A car approaches from your **right**, anot
 - The car on your **left** gives way to **you**.
 - The car from the right drives first, then you, then the car from the left.
 
-If four cars arrive at the same time from all four directions, nobody has a car on their left – so nobody can go by the rule alone. Then the drivers must **agree** – carefully, with eye contact and clear signals.
+If four cars arrive at the same time from all four directions, **everyone** has a car on their right – so the rule gives no answer. Then the drivers must **agree** – carefully, with eye contact and clear signals.
 :::
 
 ::: warning The right-hand rule is not a right to go

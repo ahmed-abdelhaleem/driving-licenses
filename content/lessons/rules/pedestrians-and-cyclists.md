@@ -8,6 +8,14 @@ goals:
   - Know who counts as a pedestrian or a cyclist under Swedish rules
   - Know where pedestrians and cyclists may be and what they must do
   - Know every situation where you must give way to them
+recap:
+  - "**Crossing without lights:** give way to everyone on it or about to step onto it."
+  - "**Crossing with lights:** let people who stepped out correctly finish, even if you have green. After turning, give way."
+  - "Never overtake just before or on a crossing without lights, and never stop within **10 metres before** it."
+  - "**Cycle crossing** (sign B8): give way. **Cycle passage** (markings only): adapt your speed – and after a turn or roundabout, let cyclists cross."
+  - "Passing a stopped bus or tram on its right where there is **no traffic island**: stop for passengers."
+  - "Somebody pushing a bicycle counts as a **pedestrian**."
+updated: 24 December 2026
 sources: [tf, vtdl, vtdf, ts-crossings, ts-bike-crossings]
 ---
 

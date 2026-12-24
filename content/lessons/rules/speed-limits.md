@@ -8,6 +8,13 @@ goals:
   - Explain the duty to adapt speed and the situations that demand low speed
   - Know the default limits in and outside built-up areas and on motorways
   - Know the speed limits when towing a trailer or another vehicle
+recap:
+  - "The limit is a **maximum**. You must always be able to **stop within the distance you can see**."
+  - "The law lists **15 situations** that demand low speed – for example near children, at crossings, in bends, at hill crests and on slippery roads."
+  - "Default limits: **50** in built-up areas, **70** outside them, **110** on motorways. Expressways have no default of their own."
+  - "A **C31** sign applies until another limit is signed – not just to the next junction."
+  - "Car with an ordinary trailer: at most **80 km/h**. Towing with a rope or tow bar: at most **30 km/h**."
+updated: 24 December 2026
 sources: [tf, vmf]
 ---
 

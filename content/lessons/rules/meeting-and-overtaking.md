@@ -8,6 +8,14 @@ goals:
   - Know the conditions that must all be met before you overtake
   - Know where overtaking is forbidden even without a sign
   - Know your duties when someone overtakes you
+recap:
+  - "An obstacle on **your** side means **you** stop if needed and let the oncoming vehicle pass."
+  - "Overtake only when it is free of danger, the lane ahead is clear **for long enough**, and you can get back in safely."
+  - "No overtaking **just before or on** an uncontrolled pedestrian crossing, cycle passage or cycle crossing – no exceptions."
+  - "No overtaking just before or in a **junction** or on a **level crossing** (with a few exceptions), or where a **hill crest or bend** hides the view and you would need the oncoming lane."
+  - "Overtake on the **right** when the vehicle in front turns left or clearly prepares to."
+  - "Being overtaken: keep **far right** and do **not** speed up."
+updated: 24 December 2026
 sources: [tf, vmf]
 ---
 

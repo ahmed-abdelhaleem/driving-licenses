@@ -8,6 +8,14 @@ goals:
   - Choose the correct lights for daylight, darkness and bad weather
   - Know exactly when main beam is required and when it is forbidden
   - Know when fog lights and the rear fog light may be used
+recap:
+  - "Your lights must always be on. The basic choice is **dipped beam**."
+  - "Daytime running lights are only for **clear daylight** – never in darkness, dusk, dawn or bad weather."
+  - "Use **main beam** when you otherwise cannot see far enough – but never on well-lit roads, towards oncoming traffic or close behind another vehicle."
+  - "**Front fog lights** replace dipped beam in fog and heavy rain or snow; a car may not use both at once."
+  - "**Rear fog light**: only in fog or similarly poor visibility, and never so that it dazzles the driver behind."
+  - "Stopped on an unlit road in the dark: **parking lights and rear lights** on, headlights off."
+updated: 24 December 2026
 sources: [tf, ts-lighting]
 ---
 

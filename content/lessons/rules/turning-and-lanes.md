@@ -8,6 +8,14 @@ goals:
   - Choose the right lane before a junction and signal in good time
   - Turn right and left correctly and safely
   - Drive through a roundabout following the official guidance
+recap:
+  - "Turn right from the **rightmost** lane and left from the **leftmost** lane. Get into position **in good time**."
+  - "Before every turn: **mirror, blind spot, signal, position, speed** – then look once more."
+  - "Turning right: keep close to the right edge and check for a **cyclist on your right**."
+  - "Turning left: keep close to the **centre**, let oncoming traffic pass, and finish on the right side of the new road."
+  - "Roundabout: **give way on the way in**, drive anticlockwise, and **always signal right on the way out**."
+  - "You do not have to signal when you enter a roundabout, but you must signal when you change lanes inside it."
+updated: 24 December 2026
 sources: [tf, vmf, ts-roundabout]
 ---
 
